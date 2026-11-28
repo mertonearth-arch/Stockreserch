@@ -1,0 +1,1539 @@
+<title>Metacognition Lab</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* Layout: an instrument bench. A sticky tab rail over one working column; the live drill question is the hero, the report goes two-up on wide screens, Learn is a reading column. */
+:root {
+  --bg: #eef1f4;
+  --surface: #ffffff;
+  --inset: #f4f6f8;
+  --ink: #16202a;
+  --muted: #5a6877;
+  --line: #d6dce3;
+  --grid: #e8ebef;
+  --axis: #c3c9d0;
+  --accent: #2f47c2;
+  --accent-wash: rgba(47, 71, 194, 0.08);
+  --on-accent: #ffffff;
+  --series-1: #257de0;
+  --series-2: #f47230;
+  --good: #0aac23;
+  --warn: #fbb315;
+  --bad: #dc3c3d;
+  --good-ink: #006c10;
+  --bad-ink: #b3261e;
+  --shadow: 0 6px 18px rgba(22, 32, 42, 0.12);
+  --font-display: "IBM Plex Sans Condensed", "Arial Narrow", "Segoe UI", system-ui, sans-serif;
+  --font-body: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-data: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1318; --surface: #161c23; --inset: #1b222a; --ink: #e6ebf1; --muted: #97a3b2; --line: #2b3540;
+    --grid: #222a33; --axis: #3c4652; --accent: #93a2ff; --accent-wash: rgba(147, 162, 255, 0.13); --on-accent: #0e1318;
+    --series-1: #338ced; --series-2: #e76624; --good-ink: #53c556; --bad-ink: #ff8f87; --shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e1318; --surface: #161c23; --inset: #1b222a; --ink: #e6ebf1; --muted: #97a3b2; --line: #2b3540;
+  --grid: #222a33; --axis: #3c4652; --accent: #93a2ff; --accent-wash: rgba(147, 162, 255, 0.13); --on-accent: #0e1318;
+  --series-1: #338ced; --series-2: #e76624; --good-ink: #53c556; --bad-ink: #ff8f87; --shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body {
+  background: var(--bg); color: var(--ink); margin: 0;
+  font: 400 15px/1.55 var(--font-body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 18px 48px;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.wrap { max-width: 1080px; margin: 0 auto; display: flex; flex-direction: column; gap: 18px; }
+h1, h2, h3 { margin: 0; text-wrap: balance; }
+h1 { font: 600 1.85rem/1.1 var(--font-display); letter-spacing: 0.005em; }
+h2 { font: 600 1.3rem/1.2 var(--font-display); }
+h3 { font: 600 1rem/1.35 var(--font-body); }
+p { margin: 0; }
+a { color: var(--accent); }
+.muted { color: var(--muted); }
+.small { font-size: 13px; }
+.k { font-size: 11px; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.num { font-family: var(--font-data); font-variant-numeric: tabular-nums; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+button {
+  font: 500 14px var(--font-body); color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 6px; padding: 8px 14px; min-height: 38px; cursor: pointer;
+}
+button:hover:not(:disabled) { border-color: var(--accent); }
+button:disabled { opacity: 0.45; cursor: not-allowed; }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
+button.ghost { background: none; border-color: transparent; color: var(--muted); }
+button.ghost:hover:not(:disabled) { color: var(--ink); border-color: var(--line); }
+button.link { background: none; border: 0; padding: 0; min-height: 0; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; font-size: inherit; }
+input, select, textarea {
+  font: 400 15px var(--font-body); color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 6px; padding: 8px 10px; width: 100%; min-width: 0;
+}
+textarea { resize: vertical; min-height: 64px; line-height: 1.45; }
+input.num { font-family: var(--font-data); }
+input[type="checkbox"] { width: auto; accent-color: var(--accent); }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent); outline-offset: 0; border-color: var(--accent); }
+
+/* header */
+.top { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: flex-end; justify-content: space-between; }
+.brand { display: flex; gap: 14px; align-items: center; min-width: 0; }
+.glyph { width: 46px; height: 46px; flex: none; }
+.lede { margin-top: 4px; color: var(--muted); max-width: 64ch; }
+.store {
+  font-size: 13px; color: var(--muted); display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; background: var(--surface); max-width: 100%;
+}
+.store i { width: 8px; height: 8px; border-radius: 50%; background: var(--axis); flex: none; }
+.store[data-mode="db"] i { background: var(--good); }
+.store[data-mode="local"] i { background: var(--warn); }
+.store[data-mode="error"] i { background: var(--bad); }
+
+/* tabs */
+.tabs {
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg);
+  display: flex; gap: 2px; border-bottom: 1px solid var(--line); overflow-x: auto; scrollbar-width: none;
+}
+.tabs a {
+  font: 500 14.5px var(--font-body); color: var(--muted); text-decoration: none; padding: 11px 14px 10px;
+  border-bottom: 2px solid transparent; margin-bottom: -1px; white-space: nowrap; display: inline-flex; gap: 7px; align-items: center;
+}
+.tabs a:hover { color: var(--ink); }
+.tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
+.badge { font: 600 11px var(--font-data); background: var(--warn); color: #0b0b0b; border-radius: 999px; padding: 1px 6px; }
+
+/* shared pieces */
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 20px; display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.panel { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); overflow: hidden; }
+.seg button { border: 0; border-radius: 0; min-height: 34px; padding: 6px 12px; font-size: 13px; box-shadow: inset -1px 0 0 var(--line); }
+.seg button:last-child { box-shadow: none; }
+.seg button[aria-pressed="true"] { background: var(--accent-wash); color: var(--accent); font-weight: 600; }
+.control { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
+.controls { display: flex; flex-wrap: wrap; gap: 12px 18px; align-items: flex-end; }
+.check { display: inline-flex; gap: 8px; align-items: center; font-size: 13.5px; color: var(--ink); min-height: 34px; cursor: pointer; }
+.status { display: inline-flex; align-items: center; gap: 8px; font-weight: 600; }
+.ico { flex: none; }
+.line-item { display: flex; gap: 10px; align-items: flex-start; }
+.line-item .ico { margin-top: 3px; }
+.error { color: var(--bad-ink); font-size: 13.5px; min-height: 1.2em; }
+.note { font-size: 13px; color: var(--muted); max-width: 68ch; }
+.tablewrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; padding: 7px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 500; color: var(--muted); font-size: 11.5px; letter-spacing: 0.05em; text-transform: uppercase; }
+td.n, th.n { text-align: right; font-family: var(--font-data); font-variant-numeric: tabular-nums; white-space: nowrap; }
+details > summary { cursor: pointer; color: var(--muted); font-size: 13px; }
+details[open] > summary { margin-bottom: 8px; }
+
+/* drill */
+.drill { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 18px; align-items: start; }
+@media (max-width: 880px) { .drill { grid-template-columns: minmax(0, 1fr); } }
+.qcard { gap: 18px; }
+.eyebrow { display: flex; justify-content: space-between; gap: 8px 16px; flex-wrap: wrap; align-items: baseline; }
+.progress { display: flex; gap: 3px; flex-wrap: wrap; max-width: 260px; }
+.progress span { width: 10px; height: 4px; border-radius: 2px; background: var(--line); }
+.progress span.done { background: var(--muted); }
+.progress span.now { background: var(--accent); }
+.qtext { font: 500 1.5rem/1.25 var(--font-display); overflow-wrap: anywhere; }
+.qmeta { color: var(--muted); font-size: 13.5px; }
+.bounds { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 560px) { .bounds { grid-template-columns: minmax(0, 1fr); } }
+label.field { display: flex; flex-direction: column; gap: 5px; font-size: 13px; color: var(--muted); min-width: 0; }
+label.field b { color: var(--ink); font-weight: 600; font-size: 13.5px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+.options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 560px) { .options { grid-template-columns: minmax(0, 1fr); } }
+.option { text-align: left; padding: 14px; display: flex; flex-direction: column; gap: 3px; min-height: 70px; }
+.option[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); background: var(--accent-wash); }
+.option .t { font: 600 1.08rem/1.3 var(--font-display); overflow-wrap: anywhere; }
+.option .s { font-size: 12.5px; color: var(--muted); overflow-wrap: anywhere; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chips button { font-family: var(--font-data); min-width: 54px; }
+.feedback { border-top: 1px solid var(--line); padding-top: 16px; display: flex; flex-direction: column; gap: 12px; }
+.truth { font: 500 1.65rem/1.15 var(--font-data); overflow-wrap: anywhere; }
+.strip { width: 100%; height: auto; display: block; }
+.kv { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px 14px; }
+.kv div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.kv .v { font: 600 1.15rem var(--font-body); }
+.tips { display: flex; flex-direction: column; gap: 8px; padding-left: 18px; margin: 0; font-size: 13.5px; color: var(--muted); }
+
+/* journal */
+.journal { display: grid; grid-template-columns: minmax(0, 430px) minmax(0, 1fr); gap: 18px; align-items: start; }
+@media (max-width: 920px) { .journal { grid-template-columns: minmax(0, 1fr); } }
+form.forecast { display: flex; flex-direction: column; gap: 13px; }
+.row2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 420px) { .row2 { grid-template-columns: minmax(0, 1fr); } }
+.suggest { display: flex; flex-wrap: wrap; gap: 6px; }
+.suggest button { font-size: 12.5px; min-height: 30px; padding: 4px 10px; font-family: var(--font-data); }
+.flist { display: flex; flex-direction: column; }
+.fitem { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 14px; padding: 14px 2px; border-bottom: 1px solid var(--line); }
+.fitem:first-child { border-top: 1px solid var(--line); }
+.pbadge { font: 600 1.05rem var(--font-data); text-align: center; padding: 7px 0; border-radius: 6px; background: var(--inset); border: 1px solid var(--line); }
+.pbadge small { display: block; font: 500 10px var(--font-body); letter-spacing: 0.06em; color: var(--muted); }
+.fbody { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.fq { font-weight: 600; overflow-wrap: anywhere; }
+.frule { font-size: 13.5px; color: var(--muted); overflow-wrap: anywhere; }
+.fmeta { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: center; }
+.tag { font-size: 10.5px; letter-spacing: 0.05em; text-transform: uppercase; border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.actions button { min-height: 32px; padding: 4px 10px; font-size: 13px; }
+.actions input { width: auto; flex: 1 1 180px; padding: 5px 8px; font-size: 13px; }
+.reasons { font-size: 13.5px; display: flex; flex-direction: column; gap: 6px; }
+.reasons b { font-weight: 600; }
+.outcome { font-weight: 600; }
+.outcome.yes { color: var(--good-ink); }
+.outcome.no { color: var(--bad-ink); }
+.notice { display: flex; gap: 10px; align-items: flex-start; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; font-size: 14px; }
+.empty { color: var(--muted); font-size: 14px; padding: 6px 0 2px; }
+
+/* report */
+.report { display: flex; flex-direction: column; gap: 18px; }
+.grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+@media (max-width: 880px) { .grid2 { grid-template-columns: minmax(0, 1fr); } }
+.stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 14px 18px; }
+.stat { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.stat .v { font: 600 1.4rem/1.2 var(--font-body); }
+.stat .d { font-size: 12.5px; color: var(--muted); }
+.chart { position: relative; }
+.chart svg { display: block; max-width: 100%; height: auto; overflow: visible; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: 12.5px; color: var(--muted); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend i { width: 10px; height: 10px; border-radius: 50%; display: inline-block; }
+.tip {
+  position: absolute; z-index: 3; pointer-events: none; background: var(--surface); border: 1px solid var(--line);
+  border-radius: 6px; padding: 7px 10px; font-size: 12.5px; box-shadow: var(--shadow); white-space: nowrap;
+  transform: translate(-50%, calc(-100% - 12px)); color: var(--muted);
+}
+.tip b { font: 600 13px var(--font-data); color: var(--ink); }
+.calc { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 560px) { .calc { grid-template-columns: minmax(0, 1fr); } }
+.verdict { display: flex; flex-direction: column; gap: 10px; }
+
+/* learn */
+.learn { display: flex; flex-direction: column; gap: 22px; max-width: 780px; }
+.learn > p, .learn .prose p { max-width: 70ch; }
+.prose { display: flex; flex-direction: column; gap: 10px; }
+.loop { margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; max-width: 70ch; }
+.gfilter { display: flex; flex-wrap: wrap; gap: 6px; }
+.gfilter button { font-size: 12.5px; min-height: 30px; padding: 4px 10px; }
+.gfilter button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); background: var(--accent-wash); font-weight: 600; }
+.lsection { display: flex; flex-direction: column; }
+.lsection h2 { padding-bottom: 6px; }
+.finding { padding: 16px 0; border-bottom: 1px solid var(--line); display: flex; flex-direction: column; gap: 8px; }
+.fhead { display: flex; gap: 10px; align-items: baseline; }
+.grade { font: 600 10.5px var(--font-data); letter-spacing: 0.06em; text-transform: uppercase; padding: 2px 6px; border-radius: 4px; border: 1px solid var(--line); color: var(--muted); white-space: nowrap; flex: none; }
+.grade[data-g="robust"], .grade[data-g="math"] { background: var(--accent-wash); border-color: var(--accent); color: var(--accent); }
+.grade[data-g="supported"], .grade[data-g="framework"] { border-color: var(--accent); color: var(--accent); }
+.grade[data-g="myth"] { background: var(--inset); color: var(--ink); border-color: var(--axis); }
+.finding dl { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 6px 12px; margin: 0; font-size: 14.5px; }
+.finding dt { color: var(--muted); font-size: 12.5px; padding-top: 2px; }
+.finding dd { margin: 0; min-width: 0; }
+@media (max-width: 560px) { .finding dl { grid-template-columns: minmax(0, 1fr); } .finding dt { padding-top: 6px; } }
+.sources { font-size: 12.5px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 0; padding: 0; list-style: none; }
+footer { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 14px; display: flex; flex-direction: column; gap: 4px; }
+@media (prefers-reduced-motion: no-preference) { .feedback, .summary { animation: rise 0.22s ease-out; } @keyframes rise { from { opacity: 0.4; transform: translateY(4px); } to { opacity: 1; transform: none; } } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand">
+      <svg class="glyph" viewBox="0 0 46 46" role="img" aria-label="Reliability diagram">
+        <rect x="1" y="1" width="44" height="44" rx="7" fill="var(--surface)" stroke="var(--line)"/>
+        <path d="M8 38 L38 8" stroke="var(--axis)" stroke-width="1.5" fill="none"/>
+        <path d="M17 33 v-10" stroke="var(--series-1)" stroke-width="1.5" opacity="0.5" fill="none"/>
+        <circle cx="12" cy="32" r="2.6" fill="var(--series-1)"/>
+        <circle cx="17" cy="28" r="2.6" fill="var(--series-1)"/>
+        <circle cx="25" cy="25" r="2.6" fill="var(--series-1)"/>
+        <circle cx="33" cy="19" r="2.6" fill="var(--series-1)"/>
+      </svg>
+      <div>
+        <h1>Metacognition Lab</h1>
+        <p class="lede">When you feel 80% sure, how often are you right? Drill on facts from your own Cadence Desk, log your real calls before they resolve, and let the scores tell you whether your confidence carries any information.</p>
+      </div>
+    </div>
+    <div class="store" id="store" role="status" data-mode="loading"><i></i><span id="storeText">Connecting…</span></div>
+  </header>
+
+  <nav class="tabs" aria-label="Lab sections">
+    <a href="#drill" id="tab-drill" aria-current="page">Drill</a>
+    <a href="#journal" id="tab-journal">Journal <span class="badge" id="dueBadge" hidden></span></a>
+    <a href="#report" id="tab-report">Report</a>
+    <a href="#learn" id="tab-learn">What we know</a>
+  </nav>
+
+  <main>
+    <section id="view-drill" aria-label="Drill">
+      <div class="drill">
+        <div class="panel">
+          <div class="controls" id="drillControls"></div>
+          <div class="card qcard" id="qcard"></div>
+        </div>
+        <aside class="panel" id="drillSide"></aside>
+      </div>
+    </section>
+
+    <section id="view-journal" aria-label="Journal" hidden>
+      <div class="journal">
+        <div class="card" id="formCard"></div>
+        <div class="panel" id="journalLists"></div>
+      </div>
+    </section>
+
+    <section id="view-report" aria-label="Report" hidden>
+      <div class="report" id="reportBody"></div>
+    </section>
+
+    <section id="view-learn" aria-label="What we know" hidden>
+      <div class="learn" id="learnBody"></div>
+    </section>
+  </main>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>/*__ENGINE__*/</script>
+<script>window.__LAB__ = /*__DATA__*/null;</script>
+<script>
+(function () {
+  'use strict';
+  const M = window.Metacog;
+  const D = window.__LAB__;
+  const K = D.knowledge;
+  const SVGNS = 'http://www.w3.org/2000/svg';
+
+  // ---------- tiny DOM helpers (all text goes in as text, never markup) ----------
+  function h(tag, props, kids) {
+    const el = document.createElement(tag);
+    if (props) for (const k of Object.keys(props)) {
+      const v = props[k];
+      if (v == null || v === false) continue;
+      if (k === 'class') el.className = v;
+      else if (k === 'text') el.textContent = v;
+      else if (k.slice(0, 2) === 'on' && typeof v === 'function') el.addEventListener(k.slice(2), v);
+      else if (v === true) el.setAttribute(k, '');
+      else el.setAttribute(k, String(v));
+    }
+    append(el, kids);
+    return el;
+  }
+  function s(tag, attrs, kids) {
+    const el = document.createElementNS(SVGNS, tag);
+    if (attrs) for (const k of Object.keys(attrs)) if (attrs[k] != null) el.setAttribute(k, String(attrs[k]));
+    append(el, kids);
+    return el;
+  }
+  function append(el, kids) {
+    if (kids == null) return;
+    (Array.isArray(kids) ? kids : [kids]).forEach((c) => {
+      if (c == null || c === false) return;
+      if (Array.isArray(c)) { append(el, c); return; }
+      el.append(c instanceof Node ? c : document.createTextNode(String(c)));
+    });
+  }
+  function clear(el) { while (el.firstChild) el.removeChild(el.firstChild); return el; }
+  const $ = (q) => document.querySelector(q);
+  const newId = (p) => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
+  const localDay = () => new Date().toLocaleDateString('sv-SE');
+  const shuffle = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); const t = a[i]; a[i] = a[j]; a[j] = t; } return a; };
+  const fin = (x) => typeof x === 'number' && Number.isFinite(x);
+  const pct = (x, d) => (fin(x) ? (x * 100).toFixed(d || 0) + '%' : '—');
+  const ptsOf = (x) => (fin(x) ? (x > 0.005 ? '+' : x < -0.005 ? '−' : '') + Math.abs(Math.round(x * 100)) + ' pts' : '—');
+  const safeUrl = (u) => (typeof u === 'string' && /^https:\/\//.test(u) ? u : null);
+
+  const ICON_PATH = { good: 'M5.5 10.5l3 3 6-7', bad: 'M6.5 6.5l7 7M13.5 6.5l-7 7', warn: 'M10 5.5v5.5M10 14.2v.3', info: 'M10 9v5.2M10 5.8v.3' };
+  function icon(kind) {
+    const fill = kind === 'info' ? 'var(--muted)' : 'var(--' + kind + ')';
+    const stroke = kind === 'warn' ? '#0b0b0b' : kind === 'info' ? 'var(--surface)' : '#ffffff';
+    return s('svg', { viewBox: '0 0 20 20', width: 18, height: 18, class: 'ico', 'aria-hidden': 'true' }, [
+      s('circle', { cx: 10, cy: 10, r: 9.5, fill: fill }),
+      s('path', { d: ICON_PATH[kind], fill: 'none', stroke: stroke, 'stroke-width': 2.2, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }),
+    ]);
+  }
+  function statusLine(tone, text) { return h('div', { class: 'line-item' }, [icon(tone), h('span', { text: text })]); }
+
+  // ---------- numbers in, numbers out ----------
+  function trimNum(x) {
+    const a = Math.abs(x);
+    const d = a >= 100 ? 0 : a >= 10 ? 1 : a >= 1 ? 2 : 3;
+    let t = x.toFixed(d);
+    if (t.indexOf('.') !== -1) t = t.replace(/0+$/, '').replace(/\.$/, '');
+    return t;
+  }
+  function compact(v) {
+    const a = Math.abs(v);
+    if (a >= 1e12) return trimNum(v / 1e12) + 'T';
+    if (a >= 1e9) return trimNum(v / 1e9) + 'B';
+    if (a >= 1e6) return trimNum(v / 1e6) + 'M';
+    if (a >= 1e4) return trimNum(v / 1e3) + 'K';
+    return v.toLocaleString('en-US', { maximumFractionDigits: 2 });
+  }
+  function fmt(v, unit) {
+    if (!fin(v)) return '—';
+    const m = (t) => t.replace(/^-/, '−');
+    switch (unit) {
+      case 'usd': return (v < 0 ? '−' : '') + '$' + compact(Math.abs(v));
+      case 'shares': return compact(v) + ' shares';
+      case 'usd_px': return '$' + v.toFixed(2);
+      case 'pct': return m(trimNum(v)) + '%';
+      case 'x': return trimNum(v) + '×';
+      case 'year': return String(Math.round(v));
+      default: return m(v.toLocaleString('en-US', { maximumFractionDigits: 3 }));
+    }
+  }
+  function parseAmount(str) {
+    let t = String(str == null ? '' : str).trim().toLowerCase()
+      .replace(/[\s,$€£]/g, '').replace(/[−–—]/g, '-').replace(/shares?$/, '').replace(/%$/, '').replace(/[×x]$/, '');
+    if (!t) return NaN;
+    const mm = t.match(/^(-?(?:\d+\.?\d*|\.\d+))(k|m|mn|b|bn|t|tn)?$/);
+    if (!mm) return NaN;
+    const mult = { k: 1e3, m: 1e6, mn: 1e6, b: 1e9, bn: 1e9, t: 1e12, tn: 1e12 }[mm[2] || ''] || 1;
+    return parseFloat(mm[1]) * mult;
+  }
+  const HINT = { usd: 'US dollars · type 450M, 2.5B or 1.2T', shares: 'shares · type 35M or 1.2B', usd_px: 'US dollars per share',
+    pct: 'percent · negatives are fine', x: 'times earnings', year: 'a year', number: 'a number' };
+
+  // ---------- storage: your private part of this page's database ----------
+  const LS = 'metacog-lab-v1';
+  const state = { forecasts: [], sessions: [] };
+  const store = { mode: 'loading', refs: null, chains: {}, unsubs: [], downloads: null };
+
+  function readLocal() {
+    try { const v = JSON.parse(localStorage.getItem(LS) || 'null'); if (v && Array.isArray(v.forecasts) && Array.isArray(v.sessions)) return v; } catch (e) {}
+    return null;
+  }
+  function writeLocal() {
+    try { localStorage.setItem(LS, JSON.stringify({ forecasts: state.forecasts, sessions: state.sessions })); return true; } catch (e) { return false; }
+  }
+  function setMode(mode, text) {
+    store.mode = mode;
+    $('#store').setAttribute('data-mode', mode);
+    $('#storeText').textContent = text;
+  }
+
+  async function initStore() {
+    const use = window.claude && typeof window.claude.use === 'function' ? (n) => window.claude.use(n) : null;
+    let db = null, user = null, id = null;
+    if (use) {
+      try { const got = await Promise.all([use('db'), use('user'), use('downloads')]); db = got[0]; user = got[1]; store.downloads = got[2]; } catch (e) {}
+      try { id = user ? await user.id() : null; } catch (e) { id = null; }
+    }
+    if (db && id) {
+      try {
+        const base = db.doc('data/users/' + id + '/lab');
+        store.refs = { forecasts: base.collection('forecasts'), sessions: base.collection('sessions') };
+      } catch (e) { store.refs = null; }
+    }
+    if (store.refs) {
+      setMode('db', 'Loading your record…');
+      const confirmed = { forecasts: false, sessions: false };
+      const timer = setTimeout(() => {
+        if (!(confirmed.forecasts && confirmed.sessions)) setMode('db', 'Your saved record isn’t answering yet; what you see may be incomplete.');
+      }, 10000);
+      ['forecasts', 'sessions'].forEach((kind) => {
+        const unsub = store.refs[kind].onSnapshot((snap) => {
+          state[kind] = snap.docs.map((d) => Object.assign({}, d.data(), { id: d.id }));
+          if (!snap.metadata.fromCache) confirmed[kind] = true;
+          if (confirmed.forecasts && confirmed.sessions) { clearTimeout(timer); if (store.mode === 'db') setMode('db', 'Saved to your account · private to you'); }
+          onData();
+        }, (e) => {
+          clearTimeout(timer);
+          setMode('error', 'Your saved record could not be loaded (' + ((e && e.code) || 'error') + '). New entries stay in this tab until you export them.');
+        });
+        store.unsubs.push(unsub);
+      });
+      return;
+    }
+    const local = readLocal();
+    if (local) { state.forecasts = local.forecasts; state.sessions = local.sessions; }
+    setMode('local', use ? 'Not signed in here: saving in this browser only. Export to keep a copy.' : 'Opened outside Claude: saving in this browser only. Export to keep a copy.');
+    onData();
+  }
+
+  function writeFailed(e) {
+    const code = e && e.code;
+    if (code === 'invalid_argument') {
+      store.unsubs.forEach((u) => { try { u(); } catch (x) {} });
+      store.unsubs = []; store.refs = null;
+      writeLocal();
+      setMode('local', 'Your access here can’t save to an account, so this browser keeps your record. Export to keep a copy.');
+      return;
+    }
+    if (code === 'quota_exceeded') { setMode('error', 'This page’s storage is full. Export your record, then delete old drill sessions.'); return; }
+    setMode('error', 'The last save didn’t go through (' + (code || 'error') + '). It is kept in this tab; export before you close it.');
+  }
+  function save(kind, doc) {
+    const list = state[kind];
+    const i = list.findIndex((x) => x.id === doc.id);
+    if (i === -1) list.push(doc); else list[i] = doc;
+    onData();
+    if (store.refs) {
+      const ref = store.refs[kind].doc(doc.id);
+      const body = JSON.parse(JSON.stringify(doc));
+      const key = kind + '/' + doc.id;
+      store.chains[key] = (store.chains[key] || Promise.resolve()).then(() => ref.set(body)).catch(writeFailed);
+    } else if (!writeLocal()) {
+      setMode('error', 'This browser refused to save. Export now, or these entries are lost when the page reloads.');
+    }
+  }
+  function removeDoc(kind, id) {
+    state[kind] = state[kind].filter((x) => x.id !== id);
+    onData();
+    if (store.refs) {
+      const ref = store.refs[kind].doc(id);
+      const key = kind + '/' + id;
+      store.chains[key] = (store.chains[key] || Promise.resolve()).then(() => ref.delete()).catch(writeFailed);
+    } else writeLocal();
+  }
+
+  // ---------- routing ----------
+  const VIEWS = ['drill', 'journal', 'report', 'learn'];
+  let view = 'drill';
+  function route() {
+    const want = location.hash.slice(1);
+    view = VIEWS.indexOf(want) !== -1 ? want : 'drill';
+    VIEWS.forEach((n) => {
+      $('#view-' + n).hidden = n !== view;
+      $('#tab-' + n).setAttribute('aria-current', n === view ? 'page' : 'false');
+    });
+    if (view === 'report') renderReport();
+    if (view === 'journal') renderJournalLists();
+  }
+  function onHashChange() {
+    route();
+    const top = $('main').getBoundingClientRect().top + window.scrollY - $('.tabs').offsetHeight - 8;
+    if (window.scrollY > top) window.scrollTo(0, Math.max(0, top));
+  }
+  function go(v, then) {
+    if (location.hash.slice(1) === v) { route(); if (then) then(); return; }
+    location.hash = v;
+    if (then) setTimeout(then, 60);
+  }
+
+  function onData() {
+    const due = state.forecasts.filter((f) => f.status === 'open' && f.resolveBy && f.resolveBy < localDay()).length;
+    const b = $('#dueBadge');
+    b.hidden = !due; b.textContent = due ? String(due) : '';
+    b.setAttribute('aria-label', due + ' due for resolution');
+    if (view === 'journal') renderJournalLists();
+    if (view === 'report') renderReport();
+    renderDrillSide();
+  }
+
+  // ======================================================================
+  // DRILL
+  // ======================================================================
+  const drill = { mode: 'interval', bank: 'desk', conf: 'mixed', length: 20, second: false,
+    queue: [], idx: 0, phase: 'idle', session: null, pending: null, choice: null };
+
+  const DESK_TEXT = { marketCap: 'Market cap of', cash: 'Cash on the balance sheet of', debt: 'Total debt of',
+    sharesOutstanding: 'Shares outstanding of', float: 'Float (freely traded shares) of', revenueGrowth: 'Revenue growth, year over year, for',
+    peTrailing: 'Trailing P/E of', price: 'Last close on file for' };
+
+  function intervalPool(bank) {
+    if (bank === 'desk') return D.facts.map((f) => ({ qid: f.id, text: DESK_TEXT[f.field] + ' ' + f.name + ' (' + f.ticker + ')',
+      when: f.field === 'revenueGrowth' ? 'Period ' + (f.period || f.asOf) : 'As of ' + f.asOf, unit: f.unit, scale: f.scale,
+      truth: f.value, source: f.source, approx: f.approx }));
+    return D.general.map((g) => ({ qid: g.id, text: g.q, when: '', unit: g.unit, scale: g.scale, truth: g.value, source: g.source }));
+  }
+  function seenIds(mode, bank) {
+    const seen = new Set();
+    state.sessions.forEach((x) => { if (x.mode === mode && x.bank === bank) (x.items || []).forEach((it) => seen.add(it.qid)); });
+    return seen;
+  }
+  function buildIntervalQueue() {
+    const pool = intervalPool(drill.bank), seen = seenIds('interval', drill.bank);
+    const ordered = shuffle(pool.filter((q) => !seen.has(q.qid))).concat(shuffle(pool.filter((q) => seen.has(q.qid))));
+    const fixed = drill.conf === 'mixed' ? null : Number(drill.conf);
+    return ordered.slice(0, drill.length).map((q) => Object.assign({}, q, { level: fixed || [0.5, 0.8, 0.9][Math.floor(Math.random() * 3)] }));
+  }
+  function pairSide(f) {
+    return { label: f.ticker + ' · ' + f.label.toLowerCase(), sub: f.name + ' · ' + (f.field === 'revenueGrowth' ? (f.period || f.asOf) : 'as of ' + f.asOf),
+      value: f.value, unit: f.unit, source: f.source };
+  }
+  function buildPairQueue() {
+    const out = [], keys = new Set(), pick = (a) => a[Math.floor(Math.random() * a.length)];
+    for (let t = 0; t < drill.length * 60 && out.length < drill.length; t++) {
+      if (drill.bank === 'desk') {
+        const by = {};
+        D.facts.forEach((f) => { if (f.pairable) (by[f.field] = by[f.field] || []).push(f); });
+        const fields = Object.keys(by).filter((k) => by[k].length >= 2);
+        if (!fields.length) break;
+        const list = by[pick(fields)], a = pick(list), b = pick(list);
+        if (a === b || a.ticker === b.ticker) continue;
+        // Close calls are left out: sources disagree by several percent, so
+        // the answer key can't be trusted to settle them.
+        if (a.scale === 'linear' ? Math.abs(a.value - b.value) < 3 : Math.max(a.value, b.value) / Math.min(a.value, b.value) < 1.1) continue;
+        const key = [a.id, b.id].sort().join('|');
+        if (keys.has(key)) continue;
+        keys.add(key);
+        out.push({ qid: key, prompt: a.field === 'revenueGrowth' ? 'Which grew revenue faster?' : 'Which is larger?',
+          a: pairSide(a), b: pairSide(b), answer: a.value > b.value ? 'a' : 'b' });
+      } else {
+        const years = D.general.filter((g) => g.unit === 'year' && g.event);
+        const a = pick(years), b = pick(years);
+        if (a === b || a.value === b.value) continue;
+        const key = [a.id, b.id].sort().join('|');
+        if (keys.has(key)) continue;
+        keys.add(key);
+        const side = (g) => ({ label: g.event, sub: '', value: g.value, unit: 'year', source: g.source });
+        out.push({ qid: key, prompt: 'Which happened first?', a: side(a), b: side(b), answer: a.value < b.value ? 'a' : 'b' });
+      }
+    }
+    return out;
+  }
+
+  function startSession() {
+    drill.queue = drill.mode === 'interval' ? buildIntervalQueue() : buildPairQueue();
+    drill.idx = 0; drill.session = null; drill.pending = null; drill.choice = null;
+    drill.phase = drill.queue.length ? 'ask' : 'empty';
+    renderDrill();
+  }
+  function recordItem(item) {
+    if (!drill.session) drill.session = { id: newId('s'), v: 1, startedAt: new Date().toISOString(), finishedAt: null, mode: drill.mode, bank: drill.bank, items: [] };
+    const next = Object.assign({}, drill.session, { items: drill.session.items.concat([item]) });
+    if (drill.idx >= drill.queue.length - 1) next.finishedAt = new Date().toISOString();
+    drill.session = next;
+    save('sessions', next);
+  }
+
+  function seg(label, options, value, onPick) {
+    return h('div', { class: 'control' }, [
+      h('span', { class: 'k', text: label }),
+      h('div', { class: 'seg', role: 'group', 'aria-label': label }, options.map((o) => h('button', {
+        type: 'button', 'aria-pressed': String(o[0] === value), text: o[1], onclick: () => { if (o[0] !== value) onPick(o[0]); },
+      }))),
+    ]);
+  }
+  function renderControls() {
+    const c = clear($('#drillControls'));
+    const change = (key) => (v) => { drill[key] = v; renderControls(); startSession(); };
+    c.append(seg('Format', [['interval', 'Ranges'], ['twochoice', 'Two choices']], drill.mode, change('mode')));
+    c.append(seg('Questions from', [['desk', 'Your watchlist'], ['general', 'Market history']], drill.bank, change('bank')));
+    if (drill.mode === 'interval') c.append(seg('Confidence', [['mixed', 'Mixed'], ['0.5', '50%'], ['0.8', '80%'], ['0.9', '90%']], drill.conf, change('conf')));
+    c.append(seg('Length', [[10, '10'], [20, '20'], [40, '40']], drill.length, change('length')));
+    if (drill.mode === 'interval') {
+      const box = h('input', { type: 'checkbox', id: 'secondGuess', checked: drill.second || null,
+        onchange: (e) => { drill.second = e.target.checked; renderDrillSide(); } });
+      c.append(h('label', { class: 'check', for: 'secondGuess' }, [box, 'Second guess']));
+    }
+  }
+
+  function progressBar() {
+    const n = drill.queue.length;
+    return h('div', { class: 'progress', 'aria-hidden': 'true' }, drill.queue.map((_, i) =>
+      h('span', { class: i < drill.idx ? 'done' : i === drill.idx ? 'now' : '' })));
+  }
+
+  function renderDrill() {
+    const card = clear($('#qcard'));
+    if (drill.phase === 'empty') {
+      card.append(h('p', { class: 'muted', text: 'No questions are available for this combination. Try the other question bank.' }));
+      return renderDrillSide();
+    }
+    if (drill.phase === 'summary') { renderSummary(card); return renderDrillSide(); }
+    const q = drill.queue[drill.idx];
+    const tail = Math.round((1 - (q.level || 0)) / 2 * 100);
+    card.append(h('div', { class: 'eyebrow' }, [
+      h('span', { class: 'k', text: 'Question ' + (drill.idx + 1) + ' of ' + drill.queue.length + (drill.mode === 'interval' ? ' · ' + Math.round(q.level * 100) + '% range' : ' · two choices') }),
+      progressBar(),
+    ]));
+    if (drill.mode === 'interval') renderIntervalQ(card, q, tail); else renderPairQ(card, q);
+    renderDrillSide();
+  }
+
+  function renderIntervalQ(card, q, tail) {
+    card.append(h('p', { class: 'qtext', text: q.text }));
+    card.append(h('p', { class: 'qmeta', text: [q.when, HINT[q.unit]].filter(Boolean).join(' · ') }));
+    const locked = drill.phase !== 'ask';
+    const p = drill.pending || {};
+    const field = (id, title, sub, val) => h('label', { class: 'field', for: id }, [
+      h('b', { text: title }), h('span', { text: sub }),
+      h('input', { id: id, class: 'num', inputmode: q.unit === 'year' ? 'numeric' : 'decimal', autocomplete: 'off', value: val == null ? null : val, disabled: locked || null }),
+    ]);
+    const form = h('form', { class: 'panel', novalidate: true, onsubmit: (e) => { e.preventDefault(); lockIn(q); } }, [
+      h('div', { class: 'bounds' }, [
+        field('qLo', 'Low end', 'Only a ' + tail + '% chance it’s below', p.loText),
+        field('qBest', 'Best guess', 'Optional', p.bestText),
+        field('qHi', 'High end', 'Only a ' + tail + '% chance it’s above', p.hiText),
+      ]),
+      h('p', { class: 'error', id: 'qErr', role: 'alert' }),
+      locked ? null : h('div', { class: 'buttons' }, [
+        h('button', { type: 'submit', class: 'primary', text: 'Lock in' }),
+        h('span', { class: 'small muted', text: 'No idea? Make the range wide. That is the skill.' }),
+      ]),
+    ]);
+    card.append(form);
+    if (drill.phase === 'second') {
+      const box = h('div', { class: 'feedback' }, [
+        h('p', { class: 'status', text: 'Before the answer: assume your best guess is wrong.' }),
+        h('p', { class: 'small muted', text: 'Why might it be off, and in which direction? Make a second best guess from that angle. Averaging the two is usually closer than either one.' }),
+        h('form', { class: 'buttons', novalidate: true, onsubmit: (e) => { e.preventDefault(); secondIn(q); } }, [
+          h('input', { id: 'qBest2', class: 'num', inputmode: 'decimal', autocomplete: 'off', 'aria-label': 'Second best guess', style: 'max-width:240px' }),
+          h('button', { type: 'submit', class: 'primary', text: 'Reveal' }),
+        ]),
+        h('p', { class: 'error', id: 'qErr2', role: 'alert' }),
+      ]);
+      card.append(box);
+      setTimeout(() => { const el = $('#qBest2'); if (el) el.focus(); }, 0);
+    }
+    if (drill.phase === 'feedback') card.append(intervalFeedback(q, drill.pending));
+    if (drill.phase === 'ask') setTimeout(() => { const el = $('#qLo'); if (el) el.focus({ preventScroll: true }); }, 0);
+  }
+
+  function lockIn(q) {
+    const loText = $('#qLo').value, hiText = $('#qHi').value, bestText = $('#qBest').value;
+    const lo = parseAmount(loText), hi = parseAmount(hiText), best = bestText.trim() ? parseAmount(bestText) : null;
+    const err = $('#qErr');
+    if (!fin(lo) || !fin(hi)) { err.textContent = 'Enter both ends of the range' + (q.unit === 'usd' || q.unit === 'shares' ? ', e.g. 450M and 2.5B.' : '.'); return; }
+    if (lo > hi) { err.textContent = 'The low end has to be below the high end.'; return; }
+    if (q.scale === 'log' && lo <= 0) { err.textContent = 'This quantity can’t be zero or negative; the low end has to be above zero.'; return; }
+    if (best !== null && !fin(best)) { err.textContent = 'The best guess isn’t a number. Leave it empty if you don’t want one.'; return; }
+    if (best !== null && (best < lo || best > hi)) { err.textContent = 'Your best guess sits outside your own range. Move it, or widen the range.'; return; }
+    drill.pending = { lo: lo, hi: hi, best: best, best2: null, loText: loText, hiText: hiText, bestText: bestText };
+    if (drill.second && best !== null) { drill.phase = 'second'; renderDrill(); return; }
+    finishInterval(q);
+  }
+  function secondIn(q) {
+    const t = $('#qBest2').value, v = parseAmount(t);
+    if (!fin(v) || (q.scale === 'log' && v <= 0)) { $('#qErr2').textContent = 'Enter a second best guess as a number.'; return; }
+    drill.pending.best2 = v;
+    finishInterval(q);
+  }
+  function finishInterval(q) {
+    const p = drill.pending;
+    p.hit = q.truth >= p.lo && q.truth <= p.hi;
+    recordItem({ qid: q.qid, level: q.level, lo: p.lo, hi: p.hi, best: p.best, best2: p.best2, truth: q.truth, scale: q.scale, unit: q.unit, hit: p.hit });
+    drill.phase = 'feedback';
+    renderDrill();
+  }
+
+  // The answer against your range, on the item's own scale (log for ratio quantities).
+  function strip(q, p) {
+    const tf = (v) => (q.scale === 'log' ? Math.log(v) : v);
+    const vals = [p.lo, p.hi, q.truth].concat(fin(p.best) ? [p.best] : [], fin(p.best2) ? [p.best2] : []).map(tf);
+    let lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    if (hi - lo < 1e-9) { lo -= 1; hi += 1; }
+    const pad = (hi - lo) * 0.14; lo -= pad; hi += pad;
+    const card = $('#qcard'), W = Math.max(280, Math.round((card ? card.clientWidth : 640) - 42)), X = (v) => 16 + (tf(v) - lo) / (hi - lo) * (W - 32);
+    const xl = X(p.lo), xh = X(p.hi), xt = X(q.truth);
+    const kids = [
+      s('line', { x1: 16, x2: W - 16, y1: 44, y2: 44, stroke: 'var(--axis)', 'stroke-width': 1 }),
+      s('rect', { x: xl, y: 33, width: Math.max(2, xh - xl), height: 22, rx: 3, fill: 'var(--accent-wash)', stroke: 'var(--accent)', 'stroke-width': 1.5 }),
+    ];
+    if (fin(p.best)) kids.push(s('line', { x1: X(p.best), x2: X(p.best), y1: 29, y2: 59, stroke: 'var(--ink)', 'stroke-width': 2 }));
+    if (fin(p.best2)) kids.push(s('line', { x1: X(p.best2), x2: X(p.best2), y1: 29, y2: 59, stroke: 'var(--muted)', 'stroke-width': 2 }));
+    kids.push(s('rect', { x: xt - 7, y: 37, width: 14, height: 14, transform: 'rotate(45 ' + xt + ' 44)', fill: 'var(--ink)', stroke: 'var(--surface)', 'stroke-width': 2 }));
+    const anchor = xt < 90 ? 'start' : xt > W - 90 ? 'end' : 'middle';
+    kids.push(s('text', { x: xt, y: 22, 'text-anchor': anchor, fill: 'var(--ink)', 'font-size': 13, 'font-family': 'var(--font-data)', 'font-weight': 600 }, 'answer ' + fmt(q.truth, q.unit)));
+    if (xh - xl > 120) {
+      kids.push(s('text', { x: xl, y: 74, 'text-anchor': 'start', fill: 'var(--muted)', 'font-size': 12, 'font-family': 'var(--font-data)' }, fmt(p.lo, q.unit)));
+      kids.push(s('text', { x: xh, y: 74, 'text-anchor': 'end', fill: 'var(--muted)', 'font-size': 12, 'font-family': 'var(--font-data)' }, fmt(p.hi, q.unit)));
+    } else {
+      const mid = (xl + xh) / 2;
+      kids.push(s('text', { x: mid, y: 74, 'text-anchor': mid < 120 ? 'start' : mid > W - 120 ? 'end' : 'middle', fill: 'var(--muted)', 'font-size': 12, 'font-family': 'var(--font-data)' },
+        'your range ' + fmt(p.lo, q.unit) + ' – ' + fmt(p.hi, q.unit)));
+    }
+    return s('svg', { class: 'strip', viewBox: '0 0 ' + W + ' 80', role: 'img',
+      'aria-label': 'Your range ' + fmt(p.lo, q.unit) + ' to ' + fmt(p.hi, q.unit) + '; the answer is ' + fmt(q.truth, q.unit) }, kids);
+  }
+
+  function off(v, q) {
+    if (q.scale === 'log') {
+      const r = v / q.truth;
+      if (Math.abs(Math.log(r)) < 0.02) return 'right on';
+      return (r > 1 ? trimNum(r) + '× too high' : trimNum(1 / r) + '× too low');
+    }
+    const d = v - q.truth;
+    if (Math.abs(d) < 1e-9) return 'right on';
+    return fmt(Math.abs(d), q.unit === 'year' ? 'number' : q.unit) + (q.unit === 'year' ? ' years' : '') + (d > 0 ? ' too high' : ' too low');
+  }
+
+  function intervalFeedback(q, p) {
+    const done = drill.session ? M.scoreIntervals(drill.session.items) : null;
+    const box = h('div', { class: 'feedback', 'aria-live': 'polite' });
+    box.append(h('div', { class: 'status' }, [icon(p.hit ? 'good' : 'bad'), p.hit ? 'Inside your ' + Math.round(q.level * 100) + '% range' : 'Outside your ' + Math.round(q.level * 100) + '% range']));
+    box.append(h('p', { class: 'truth', text: fmt(q.truth, q.unit) }));
+    box.append(strip(q, p));
+    const lines = [];
+    if (!p.hit) {
+      const tf = (v) => (q.scale === 'log' ? Math.log(v) : v);
+      const w = tf(p.hi) - tf(p.lo);
+      const dist = q.truth > p.hi ? tf(q.truth) - tf(p.hi) : tf(p.lo) - tf(q.truth);
+      lines.push(w > 0 ? 'It landed ' + trimNum(dist / w) + '× your range’s own width ' + (q.truth > p.hi ? 'above' : 'below') + ' it.' : 'A zero-width range is a point guess; it almost never hits.');
+    }
+    if (fin(p.best)) lines.push('Best guess: ' + off(p.best, q) + '.');
+    if (fin(p.best2)) {
+      const avg = q.scale === 'log' ? Math.sqrt(p.best * p.best2) : (p.best + p.best2) / 2;
+      const e = (v) => Math.abs((q.scale === 'log' ? Math.log(v) - Math.log(q.truth) : v - q.truth));
+      lines.push('Second guess: ' + off(p.best2, q) + '. Their average was ' + (e(avg) < e(p.best) ? 'closer than your first guess.' : e(avg) > e(p.best) ? 'further off than your first guess.' : 'as close as your first guess.'));
+    }
+    lines.forEach((l) => box.append(h('p', { text: l })));
+    box.append(h('p', { class: 'small muted', text: (q.source ? 'Answer key: ' + q.source : '') + (q.when ? ' · ' + q.when : '') + (q.approx ? ' · approximate: rebuilt from a rounded dashboard figure' : '') }));
+    if (done) box.append(h('p', { class: 'small', text: done.hits + ' of ' + done.n + ' inside so far, against a target of about ' + Math.round(done.meanLevel * done.n) + '.' }));
+    const last = drill.idx >= drill.queue.length - 1;
+    const next = h('button', { type: 'button', class: 'primary', text: last ? 'See how the session went' : 'Next question', onclick: nextQ });
+    box.append(h('div', { class: 'buttons' }, [next]));
+    setTimeout(() => next.focus({ preventScroll: true }), 0);
+    return box;
+  }
+
+  function renderPairQ(card, q) {
+    card.append(h('p', { class: 'qtext', text: q.prompt }));
+    const locked = drill.phase !== 'ask';
+    card.append(h('div', { class: 'options' }, ['a', 'b'].map((k) => h('button', {
+      type: 'button', class: 'option', 'aria-pressed': String(drill.choice === k), disabled: locked || null,
+      onclick: () => { drill.choice = k; renderDrill(); },
+    }, [h('span', { class: 't', text: q[k].label }), q[k].sub ? h('span', { class: 's', text: q[k].sub }) : null]))));
+    if (!locked) {
+      card.append(h('div', { class: 'panel' }, [
+        h('span', { class: 'k', text: drill.choice ? 'How sure are you?' : 'Pick one, then say how sure you are' }),
+        h('div', { class: 'chips', role: 'group', 'aria-label': 'Confidence' }, [50, 60, 70, 80, 90, 99].map((c) => h('button', {
+          type: 'button', disabled: !drill.choice || null, text: c + '%', 'aria-label': c + '% sure', onclick: () => answerPair(q, c / 100),
+        }))),
+        h('p', { class: 'small muted', text: '50% is a pure guess. 99% means you would bet heavily at long odds.' }),
+      ]));
+    }
+    if (drill.phase === 'feedback') card.append(pairFeedback(q, drill.pending));
+  }
+  function answerPair(q, c) {
+    const correct = drill.choice === q.answer;
+    drill.pending = { c: c, correct: correct, choice: drill.choice };
+    recordItem({ qid: q.qid, c: c, correct: correct });
+    drill.phase = 'feedback';
+    renderDrill();
+  }
+  function pairFeedback(q, p) {
+    const box = h('div', { class: 'feedback', 'aria-live': 'polite' });
+    box.append(h('div', { class: 'status' }, [icon(p.correct ? 'good' : 'bad'), (p.correct ? 'Right' : 'Wrong') + ' at ' + Math.round(p.c * 100) + '% confidence']));
+    const row = (k) => h('p', { class: 'num', text: q[k].label + ': ' + fmt(q[k].value, q[k].unit) + (k === q.answer ? '  ✓' : '') });
+    box.append(row('a')); box.append(row('b'));
+    box.append(h('p', { class: 'small muted', text: 'Answer key: ' + [q.a.source, q.b.source].filter((v, i, a) => v && a.indexOf(v) === i).join(' · ') }));
+    const done = drill.session ? M.scoreHalfRange(drill.session.items) : null;
+    if (done) box.append(h('p', { class: 'small', text: 'This session: ' + pct(done.accuracy) + ' right at an average stated confidence of ' + pct(done.meanConfidence) + '.' }));
+    const last = drill.idx >= drill.queue.length - 1;
+    const next = h('button', { type: 'button', class: 'primary', text: last ? 'See how the session went' : 'Next question', onclick: nextQ });
+    box.append(h('div', { class: 'buttons' }, [next]));
+    setTimeout(() => next.focus({ preventScroll: true }), 0);
+    return box;
+  }
+  function nextQ() {
+    drill.pending = null; drill.choice = null;
+    if (drill.idx >= drill.queue.length - 1) { drill.phase = 'summary'; renderDrill(); return; }
+    drill.idx++; drill.phase = 'ask'; renderDrill();
+    $('#qcard').scrollIntoView({ block: 'nearest' });
+  }
+
+  function renderSummary(card) {
+    const items = drill.session ? drill.session.items : [];
+    const box = h('div', { class: 'panel summary' });
+    box.append(h('span', { class: 'k', text: 'Session complete' }));
+    if (drill.mode === 'interval') {
+      const sc = M.scoreIntervals(items);
+      box.append(h('p', { class: 'qtext', text: sc.hits + ' of ' + sc.n + ' answers fell inside your ranges' }));
+      box.append(h('p', { class: 'muted', text: 'Your ranges claimed about ' + pct(sc.meanLevel) + '. They delivered ' + pct(sc.hitRate) + ' (95% interval ' + pct(sc.hitCI[0]) + '–' + pct(sc.hitCI[1]) + ').' }));
+      const op = sc.overprecision;
+      if (op.lo > 0) box.append(statusLine('bad', 'Too narrow. Set each end where being wrong would genuinely surprise you; think of reasons the value could be extreme before you write the bound.'));
+      else if (op.hi < 0) box.append(statusLine('warn', 'Wider than they need to be. You can tighten your ranges.'));
+      else box.append(statusLine('info', 'Within noise of your target. One session is a small sample: the Report pools every session.'));
+      if (sc.byLevel.length > 1) {
+        box.append(h('div', { class: 'tablewrap' }, h('table', null, [
+          h('thead', null, h('tr', null, [h('th', { text: 'Range' }), h('th', { class: 'n', text: 'Asked' }), h('th', { class: 'n', text: 'Inside' })])),
+          h('tbody', null, sc.byLevel.map((b) => h('tr', null, [h('td', { text: Math.round(b.level * 100) + '%' }), h('td', { class: 'n', text: b.n }), h('td', { class: 'n', text: pct(b.hitRate) })]))),
+        ])));
+      }
+    } else {
+      const sc = M.scoreHalfRange(items);
+      box.append(h('p', { class: 'qtext', text: pct(sc.accuracy) + ' right at ' + pct(sc.meanConfidence) + ' average confidence' }));
+      const oc = sc.overconfidence;
+      if (oc.lo > 0) box.append(statusLine('bad', 'Overconfident by ' + ptsOf(oc.mean) + '. Your sure answers are not as sure as they feel.'));
+      else if (oc.hi < 0) box.append(statusLine('warn', 'Underconfident by ' + ptsOf(-oc.mean).replace('+', '') + '. You knew more than you claimed.'));
+      else box.append(statusLine('info', 'Confidence within noise of accuracy (' + ptsOf(oc.mean) + '). One session is a small sample.'));
+      const sen = sc.sensitivity;
+      if (fin(sen.auc)) box.append(statusLine(sen.lo > 0.5 ? 'good' : 'info', 'Sensitivity (does confidence separate right from wrong?): AUC ' + sen.auc.toFixed(2) + ', where 0.5 means it does not.'));
+    }
+    box.append(h('p', { class: 'small muted', text: store.mode === 'db' ? 'Saved to your account.' : 'Saved in this browser.' }));
+    box.append(h('div', { class: 'buttons' }, [
+      h('button', { type: 'button', class: 'primary', text: 'Start another session', onclick: startSession }),
+      h('button', { type: 'button', text: 'Open the report', onclick: () => go('report') }),
+    ]));
+    card.append(box);
+  }
+
+  function renderDrillSide() {
+    const side = clear($('#drillSide'));
+    const items = drill.session ? drill.session.items : [];
+    const card = h('div', { class: 'card' });
+    card.append(h('h2', { text: 'This session' }));
+    if (drill.mode === 'interval') {
+      const sc = M.scoreIntervals(items);
+      card.append(h('div', { class: 'kv' }, [
+        h('div', null, [h('span', { class: 'k', text: 'Inside' }), h('span', { class: 'v', text: sc.n ? sc.hits + ' / ' + sc.n : '—' })]),
+        h('div', null, [h('span', { class: 'k', text: 'Target' }), h('span', { class: 'v', text: sc.n ? pct(sc.meanLevel) : '—' })]),
+      ]));
+    } else {
+      const sc = M.scoreHalfRange(items);
+      card.append(h('div', { class: 'kv' }, [
+        h('div', null, [h('span', { class: 'k', text: 'Right' }), h('span', { class: 'v', text: sc.n ? pct(sc.accuracy) : '—' })]),
+        h('div', null, [h('span', { class: 'k', text: 'Stated' }), h('span', { class: 'v', text: sc.n ? pct(sc.meanConfidence) : '—' })]),
+      ]));
+    }
+    const all = state.sessions.length;
+    card.append(h('p', { class: 'small muted', text: all ? all + ' session' + (all === 1 ? '' : 's') + ' on record. ' + (all < 2 ? 'Most calibration gains come from the first serious session: do 40 in one sitting.' : '') : 'First time? Do 40 questions in one sitting: most calibration gains come after the first feedback session.' }));
+    side.append(card);
+    const tips = drill.mode === 'interval' ? [
+      'Write the low end first. Ask what would have to be true for the value to be much smaller than you think, then the high end the same way.',
+      'Market cap, cash and prices are scored on a ratio scale: 2× too high costs the same as 2× too low.',
+      'Changing a setting starts a new session; answered questions stay saved.',
+    ] : [
+      'Pairs are drawn at random from the bank, so the mix of easy and hard is natural, not hand-picked to trick you.',
+      'Watch the 90% and 99% answers. Those are where overconfidence costs the most.',
+    ];
+    side.append(h('div', { class: 'panel' }, [h('span', { class: 'k', text: 'How to answer well' }), h('ul', { class: 'tips' }, tips.map((t) => h('li', { text: t })))]));
+    const why = drill.mode === 'interval' ? 'overprecision' : 'hard-easy';
+    side.append(h('p', { class: 'small' }, [h('button', { type: 'button', class: 'link', text: 'Why this drill?', onclick: () => showFinding(why) })]));
+  }
+
+  // ======================================================================
+  // JOURNAL
+  // ======================================================================
+  const GRACE_MS = 15 * 60 * 1000;
+  const CATEGORIES = ['Earnings', 'Regulatory', 'Price level', 'Deal or financing', 'Macro', 'Other'];
+  let editing = null;   // forecast being edited inside its grace window
+  let revising = null;  // forecast a new one revises
+  let showAllSettled = false;
+
+  const inGrace = (f) => Date.now() - Date.parse(f.createdAt) < GRACE_MS;
+
+  function renderForm() {
+    const card = clear($('#formCard'));
+    const base = editing || revising || {};
+    const title = editing ? 'Edit forecast' : revising ? 'Revise a forecast' : 'Log a forecast';
+    card.append(h('div', { class: 'panel' }, [
+      h('h2', { text: title }),
+      h('p', { class: 'small muted', text: editing ? 'You are inside the 15-minute edit window.' : revising ? 'A revision is a new forecast. The original stays on record and both are scored.' : 'A forecast is locked 15 minutes after you log it. Later you can resolve or void it, never edit or delete it.' }),
+    ]));
+    if (!editing && !revising && D.suggestions.length) {
+      card.append(h('div', { class: 'panel' }, [
+        h('span', { class: 'k', text: 'Start from your desk' }),
+        h('div', { class: 'suggest' }, D.suggestions.map((sg) => h('button', { type: 'button', text: sg.label, title: sg.question, onclick: () => prefill(sg) }))),
+      ]));
+    }
+    const today = localDay();
+    const v = (k, d) => (base[k] != null ? base[k] : d);
+    const form = h('form', { class: 'forecast', id: 'fForm', novalidate: true, onsubmit: (e) => { e.preventDefault(); submitForecast(); } }, [
+      h('label', { class: 'field', for: 'fQ' }, [h('b', { text: 'Question' }), h('textarea', { id: 'fQ', rows: 2, maxlength: 400, placeholder: 'Will OKTA close above $95 on 2026-12-31?' }, v('question', ''))]),
+      h('label', { class: 'field', for: 'fRule' }, [h('b', { text: 'It resolves YES if…' }), h('span', { text: 'Write the rule so a stranger could settle it.' }),
+        h('textarea', { id: 'fRule', rows: 2, maxlength: 400, placeholder: 'The official close on 2026-12-31 is above $95.00.' }, v('rule', ''))]),
+      h('div', { class: 'row2' }, [
+        h('label', { class: 'field', for: 'fDate' }, [h('b', { text: 'Resolves by' }), h('input', { id: 'fDate', type: 'date', min: today, value: v('resolveBy', '') })]),
+        h('label', { class: 'field', for: 'fP' }, [h('b', { text: 'Chance of YES (%)' }), h('input', { id: 'fP', class: 'num', type: 'number', min: 0, max: 100, step: 1, inputmode: 'numeric', value: editing ? Math.round(base.p * 100) : null, placeholder: '65' })]),
+      ]),
+      h('div', { class: 'chips', role: 'group', 'aria-label': 'Quick probabilities' }, [5, 10, 25, 40, 60, 75, 90, 95].map((n) => h('button', {
+        type: 'button', text: n + '%', onclick: () => { $('#fP').value = n; },
+      }))),
+      h('label', { class: 'field', for: 'fPre' }, [h('b', { text: 'Pre-mortem' }), h('span', { id: 'fPreHint', text: 'It is the resolve date and this went the other way. What most likely happened?' }),
+        h('textarea', { id: 'fPre', rows: 3, maxlength: 800 }, editing ? base.premortem || '' : '')]),
+      h('label', { class: 'field', for: 'fWhy' }, [h('b', { text: 'Because (optional)' }), h('span', { text: 'The mechanism, step by step. You will be asked later whether it is what actually happened.' }),
+        h('textarea', { id: 'fWhy', rows: 2, maxlength: 800 }, editing ? base.because || '' : '')]),
+      h('div', { class: 'row2' }, [
+        h('label', { class: 'field', for: 'fBase' }, [h('b', { text: 'Base rate % (optional)' }), h('input', { id: 'fBase', class: 'num', type: 'number', min: 0, max: 100, step: 1, value: editing && fin(base.baseRate) ? Math.round(base.baseRate * 100) : null, placeholder: 'How often, usually?' })]),
+        h('label', { class: 'field', for: 'fRef' }, [h('b', { text: 'Out of what (optional)' }), h('input', { id: 'fRef', maxlength: 160, value: editing ? base.refClass || null : null, placeholder: 'e.g. small-cap PDUFA dates' })]),
+      ]),
+      h('div', { class: 'row2' }, [
+        h('label', { class: 'field', for: 'fCat' }, [h('b', { text: 'Category' }), h('select', { id: 'fCat' }, CATEGORIES.map((c) => h('option', { value: c, selected: v('category', 'Other') === c || null, text: c })))]),
+        h('label', { class: 'field', for: 'fTick' }, [h('b', { text: 'Ticker (optional)' }), h('input', { id: 'fTick', list: 'tickerList', maxlength: 12, autocomplete: 'off', value: v('ticker', null) })]),
+      ]),
+      h('datalist', { id: 'tickerList' }, D.tickers.map((t) => h('option', { value: t.t, text: t.n }))),
+      h('label', { class: 'check', for: 'fDec' }, [h('input', { type: 'checkbox', id: 'fDec', checked: (editing && base.decision) || null }), 'I am putting money on this']),
+      h('p', { class: 'error', id: 'fErr', role: 'alert' }),
+      h('div', { class: 'buttons' }, [
+        h('button', { type: 'submit', class: 'primary', text: editing ? 'Save changes' : 'Log forecast' }),
+        editing || revising ? h('button', { type: 'button', class: 'ghost', text: 'Cancel', onclick: () => { editing = null; revising = null; renderForm(); } }) : null,
+      ]),
+    ]);
+    card.append(form);
+    const dateEl = $('#fDate');
+    dateEl.addEventListener('change', () => { const d = dateEl.value; $('#fPreHint').textContent = 'It is ' + (d || 'the resolve date') + ' and this went the other way. What most likely happened?'; });
+  }
+  function prefill(sg) {
+    $('#fQ').value = sg.question; $('#fRule').value = sg.rule; $('#fDate').value = sg.resolveBy;
+    $('#fCat').value = sg.category; $('#fTick').value = sg.ticker;
+    $('#fDate').dispatchEvent(new Event('change'));
+    $('#fP').focus();
+  }
+  function submitForecast() {
+    const err = $('#fErr');
+    const q = $('#fQ').value.trim(), rule = $('#fRule').value.trim(), date = $('#fDate').value, pRaw = $('#fP').value.trim(), pre = $('#fPre').value.trim();
+    const p = Number(pRaw);
+    if (!q) return void (err.textContent = 'Write the question.');
+    if (!rule) return void (err.textContent = 'Write the rule that decides it. If you can’t, you don’t have a forecast yet.');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) return void (err.textContent = 'Pick the date it resolves by.');
+    if (!editing && date < localDay()) return void (err.textContent = 'That date has passed. A forecast has to be about something not yet known.');
+    if (pRaw === '' || !fin(p) || p < 0 || p > 100) return void (err.textContent = 'Give the chance of YES as a whole percent from 0 to 100.');
+    if (pre.length < 8) return void (err.textContent = 'Write the pre-mortem: the most likely way this goes the other way. It is the part that trains you.');
+    const baseRaw = $('#fBase').value.trim(), base = baseRaw === '' ? null : Number(baseRaw) / 100;
+    if (base !== null && !(base >= 0 && base <= 1)) return void (err.textContent = 'The base rate is a percent from 0 to 100.');
+    const fields = { question: q, rule: rule, resolveBy: date, p: Math.round(p) / 100, premortem: pre, because: $('#fWhy').value.trim() || null,
+      baseRate: base, refClass: $('#fRef').value.trim() || null, category: $('#fCat').value, ticker: ($('#fTick').value.trim().toUpperCase() || null), decision: $('#fDec').checked };
+    if (editing) {
+      if (!inGrace(editing)) { err.textContent = 'The 15-minute window closed while you were editing. Log a revision instead.'; editing = null; return; }
+      save('forecasts', Object.assign({}, editing, fields));
+      editing = null;
+    } else {
+      const id = newId('f');
+      save('forecasts', Object.assign({ id: id, v: 1, createdAt: new Date().toISOString(), status: 'open', outcome: null, resolvedAt: null,
+        voidReason: null, mechanism: null, revises: revising ? revising.id : null, chain: revising ? (revising.chain || revising.id) : id }, fields));
+      revising = null;
+    }
+    renderForm();
+    err.textContent = '';
+    const lists = $('#journalLists'); if (lists) lists.scrollIntoView({ block: 'nearest' });
+  }
+
+  function resolveChain(f, outcome) {
+    const now = new Date().toISOString(), chain = f.chain || f.id;
+    state.forecasts.filter((x) => x.status === 'open' && (x.chain || x.id) === chain).forEach((x) => {
+      save('forecasts', Object.assign({}, x, { status: 'resolved', outcome: outcome, resolvedAt: now }));
+    });
+  }
+
+  function forecastItem(f, opts) {
+    const today = localDay();
+    const due = f.status === 'open' && f.resolveBy < today;
+    const body = h('div', { class: 'fbody' });
+    body.append(h('p', { class: 'fq', text: f.question }));
+    body.append(h('p', { class: 'frule', text: 'YES if: ' + f.rule }));
+    const meta = h('div', { class: 'fmeta' }, [
+      h('span', { class: 'num', text: (f.status === 'open' ? (due ? 'was due ' : 'by ') : 'by ') + f.resolveBy }),
+      f.category ? h('span', { class: 'tag', text: f.category }) : null,
+      f.ticker ? h('span', { class: 'tag', text: f.ticker }) : null,
+      f.decision ? h('span', { class: 'tag', text: 'money on it' }) : null,
+      f.revises ? h('span', { class: 'tag', text: 'revision' }) : null,
+      h('span', { text: 'logged ' + new Date(f.createdAt).toLocaleString('sv-SE', { dateStyle: 'short', timeStyle: 'short' }) }),
+      f.status === 'open' ? h('span', { text: inGrace(f) ? 'editable for ' + Math.max(1, Math.ceil((GRACE_MS - (Date.now() - Date.parse(f.createdAt))) / 60000)) + ' min' : 'locked' }) : null,
+    ]);
+    body.append(meta);
+    if (f.status === 'resolved') {
+      const b = M.brier(f.p, f.outcome);
+      body.append(h('p', { class: 'small' }, [h('span', { class: 'outcome ' + (f.outcome ? 'yes' : 'no'), text: f.outcome ? 'Resolved YES' : 'Resolved NO' }),
+        ' · ' + (f.resolvedAt || '').slice(0, 10) + ' · Brier ' + b.toFixed(3) + ' (always-50% scores 0.250)']));
+      const right = f.p !== 0.5 && (f.p > 0.5) === (f.outcome === 1);
+      if (right && f.because && !f.mechanism) {
+        body.append(h('div', { class: 'actions' }, [h('span', { class: 'small', text: 'Right call. Did it happen for the reason you gave?' }),
+          ['yes', 'partly', 'no'].map((m) => h('button', { type: 'button', text: m === 'yes' ? 'Yes' : m === 'partly' ? 'Partly' : 'No, I got lucky', onclick: () => save('forecasts', Object.assign({}, f, { mechanism: m })) }))]));
+      } else if (f.mechanism) {
+        body.append(h('p', { class: 'small muted', text: 'Reason held: ' + f.mechanism }));
+      }
+    }
+    if (f.status === 'void') body.append(h('p', { class: 'small muted', text: 'Voided' + (f.voidReason ? ': ' + f.voidReason : '') + '. Voids are counted in the Report.' }));
+    const det = h('details', null, [h('summary', { text: 'Pre-mortem and reasoning' }), h('div', { class: 'reasons' }, [
+      h('p', null, [h('b', { text: 'Pre-mortem: ' }), f.premortem || '—']),
+      f.because ? h('p', null, [h('b', { text: 'Because: ' }), f.because]) : null,
+      fin(f.baseRate) ? h('p', null, [h('b', { text: 'Base rate: ' }), Math.round(f.baseRate * 100) + '%' + (f.refClass ? ' of ' + f.refClass : '')]) : null,
+    ])]);
+    body.append(det);
+    if (f.status === 'open') {
+      const acts = h('div', { class: 'actions' });
+      const reset = () => { clear(acts); fill(); };
+      const fill = () => {
+        acts.append(h('button', { type: 'button', text: 'Resolve YES', onclick: () => resolveChain(f, 1) }));
+        acts.append(h('button', { type: 'button', text: 'Resolve NO', onclick: () => resolveChain(f, 0) }));
+        acts.append(h('button', { type: 'button', class: 'ghost', text: 'Void…', onclick: () => {
+          clear(acts);
+          const inp = h('input', { type: 'text', maxlength: 200, placeholder: 'Why it can’t be resolved', 'aria-label': 'Reason for voiding' });
+          acts.append(inp, h('button', { type: 'button', text: 'Void it', onclick: () => {
+            if (!inp.value.trim()) { inp.focus(); return; }
+            save('forecasts', Object.assign({}, f, { status: 'void', voidReason: inp.value.trim(), resolvedAt: new Date().toISOString() }));
+          } }), h('button', { type: 'button', class: 'ghost', text: 'Cancel', onclick: reset }));
+          inp.focus();
+        } }));
+        acts.append(h('button', { type: 'button', class: 'ghost', text: 'Revise', onclick: () => { revising = f; editing = null; renderForm(); $('#formCard').scrollIntoView({ block: 'start' }); $('#fP').focus(); } }));
+        if (inGrace(f)) {
+          acts.append(h('button', { type: 'button', class: 'ghost', text: 'Edit', onclick: () => { editing = f; revising = null; renderForm(); $('#formCard').scrollIntoView({ block: 'start' }); } }));
+          acts.append(h('button', { type: 'button', class: 'ghost', text: 'Delete', onclick: () => {
+            clear(acts);
+            acts.append(h('span', { class: 'small', text: 'Delete for good?' }), h('button', { type: 'button', text: 'Delete', onclick: () => removeDoc('forecasts', f.id) }), h('button', { type: 'button', class: 'ghost', text: 'Keep it', onclick: reset }));
+          } }));
+        }
+      };
+      fill();
+      body.append(acts);
+    }
+    const label = f.p >= 0.5 ? 'YES' : 'NO';
+    return h('div', { class: 'fitem' }, [
+      h('div', { class: 'pbadge', title: 'Chance of YES' }, [Math.round(f.p * 100) + '%', h('small', { text: due ? 'DUE' : 'YES' })]),
+      body,
+    ]);
+  }
+
+  function renderJournalLists() {
+    const root = clear($('#journalLists'));
+    const today = localDay();
+    const all = state.forecasts.slice();
+    const due = all.filter((f) => f.status === 'open' && f.resolveBy < today).sort((a, b) => a.resolveBy.localeCompare(b.resolveBy));
+    const open = all.filter((f) => f.status === 'open' && f.resolveBy >= today).sort((a, b) => a.resolveBy.localeCompare(b.resolveBy));
+    const closed = all.filter((f) => f.status !== 'open').sort((a, b) => String(b.resolvedAt).localeCompare(String(a.resolvedAt)));
+    if (due.length) root.append(h('div', { class: 'notice', role: 'status' }, [icon('warn'), h('span', { text: due.length + ' forecast' + (due.length === 1 ? ' is' : 's are') + ' past the resolve-by date. Settle ' + (due.length === 1 ? 'it' : 'them') + ' now: an unresolved forecast is where hindsight creeps in.' })]));
+    const section = (title, list, empty, total) => {
+      const n = total == null ? list.length : total;
+      root.append(h('h2', { text: title + (n ? ' · ' + n : '') }));
+      if (!list.length) root.append(h('p', { class: 'empty', text: empty }));
+      else root.append(h('div', { class: 'flist' }, list.map((f) => forecastItem(f))));
+    };
+    if (due.length) section('Due', due, '');
+    section('Open', open, all.length ? 'Nothing open.' : 'No forecasts yet. Log your first one on the left: pick something resolving within a few weeks, so the feedback comes while you still remember why you believed it.');
+    if (closed.length) {
+      section('Settled', showAllSettled ? closed : closed.slice(0, 10), '', closed.length);
+      if (closed.length > 10) root.append(h('button', { type: 'button', class: 'ghost', text: showAllSettled ? 'Show the latest 10' : 'Show all ' + closed.length + ' settled',
+        onclick: () => { showAllSettled = !showAllSettled; renderJournalLists(); } }));
+    }
+  }
+
+  // ======================================================================
+  // REPORT
+  // ======================================================================
+  function niceTicks(lo, hi, n) {
+    const span = hi - lo, raw = span / Math.max(1, n), mag = Math.pow(10, Math.floor(Math.log10(raw))), e = raw / mag;
+    const step = (e >= 7.5 ? 10 : e >= 3.5 ? 5 : e >= 1.5 ? 2 : 1) * mag, out = [];
+    for (let v = Math.ceil(lo / step) * step; v <= hi + step * 1e-9; v += step) out.push(+v.toFixed(12));
+    return out;
+  }
+
+  function tipper(wrap) {
+    const tip = h('div', { class: 'tip', hidden: true });
+    wrap.append(tip);
+    return {
+      show(svgEl, x, y, vb, lines) {
+        clear(tip);
+        lines.forEach((l, i) => { if (i) tip.append(h('br')); tip.append(i === 0 ? h('b', { text: l }) : document.createTextNode(l)); });
+        const r = svgEl.getBoundingClientRect(), w = wrap.getBoundingClientRect();
+        tip.style.left = (r.left - w.left + x / vb[0] * r.width) + 'px';
+        tip.style.top = (r.top - w.top + y / vb[1] * r.height) + 'px';
+        tip.hidden = false;
+      },
+      hide() { tip.hidden = true; },
+    };
+  }
+
+  // Charts are drawn at their container's real pixel width (and redrawn when
+  // the window changes size), so axis text stays ~11px on a phone and on a wide
+  // screen alike. Draws queue until the chart is in the page, then flush.
+  let pendingDraws = [];
+  function mountDraw(holder, draw) {
+    pendingDraws.push(() => { clear(holder); draw(Math.max(260, Math.round(holder.clientWidth || 360))); });
+  }
+  function flushDraws() { const list = pendingDraws; pendingDraws = []; list.forEach((f) => f()); }
+
+  // Reliability diagram: stated probability against how often it happened,
+  // with Wilson intervals so a bin of three can't pass for evidence.
+  function calChart(opts) {
+    const wrap = h('div', { class: 'chart' });
+    const series = opts.series.filter((se) => se.points.length);
+    if (opts.series.length > 1) wrap.append(h('div', { class: 'legend' }, opts.series.map((se) => h('span', null, [h('i', { style: 'background:var(--' + se.color + ')' }), se.name + ' (' + se.n + ')']))));
+    const holder = h('div');
+    wrap.append(holder);
+    const tip = tipper(wrap);
+    mountDraw(holder, (W) => {
+      const H = Math.round(Math.min(330, Math.max(240, W * 0.74)));
+      const m = { l: 46, r: 16, t: 14, b: 44 }, pw = W - m.l - m.r, ph = H - m.t - m.b;
+      const x0 = opts.x0, X = (v) => m.l + (v - x0) / (1 - x0) * pw, Y = (v) => m.t + (1 - v) * ph;
+      const kids = [];
+      const txt = (x, y, anchor, size, t, extra) => s('text', Object.assign({ x: x, y: y, 'text-anchor': anchor, fill: 'var(--muted)', 'font-size': size }, extra || {}), t);
+      [0, 0.25, 0.5, 0.75, 1].forEach((t) => {
+        kids.push(s('line', { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: t === 0 ? 'var(--axis)' : 'var(--grid)', 'stroke-width': 1 }));
+        kids.push(txt(m.l - 8, Y(t) + 4, 'end', 11, Math.round(t * 100) + '%', { 'font-family': 'var(--font-data)' }));
+      });
+      const xt = x0 === 0 ? [0, 0.25, 0.5, 0.75, 1] : x0 === 0.5 ? [0.5, 0.6, 0.7, 0.8, 0.9, 1] : [0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1];
+      xt.forEach((t) => kids.push(txt(X(t), H - m.b + 17, 'middle', 11, Math.round(t * 100) + '%', { 'font-family': 'var(--font-data)' })));
+      kids.push(s('line', { x1: m.l, x2: m.l, y1: m.t, y2: H - m.b, stroke: 'var(--axis)', 'stroke-width': 1 }));
+      kids.push(txt(m.l + pw / 2, H - 6, 'middle', 11.5, opts.xLabel));
+      kids.push(txt(12, m.t + ph / 2, 'middle', 11.5, opts.yLabel, { transform: 'rotate(-90 12 ' + (m.t + ph / 2) + ')' }));
+      kids.push(s('line', { x1: X(x0), y1: Y(x0), x2: X(1), y2: Y(1), stroke: 'var(--muted)', 'stroke-width': 1, opacity: 0.7 }));
+      // The label rides above the line near its top end: overconfident records
+      // put their dots below the line there, so the text stays clear of them.
+      const ang = Math.atan2(Y(1) - Y(x0), X(1) - X(x0)) * 180 / Math.PI;
+      const lx = X(x0 + (1 - x0) * 0.86) - 4, ly = Y(x0 + (1 - x0) * 0.86) - 7;
+      kids.push(txt(lx, ly, 'end', 10.5, 'perfect calibration', { transform: 'rotate(' + ang + ' ' + lx + ' ' + ly + ')' }));
+      const svgEl = s('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'img', 'aria-label': opts.title });
+      if (!series.length) kids.push(s('text', { x: m.l + pw / 2, y: m.t + ph / 2 - 8, 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 13 }, opts.empty || 'Nothing scored yet'));
+      const k = series.length, ends = [];
+      series.forEach((se, si) => {
+        const dx = (si - (k - 1) / 2) * 6;
+        se.points.forEach((pt) => {
+          const cx = X(pt.x) + dx, cy = Y(pt.y);
+          kids.push(s('line', { x1: cx, x2: cx, y1: Y(pt.lo), y2: Y(pt.hi), stroke: 'var(--' + se.color + ')', 'stroke-width': 1.6, opacity: 0.45, 'stroke-linecap': 'round' }));
+          kids.push(s('circle', { cx: cx, cy: cy, r: 4.6, fill: 'var(--' + se.color + ')', stroke: 'var(--surface)', 'stroke-width': 2 }));
+          const hit = s('circle', { cx: cx, cy: cy, r: 13, fill: 'transparent', tabindex: 0, role: 'img',
+            'aria-label': se.name + ': stated ' + pct(pt.x) + ', ' + (opts.yWord || 'happened') + ' ' + pct(pt.y) + ', ' + pt.n + ' answers' });
+          const showTip = () => tip.show(svgEl, cx, cy, [W, H], [pct(pt.y) + ' ' + (opts.yWord || 'happened'), 'stated ' + pct(pt.x) + ' · ' + pt.n + ' answer' + (pt.n === 1 ? '' : 's'), '95% interval ' + pct(pt.lo) + '–' + pct(pt.hi) + (k > 1 ? ' · ' + se.name : '')]);
+          hit.addEventListener('pointerenter', showTip); hit.addEventListener('focus', showTip);
+          hit.addEventListener('pointerleave', tip.hide); hit.addEventListener('blur', tip.hide);
+          kids.push(hit);
+        });
+        const last = se.points[se.points.length - 1];
+        ends.push({ x: X(last.x) + dx, y: Y(last.y), label: se.short || se.name, si: si });
+      });
+      // Direct labels supplement the legend; where the two series end too close
+      // together to label cleanly, the legend and the tooltips carry identity.
+      const crowded = ends.length === 2 && Math.abs(ends[0].y - ends[1].y) < 26 && Math.abs(ends[0].x - ends[1].x) < 70;
+      if (k > 1 && !crowded) ends.forEach((e) => {
+        const right = e.x < W - m.r - 80;
+        const y = Math.max(m.t + 10, Math.min(H - m.b - 6, e.y + (e.si ? 17 : -11)));
+        kids.push(s('text', { x: e.x + (right ? 10 : -10), y: y, 'text-anchor': right ? 'start' : 'end', fill: 'var(--ink)', 'font-size': 11 }, e.label));
+      });
+      append(svgEl, kids);
+      holder.append(svgEl);
+    });
+    const rows = [];
+    series.forEach((se) => se.points.forEach((pt) => rows.push([se.name, pct(pt.x), pct(pt.y), String(pt.n), pct(pt.lo) + '–' + pct(pt.hi)])));
+    if (rows.length) wrap.append(h('details', null, [h('summary', { text: 'Show as a table' }), h('div', { class: 'tablewrap' }, h('table', null, [
+      h('thead', null, h('tr', null, ['Series', 'Stated', opts.yWord === 'inside' ? 'Inside' : opts.yWord === 'right' ? 'Right' : 'Happened', 'n', '95% interval'].map((t, i) => h('th', { class: i ? 'n' : null, text: t })))),
+      h('tbody', null, rows.map((r) => h('tr', null, r.map((c, i) => h('td', { class: i ? 'n' : null, text: c }))))),
+    ]))]));
+    return wrap;
+  }
+
+  // Expected log growth per bet against stake size, at your actual win rate.
+  function growthChart(trueP, b, fStated) {
+    const fK = Math.max(0, M.kellyFraction(trueP, b));
+    const fMax = Math.min(0.95, Math.max(0.05, fK * 3.2, fStated * 1.3));
+    const wrap = h('div', { class: 'chart' });
+    const holder = h('div');
+    wrap.append(holder);
+    const tip = tipper(wrap);
+    mountDraw(holder, (W) => {
+      const H = Math.round(Math.min(300, Math.max(220, W * 0.42)));
+      const m = { l: 58, r: 18, t: 22, b: 44 }, pw = W - m.l - m.r, ph = H - m.t - m.b;
+      const pts = [];
+      for (let i = 0; i <= 160; i++) { const f = fMax * i / 160, g = M.logGrowth(trueP, f, b); if (fin(g)) pts.push([f, g]); }
+      let gLo = Math.min(0, Math.min.apply(null, pts.map((p) => p[1]))), gHi = Math.max(0, Math.max.apply(null, pts.map((p) => p[1])));
+      if (gHi - gLo < 1e-6) gHi = gLo + 0.001;
+      const pad = (gHi - gLo) * 0.14; gLo -= pad; gHi += pad;
+      const X = (f) => m.l + f / fMax * pw, Y = (g) => m.t + (gHi - g) / (gHi - gLo) * ph;
+      const kids = [];
+      niceTicks(gLo, gHi, 5).forEach((t) => {
+        kids.push(s('line', { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: Math.abs(t) < 1e-12 ? 'var(--axis)' : 'var(--grid)', 'stroke-width': 1 }));
+        kids.push(s('text', { x: m.l - 8, y: Y(t) + 4, 'text-anchor': 'end', fill: 'var(--muted)', 'font-size': 11, 'font-family': 'var(--font-data)' }, (t > 0 ? '+' : t < 0 ? '−' : '') + trimNum(Math.abs(t * 100)) + '%'));
+      });
+      niceTicks(0, fMax, Math.max(3, Math.min(7, Math.floor(pw / 80)))).forEach((t) => kids.push(s('text', { x: X(t), y: H - m.b + 17, 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 11, 'font-family': 'var(--font-data)' }, Math.round(t * 100) + '%')));
+      kids.push(s('text', { x: m.l + pw / 2, y: H - 6, 'text-anchor': 'middle', fill: 'var(--muted)', 'font-size': 11.5 }, 'Stake per bet, share of bankroll'));
+      kids.push(s('path', { d: pts.map((p, i) => (i ? 'L' : 'M') + X(p[0]).toFixed(1) + ' ' + Y(p[1]).toFixed(1)).join(' '), fill: 'none', stroke: 'var(--series-1)', 'stroke-width': 2, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+      const marker = (f, label, below) => {
+        if (!(f > 0 && f <= fMax)) return;
+        const g = M.logGrowth(trueP, f, b);
+        if (!fin(g)) return;
+        kids.push(s('circle', { cx: X(f), cy: Y(g), r: 5, fill: 'var(--series-1)', stroke: 'var(--surface)', 'stroke-width': 2 }));
+        const right = X(f) < W - 150;
+        kids.push(s('text', { x: X(f) + (right ? 9 : -9), y: Y(g) + (below ? 19 : -11), 'text-anchor': right ? 'start' : 'end', fill: 'var(--ink)', 'font-size': 12, 'font-family': 'var(--font-data)' }, label));
+      };
+      marker(fK, 'Kelly ' + pct(fK, 1), false);
+      if (Math.abs(fStated - fK) > fMax * 0.02) marker(fStated, 'your stake ' + pct(fStated, 1), true);
+      const svgEl = s('svg', { viewBox: '0 0 ' + W + ' ' + H, width: W, height: H, role: 'img', 'aria-label': 'Growth per bet against stake size' });
+      const cross = s('line', { y1: m.t, y2: H - m.b, stroke: 'var(--muted)', 'stroke-width': 1, opacity: 0, 'pointer-events': 'none' });
+      kids.push(cross);
+      const area = s('rect', { x: m.l, y: m.t, width: pw, height: ph, fill: 'transparent' });
+      area.addEventListener('pointermove', (e) => {
+        const r = svgEl.getBoundingClientRect(), vx = (e.clientX - r.left) / r.width * W;
+        const f = Math.max(0, Math.min(fMax, (vx - m.l) / pw * fMax)), g = M.logGrowth(trueP, f, b);
+        cross.setAttribute('x1', X(f)); cross.setAttribute('x2', X(f)); cross.setAttribute('opacity', 0.6);
+        if (fin(g)) tip.show(svgEl, X(f), Y(g), [W, H], [(g >= 0 ? '+' : '−') + Math.abs(g * 100).toFixed(2) + '% per bet', 'stake ' + pct(f, 1) + ' of bankroll']);
+      });
+      area.addEventListener('pointerleave', () => { cross.setAttribute('opacity', 0); tip.hide(); });
+      kids.push(area);
+      append(svgEl, kids);
+      holder.append(svgEl);
+    });
+    const rows = [0.5, 1, 1.5, 2, 3].map((k) => fK * k).filter((f) => f > 0 && f < 1).concat(fStated > 0 && fStated < 1 ? [fStated] : []).sort((a, c) => a - c);
+    if (rows.length) wrap.append(h('details', null, [h('summary', { text: 'Show as a table' }), h('div', { class: 'tablewrap' }, h('table', null, [
+      h('thead', null, h('tr', null, [h('th', { text: 'Stake' }), h('th', { class: 'n', text: '× Kelly' }), h('th', { class: 'n', text: 'Growth per bet' })])),
+      h('tbody', null, rows.map((f) => h('tr', null, [h('td', { text: pct(f, 1) }), h('td', { class: 'n', text: fK > 0 ? (f / fK).toFixed(2) : '—' }), h('td', { class: 'n', text: (M.logGrowth(trueP, f, b) * 100).toFixed(3) + '%' })]))),
+    ]))]));
+    return wrap;
+  }
+
+  function statBox(label, value, detail) {
+    return h('div', { class: 'stat' }, [h('span', { class: 'k', text: label }), h('span', { class: 'v', text: value }), detail ? h('span', { class: 'd', text: detail }) : null]);
+  }
+  function cardOf(title, sub, kids) {
+    return h('div', { class: 'card' }, [h('div', { class: 'panel' }, [h('h2', { text: title }), sub ? h('p', { class: 'small muted', text: sub }) : null])].concat(kids));
+  }
+
+  let calcState = null;
+  function renderReport() {
+    const root = clear($('#reportBody'));
+    const S = M.summarizeRecord({ forecasts: state.forecasts, sessions: state.sessions }, { today: localDay() });
+    const j = S.journal, c = S.counts;
+
+    // verdict first
+    const v = cardOf('Verdict on your journal', c.resolved ? 'From ' + c.resolved + ' resolved forecast' + (c.resolved === 1 ? '' : 's') + '. Each line states only what the sample can support.' : 'Your journal scores appear here once forecasts resolve. Drill results are below.',
+      [h('div', { class: 'verdict' }, S.verdictLines.map((l) => statusLine(l.tone, l.text)))]);
+    root.append(v);
+
+    if (j.n) {
+      root.append(h('div', { class: 'card' }, [h('div', { class: 'stats' }, [
+        statBox('Brier score', j.brier.toFixed(3), 'always saying 50% scores 0.250; lower is better'),
+        statBox('Log score', j.logBits.toFixed(2) + ' bits', 'per forecast; a coin flip costs 1.00'),
+        statBox('Discrimination', fin(j.discrimination.auc) ? j.discrimination.auc.toFixed(2) : '—', fin(j.discrimination.lo) ? 'AUC, 95% CI ' + j.discrimination.lo.toFixed(2) + '–' + j.discrimination.hi.toFixed(2) + '; 0.50 is none' : 'needs events that did and didn’t happen'),
+        statBox('Confidence gap', j.directional.n ? ptsOf(j.directional.overconfidence.mean) : '—', j.directional.n ? 'stated ' + pct(j.directional.meanConfidence) + ' vs hit ' + pct(j.directional.hitRate) : ''),
+        statBox('Open', String(c.open), c.due ? c.due + ' past due' : 'none past due'),
+        statBox('Voided', String(c.voided), 'counted so they can’t hide misses'),
+      ])]));
+    }
+
+    // calibration charts
+    const grid = h('div', { class: 'grid2' });
+    grid.append(cardOf('Journal: stated vs happened', 'Each dot is a 10% band of your forecasts. The bar is its 95% interval; on the line means calibrated.', [calChart({
+      title: 'Reliability diagram of journal forecasts', x0: 0, xLabel: 'You said', yLabel: 'It happened', empty: 'No resolved forecasts yet',
+      series: [{ name: 'Journal', color: 'series-1', n: j.n || 0, points: (j.bins || []).map((bn) => ({ x: bn.meanP, y: bn.observed, lo: bn.lo, hi: bn.hi, n: bn.n })) }],
+    })]));
+    const ivSeries = ['desk', 'general'].map((bk, i) => ({ name: bk === 'desk' ? 'Your watchlist' : 'Market history', short: bk === 'desk' ? 'watchlist' : 'history', color: 'series-' + (i + 1),
+      n: S.intervals[bk].n || 0, points: (S.intervals[bk].byLevel || []).map((bl) => ({ x: bl.level, y: bl.hitRate, lo: bl.lo, hi: bl.hi, n: bl.n })) }));
+    grid.append(cardOf('Ranges: claimed vs delivered', 'How often the answer fell inside your 50%, 80% and 90% ranges. Below the line means too narrow.', [calChart({
+      title: 'Interval hit rate by confidence level', x0: 0.4, xLabel: 'Range claimed', yLabel: 'Answers inside', yWord: 'inside', empty: 'No range drills yet', series: ivSeries })]));
+    const tcSeries = ['desk', 'general'].map((bk, i) => ({ name: bk === 'desk' ? 'Your watchlist' : 'Market history', short: bk === 'desk' ? 'watchlist' : 'history', color: 'series-' + (i + 1),
+      n: S.twoChoice[bk].n || 0, points: (S.twoChoice[bk].bins || []).map((bn) => ({ x: bn.meanP, y: bn.observed, lo: bn.lo, hi: bn.hi, n: bn.n })) }));
+    grid.append(cardOf('Two choices: confidence vs accuracy', 'How often you were right at each confidence level.', [calChart({
+      title: 'Two-choice calibration', x0: 0.5, xLabel: 'Your confidence', yLabel: 'Right', yWord: 'right', empty: 'No two-choice drills yet', series: tcSeries })]));
+
+    // watchlist vs history: is your calibration domain-specific?
+    const dom = ['desk', 'general'].map((bk) => {
+      const iv = S.intervals[bk], tc = S.twoChoice[bk];
+      return h('tr', null, [h('td', { text: bk === 'desk' ? 'Your watchlist' : 'Market history' }),
+        h('td', { class: 'n', text: iv.n ? pct(iv.hitRate) + ' of ' + iv.n : '—' }), h('td', { class: 'n', text: iv.n ? pct(iv.meanLevel) : '—' }),
+        h('td', { class: 'n', text: tc.n ? ptsOf(tc.overconfidence.mean) : '—' }), h('td', { class: 'n', text: tc.n && fin(tc.sensitivity.auc) ? tc.sensitivity.auc.toFixed(2) : '—' })]);
+    });
+    grid.append(cardOf('Watchlist against history', 'Calibration only partly carries across domains. If these rows differ, trust the watchlist row for trading.', [h('div', { class: 'tablewrap' }, h('table', null, [
+      h('thead', null, h('tr', null, ['Bank', 'Inside', 'Claimed', 'Two-choice gap', 'Sensitivity'].map((t, i) => h('th', { class: i ? 'n' : null, text: t })))),
+      h('tbody', null, dom),
+    ])), h('p', { class: 'small muted', text: 'Sensitivity is the AUC of your confidence for right versus wrong answers: 0.50 means your confidence says nothing about whether you are right.' })]));
+    root.append(grid);
+
+    // honesty about sample size, right-for-reasons, categories
+    const g2 = h('div', { class: 'grid2' });
+    const dir = j.directional;
+    const sampleKids = [];
+    if (dir && dir.n) {
+      sampleKids.push(h('p', { text: 'Your directional hit rate is ' + pct(dir.hitRate) + ' over ' + dir.n + ' call' + (dir.n === 1 ? '' : 's') + ' (95% interval ' + pct(dir.hitCI[0]) + '–' + pct(dir.hitCI[1]) + ').' }));
+      if (dir.hitRate <= 0.5) sampleKids.push(statusLine('bad', 'At or below 50%: there is no edge here to confirm.'));
+      else if (dir.hitCI[0] > 0.5) sampleKids.push(statusLine('good', 'That interval excludes 50%: on direction alone, before costs and payoff size, you beat a coin flip.'));
+      else sampleKids.push(statusLine('warn', 'That interval includes 50%: on direction alone, this record can’t tell you apart from a coin flip.'));
+      if (S.callsNeeded) sampleKids.push(h('p', { class: 'small muted', text: 'Planning: if your true rate is ' + pct(dir.hitRate) + ', detecting it reliably takes about ' + S.callsNeeded + ' independent calls.' }));
+    } else sampleKids.push(h('p', { class: 'muted', text: 'Nothing resolved yet. For scale: proving a 55% hit rate takes about ' + M.callsNeeded(0.55) + ' independent calls; 60% takes about ' + M.callsNeeded(0.6) + '.' }));
+    sampleKids.push(h('p', { class: 'small muted', text: 'Calls on correlated names in the same week are not independent, so the real number is higher.' }));
+    g2.append(cardOf('How much your record can prove', null, sampleKids));
+    const rr = S.rightReasons;
+    g2.append(cardOf('Right for the stated reason', 'Of your correct calls with a stated mechanism, how many came true the way you said.', [
+      rr.judged ? h('p', { class: 'qtext', text: rr.yes + ' of ' + rr.judged }) : h('p', { class: 'muted', text: 'Fill in “Because” on forecasts and answer the follow-up when they resolve.' }),
+      rr.judged ? h('p', { class: 'small muted', text: rr.partly + ' partly, ' + rr.no + ' not at all. Those wins were luck and shouldn’t raise your confidence next time.' }) : null,
+    ]));
+    root.append(g2);
+
+    if (S.byCategory.length) {
+      root.append(cardOf('By category', 'Brier score and calibration gap per kind of question.', [h('div', { class: 'tablewrap' }, h('table', null, [
+        h('thead', null, h('tr', null, ['Category', 'n', 'Brier', 'Stated', 'Hit', 'Gap'].map((t, i) => h('th', { class: i ? 'n' : null, text: t })))),
+        h('tbody', null, S.byCategory.map((g) => h('tr', null, [h('td', { text: g.category }), h('td', { class: 'n', text: g.n }), h('td', { class: 'n', text: g.brier.toFixed(3) }),
+          h('td', { class: 'n', text: pct(g.meanConfidence) }), h('td', { class: 'n', text: pct(g.hitRate) }), h('td', { class: 'n', text: ptsOf(g.overconfidence) })]))),
+      ]))]));
+    }
+
+    const crowd = [S.intervals.desk.innerCrowd, S.intervals.general.innerCrowd].filter(Boolean);
+    if (crowd.length || S.trend.length) {
+      const g3 = h('div', { class: 'grid2' });
+      if (S.trend.length) {
+        g3.append(cardOf('Drill sessions', 'Latest first. The gap is claimed minus delivered; near zero is the goal.', [h('div', { class: 'tablewrap' }, h('table', null, [
+          h('thead', null, h('tr', null, ['Date', 'Format', 'Bank', 'n', 'Gap'].map((t, i) => h('th', { class: i > 2 ? 'n' : null, text: t })))),
+          h('tbody', null, S.trend.slice().reverse().slice(0, 12).map((t) => h('tr', null, [h('td', { class: 'num', text: String(t.startedAt || '').slice(0, 10) }),
+            h('td', { text: t.mode === 'interval' ? 'Ranges' : 'Two choices' }), h('td', { text: t.bank === 'desk' ? 'Watchlist' : 'History' }), h('td', { class: 'n', text: t.n }), h('td', { class: 'n', text: ptsOf(t.gap) })]))),
+        ]))]));
+      }
+      if (crowd.length) {
+        const n = crowd.reduce((a, x) => a + x.n, 0), beat = crowd.reduce((a, x) => a + x.averageBeatFirst * x.n, 0) / n;
+        g3.append(cardOf('Second guesses', 'Averaging two of your own estimates, made from different angles.', [
+          h('p', { class: 'qtext', text: pct(beat) + ' of the time' }),
+          h('p', { class: 'small muted', text: 'the average of your two guesses beat your first guess, over ' + n + ' question' + (n === 1 ? '' : 's') + '.' }),
+        ]));
+      }
+      root.append(g3);
+    }
+
+    // cost of miscalibration
+    if (!calcState) {
+      const usable = dir && dir.n >= 20;
+      calcState = { believed: usable ? Math.round(dir.meanConfidence * 100) : 60, actual: usable ? Math.round(dir.hitRate * 100) : 55, odds: 1, fromRecord: usable };
+    }
+    const calcOut = h('div', { class: 'panel' });
+    const draw = () => {
+      clear(calcOut);
+      const pb = calcState.believed / 100, pt = calcState.actual / 100, b = calcState.odds;
+      if (!(pb > 0 && pb < 1 && pt > 0 && pt < 1 && b > 0)) { calcOut.append(h('p', { class: 'error', text: 'Use win rates between 1 and 99% and a payoff above 0.' })); return; }
+      const c2 = M.miscalibrationCost(pb, pt, b);
+      if (c2.fTrue <= 0) calcOut.append(statusLine('bad', 'At a true win rate of ' + pct(pt) + ' and these odds there is no edge: every stake loses on average.'));
+      else if (c2.growthAsSized < 0) calcOut.append(statusLine('bad', 'You would stake ' + pct(c2.fStated, 1) + ', ' + c2.ratio.toFixed(1) + '× Kelly. At that size the account shrinks (' + (c2.growthAsSized * 100).toFixed(2) + '% per bet) despite a real edge worth +' + (c2.growthIfSizedRight * 100).toFixed(2) + '% sized right.'));
+      else if (c2.ratio > 1.001) calcOut.append(statusLine('warn', 'You would stake ' + pct(c2.fStated, 1) + ', ' + c2.ratio.toFixed(1) + '× Kelly: more risk for less growth (+' + (c2.growthAsSized * 100).toFixed(2) + '% per bet against +' + (c2.growthIfSizedRight * 100).toFixed(2) + '% sized right).'));
+      else calcOut.append(statusLine('good', 'At or under Kelly (' + pct(c2.fStated, 1) + ' against ' + pct(c2.fTrue, 1) + '). Growth +' + (c2.growthAsSized * 100).toFixed(2) + '% per bet.'));
+      calcOut.append(growthChart(pt, b, c2.fStated));
+      flushDraws();
+    };
+    const numIn = (id, label, key, min, max, step) => h('label', { class: 'field', for: id }, [h('b', { text: label }),
+      h('input', { id: id, class: 'num', type: 'number', min: min, max: max, step: step, value: calcState[key], oninput: (e) => { calcState[key] = Number(e.target.value); draw(); } })]);
+    root.append(cardOf('What miscalibration costs', calcState.fromRecord ? 'Prefilled from your journal: what you state against what you hit.' : 'Example numbers until your journal has 20 resolved directional calls. Kelly sizing assumes two outcomes: win the payoff or lose the stake.', [
+      h('div', { class: 'calc' }, [numIn('cBel', 'You believe you win (%)', 'believed', 1, 99, 1), numIn('cAct', 'You actually win (%)', 'actual', 1, 99, 1), numIn('cOdds', 'Payoff per 1 risked', 'odds', 0.1, 20, 0.1)]),
+      calcOut,
+    ]));
+    flushDraws();
+    draw();
+
+    // your data
+    const msg = h('p', { class: 'small muted', role: 'status' });
+    const file = h('input', { type: 'file', accept: 'application/json,.json', id: 'importFile', hidden: true, onchange: (e) => importFile(e.target.files && e.target.files[0], msg) });
+    root.append(cardOf('Your record', 'Forecasts and drill sessions are stored privately for your account on this page. Export a copy to keep or to score with node bin/metacog.js score.', [
+      h('div', { class: 'buttons' }, [
+        h('button', { type: 'button', text: 'Save as JSON', onclick: () => exportRecord(msg) }),
+        h('button', { type: 'button', class: 'ghost', text: 'Copy JSON', onclick: () => copyRecord(msg) }),
+        h('button', { type: 'button', class: 'ghost', text: 'Import JSON…', onclick: () => file.click() }), file,
+      ]), msg,
+      h('p', { class: 'small muted', text: c.forecasts + ' forecasts and ' + c.sessions + ' drill sessions on record.' }),
+    ]));
+  }
+
+  function recordJSON() { return JSON.stringify({ app: 'metacognition-lab', v: 1, exportedAt: new Date().toISOString(), forecasts: state.forecasts, sessions: state.sessions }, null, 1); }
+  function exportRecord(msg) {
+    const dl = store.downloads;
+    if (!dl) { copyRecord(msg); return; }
+    dl.save({ filename: 'metacognition-record-' + localDay() + '.json', data: recordJSON() })
+      .then(() => { msg.textContent = 'Saved.'; })
+      .catch((e) => { msg.textContent = e && e.code === 'declined' ? 'Save cancelled.' : 'Saving isn’t available here. Use Copy JSON instead.'; });
+  }
+  function copyRecord(msg) {
+    const text = recordJSON();
+    const fallback = () => {
+      msg.textContent = 'Copying isn’t allowed here. Select the text below and copy it.';
+      const ta = h('textarea', { rows: 6, readonly: true, 'aria-label': 'Your record as JSON' }, text);
+      msg.after(ta); ta.select();
+    };
+    try { navigator.clipboard.writeText(text).then(() => { msg.textContent = 'Copied to the clipboard.'; }, fallback); } catch (e) { fallback(); }
+  }
+  function importFile(f, msg) {
+    if (!f) return;
+    const rd = new FileReader();
+    rd.onload = () => {
+      let data;
+      try { data = JSON.parse(String(rd.result)); } catch (e) { msg.textContent = 'That file isn’t valid JSON.'; return; }
+      if (!data || !Array.isArray(data.forecasts) || !Array.isArray(data.sessions)) { msg.textContent = 'That file isn’t a Metacognition Lab export.'; return; }
+      let added = 0, skipped = 0;
+      const ok = (x) => x && typeof x.id === 'string' && /^[A-Za-z0-9_.~:@+-]{1,80}$/.test(x.id);
+      ['forecasts', 'sessions'].forEach((kind) => data[kind].forEach((x) => {
+        if (!ok(x) || state[kind].some((y) => y.id === x.id)) { skipped++; return; }
+        save(kind, x); added++;
+      }));
+      msg.textContent = 'Imported ' + added + ' item' + (added === 1 ? '' : 's') + (skipped ? '; skipped ' + skipped + ' already on record or malformed.' : '.');
+    };
+    rd.readAsText(f);
+  }
+
+  // ======================================================================
+  // LEARN
+  // ======================================================================
+  const TOOL_GO = {
+    interval: () => { drill.mode = 'interval'; renderControls(); startSession(); go('drill'); },
+    twochoice: () => { drill.mode = 'twochoice'; renderControls(); startSession(); go('drill'); },
+    journal: () => go('journal'),
+    report: () => go('report'),
+  };
+  let gradeFilter = 'all';
+  function showFinding(id) {
+    go('learn', () => { const el = document.getElementById('f-' + id); if (el) { el.scrollIntoView({ block: 'start' }); el.setAttribute('tabindex', '-1'); el.focus({ preventScroll: true }); } });
+  }
+  function renderLearn() {
+    const root = clear($('#learnBody'));
+    root.append(h('div', { class: 'prose' }, [h('h2', { text: 'What we know about metacognition' })].concat(K.INTRO.map((p) => h('p', { text: p })))));
+    root.append(h('div', { class: 'prose' }, [h('h3', { text: 'How to train with the Lab' }), h('ol', { class: 'loop' }, K.LOOP.map((p) => h('li', { text: p })))]));
+    const counts = {};
+    K.SECTIONS.forEach((sec) => sec.items.forEach((it) => { counts[it.grade] = (counts[it.grade] || 0) + 1; }));
+    const total = Object.keys(counts).reduce((a, k) => a + counts[k], 0);
+    const filt = h('div', { class: 'gfilter', role: 'group', 'aria-label': 'Filter by grade of evidence' });
+    const items = h('div', { class: 'panel' });
+    const paint = () => {
+      clear(filt);
+      [['all', 'All ' + total]].concat(Object.keys(K.GRADES).filter((g) => counts[g]).map((g) => [g, g + ' ' + counts[g]])).forEach((o) => filt.append(h('button', {
+        type: 'button', 'aria-pressed': String(gradeFilter === o[0]), text: o[1], title: o[0] === 'all' ? 'Show every finding' : K.GRADES[o[0]],
+        onclick: () => { gradeFilter = o[0]; paint(); },
+      })));
+      clear(items);
+      let n = 0;
+      K.SECTIONS.forEach((sec) => {
+        const list = sec.items.filter((it) => gradeFilter === 'all' || it.grade === gradeFilter);
+        const before = n;
+        n += sec.items.length;
+        if (!list.length) return;
+        const box = h('section', { class: 'lsection' }, [h('h2', { text: sec.title })]);
+        list.forEach((it) => {
+          const num = before + sec.items.indexOf(it) + 1;
+          const srcs = h('ul', { class: 'sources' }, it.sources.map((sc) => {
+            const u = safeUrl(sc.url);
+            return h('li', null, u ? h('a', { href: u, target: '_blank', rel: 'noopener noreferrer', text: sc.text }) : sc.text);
+          }));
+          const toolCell = it.tool && TOOL_GO[it.tool] ? h('button', { type: 'button', class: 'link', text: K.TOOLS[it.tool], onclick: TOOL_GO[it.tool] }) : (it.tool ? K.TOOLS[it.tool] : 'Nothing here trains this');
+          box.append(h('article', { class: 'finding', id: 'f-' + it.id }, [
+            h('div', { class: 'fhead' }, [h('span', { class: 'grade', 'data-g': it.grade, title: K.GRADES[it.grade], text: it.grade }), h('h3', { text: num + '. ' + it.claim })]),
+            h('p', { text: it.evidence }),
+            h('dl', null, [h('dt', { text: 'Against it' }), h('dd', { text: it.counter }), h('dt', { text: 'For you' }), h('dd', { text: it.forYou }), h('dt', { text: 'Trained by' }), h('dd', null, toolCell)]),
+            srcs,
+          ]));
+        });
+        items.append(box);
+      });
+    };
+    root.append(h('div', { class: 'panel' }, [h('span', { class: 'k', text: 'Grade of evidence' }), filt]));
+    root.append(items);
+    root.append(h('div', { class: 'prose' }, [h('h3', { text: 'Limits of this list' }), h('ul', { class: 'loop' }, K.LIMITS.map((p) => h('li', { text: p }))),
+      h('p', { class: 'small muted', text: 'Evidence checked ' + K.CHECKED + '.' })]));
+    paint();
+  }
+
+  // ======================================================================
+  // BOOT
+  // ======================================================================
+  function renderFooter() {
+    const f = clear($('#foot'));
+    f.append(h('p', { text: 'Answer keys: ' + D.facts.length + ' desk facts that passed provenance checks (of ' + D.deskSlots + ' field slots on file), plus ' + D.general.length + ' market-history items. Desk data as of ' + (D.deskAsOf || '—') + '; Lab built ' + String(D.builtAt).slice(0, 10) + '.' }));
+    f.append(h('p', { text: 'The Lab reads the Cadence Desk’s data and never writes to it. The desk records facts; this page records your judgments.' }));
+  }
+  function start(saved) {
+    try {
+      const d = saved && saved.drill;
+      if (d && typeof d === 'object') ['mode', 'bank', 'conf', 'length', 'second'].forEach((k) => { if (d[k] != null) drill[k] = d[k]; });
+    } catch (e) {}
+    renderControls();
+    renderForm();
+    renderLearn();
+    renderFooter();
+    startSession();
+    route();
+    initStore();
+  }
+  window.addEventListener('hashchange', onHashChange);
+  let lastWidth = 0, resizeTimer = null;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => {
+      const w = document.documentElement.clientWidth;
+      if (Math.abs(w - lastWidth) < 40) return;
+      lastWidth = w;
+      if (view === 'report') renderReport();
+    }, 180);
+  });
+  try {
+    const hot = window.claude && window.claude.hot;
+    if (hot && typeof hot.snapshot === 'function') hot.snapshot(() => ({ drill: { mode: drill.mode, bank: drill.bank, conf: drill.conf, length: drill.length, second: drill.second } }));
+    if (hot && typeof hot.ready === 'function') hot.ready(start); else start((hot && hot.data) || {});
+  } catch (e) { start({}); }
+})();
+</script>
