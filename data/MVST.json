@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.512Z",
+  "lastResearched": "2026-11-30T21:23:13.991Z",
   "fundamentals": {
     "marketCap": {
       "value": 232370000,
@@ -36,8 +36,9 @@
     },
     "debt": {
       "value": 196000000,
-      "asOf": "Q3 2026",
-      "note": "Debt obligations maturing within 12 months, including $41.7M of convertible bonds due 2027-01-31"
+      "asOf": "2026-10-31",
+      "source": "Company Q3 2026 earnings-call commentary (via secondary summary)",
+      "note": "~$196M of debt due within the next 12 months as of 2026-10-31, per management: ~$84.0M short-term Chinese bank loans; $41.7M convertible bonds due 2027-01-31 (secured by a 12.39% equity pledge in the company's principal Chinese operating subsidiary, MPS -- a default would trigger acceleration and lender enforcement rights against that subsidiary); a 2026-12-19 working-capital loan payment also flagged as a near-term pressure point. Fills a previously-missing figure."
     },
     "pe": {
       "trailing": null,
@@ -80,6 +81,20 @@
   },
   "catalysts": [
     {
+      "date": "2027-01-31",
+      "type": "other",
+      "headline": "Upcoming: $41.7M convertible bonds mature; a missed payment would trigger default/acceleration and lender enforcement rights against the company's principal Chinese operating subsidiary (MPS).",
+      "impact": "Key near-term solvency catalyst to watch.",
+      "source": "Secondary summaries of the Q3 2026 earnings call"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "other",
+      "headline": "With Q3 2026 results, management disclosed an explicit going-concern warning: substantial doubt about the company's ability to continue as a going concern, and that its plans to address that doubt 'cannot be deemed probable.'",
+      "impact": "Resolves prior ambiguity about whether a going-concern warning exists -- it does.",
+      "source": "Earnings Whispers / Finviz summary of the Q3 2026 release"
+    },
+    {
       "date": "2026-11-09",
       "type": "earnings",
       "headline": "Microvast reported Q3 2026 results after market close: revenue $45.8M, down 62.8% YoY from $123.3M, missing consensus of ~$74.2M; volume fell ~62% to 190 MWh on weaker heavy-duty truck, port equipment and mining equipment demand in Europe/APAC plus industry pricing pressure; gross margin collapsed to 5.2% from 37.6% a year earlier (incl. a $9.3M inventory write-down); GAAP net loss $76.8M (vs -$1.5M a year earlier), including a $35.7M long-lived-asset impairment; non-GAAP adjusted EBITDA -$60.8M (vs +$21.9M a year earlier); cash, cash equivalents and restricted cash of $124.4M as of 2026-09-30 versus $196M of debt obligations maturing within 12 months; company disclosed substantial doubt about its ability to continue as a going concern and said it has 'limited visibility' into revenue for the next several quarters, and has stopped reporting its order backlog",
@@ -116,6 +131,13 @@
     },
     {
       "date": "2026-08-26",
+      "type": "regulatory",
+      "headline": "Nasdaq minimum-bid-price deficiency notice: common stock closed below $1.00 for 30 consecutive trading days (Rule 5450(a)(1)); no immediate delisting impact, stock carries a non-compliance indicator on Nasdaq.com.",
+      "impact": "Ongoing listing-compliance risk.",
+      "source": "Company 8-K dated 2026-08-26 (per secondary summaries)"
+    },
+    {
+      "date": "2026-08-26",
       "type": "regulatory/listing",
       "headline": "Microvast received written notice from Nasdaq that its common stock closed below the $1.00 minimum bid price requirement for 30 consecutive trading days",
       "impact": "No immediate impact on the listing of the common stock; standard 180-day cure period applies (a separate secondary source cites a Feb 22, 2027 deadline), with a possible further extension or appeal to a Nasdaq Hearings Panel",
@@ -123,12 +145,23 @@
     }
   ],
   "conflicts": [
-    "MVST price: a Yahoo Finance Canada listing shows a $0.7951 close on 2026-11-13, up ~340% — conflicts with Benzinga ($0.22, Nov 10) and MEXC ($0.22, Nov 14) and looks like a data error; not used.",
-    "Cash: a secondary, translated source (trading-treff.de) cites ~$71.3M of 'usable liquid funds' as of 2026-10-31, versus the primary Q3 2026 earnings release figure of $124.4M cash as of 2026-09-30 — not reconciled; the $71.3M figure is not adopted as the primary cash figure.",
-    "Reverse-split check (per task instruction, given the size of the -64.3% move): no reverse-split announcement, record date, or ratio was found in any source searched. A Trendlyne corporate-actions page explicitly states Microvast has not split its stock since 2000 (checked as of Aug 2026). Multiple independent, mutually consistent price readings ($0.22 Benzinga Nov 10; $0.22 MEXC Nov 14) bracket the move and are NOT split-adjusted-looking figures (no round-number jump consistent with a 1-for-N ratio). Conclusion: this move is treated as a genuine price crash tied to the Q3 2026 earnings miss and going-concern disclosure, not a reverse split — flagged here per task instruction since the possibility was explicitly investigated and ruled out, not confirmed with 100% certainty."
+    "The -64.3% session move flagged as this pass's due reason does not appear to be a new event: it matches, exactly, the move and intraday low ($0.22) already dated 2026-11-10 on file, triggered by the Q3 2026 earnings release (2026-11-09). No source found describing a second, independent -64.3% drop specifically on 2026-11-30, and no reverse split, new offering, delisting action, or other fresh catalyst dated 2026-11-30 was found. Could not obtain a live quote to verify either way given network access this pass.",
+    "RESOLVED (not a true conflict): the $124.4M cash figure (10-Q balance sheet, 2026-09-30) and the $71.3M 'usable cash' figure already on file are different metrics at different dates -- the SEC-filed balance-sheet cash figure vs. management's narrower 'usable liquidity' definition cited on the 2026-10-31 call -- not two sources disagreeing on the same number."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -311,12 +344,16 @@
       "from": "daily"
     }
   ],
-  "notes": "Going-concern warning (Q3 2026 earnings release) remains the dominant open item; company is reportedly negotiating with lenders to refinance/extend/restructure near-term debt (per a dated-but-unconfirmed secondary German-language source). Short-interest bases differ (5.16% of shares outstanding vs. Ortex's 8.35% of float) and were not reconciled.",
+  "notes": "IMPORTANT: treating the flagged -64.3% move as the same historical 2026-11-10 event being re-surfaced by the tracking system, not a new 2026-11-30 event -- not logging a duplicate catalyst. New debt breakdown (~$196M due within 12 months) and an explicit going-concern warning (2026-11-09) now on file, along with the prior Nasdaq bid-price deficiency notice (2026-08-26).",
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

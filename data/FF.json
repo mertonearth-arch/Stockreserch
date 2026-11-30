@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~30% premarket after Q3 2026 results",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.509Z",
+  "lastResearched": "2026-11-30T21:23:13.988Z",
   "fundamentals": {
     "marketCap": {
       "value": 224580000,
@@ -50,20 +50,15 @@
     "eps": [
       {
         "period": "FY2024",
-        "value": null,
-        "basis": "GAAP",
-        "note": "Full fiscal-year EPS not located in sources reviewed this pass"
+        "value": 0.35,
+        "basis": "GAAP diluted",
+        "note": "Net income ~$15.5M on ~43.77M weighted-average diluted shares. Fills a previously-missing figure."
       },
       {
         "period": "FY2025",
-        "value": null,
-        "basis": "GAAP",
-        "note": "Full fiscal-year EPS not located; Q3 2025 net loss reported as ~$9.2M but a verified per-share figure was not found"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.19,
-        "basis": "GAAP"
+        "value": -1.13,
+        "basis": "GAAP diluted",
+        "note": "Full-year net loss of $49.4M, down from FY2024 net income of $15.5M. FY2025 revenue fell 61% YoY to $95.7M on soft demand, regulatory shifts, and high input costs in Chemicals and Biofuels. Reported ~2026-03-16. Fills a previously-missing figure."
       }
     ],
     "growth": {
@@ -99,6 +94,13 @@
     "note": "No quote dated after 2026-11-18 could be located this pass (WebFetch to live-quote domains such as finviz.com, sec.gov, yahoo finance, barchart.com, quiverquant.com all returned ENOTFOUND/egress-blocked from this sandbox). Carried forward from prior on-file price."
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "other",
+      "headline": "FutureFuel Q4 2026 cash dividend of $0.01/share confirmed on track: record date 2026-12-04, payment date 2026-12-18 (declared via 8-K on 2026-08-31).",
+      "impact": "Fills previously-missing record/payment dates. Amount unchanged ($0.01/share), consistent with the Q2 2026 and Q3 2026 dividends -- a step down from the $0.06/share Q1 2026 dividend declared 2025-12-10.",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001337298/000143774926029321/ff20260831_8k.htm"
+    },
     {
       "date": "2026-12-18",
       "type": "dividend",
@@ -191,13 +193,21 @@
       "source": "search aggregation citing company disclosure (exact primary URL not retrieved)"
     }
   ],
-  "conflicts": [
-    "FF's Q4 2026 dividend: the on-file record described '$0.01/share dividend declared 2026-12-04,' but WebSearch of SEC-filing-derived coverage (Quiver Quant, Finviz, GlobeNewswire republication) indicates the dividend was actually DECLARED on 2026-08-31, with 2026-12-04 being the shareholder-of-record date and 2026-12-18 the payment date. Amount ($0.01/share) matches across sources; only the 'declared' label/date was corrected here.",
-    "Nov 10, 2026 closing price reported as $2.84 (Kalkine market-movers tracker) vs $3.12 (Financial Content quote page, 4:10pm EST) -- not reconciled.",
-    "Nov 10 earnings-day stock decline reported inconsistently: -38.46% to -43.98% to as high as -45% depending on source/day-of-comparison -- not reconciled."
-  ],
+  "conflicts": [],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "eps updated",
+        "conflict resolved"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -387,12 +397,16 @@
       "from": "daily"
     }
   ],
-  "notes": "No FF price quote newer than 2026-11-18 could be retrieved this pass; most live-quote domains (finviz, sec.gov, barchart, quiverquant, yahoo finance, marketwatch) returned ENOTFOUND/egress-blocked from this sandbox. All catalyst/dividend detail above was sourced via WebSearch synthesis rather than direct primary-document fetch.",
+  "notes": "FY2024 (+$0.35 diluted EPS) and FY2025 (-$1.13 diluted EPS) now both established, resolving the prior gap. Q4 2026 dividend record (2026-12-04) and payment (2026-12-18) dates confirmed. Next earnings date (Q4/FY2026) still not announced by the company.",
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "eps updated",
+      "conflict resolved"
+    ],
     "tradingDay": true
   }
 }

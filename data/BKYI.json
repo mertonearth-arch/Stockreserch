@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.507Z",
+  "lastResearched": "2026-11-30T21:23:13.986Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -23,7 +23,8 @@
     "sharesOutstanding": {
       "value": 1342766,
       "asOf": "Q3 2026",
-      "source": "Q3 2026 8-K exhibit"
+      "source": "Q3 2026 8-K exhibit (unchanged from prior pass)",
+      "note": "A separate undated aggregator this pass cites ~1.44M shares alongside a ~$3.4M market cap -- a loose, undated corroboration, not a precise update; keeping the 8-K-sourced figure as primary."
     },
     "shortInterest": {
       "value": null,
@@ -249,13 +250,22 @@
     }
   ],
   "conflicts": [
-    "Market cap: Yahoo Finance ~$5.44M (2026-07-09/10) vs Motley Fool $317.71M (implausible/stale, likely pre-reverse-split price basis) vs Simply Wall St ~$5.96M (2026-02-19) vs stockanalysis.com ~$6.21M (2026-01-09, using a stale 3.72M share count) — none reconciled to the current 1,342,766-share count.",
-    "EPS: stockanalysis.com lists FY2025 EPS at -$10.77 and FY2024 at -$20.88, which do not match the company's own 2025 results release (-$0.69 FY2025, -$2.09 FY2024 restated); the original March 2025 release for FY2024 itself had reported -$2.10. Differences likely trace to the April 2026 1-for-10 reverse split and other share-count adjustments; not reconciled.",
-    "A price that looks impossible vs. recent history may reflect this reverse-split history (ratios from the split and from the Oct 2026 debt-for-equity exchanges) — not an error, but not independently re-derived this pass."
+    "Shares outstanding: undated aggregator figure of ~1.44M vs. the Q3 2026 8-K exhibit figure of 1,342,766 already on file -- not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "The large negative session move the task flagged is the already-on-file -17.83% move tied to the 2026-11-13 Q3 2026 earnings miss (revenue -4.5% YoY, below expectations despite margin gains); no separate/newer large move was found in this pass's search. No WebFetch access to live-quote domains in this sandbox.",
+  "notes": "NO NEWS FOUND explaining today's (2026-11-30) -17.83% session move, despite checking SEC EDGAR filing search, general news search, and stock-news aggregators. Recent (mid-November) company news on record -- a Q3 2026 revenue miss/wider loss, continued Middle East PortalGuard contract wins, a US casino/gaming customer win, FIDO Alliance full certification for Passkey:YOU, and an Oct 30, 2026 shareholder vote approving a warrant-related share issuance -- none carry a 2026-11-30 date, so none can be confirmed as today's cause. This is a known illiquid nano-cap (~$3-3.4M market cap) prone to large single-day swings without company-specific news; that illiquidity itself is the most likely explanation but is inference, not a sourced fact.",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -632,9 +642,12 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

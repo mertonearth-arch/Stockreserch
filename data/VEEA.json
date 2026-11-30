@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.514Z",
+  "lastResearched": "2026-11-30T21:23:13.995Z",
   "fundamentals": {
     "marketCap": {
       "value": 13380000,
@@ -20,9 +20,10 @@
       "note": "Not found"
     },
     "sharesOutstanding": {
-      "value": 3110000,
-      "asOf": "~2026-10/11 (post 1-for-20 reverse split effective 2026-08-31)",
-      "source": "Motley Fool / Equibles"
+      "value": 4071515,
+      "asOf": "2026-11-10",
+      "source": "Veea Q3 2026 10-Q (filed 2026-11-12), via secondary summary",
+      "note": "MATERIAL UPDATE: shares outstanding have risen from the post 1-for-20-reverse-split base of ~3.11M (effective 2026-08-31) to 3,818,055 at 2026-09-30 to 4,071,515 at 2026-11-10 -- up ~31% in about six weeks via dilution. The prior ~3.11M figure on file is now stale. Also 253,329 Series A preferred shares outstanding."
     },
     "shortInterest": {
       "value": null,
@@ -34,9 +35,10 @@
       "source": "Panabee/aggregator"
     },
     "debt": {
-      "value": 17100000,
-      "asOf": "~2026-11 (commentary on Q3 2026 10-Q)",
-      "source": "Panabee/aggregator"
+      "value": 0,
+      "asOf": "2026-09-30",
+      "source": "Veea Q3 2026 10-Q (via secondary summary): revolving credit line balance",
+      "note": "CONFLICTS with the prior file's $17.1M debt figure (sourced from a Panabee aggregator citing a '$17 million debt load' for the same period). The $0 figure is specifically the revolver balance (down from $14.0M at 2025-12-31); the $17M Panabee figure may include other obligations (e.g. related-party NLabs demand notes, including $0.6M advanced in November 2026) not captured in the revolver line. Reporting both rather than picking one."
     },
     "pe": {
       "trailing": null,
@@ -155,10 +157,24 @@
       "source": "Quiver Quant news summary"
     },
     {
+      "date": "2026-10-08",
+      "type": "regulatory",
+      "headline": "Veea regained full compliance with Nasdaq continued listing requirements, resolving governance deficiencies (board/committee composition) that arose after the death of an independent director.",
+      "impact": "Company removed from Nasdaq's noncompliance list.",
+      "source": "https://finviz.com/news/400899/veea-regains-full-nasdaq-listing-compliance-after-resolving-governance-deficiencies"
+    },
+    {
       "date": "2026-10-06",
       "type": "governance",
       "headline": "8-K: director Kanishka Roy added to the audit committee, part of remediation for a Nasdaq continued-listing/independent-director compliance gap",
       "source": "SEC 8-K"
+    },
+    {
+      "date": "2026-10-01",
+      "type": "contract",
+      "headline": "Veea announced the TROLLEE agreement for phased VeeaONE deployment to up to 1,000 unattended stores (initial phase up to 50 locations, an estimated $1,000-$2,000/store).",
+      "impact": "Stock jumped nearly 48% that day.",
+      "source": "https://finviz.com/news/397646/veea-announces-trollee-agreement-for-phased-deployment-of-veeaone-to-1000-unattended-stores"
     },
     {
       "date": "2026-10-01",
@@ -240,14 +256,26 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: 3.11M (Motley Fool/Equibles, post 1-for-20 split, ~Oct/Nov 2026) vs 4,071,515 (Kalkine, as of 2026-11-10) vs 62,214,156 (Q2 10-Q cover, 2026-08-10, pre-split and not comparable).",
-    "Debt: $17.1M (Panabee, ~Nov 2026, matches this pass) vs $10.55M previously on file (asOf 2026-06-30) -- different dates, trend not reconciled to a single cause.",
-    "Cause of the 2026-11-02 -10.8% move is probable (dilution overhang from a new resale registration) but not fully confirmed -- see price.note.",
-    "RVOL for the 2026-11-02 session looks internally inconsistent on the source page (176,950 shares vs an 8.7M 30-day average implies ~0.02x, which would not typically accompany a 10.8% move); not reported as a usable figure."
+    "No source could confirm the specific cause of today's (2026-11-30) -10.8% move; this report cannot attribute it to a specific dated event.",
+    "Debt: $0 revolving-credit balance at 2026-09-30 (10-Q) vs. a Panabee headline citing a '$17 million debt load' for the same quarter -- reported both, see fundamentals.debt note.",
+    "Shares outstanding have risen materially since the reverse split -- a prior assumption of a stable ~3.11M count is now outdated."
   ],
   "pendingFilings": [],
-  "notes": "Q3 2026 10-Q (filed 2026-11-12) confirmed in detail: net loss widened to $3.66M, quarterly revenue nearly halved YoY to $72,135, but nine-month revenue grew to $428,773 from $232,094. The NovaGen ~$750M combination announced 2026-09-14 remains a non-binding term sheet with no definitive agreement found as of this pass. Theme-fit caveat carried over from the prior record: Veea reads as an edge-computing/connectivity vendor serving enterprise/telecom/some public-sector customers rather than a defense-specific contractor; the exact existing theme string 'Government IT & Defense Services' was nonetheless reused unchanged per instructions.",
+  "notes": "Independently re-verified VEEA's Q3 2026 revenue/loss figures from scratch this pass (Kalkine/StockTitan summaries of the 10-Q filed 2026-11-12): revenue $72,135 for Q3 2026 (-50.2% YoY) and $428,773 for 9M 2026 (+84.7% YoY), consistent with the figures already on file -- the prior data does NOT appear to belong to a different company, contrary to a concern raised going into this pass. Materially updated the share count (see above). No cash balance or per-share EPS figure could be established this pass (both remain as previously on file / null).",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "sharesOutstanding updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -565,9 +593,14 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "sharesOutstanding updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

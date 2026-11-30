@@ -8,7 +8,7 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket decliner on reported foundry integration delays",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.511Z",
+  "lastResearched": "2026-11-30T21:23:13.990Z",
   "fundamentals": {
     "nextEarnings": {
       "date": null,
@@ -32,13 +32,15 @@
       "asOf": "2026-11-23"
     },
     "float": {
-      "value": null,
-      "note": "Not established in sources reviewed"
+      "value": 151110000,
+      "asOf": null,
+      "source": "Fox Business quote page (undated 'Public Float 151.11M'); StockMarketWatch shows a similar ~149.5M, also undated.",
+      "note": "Fills a previously-missing figure, though neither source is dated."
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "note": "Not established in sources reviewed"
+      "value": 26800000,
+      "asOf": "2026-10",
+      "note": "Equibles: 26.8M shares short / 17.4% of float / 8.9 days to cover, settlement data running through ~Oct 2026. Fills a previously-missing figure."
     },
     "cash": {
       "value": 87800000,
@@ -142,11 +144,23 @@
     }
   ],
   "conflicts": [
-    "StockAnalysis.com surfaced a conflicting $14.66 figure nominally for the same 2026-11-23 close, alongside its own $2.915 figure (~5x apart) — not reconciled; likely a stale/mislabeled cached value rather than a reverse split, not adopted.",
-    "Separately, Investing.com showed $3.1550 as both the trade price and 'previous close' as of 2026-11-18, which does not fit cleanly with the $2.59 prior close implied by the 2026-11-23 +12.74% move — not reconciled."
+    "Shares outstanding remains unresolved: Companiesmarketcap/Macrotrends ~148.1M (dated Aug 2026 / Mar-2026 quarter-end) vs Fidelity 154,167,255 (undated) vs TipRanks 129,439,990 (appears stale, late 2025).",
+    "Could not independently re-verify the prior pass's logged '+12.74% move on 2026-11-23' as a distinct event, nor find any evidence of a new move specifically dated 2026-11-30 -- see notes."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "float updated",
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -320,12 +334,16 @@
       "from": "daily"
     }
   ],
-  "notes": "No FY2024/FY2025 annual EPS figures were located in any source reviewed (company is pre-revenue/development-stage). The reason for the +12.74% move on 2026-11-23 remains unidentified despite a dedicated search this pass.",
+  "notes": "No new catalyst or price move confirmed specifically for today (2026-11-30). The flagged move (dated 2026-11-23 on file) is directionally consistent with the broader post-Q3-earnings decline already on record (~$4.94 on 11-09 falling to ~$3.00-3.16 by 11-16/18) rather than a fresh event -- treating this pass as having found nothing new on the price-move front, while filling the float and short-interest gaps.",
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "float updated",
+      "shortInterest updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

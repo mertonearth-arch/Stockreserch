@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.510Z",
+  "lastResearched": "2026-11-30T21:23:13.989Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -46,26 +46,10 @@
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": null,
-        "basis": "GAAP",
-        "note": "Full fiscal-year EPS not located in sources reviewed this pass"
-      },
-      {
         "period": "FY2025",
-        "value": null,
-        "basis": "GAAP",
-        "note": "Full fiscal-year EPS not located in sources reviewed this pass"
-      },
-      {
-        "period": "Q3 2026",
-        "value": 1.42,
-        "basis": "GAAP basic (incl. ~$896M non-cash warrant gain)"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.29,
-        "basis": "Non-GAAP adjusted"
+        "value": -1.82,
+        "basis": "GAAP diluted",
+        "note": "Full-year net loss of $510.4M, heavily affected by warrant-liability fair-value swings (e.g. an $882.9M nine-month 2025 charge). Non-GAAP/adjusted full-year EPS was -$0.60. FY2024 full-year diluted EPS still not located (only total FY2024 net loss of $331.6M and a Q4-2024-only EPS of -$0.34 were found)."
       }
     ],
     "revenue": [
@@ -135,6 +119,13 @@
       "headline": "IonQ extended a 5-session losing streak to a cumulative ~25% decline, with the Nov 16 close ($26.45-$26.48) undercutting the stock's prior 52-week low (set 2026-03-30)",
       "impact": "New 52-week low",
       "source": "https://www.trefis.com/stock/ionq/articles/625569/5-red-days-in-a-row-ionq-stock-is-down-25/2026-11-17 ; https://247wallst.com/cards/ionq-ionq-enriched-price-move-01m7kc28t57rr2jqjfqng8vtm7"
+    },
+    {
+      "date": "2026-11-13",
+      "type": "other",
+      "headline": "IonQ announced executive leadership changes: Gary Merrill (then CFO of Commvault) named CFO, effective 'early December' 2026; Thomas Austin named Chief Accounting Officer (formerly CAO at Juniper Networks), effective immediately; outgoing CFO/COO Inder Singh departs after 5 years.",
+      "impact": "Corrects and refines the prior catalyst (previously dated 2026-12-03) -- the announcement itself was 2026-11-13, with Merrill's start 'early December'; no source gives an exact calendar start date.",
+      "source": "https://thequantuminsider.com/2026/11/16/ionq-announces-executive-leadership-evolution/"
     },
     {
       "date": "2026-11-13",
@@ -304,13 +295,25 @@
     }
   ],
   "conflicts": [
-    "Gary Merrill's CFO start date: IonQ's own announcement says only 'effective early December 2026'; secondary aggregators (QuantiSnow, TokenPost, rallies.ai) specify 'December 3, 2026' as the expected start, but this exact day is not independently confirmed from the primary company release or an SEC 8-K cover page (sec.gov was unreachable from this sandbox this pass).",
-    "Nov 19, 2026 closing price: Motley Fool cites $22.71 (-3.28%), AAII cites an intraday $23.29 (~-2.3% vs a $23.48 prior close), and Trefis cites $24.07 -- three different figures for the same date, not reconciled.",
-    "Market cap: not recorded due to multi-billion-dollar disagreement across sources/snapshot dates (see fundamentals.marketCap.note); no two sources could be reconciled to a single figure this pass."
+    "Market cap: readings this pass span roughly $10.9B to $11.94B depending on source/date -- unresolved.",
+    "Shares outstanding: readings range from ~373M to ~463M across sources -- unresolved.",
+    "Reaction to Q3 2026 earnings (already on file): one source reports shares up ~18% intraday on the news, another reports shares down ~10% the same day -- not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "No IONQ price quote newer than 2026-11-19 could be retrieved this pass. A Katie Arrington (CIO) hire and an AFRL $7.5M follow-on funding item surfaced via earlier WebSearch passes but carry no independently confirmed date, so neither is included as a catalyst here.",
+  "notes": "CFO transition catalyst corrected/refined (announced 2026-11-13, not 2026-12-03; adds the new CAO appointment and outgoing CFO/COO departure). FY2025 GAAP EPS (-$1.82) now established.",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "eps updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -750,9 +753,13 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "eps updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

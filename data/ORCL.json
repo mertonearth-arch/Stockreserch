@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.505Z",
+  "lastResearched": "2026-11-30T21:23:13.983Z",
   "fundamentals": {
     "marketCap": {
       "value": 388000000000,
@@ -54,17 +54,25 @@
         "basis": "GAAP diluted"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q1 FY2027 (quarter ended 2026-08-31)",
+        "value": 19300000000,
+        "yoy": 30,
+        "note": "Total revenue +30% YoY (USD and constant currency); cloud infrastructure (IaaS) revenue $7.4B +121% YoY; total cloud (IaaS+SaaS) revenue $11.6B +62% YoY; software revenue -3% YoY to $5.5B. Reported 2026-09-10. Fills the prior pass's null revenue-YoY gap.",
+        "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/"
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
-      "period": null,
-      "pct": null,
-      "note": "Not established this pass; Q1 FY2027 coverage referenced only qualitative 'triple-digit growth' in cloud infrastructure (OCI) revenue, not a specific total-revenue YoY percentage"
+      "period": "Q1 FY2027",
+      "pct": 30,
+      "note": "See revenue entry; this is the most recently REPORTED quarter -- Q2 FY2027 (the quarter ending 2026-11-30) has not yet been released."
     },
     "nextEarnings": {
       "date": "2026-12-14",
       "confirmed": false,
-      "note": "Unconfirmed via Oracle IR. This pass found a third-party source (Investor Signals) listing Dec 14, 2026 after market close, consistent with the file, but other aggregators suggest Dec 8-10, 2026 instead; Oracle's second fiscal quarter ends 2026-11-30, and the company's historical pattern is to announce the exact date about one week ahead of the report, which had not yet occurred as of 2026-11-27 in sources reviewed."
+      "note": "Still not confirmed via Oracle's own IR site. Third-party sources disagree: Investor Signals lists Dec 14, 2026 after close; other calendars show Dec 9 or Dec 10. Oracle's own recent pattern (Q1 FY27 date was announced ~1 week ahead, on 2026-09-02, for a 2026-09-10 release) suggests an official announcement would land in the first ~10 days of December -- not yet found this pass."
     }
   },
   "price": {
@@ -298,6 +306,13 @@
     {
       "date": "2026-09-10",
       "type": "earnings",
+      "headline": "Oracle reported Q1 FY2027 results: total revenue $19.3B (+30% YoY); cloud infrastructure (IaaS) revenue $7.4B (+121% YoY); total cloud revenue $11.6B (+62% YoY); software revenue -3% YoY to $5.5B.",
+      "impact": "Fills a previously-missing revenue/growth figure.",
+      "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/"
+    },
+    {
+      "date": "2026-09-10",
+      "type": "earnings",
       "headline": "Oracle announced Q1 FY2027 results, driven by triple-digit growth in cloud infrastructure (OCI) revenue",
       "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx"
     },
@@ -311,14 +326,26 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding post-offering: ~3.024B (one aggregator, Nov 5) vs 2.880B per the 10-K (as of 2026-06-12, pre-offering) — not reconciled.",
-    "Next earnings date: Dec 14, 2026 (Investor Signals / Marketchameleon) vs a Benzinga listing of Dec 9, 2026 vs other aggregator estimates clustering around Dec 8-10, 2026 — none confirmed via Oracle IR; not reconciled.",
-    "Price: $115 (asOf 2026-11-17, Benzinga, on file) vs a separately found Financialcontent-cached close of $130.67 on 2026-10-30 (-6.37% that day) — different dates and not reconciled; no confirmed ORCL close located for Nov 18-27, 2026.",
-    "A Fool.com headline attributes a 2026-11-04 Oracle decline to cancellation of a reported $7B Tencent AI-chip leasing deal; this could not be corroborated by any other source found (Goldesel, TIKR, Boerse-Global, TrendForce, w.media, aiweekly.co all describe the Tencent deal as still FT-reported/unconfirmed, not cancelled) — not adopted as fact."
+    "Next earnings date unresolved: sources disagree between Dec 9, Dec 10, and Dec 14, 2026, none confirmed as official -- unchanged from the prior pass.",
+    "Shares outstanding: Oracle's 10-K states 2,880,471,000 shares as of 2026-06-12, while most live-quote aggregators show ~3.02-3.024B. One aggregator speculates this reflects a common-stock offering that closed 2026-11-04, but no source confirms that link -- inference only."
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found past 2026-11-18 despite additional search this pass. Next-earnings-date and recent-price conflicts remain unresolved; Oracle IR was not independently reachable this session to confirm either.",
+  "notes": "Revenue YoY gap filled using the Q1 FY2027 report (2026-09-10). Q2 FY2027 report date remains unconfirmed by the company itself.",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -656,9 +683,15 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

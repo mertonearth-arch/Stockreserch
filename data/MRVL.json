@@ -8,22 +8,22 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.504Z",
+  "lastResearched": "2026-11-30T21:23:13.982Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
       "asOf": null,
       "source": null,
-      "note": "Sources disagree and are stale relative to the Nov 19 price reading; see conflicts."
+      "note": "No clean current (2026-11-30) market cap figure found. A derived estimate using 874.8M shares at today's ~$146 would be roughly $127-128B, but that is arithmetic, not a sourced figure. Historical aggregator snapshots found this pass range from ~$199B to ~$277B across stale dates and are not usable."
     },
     "float": {
       "value": null,
       "note": "Not found"
     },
     "sharesOutstanding": {
-      "value": 876900000,
-      "asOf": "2026-11-11",
-      "source": "Fox Business"
+      "value": 874800000,
+      "asOf": "2026-05-21",
+      "source": "Marvell 10-Q (common shares outstanding as of 2026-05-21), corroborated by Google Finance (~876.9M) and Macrotrends"
     },
     "shortInterest": {
       "value": null,
@@ -43,8 +43,8 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Q3 FY2027 results not yet reported (call scheduled 2026-12-01, confirmed via investor.marvell.com); no independently-confirmed forward EPS consensus located this pass",
-      "asOf": "2026-11-27"
+      "note": "Q3 FY2027 not yet reported (due 2026-12-01). Analyst consensus ahead of the print: non-GAAP EPS $1.04, revenue $3.2B (Benzinga), vs. Marvell's own guidance of non-GAAP EPS $1.10 (+/-5c) and revenue $3.15B (+/-5%, narrowed from the Q2 call). These are estimates, not actuals -- not used to compute a P/E.",
+      "asOf": "2026-11-19"
     },
     "eps": [
       {
@@ -94,7 +94,7 @@
     "nextEarnings": {
       "date": "2026-12-01",
       "confirmed": true,
-      "note": "Confirmed via investor.marvell.com conference-call announcement, 1:30pm PT; company's own Q3 FY2027 guidance (issued with Q2 results) is revenue $3.15B (+/-5%, later narrowed to +/-2%) and non-GAAP diluted EPS $1.10 (+/-$0.05)"
+      "note": "Reconfirmed via investor.marvell.com: Q3 FY2027 conference call Tuesday 2026-12-01, 1:30pm PT, replay through Dec 8."
     }
   },
   "price": {
@@ -106,6 +106,13 @@
     "note": "RVOL not statable from sources reviewed."
   },
   "catalysts": [
+    {
+      "date": "2026-11-30",
+      "type": "other",
+      "headline": "MRVL rallied into tomorrow's earnings print, up roughly 3.5%-4.7% intraday (sources disagree on the exact figure), with elevated options activity tied partly to continued attention on the pending Lumentum deal.",
+      "impact": "Pre-earnings move; exact magnitude unconfirmed across sources, see conflicts.",
+      "source": "https://benzinga.com/markets/equities/26/11/63690470/marvell-technology-earnings-preview-lumentum-bid-puts-options-market-on-alert-for-a-big-swing"
+    },
     {
       "date": "2026-11-19",
       "type": "price move",
@@ -167,6 +174,13 @@
       "headline": "Shares fell 16.4% (vs S&P 500 -4.4% that session), closing at $133.55, less than half the 52-week closing high of $316.43 set 2026-06-04",
       "impact": "Continued post-Lumentum-deal de-rating; Cantor Fitzgerald cut its price target to $225 from $350 (Neutral) around this period",
       "source": "Trefis (via WebSearch)"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "other",
+      "headline": "Marvell agreed to acquire Lumentum Holdings in an all-stock deal, implied enterprise value ~$115B (4.5 Marvell shares per Lumentum share, ~23.9% premium to the Oct 28 unaffected price); Marvell holders would own ~67% of the combined company; Matt Murphy remains Chairman/CEO; deal expected to close H1 2028 subject to approvals.",
+      "impact": "New, previously unrecorded catalyst -- a major pending deal/overhang distinct from the 2026-11-19 -16.4% session move already on file.",
+      "source": "https://lightreading.com/ai-machine-learning/marvell-strikes-115b-deal-for-lumentum"
     },
     {
       "date": "2026-11-02",
@@ -322,13 +336,27 @@
     }
   ],
   "conflicts": [
-    "Market cap: Fox Business $123.82B (as of 2026-11-11, 876.90M shares) vs Trefis $137.2B (as of 2026-11-15, ~897M shares) — different dates and share counts, neither reconciled to the on-file Nov 19 price.",
-    "Shares outstanding: Fox Business 876.90M (2026-11-11) vs Trefis ~897M (2026-11-15) — not reconciled.",
-    "Unconfirmed secondary report (M1.com) previously cited MRVL at $122.99 'in afternoon trading' on 2026-11-20; single-source, not corroborated, not used."
+    "Today's (2026-11-30) price/move: Benzinga reports $147.10 (+4.67%); MarketBeat reports $145.54 (+3.56%, as of 3:40pm ET); Investing.com shows $145.16 but flags its own page as possibly stale. No single authoritative close confirmed -- not recording a price field this pass rather than picking one.",
+    "Market cap: no clean figure dated to today found; prior stale/conflicting aggregator snapshots (~$199B to ~$277B across different dates) are not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "No WebFetch access to Yahoo Finance, Google Finance, or stockanalysis.com in this sandbox (all ENOTFOUND/EGRESS_BLOCKED); all figures sourced via WebSearch snippet aggregation. No confirmed close newer than 2026-11-19 found despite search. Next earnings (2026-12-01, Q3 FY2027) is the key near-term catalyst.",
+  "notes": "Biggest new development since the last pass is the Marvell-Lumentum ~$115B all-stock acquisition agreement (announced 2026-11-02), not previously on file. Q3 FY2027 earnings remain confirmed for tomorrow, 2026-12-01, after close.",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -736,9 +764,16 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

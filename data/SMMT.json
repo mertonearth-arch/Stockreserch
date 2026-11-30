@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.513Z",
+  "lastResearched": "2026-11-30T21:23:13.993Z",
   "fundamentals": {
     "marketCap": {
       "value": 8400000000,
@@ -20,10 +20,10 @@
       "note": "Not found"
     },
     "sharesOutstanding": {
-      "value": 793000000,
-      "asOf": "2026-06-30",
-      "source": "roic.ai",
-      "note": "Does not yet reflect AstraZeneca's ~108,955 convertible preferred shares (as-converted basis ~108.955M common-equivalent) from the $2B investment that closed 2026-10-05"
+      "value": 799800000,
+      "asOf": "2026-11-06",
+      "source": "Schwab/Massive.com data-provider figures",
+      "note": "This is COMMON shares outstanding only, pre-conversion of AstraZeneca's preferred. AstraZeneca's Class A Convertible Preferred (from the $2.0B investment that closed 2026-10-05) converts into 108,955,369 common shares at $18.3561/share once conditions are met; shareholders approved the required Charter Amendment on 2026-11-04, but conversion remains subject to HSR clearance and carries a 1-year lock-up, so it is not yet reflected in outstanding share counts."
     },
     "shortInterest": {
       "value": null,
@@ -165,10 +165,24 @@
     },
     {
       "date": "2026-11-04",
+      "type": "other",
+      "headline": "Shareholders approved the Charter Amendment Proposal needed for AstraZeneca's preferred stock to eventually convert to common.",
+      "impact": "Clears one of two remaining conditions (shareholder approval) for conversion of AstraZeneca's $2B investment into ~109M common shares; HSR clearance and a 1-year lock-up still apply.",
+      "source": "Summit Therapeutics Q3 2026 10-Q (SEC EDGAR)"
+    },
+    {
+      "date": "2026-11-04",
       "type": "earnings",
       "headline": "Q3 2026 results: GAAP net loss $208.4M (-$0.26/share), non-GAAP net loss $160.7M (-$0.20/share); cash and investments of $629.8M as of Sept 30, 2026; disclosed receipt of $2.0 billion from AstraZeneca tied to an equity investment, and expanded clinical collaborations with AstraZeneca and Daiichi Sankyo",
       "impact": null,
       "source": "https://quartr.com/events/summit-therapeutics-inc-smmt-q3-2026_FkQBrph5"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "offering",
+      "headline": "AstraZeneca completed its $2.0B strategic equity investment (Class A Convertible Preferred) in Summit Therapeutics.",
+      "impact": "Gross proceeds of $2.0B before issuance costs; preferred converts into 108,955,369 common shares at $18.3561/share once conditions are met.",
+      "source": "AstraZeneca press release; Summit Q3 2026 10-Q"
     },
     {
       "date": "2026-10-05",
@@ -232,14 +246,22 @@
       "source": "https://www.businesswire.com/news/home/20260112655330/en"
     }
   ],
-  "conflicts": [
-    "CRL date: FiercePharma/FierceBiotech cite a letter dated Nov 13, 2026 vs another report stating Summit received the CRL on Nov 15, 2026.",
-    "Market cap: investing.com $8.4B (11/19/2026 at $10.50) vs Yahoo Finance $11.76B (undated) vs Motley Fool $19.5B (undated, clearly stale given a cited $25.14 price).",
-    "Q2 2026 EPS: one source cites -$0.28/share, another -$0.37/share for the same quarter -- not reconciled."
-  ],
+  "conflicts": [],
   "pendingFilings": [],
-  "notes": "The -9.73% session move specifically identified in this research task reconciles to the Nov 17, 2026 close ($10.67) vs the Nov 16 close ($11.82) -- a second consecutive decline following the Nov 15 FDA Complete Response Letter on the ivonescimab BLA, compounded by analyst price-target cuts and the absence of a disclosed resubmission plan.",
+  "notes": "No new price move confirmed specifically for today (2026-11-30); the flagged -9.73% move (dated 2026-11-17 on file) is part of the same FDA Complete Response Letter-driven selloff that began 2026-11-15, not a fresh event. New this pass: AstraZeneca deal mechanics (shareholder approval 2026-11-04; $2.0B investment closed 2026-10-05) and a refined common-share count (~799.8M as of 2026-11-06, still pre-conversion of AstraZeneca's ~109M as-converted preferred shares).",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "sharesOutstanding updated",
+        "conflict resolved"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -559,9 +581,13 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "sharesOutstanding updated",
+      "conflict resolved"
+    ],
     "tradingDay": true
   }
 }

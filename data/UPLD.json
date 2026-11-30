@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.514Z",
+  "lastResearched": "2026-11-30T21:23:13.994Z",
   "fundamentals": {
     "marketCap": {
       "value": 8740000,
@@ -51,14 +51,8 @@
       {
         "period": "Q3 2026",
         "value": -0.67,
-        "basis": "GAAP",
-        "note": "Per one source (webull), narrowed from -$0.90 in Q3 2025; a separate source gives a $0.5M GAAP net loss for the same quarter, which does not reconcile to -$0.67/share on ~2.96M post-split shares outstanding -- see conflicts"
-      },
-      {
-        "period": "Q3 2025",
-        "value": -0.9,
-        "basis": "GAAP",
-        "note": "comparative figure as reported alongside the Q3 2026 release"
+        "basis": "GAAP, net loss attributable to common stockholders / diluted shares",
+        "note": "RESOLVES the prior conflict: Upland's whole-company GAAP net loss for Q3 2026 was $0.5M, but net loss attributable to COMMON stockholders was $2.0M after deducting ~$1.5M of Series A Preferred Stock dividends/accretion (Series A Preferred plus accumulated dividends totaled $138.2M as of 2026-09-30). $2.0M divided by ~2.96-3.0M shares outstanding is approximately -$0.67/share -- these are not contradictory figures, just different numerators (whole-company vs. attributable-to-common). Not independently verified against the primary 10-Q (SEC EDGAR unreachable this pass); corroborated by two independent secondary summaries of the same release."
       }
     ],
     "revenue": [
@@ -80,9 +74,9 @@
       "note": "$47.5M vs $50.5M Q3 2025, above the $45.7-48.7M guidance midpoint; TTM figure reflects the broader deleveraging/divestiture plan"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03-01",
       "confirmed": false,
-      "note": "Not found; most recent confirmed filing is the Q3 2026 10-Q"
+      "note": "No company confirmation found. An analyst estimate (Chartmill) pegs the Q4/FY2026 release at 2027-03-01 after market close; the prior-year Q4 2025 release was 2026-03-03. Consistent with the company's own statement that 2027 guidance will be issued alongside Q4/FY2026 results in March 2027, but no specific date has been announced."
     },
     "REVERSE_SPLIT_NOTE": "Upland executed a 1-for-10 reverse stock split, effective 2026-06-17 (charter amendment filed 2026-06-03), to regain Nasdaq minimum-bid-price compliance. Pre-split share count was ~29.4M; post-split ~2.9M. All post-6/17/2026 share counts below are POST-split; pre-split figures seen on some aggregator pages are stale/non-comparable."
   },
@@ -95,6 +89,13 @@
     "note": "No confirmed close found for Nov 13-27, 2026 despite repeated searches this pass."
   },
   "catalysts": [
+    {
+      "date": "2027-01-27",
+      "type": "regulatory",
+      "headline": "CORRECTED: the 2027-01-27 deadline is for the Nasdaq Market Value of Publicly Held Shares (MVPHS) requirement (Listing Rule 5450(b)(2)&(3)(C)), not the minimum bid-price rule. Nasdaq deficiency notice received 2026-07-31 for failing the $15M MVPHS requirement; the company has 180 days (until 2027-01-27) to regain compliance. Per the notice, this 'does not currently affect the listing or trading' of the stock.",
+      "impact": "Corrects the prior pass's mislabeling -- the minimum bid-price deficiency (Rule 5450(a)(1)) was a separate matter, already cured by the 1-for-10 reverse split (effective 2026-06-17) and closed by Nasdaq in July 2026.",
+      "source": "https://www.barchart.com/story/news/3184406/upland-software-inc-regains-compliance-with-nasdaq-minimum-bid-price-requirement"
+    },
     {
       "date": "2027-01-27",
       "type": "regulatory",
@@ -147,6 +148,13 @@
       "headline": "Upland Software reported Q3 2026 results: total revenue $47.5M (-6% YoY from $50.5M, above the $45.7-48.7M guidance midpoint); GAAP net loss $0.5M (narrower than the $1.1M loss a year earlier); non-GAAP net income $6.4M (-41% YoY from $10.8M); adjusted EBITDA $12.6M (27% of revenue, down from 32%); cash on hand $28.9M; $30.0M revolving credit facility undrawn",
       "impact": null,
       "source": "https://www.sec.gov/Archives/edgar/data/0001505155/000150515526000078/q326991earningsrelease.htm"
+    },
+    {
+      "date": "2026-10-01",
+      "type": "other",
+      "headline": "The HGGC-affiliated holder of Upland's Series A Preferred Stock agreed to waive dividend accrual indefinitely, effective 2026-10-01.",
+      "impact": "Removes the ~$1.5M/quarter preferred-dividend drag on net loss attributable to common stockholders starting Q4 2026.",
+      "source": "Upland Software press release (via Webull)"
     },
     {
       "date": "2026-09-16",
@@ -220,12 +228,23 @@
       "source": "WebSearch aggregation (Businesswire-style release)"
     }
   ],
-  "conflicts": [
-    "Q3 2026 EPS: one source states GAAP diluted loss per share narrowed to -$0.67 (from -$0.90), another states GAAP net loss of only $0.5M for the same quarter -- these do not reconcile given ~2.96M shares outstanding and have not been resolved against the primary 10-Q."
-  ],
+  "conflicts": [],
   "pendingFilings": [],
-  "notes": "The Jan 27, 2027 Nasdaq deadline is confirmed as the 180-day cure period for the $15M minimum market value of publicly held shares requirement (notice dated 2026-07-31) -- distinct from, and later than, the already-resolved minimum-bid-price issue that triggered the June 2026 reverse split.",
+  "notes": "RESOLVED the prior EPS conflict (see fundamentals.eps note). CORRECTED the Nasdaq deadline catalyst: 2027-01-27 is the MVPHS requirement deadline, not the already-resolved minimum bid-price matter. New: effective 2026-10-01, Upland's Series A Preferred holder waived dividend accrual indefinitely, removing a recurring ~$1.5M/quarter drag starting Q4 2026.",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "eps updated",
+        "nextEarnings updated",
+        "conflict resolved"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -582,9 +601,14 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "eps updated",
+      "nextEarnings updated",
+      "conflict resolved"
+    ],
     "tradingDay": true
   }
 }

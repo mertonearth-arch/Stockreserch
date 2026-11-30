@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.506Z",
+  "lastResearched": "2026-11-30T21:23:13.984Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -93,7 +93,7 @@
     "nextEarnings": {
       "date": "2026-11-30",
       "confirmed": true,
-      "note": "Confirmed via company press release (finviz mirror): Q3 FY2027 results after market close Monday 2026-11-30, call 2:00pm PT/5:00pm ET. No preannouncement or early results found as of 2026-11-27."
+      "note": "Q3 FY2027 results (quarter ended 2026-10-31) are due after market close today, call 2:00pm PT/5:00pm ET. As of this research pass (checked multiple times through the day), no press release, 8-K, or news coverage of the actual reported figures could be found -- the report had either not yet dropped or was not yet indexed. Company's own Q3 guidance (given with Q2 results): revenue $429-431M, non-GAAP EPS $0.07-$0.09. A third-party consensus figure (Benzinga, -$0.01 non-GAAP EPS) conflicts with that company guidance range -- reporting both, using neither as an actual."
     }
   },
   "price": {
@@ -105,6 +105,13 @@
     "note": "RVOL not statable. No reconciled close newer than 2026-11-18 found; see conflicts for an unreconciled 2026-11-21 Investing.com reading."
   },
   "catalysts": [
+    {
+      "date": "2026-11-30",
+      "type": "earnings",
+      "headline": "Rubrik Q3 FY2027 results due after market close today; actual figures not located as of this research pass.",
+      "impact": "UNCONFIRMED -- explicitly flagging results are not yet available rather than guessing. Follow up in the next AM pass for actual figures and the after-hours price reaction.",
+      "source": "https://finviz.com/news/420947/rubrik-to-report-third-quarter-fiscal-2027-financial-results-on-november-30-2026"
+    },
     {
       "date": "2026-11-18",
       "type": "product",
@@ -208,13 +215,24 @@
     }
   ],
   "conflicts": [
-    "Market cap: not reconciled; aggregator snapshots this pass implied figures ranging from ~$14.9B (companiesmarketcap, price $72.36) to ~$25.3B (various Google Finance snapshots), reflecting different prices and share-count bases at different dates.",
-    "Shares outstanding: macrotrends/DefiLlama ~203.67M (as of Aug 2026) vs stockanalysis.com ~202.28M vs prior on-file range 189.8M-207.6M — not reconciled.",
-    "Price: Investing.com showed RBRK at $106.73 as of 2026-11-21 (previous close $114.56) vs the on-file $110.00 close of 2026-11-18 — not reconciled as a confirmed close; Benzinga separately showed $100.68 on 2026-11-17."
+    "Price ahead of today's print is unclear: last solid dated close found is $100.68 (2026-11-17); an undated page shows $109.22 with a $111.90 pre-market print but no timestamp -- not usable as today's price.",
+    "Analyst consensus EPS (-$0.01, Benzinga) conflicts with the company's own guided non-GAAP EPS range ($0.07-$0.09) from the Q2 FY2027 call -- reporting both, picking neither."
   ],
   "pendingFilings": [],
-  "notes": "No WebFetch access to Yahoo Finance/Google Finance/stockanalysis.com in this sandbox. No preannouncement or early results found ahead of the 2026-11-30 Q3 FY2027 report.",
+  "notes": "MOST IMPORTANT ITEM THIS PASS: Rubrik's Q3 FY2027 earnings were due after close today but actual results were not found in any search performed during this research session. No revenue/EPS actuals recorded -- they were pre-earnings guidance/consensus only. Recommend re-checking in the next pass.",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "nextEarnings updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -613,9 +631,13 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "nextEarnings updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

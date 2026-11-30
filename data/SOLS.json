@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.514Z",
+  "lastResearched": "2026-11-30T21:23:13.994Z",
   "fundamentals": {
     "marketCap": {
       "value": 9360000000,
@@ -16,8 +16,8 @@
       "source": "Tickertape"
     },
     "float": {
-      "value": null,
-      "note": "Not found"
+      "value": 158680000,
+      "note": "Fox Business lists shares outstanding 158.89M and public float 158.68M; undated."
     },
     "sharesOutstanding": {
       "value": 158890000,
@@ -25,16 +25,20 @@
       "source": "Google Finance"
     },
     "shortInterest": {
-      "value": null,
-      "note": "Not found"
+      "value": 4700000,
+      "asOf": "~2026-11 (post Q3 earnings)",
+      "note": "Equibles: 4.7M shares short, 3.0% of shares outstanding, 2.2 days to cover, down 5.7% month-over-month. Conflicts with an evidently older/stale Equibles reading of 12.7M shares (8.0% of float) and other undated readings -- treating this newer post-Q3 figure as most current but unconfirmed against FINRA settlement data."
     },
     "cash": {
-      "value": null,
-      "note": "Not found"
+      "value": 714000000,
+      "asOf": "2026-09-30",
+      "source": "Solstice Advanced Materials Q3 2026 earnings release"
     },
     "debt": {
-      "value": null,
-      "note": "Not found"
+      "value": 2000000000,
+      "asOf": "2026-09-30",
+      "source": "Company Q3 2026 release (total long-term debt)",
+      "note": "A third-party source (Panabee) separately cites total debt of ~$2.1B for the same date, plus a $75M ConverDyn joint-venture liability to a General Atomics affiliate whose inclusion in either figure is unclear. Reporting both verbatim."
     },
     "pe": {
       "trailing": 44.64,
@@ -92,6 +96,13 @@
   "catalysts": [
     {
       "date": "2026-12-10",
+      "type": "other",
+      "headline": "CONFIRMED: quarterly dividend of $0.075/share, declared 2026-11-03, payable 2026-12-10 to shareowners of record as of close of business 2026-11-25.",
+      "impact": "Same $0.075/quarter rate as prior 2026 declarations.",
+      "source": "https://investor.solstice.com/news-releases/news-release-details/solstice-advanced-materials-declares-dividend-0075-common-0"
+    },
+    {
+      "date": "2026-12-10",
       "type": "guidance",
       "headline": "Confirmed: board declared a quarterly dividend of $0.075/share (declared 2026-11-03), payable 2026-12-10 to shareholders of record as of 2026-11-25. This is the fourth consecutive quarter at the same $0.075 rate (prior declarations: 2026-02-11, 2026-04-27, 2026-07-17), i.e. a routine, recurring dividend -- not a special/one-off payout. Not unusual for this company: Solstice is a profitable, cash-generating former-Honeywell specialty/advanced-materials industrial spinoff, and regular dividends plus an active buyback are consistent with that profile rather than anomalous.",
       "impact": null,
@@ -109,6 +120,13 @@
       "type": "product milestone",
       "headline": "Announced a key development milestone for its next-generation foam blowing agent; plans to begin sampling with selected global customers in early 2027",
       "source": "https://finviz.com/news/419573/solstice-advanced-materials-reaches-key-development-milestone-for-next-generation-foam-blowing-agent"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Solstice Advanced Materials reported Q3 2026 results: organic sales +8%, EPS beat estimates by ~15%, 2026 guidance raised again; results included a $57M charge tied to a failed merger.",
+      "impact": "Guidance raise is a dated positive catalyst; the $57M failed-merger charge is a dated negative item in the same report.",
+      "source": "https://247wallst.com/cards/solstice-advanced-materials-q3-2026-earnings-sols-01m6k3sskfyxmcb7rs6dewj4qq"
     },
     {
       "date": "2026-11-04",
@@ -250,12 +268,28 @@
     }
   ],
   "conflicts": [
-    "Market cap: ~$9.36B (Tickertape, 2026-11-05) vs ~$9.29B (2026-09-16, at $58.48/share) vs ~$8.27B (Yahoo Finance Australia, undated) vs ~$10.127B (Yahoo Finance UK, undated) -- different-dated snapshots, not reconciled.",
-    "IDENTITY/CONTAMINATION FLAG: two catalysts carried on the prior record for this ticker -- a '1-for-50 reverse stock split' dated 2025-05-12 and a Nasdaq Rule 5605(c)(2)(A) audit-committee non-compliance notice dated 2025-09-08 -- could NOT be verified against Solstice Advanced Materials primary sources (IR site, SEC EDGAR) in this pass. Solstice completed its Honeywell spinoff via a 1-for-4 distribution (not a reverse split) and trades as a large-cap industrial spinoff with no reverse-split or audit-committee-compliance issue found in sources reviewed. These two items read as likely misattributed from a different, much smaller 'Sol-' prefixed ticker (e.g., Solidion Technology, which trades as STI, not SOLS) and were excluded from this pass's catalyst list pending verification."
+    "Debt: company states total long-term debt of $2.0B as of 2026-09-30; a third-party aggregator states total debt of ~$2.1B for the same date, with a $75M ConverDyn JV liability of unclear scope -- reporting both.",
+    "Short interest: newer post-Q3 reading (4.7M shares / 3.0%) conflicts with an evidently older/stale reading (12.7M shares / 8.0% of float) -- not reconciled.",
+    "Q3 2026 report date: one source says 2026-11-04, another says 2026-11-05 before market open."
   ],
   "pendingFilings": [],
-  "notes": "Ticker/name verification per task instructions: SOLS = Solstice Advanced Materials, Inc. (the Honeywell specialty-materials spinoff that began trading 2025-10-30), NOT Solidion Technology (which trades under ticker STI). The existing on-file record already correctly identifies the company as Solstice Advanced Materials with sector 'Materials' and theme 'Advanced Materials'; this pass confirms that identification and reuses the existing theme string unchanged. The Dec 10, 2026 payment is a routine, recurring quarterly dividend, not a new or unusual one.",
+  "notes": "Dividend catalyst now confirmed with full detail ($0.075/share, declared 2026-11-03, record 2026-11-25, payable 2026-12-10). Cash ($714M), debt (~$2.0-2.1B), float (~158.7M) and short interest (~4.7M shares/3.0%) all newly established, filling prior gaps.",
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "float updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -698,9 +732,16 @@
   },
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "float updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "up ~18.8% premarket after Q4 FY2026 beat and FY2027 guidance raise",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.512Z",
+  "lastResearched": "2026-11-30T21:23:13.992Z",
   "fundamentals": {
     "revenue": [
       {
@@ -56,15 +56,16 @@
       "note": "Total available liquidity including credit facilities ~$3.83B"
     },
     "debt": {
-      "value": null,
-      "asOf": null,
-      "note": "Not found"
+      "value": 2087528000,
+      "asOf": "2026-10-03",
+      "source": "Sanmina Q4/FY2026 earnings release (fiscal year ended 2026-10-03), reported 2026-11-09",
+      "note": "Long-term debt $1,915,528K + short-term debt (incl. current portion of LT debt) $172,000K = ~$2.0875B total, up sharply from ~$283.0M long-term + $17.5M short-term a year earlier. The jump follows the ZT Systems acquisition: Sanmina drew $1.4B under a Term Loan A facility and the full $800M under a Term Loan B to fund the cash portion of that deal and repay its prior credit agreement. Fills a previously-missing figure."
     },
     "pe": {
-      "trailing": 28.3,
+      "trailing": 27.9,
       "forward": null,
-      "note": "Equibles TTM P/E; Motley Fool separately shows 29.63 — not reconciled",
-      "asOf": "2026-11-13"
+      "note": "Two newer, closely-dated, mutually consistent readings this pass: Fullratio 27.94 (2026-11-11) and YCharts 27.87 (2026-10-23). These supersede the prior pass's unresolved conflict (Equibles 28.3 vs Motley Fool 29.63) without confirming which of those older figures was more correct -- using the newer pair instead. Older 2026 readings were notably higher (31.10 in June 2026, 39.6 in July 2026), suggesting multiple compression as the price fell from its 52-week high.",
+      "asOf": "2026-11-11"
     },
     "eps": [
       {
@@ -126,6 +127,13 @@
     },
     {
       "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Sanmina reported Q4 and full fiscal-year 2026 results (FY ended 2026-10-03); debt balance jumped to ~$2.09B total following draws on a $1.4B Term Loan A and $800M Term Loan B used to fund the ZT Systems acquisition.",
+      "impact": "Confirms a large new debt load tied to the AI-infrastructure-related ZT Systems deal.",
+      "source": "Sanmina Q4 FY2026 earnings release (via Webull/Finviz/iConnect007 summaries)"
+    },
+    {
+      "date": "2026-11-09",
       "type": "guidance",
       "headline": "Alongside Q4/FY2026 results (revenue $3.86B, GAAP EPS $2.14, non-GAAP EPS $4.43 — both well above Zacks consensus of $3.48B revenue / $3.27 EPS), Sanmina issued FY2027 guidance for approximately 27% revenue growth and approximately 24% non-GAAP EPS growth at the midpoint",
       "impact": "Guidance beat consensus expectations heading into the print",
@@ -147,11 +155,23 @@
     }
   ],
   "conflicts": [
-    "Sanmina IR page (2026-11-24, ~1:20pm) showed an intraday $140.64 (-8.60%) alongside an unclearly-dated 'Closing Price' of $153.88; which figure is the confirmed prior close vs. same-day intraday was not reconciled, and no explanatory catalyst was found despite a targeted search this pass for analyst actions and AI/data-center news. The nearest analyst actions located were JPMorgan's 2026-07-28 price-target cut ($275→$260, Neutral) and 2026-03-30 Neutral initiation ($145 PT) — both too old to explain a Nov 24 move.",
-    "Q4 FY2026 revenue YoY: one source states +84% YoY for the quarter, which is not directly reconcilable with the FY2026 full-year +79% YoY figure (different periods; both carried as reported, not averaged)."
+    "Could not confirm a single-day -8.6% move specifically dated 2026-11-24. The nearest confirmed data points show a decline from $152.67 (close, 2026-11-17) to $139.76 (close, 2026-11-20) -- about -8.5% over a 3-trading-day window, similar in magnitude to the flagged figure but spanning multiple sessions rather than confirming one. Benzinga's own trailing-year performance data identifies SANM's single worst day as 2026-01-27 (-21.6%), not any date in November, suggesting the -8.6% figure may be a multi-day move being mislabeled as a single session."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-11-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -346,12 +366,17 @@
       "from": "daily"
     }
   ],
-  "notes": "The -8.6% move on 2026-11-24 remains unexplained by any dated news located across this and prior research passes; flagged as an open item for the next pass. No next-earnings date has been confirmed.",
+  "notes": "New debt figure (~$2.09B total, tied to ZT Systems acquisition financing) fills a prior gap. The -8.6%/-8.5% move could not be pinned to a single confirmed session; no evidence of a new move specifically on 2026-11-30 or 2026-11-24.",
   "lastPass": {
     "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
