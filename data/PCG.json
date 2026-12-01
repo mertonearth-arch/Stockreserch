@@ -8,18 +8,18 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.524Z",
+  "lastResearched": "2026-12-01T21:33:04.477Z",
   "fundamentals": {
     "marketCap": {
-      "value": 28560000000,
-      "asOf": "2026-11-12",
-      "source": "MarketChameleon",
-      "note": "Internally consistent with 2,202,224,600 shares at $12.97."
+      "value": 28960000000,
+      "asOf": "2026-10-06",
+      "source": "Google Finance",
+      "note": "roughly consistent with 2.20B shares x ~$12.50-13"
     },
     "float": null,
     "sharesOutstanding": {
       "value": 2200000000,
-      "asOf": "2026-11 (undated Google Finance snapshot, consistent across several 2026 pulls)",
+      "asOf": "2026-10-06",
       "source": "Google Finance"
     },
     "shortInterest": null,
@@ -31,46 +31,54 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "not located this pass",
-      "asOf": "2026-11-13"
+      "note": "could not compute reliably without a confirmed current price and trailing GAAP EPS",
+      "asOf": "2026-12-01"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": 0.37,
-        "basis": "GAAP"
+        "period": "9M 2026",
+        "value": 1.24,
+        "basis": "non-GAAP (core)"
+      },
+      {
+        "period": "9M 2025",
+        "value": 1.14,
+        "basis": "non-GAAP (core)"
       },
       {
         "period": "Q3 2026",
-        "value": 0.34,
-        "basis": "GAAP"
+        "value": 0.41,
+        "basis": "non-GAAP (core)"
       },
       {
-        "period": "Q3 2026 (core)",
-        "value": 0.41,
-        "basis": "non-GAAP"
+        "period": "Q3 2025",
+        "value": 0.5,
+        "basis": "non-GAAP (core)"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q3 2026",
+        "value": 6188000000,
+        "yoy": -0.99
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -1,
-      "note": "Q3 2026 revenue $6.19B vs $6.25B YoY"
+      "pct": -0.99
     },
     "nextEarnings": {
-      "date": "2027-02-11",
+      "date": "2027-02-10",
       "confirmed": false,
-      "note": "Third-party estimate (Benzinga aggregator) for Q4 2026 results; not a company-confirmed date."
+      "note": "per FXEmpire/Quartr estimates; no official PG&E release confirming"
     }
   },
   "price": {
-    "last": 13.54,
+    "last": 12.5,
     "changePct": null,
-    "rvol": null,
-    "asOf": "2026-11-17",
-    "source": "Benzinga (carried forward from prior pass)",
-    "note": "No newer confirmed close found this pass despite several searches; other dated figures located were older (e.g. $12.93, Robinhood, 2026-10-28) and do not supersede the Nov 17 reading."
+    "asOf": "2026-10-06",
+    "note": "most recent dated quote found; no Nov/Dec 2026 quote retrieved"
   },
   "catalysts": [
     {
@@ -92,6 +100,13 @@
       "type": "operations",
       "headline": "PG&E announced it reached 1,500 miles of power-line undergrounding completed to date as part of its wildfire-safety program, including 325 miles completed in 2026",
       "source": "https://finviz.com/news/419374/pge-achieves-1500-mile-milestone-in-major-wildfire-safety-undergrounding-effort"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "earnings",
+      "headline": "PG&E Q3 2026: core (non-GAAP) EPS $0.41 (vs $0.50 PY, missed ~$0.42 consensus); operating revenue $6.188B (vs $6.250B PY, below ~$6.6-6.8B consensus); net income $776M; Wildfire Fund expense rose 64% to $141M from $86M; reaffirmed FY2026 core EPS guidance $1.64-$1.66 and FY2027 guidance $1.78-$1.82; no longer guiding beyond 2027 pending strategic review",
+      "impact": "shares fell ~1.3% on the print",
+      "source": "https://finviz.com/news/406151/pge-corporation-reports-third-quarter-2026-results-on-track-to-deliver-solid-2026-reaffirms-2026-and-2027-guidance"
     },
     {
       "date": "2026-10-22",
@@ -231,10 +246,31 @@
       "impact": "unclear / potential capital-raising event"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap: Google Finance ~$28.96B / Yahoo intraday ~$29.358B vs a separate Yahoo key-statistics snapshot showing $41.43B (appears from a different/stale period)",
+    "Exact Q3 2026 earnings report date could not be independently confirmed with certainty; 2026-10-22 used as best estimate"
+  ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found beyond the Nov 18 layoff confirmation already on file. No newer confirmed price than the existing 2026-11-17 Benzinga reading of $13.54 was located this pass; the pre-existing market-cap sourcing conflict remains unresolved.",
+  "notes": "No comprehensive wildfire-policy reform has been enacted as of the Q3 2026 report per the company. Cash, debt and current P/E not sourced this pass.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -602,10 +638,20 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

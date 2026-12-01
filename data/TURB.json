@@ -7,58 +7,80 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 2,
-  "lastResearched": "2026-11-30T05:30:49.527Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-01T21:33:04.484Z",
   "fundamentals": {
     "marketCap": {
-      "value": 10560000,
-      "asOf": "2026-11-12",
-      "source": "Yahoo Finance (via search)"
+      "value": null,
+      "asOf": null,
+      "note": "widely conflicting: Yahoo $10.56M (2026-11-12), Public.com $14.22M (2026-05-12), Google Finance $19.30M (undated), earlier Motley Fool $7.7M (2026-02-10)"
     },
     "float": {
       "value": 1290000,
-      "source": "stockanalysis.com (via web search snippet)",
-      "note": "float figures conflict sharply across sources; see conflicts"
+      "asOf": null,
+      "source": "StockAnalysis"
     },
     "sharesOutstanding": {
-      "value": 11017140,
-      "asOf": "unknown",
-      "note": "ADS count, not the 55,085,700 ordinary-share count in the company's own 20-F/6-K filings; ratio unverified"
+      "value": 12580000,
+      "asOf": null,
+      "source": "Fidelity / Google Finance",
+      "note": "conflicts with StockAnalysis 12.02M and a 2024-year-end figure of 11.02M"
     },
     "shortInterest": {
-      "value": 744955,
-      "source": "fintel.io (NASDAQ data, date not shown)",
-      "note": "share count, not a percent"
+      "value": 78072,
+      "asOf": null,
+      "source": "StockAnalysis — 4.37% of float"
     },
     "cash": null,
     "debt": null,
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Not found",
-      "asOf": "2026-11-19"
+      "note": "company only recently swung to a small GAAP profit (~€65,647 net income in H1 2026); not meaningfully reported",
+      "asOf": "2026-09-29"
     },
-    "eps": [],
-    "revenue": [],
+    "eps": [
+      {
+        "period": "H1 2025",
+        "value": -0.03,
+        "basis": "GAAP (EUR)"
+      },
+      {
+        "period": "H1 2026",
+        "value": 0,
+        "basis": "GAAP (EUR)",
+        "note": "reported as breakeven"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "H1 2025",
+        "value": 5510000,
+        "note": "EUR"
+      },
+      {
+        "period": "H1 2026",
+        "value": 15030000,
+        "yoy": 173,
+        "note": "EUR, ~$17.2M; company-stated growth figure in some releases cited as 180% (preliminary) vs 173% (final)"
+      }
+    ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
-      "pct": null,
-      "note": "Not found this pass"
+      "metric": "revenue YoY (H1)",
+      "period": "H1 2026",
+      "pct": 173
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Foreign private issuer; files 20-F/6-K, no fixed quarterly cadence"
+      "note": "files as a foreign private issuer via Form 6-K (semiannual pattern); no confirmed next filing date found"
     }
   },
   "price": {
-    "last": 0.855,
-    "changePct": 1.8,
-    "rvol": null,
-    "asOf": "2026-11-12",
-    "source": "Yahoo Finance (via search)",
-    "note": "No confirmed quote newer than 2026-11-12 located this pass. Other dated snapshots found this pass (Tickertape $0.87 as of 2026-11-05; INDmoney/Stockevents $0.81 as of 2026-11-07) all predate the figure already on file, so they were not substituted."
+    "last": null,
+    "changePct": null,
+    "asOf": null,
+    "note": "conflicting/stale quotes: Tickertape $0.87 (2026-11-05), Stockevents ~$0.81 (undated), a Benzinga snapshot of $0.86 labeled 'Dec 18' with no year and a 52-week high of $20.45 appears to be from Dec 2025, not Dec 2026"
   },
   "catalysts": [
     {
@@ -85,6 +107,12 @@
     {
       "date": "2026-11-10",
       "type": "contract",
+      "headline": "Turbo Energy disclosed additional orders worth ~€6.83M (~$7.62M) expanding its Pamesa Net Zero program (Pamesa Group, Spain) — net 51 MWh of additional battery storage across new and existing sites",
+      "source": "https://finviz.com/news/420097/turbo-energy-expands-pamesa-net-zero-contract-with-76-million-in-additional-storage-and-energy-management-orders"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "contract",
       "headline": "Announced a Phase II expansion of the Pamesa Net Zero industrial program: additional orders worth ~EUR6.83M (~$7.6M), adding a net 51 MWh of battery storage across two new industrial sites plus existing locations; equipment deliveries set for H1 2027. Company also cites a $53M industrial backlog across 10 manufacturing sites (366 MWh total capacity).",
       "source": "https://www.panabee.com/news/turbo-energy-secures-7-6-million-phase-ii-expansion-for-pamesa-net-zero-industrial-progr"
     },
@@ -102,6 +130,12 @@
       "source": "SEC Form 6-K (filed 2026-10-06) via energydigital.com GlobeNewswire mirror: https://energydigital.com/globenewswire/3375467 ; also mirrored at https://finviz.com/news/399232/turbo-energy-brings-625-mwh-of-intelligent-energy-storage-online-across-three-industrial-sites"
     },
     {
+      "date": "2026-09-29",
+      "type": "earnings",
+      "headline": "Turbo Energy final H1 2026: revenue €15.03M (+173% YoY), gross profit €2.48M (+87.6%), gross margin fell to 16.5% from 24.0%, operating income swung positive to €510,542 vs a loss of €1.16M in H1 2025, net income €65,647 vs net loss €1.4M in H1 2025",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001963439/000121390026104325/ea030664301ex99-3.htm"
+    },
+    {
       "date": "2026-09-17",
       "type": "contract",
       "headline": "Announced a portfolio of 15 firm-order commercial & industrial (C&I) energy-storage projects across Spain and Chile, 15.6 MWh / 5.95 MW, estimated order value ~EUR3M (~US$3.48-3.5M) attributable to Turbo Energy",
@@ -113,6 +147,12 @@
       "headline": "Announced a roughly $3.5M (EUR 3M) portfolio of 15 firm-order commercial and industrial energy-storage projects (15.6 MWh) across Spain and Chile",
       "impact": "stock up about 80% on thin volume",
       "source": "https://www.globenewswire.com/news-release/2026/09/17/3363942/0/en/turbo-energy-expands-its-c-i-footprint-with-a-3-5-million-portfolio-of-15-intelligent-energy-storage-projects.html"
+    },
+    {
+      "date": "2026-07-27",
+      "type": "earnings (preliminary)",
+      "headline": "Preliminary H1 2026 results announced with a 180% revenue growth figure and slightly different profit figures than the September final release",
+      "source": "https://finviz.com/news/396453/turbo-energy-delivers-record-first-half-2026-revenue-and-swings-to-positive-operating-income"
     },
     {
       "date": "2026-07-27",
@@ -157,10 +197,34 @@
       "source": "MarketBeat"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap, shares outstanding, and price all carry wide unreconciled ranges across 2026 (see fundamentals/price notes)",
+    "H1 2026 profit figures: preliminary release (2026-07-27) cited net income of ~$10,606 vs final release (2026-09-29) implying ~$75,000 (€65,647); company says figures 'in line' but exact numbers differ",
+    "Current price unresolved; a Benzinga snapshot ($0.86, 'Dec 18') is likely mislabeled as Dec 2025 given its 52-week-high of $20.45 — flagging as a likely stale/mismatched source rather than a confirmed reverse split"
+  ],
   "pendingFilings": [],
-  "notes": "Quiet PM full pass: the proposed related-party IM2/Greentech acquisition remains pending shareholder approval at the Extraordinary General Meeting confirmed for 2026-12-14 (unchanged from file; a parallel Umbrella Global Energy EGM is also convened for that date, per the same SEC 6-K). No vote outcome, new filing, or price beyond what's already on record was found. Record left unchanged.",
+  "notes": "Spanish (Valencia-based) energy storage/backup power equipment maker, ADS listed on Nasdaq, reports as foreign private issuer via 6-K. Extremely thin float and high volatility (one source cites ~21% average weekly price swings).",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -443,10 +507,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

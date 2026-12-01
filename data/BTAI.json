@@ -8,11 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.517Z",
+  "lastResearched": "2026-12-01T21:33:04.462Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "not found in available sources this pass"
+      "value": 2190000,
+      "asOf": "2026-09-04",
+      "source": "Fox Business (pre-delisting, Nasdaq BTAI close $0.12)"
     },
     "float": {
       "value": null,
@@ -32,34 +33,33 @@
       "source": "Company Q2 2026 business update (via QuantisNow)"
     },
     "debt": {
-      "value": 107000000,
-      "asOf": "~2026-06-30",
-      "note": "from a secondary aggregator (Panabee); not verified against the company's own 10-Q",
-      "source": "Panabee"
+      "value": 19000000,
+      "asOf": "2026-08",
+      "note": "$19M debtor-in-possession (DIP) financing commitment from existing secured lenders per Chapter 11 filing, not a balance-sheet cash/debt figure"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "stockholders' deficit and going-concern doubt; no positive earnings reported"
+      "note": "negative earnings; company in Chapter 11, no analyst coverage"
     },
     "eps": [],
     "revenue": [],
     "growth": {
       "metric": "revenue YoY",
-      "period": null,
       "pct": null,
-      "note": "no commercial revenue figures found for IGALMI in sources retrieved"
+      "note": "Q3 2026 revenue/EPS not located; company is winding down commercial operations (IGALMI) amid bankruptcy"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "company completed its Chapter 11 asset sale to Teva (closed 2026-10-26); normal reporting cadence likely disrupted"
+      "note": "given Chapter 11 status, normal quarterly reporting cadence is in doubt"
     }
   },
   "price": {
-    "last": null,
-    "asOf": "2026-11-20",
-    "note": "Still unable to establish a reliable current OTC (BTAIQ) price; sources continue to disagree by orders of magnitude (see conflicts). Carried forward unchanged."
+    "last": 0.0411,
+    "changePct": null,
+    "asOf": "undated OTC Pink quote (BTAIQ), post-2026-09-08 delisting",
+    "note": "Nasdaq halted BTAI and moved it to OTC Pink effective 2026-09-08; ticker now BTAIQ"
   },
   "catalysts": [
     {
@@ -83,6 +83,12 @@
       "headline": "FDA's PDUFA target action date for the sNDA expanding IGALMI's label to at-home/outpatient use (BXCL501, Phase 3 SERENITY At-Home) falls on 2026-11-14. As of this session's searches, no approval/decision outcome has been reported.",
       "impact": "Directly relevant to Teva's contingent development milestone (up to $67.5M) tied to FDA approval of IGALMI for at-home use, part of the already-on-file closed Teva asset-sale terms (closed 2026-10-26).",
       "source": "https://bioxceltherapeutics.gcs-web.com/news-releases/news-release-details/bioxcel-therapeutics-announces-food-drug-administration"
+    },
+    {
+      "date": "2026-10-31",
+      "type": "corporate",
+      "headline": "Executive leadership team terminated (CEO Vimal Mehta, CFO Richard Steinhart, CSO Frank Yocca, CLO Javier Rodriguez); CRO Samir Saleem appointed President/Secretary; company reportedly planning rename to BX Liquidation, Inc.",
+      "source": "https://www.panabee.com/news/bioxcel-completes-teva-asset-sale-begins-corporate-wind-down"
     },
     {
       "date": "2026-10-26",
@@ -154,6 +160,12 @@
     },
     {
       "date": "2026-09-08",
+      "type": "listing",
+      "headline": "Nasdaq halted BTAI trading and moved listing to OTC Pink Market; company did not contest the move",
+      "source": "https://www.miaxglobal.com/alert/2025/02/06/miax-exchange-group-options-markets-delisting-bioxcel-therapeutics-inc-btai"
+    },
+    {
+      "date": "2026-09-08",
       "type": "delisting",
       "headline": "Common stock trading suspended on Nasdaq at market open; migrated to OTC Pink Limited Market under new ticker BTAIQ; company said it does not intend to appeal",
       "impact": "high"
@@ -164,6 +176,13 @@
       "headline": "Deferred ~$9 million debt payment (principal + interest, originally due 2026-06-30) due",
       "impact": "Amendment also lowered the minimum liquidity covenant from $7.5M to $6.25M",
       "source": "https://www.panabee.com/news/bioxcel-therapeutics-defers-9-million-debt-payment-until-august-31"
+    },
+    {
+      "date": "2026-08-27",
+      "type": "bankruptcy",
+      "headline": "BioXcel Therapeutics and two subsidiaries filed Chapter 11 in Delaware (Case No. 26-11360) with Teva Pharmaceuticals as stalking-horse bidder in a 363 asset sale/auction; secured $19M DIP financing",
+      "impact": "sale terms disputed across sources ($57.5M upfront cash + assumed liabilities per one report; other headlines cite up to $125M-$145M total value)",
+      "source": "https://news.bloombergtax.com/bankruptcy-law/bioxcel-therapeutics-files-for-ch-11-bankruptcy-in-delaware"
     },
     {
       "date": "2026-08-27",
@@ -184,6 +203,12 @@
       "headline": "BioXcel Therapeutics and two subsidiaries filed voluntary Chapter 11 petitions; entered an asset sale agreement with Teva Pharmaceuticals as stalking-horse bidder in a court-supervised sale process",
       "impact": "stock collapsed from ~$0.72 to ~$0.18 over the following sessions",
       "sourceName": "company filing / market coverage"
+    },
+    {
+      "date": "2026-07-03",
+      "type": "credit",
+      "headline": "Tenth Amendment to credit agreement deferred a $9M principal-and-interest payment from June 30, 2026 to July 31, 2026",
+      "source": "https://www.panabee.com/news/bioxcel-therapeutics-restructures-credit-agreement-grants-strategic-committee-exclusive"
     },
     {
       "date": "2026-04-01",
@@ -207,13 +232,32 @@
     }
   ],
   "conflicts": [
-    "BTAIQ price: sources continue to disagree by orders of magnitude (e.g. StockAnalysis ~$0.0075 on 2026-11-06 vs Seeking Alpha ~$0.043 on 2026-09-08 vs a TipRanks 12-month range of $0.01-$2.33, undated) -- not reconciled; no confident current price reported.",
-    "Teva asset-sale deal terms still differ by source: most cite $57.5M-$58M upfront plus up to $67.5M-$68M in development milestones and up to $20M in commercial milestones; totals cited elsewhere range as high as ~$125M-$145M -- not reconciled.",
-    "One secondary aggregator (panabee.com, undated) reports BioXcel plans to rename itself 'BX Liquidation, Inc.' as part of a corporate wind-down following the Teva sale completion; no primary company filing or second independent source confirming this rename was found this pass, so it is NOT recorded as a dated catalyst -- flagged here for verification only."
+    "Market cap: Yahoo Finance (BTAIQ, undated) $1.287M vs Fox Business (2026-09-04, pre-delisting) $2.19M vs Yahoo (2026-08-10) $28.65M vs Google Finance (~July 2026) $27.25M — reflects collapse in value through bankruptcy rather than a true same-day disagreement",
+    "Teva asset-sale value reported inconsistently: $57.5M upfront cash + assumed liabilities vs up to $125M (BioSpace) vs $145M (Hartford Business Journal headline)"
   ],
-  "pendingFilings": [],
-  "notes": "The prior pass's open question (FDA decision outcome on the at-home IGALMI sNDA, PDUFA target 2026-11-14) is now resolved: approval was granted 2026-11-16 per Teva's press release, confirmed by multiple independent trade-press outlets (Psychiatric Times, AJMC, Drug Topics, Managed Healthcare Executive). This should trigger the related Teva milestone payment to the BioXcel estate. Separately, an unconfirmed report of a 'BX Liquidation, Inc.' renaming/wind-down needs independent confirmation before being treated as fact.",
+  "pendingFilings": [
+    "Chapter 11 case No. 26-11360 (D. Del.) — ongoing 363 sale/wind-down process",
+    "BXCL701/BXCL702 asset disposition (retained by BioXcel, not sold to Teva)"
+  ],
+  "notes": "Company in active Chapter 11 bankruptcy with a stalking-horse sale to Teva Pharmaceuticals; equity holders face likely near-total impairment. EPS and current share count not confirmed this pass.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -597,10 +641,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -7,23 +7,24 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 2,
-  "lastResearched": "2026-11-30T05:30:49.528Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-01T21:33:04.486Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4157000000,
-      "asOf": "2026-09-30",
-      "source": "roic.ai capital-structure table (quarter-end figure, not a live quote)"
+      "value": 4000000000,
+      "asOf": "2026-11-25",
+      "source": "Motley Fool",
+      "note": "calculated using publicly traded shares only"
     },
     "float": {
       "value": null,
       "note": "Not found"
     },
     "sharesOutstanding": {
-      "value": 127500000,
-      "asOf": "2026-09-30",
-      "source": "third-party Q3 2026 earnings summary (via search)",
-      "note": "Reported as +9.3% in the quarter; not independently confirmed against the 10-Q cover page."
+      "value": 116110000,
+      "asOf": null,
+      "source": "Google Finance",
+      "note": "undated snapshot; math inconsistent with Motley Fool's $4.00B at $31.38, see conflicts"
     },
     "shortInterest": {
       "value": null,
@@ -32,8 +33,8 @@
     "cash": {
       "value": 960000000,
       "asOf": "2026-09-30",
-      "source": "Viking Therapeutics Q3 2026 earnings release (via search aggregators)",
-      "note": "Cash, cash equivalents, and short-term investments combined."
+      "source": "Viking Therapeutics Q3 2026 earnings release",
+      "note": "expected to fund operations through at least 2027-12-31"
     },
     "debt": {
       "value": 250700000,
@@ -43,10 +44,21 @@
     },
     "pe": {
       "trailing": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "forward": null,
+      "note": "negative earnings — pre-revenue clinical-stage biotech",
+      "asOf": "2026-10-28"
     },
     "eps": [
+      {
+        "period": "FY2024",
+        "value": -1.01,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -3.19,
+        "basis": "GAAP"
+      },
       {
         "period": "Q3 2026",
         "value": -1.55,
@@ -55,23 +67,22 @@
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
-      "pct": null,
-      "note": "Pre-revenue clinical-stage company"
+      "metric": "R&D spend YoY",
+      "period": "Q3 2026",
+      "pct": 85,
+      "note": "pre-revenue; R&D spend rose to $166.8M in Q3 2026 from $90.0M in Q3 2025"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-02-09",
+      "confirmed": false,
+      "note": "FXEmpire projection; prior year's FY/Q4 2025 report was 2026-02-11"
     }
   },
   "price": {
-    "last": 29.22,
-    "changePct": 5.95,
-    "rvol": null,
-    "asOf": "2026-11-13",
-    "source": "equibles.com; re-confirmed by Trefis this pass",
-    "note": "Trefis independently corroborated the file's 2026-11-13 figure this pass (close $29.22, +5.9% that Friday vs. S&P 500 -0.4%). No quote newer than 2026-11-13 located despite searching."
+    "last": 31.38,
+    "changePct": null,
+    "asOf": "2026-11-25",
+    "note": "Motley Fool close is the most recently dated figure found; an undated CoinGecko quote of $24.61 and other undated quotes ($28-$35) could not be reconciled"
   },
   "catalysts": [
     {
@@ -80,6 +91,12 @@
       "headline": "Stock gave back most of the prior session's takeover-speculation-driven gains as investors refocused on awaited VK2735 Phase 3 (VANQUISH) topline data, expected in 2027; no company confirmation of any acquisition process",
       "impact": null,
       "source": "https://stocktwits.com/news-articles/markets/equity/vktx-stock-gives-back-buyout-speculation-spurred-gains-investors-continue-to-await-key-obesity-trial-topline-data/cNb7DUxR9gX"
+    },
+    {
+      "date": "2026-11-15",
+      "type": "clinical data",
+      "headline": "Viking presented exploratory Phase 2 VENTURE analysis at ObesityWeek 2026: 74% of subcutaneous VK2735 participants improved by at least one BMI category after 13 weeks vs 15% on placebo; no VK2735-treated participants worsened BMI category; improvements also seen in waist circumference, blood pressure, glucose, lipids",
+      "source": "https://www.morningstar.com/news/pr-newswire/20261115la98030/"
     },
     {
       "date": "2026-11-15",
@@ -116,6 +133,18 @@
       "source": "https://www.chartmill.com/news/external/71998/buyout-buzz-around-vktx-is-back-what-s-fueling-the-speculation ; https://stocktwits.com/news-articles/markets/equity/vktx-stock-gives-back-buyout-speculation-spurred-gains-investors-continue-to-await-key-obesity-trial-topline-data/cNb7DUxR9gX"
     },
     {
+      "date": "2026-11-09",
+      "type": "conference presentation",
+      "headline": "Viking announced two poster presentations at ObesityWeek 2026, including baseline characteristics from the Phase 3 VANQUISH-2 trial",
+      "source": "https://finviz.com/news/418936/viking-therapeutics-announces-two-poster-presentations-at-obesityweek-2026"
+    },
+    {
+      "date": "2026-11-03",
+      "type": "trial initiation",
+      "headline": "Viking launched the Phase 3 SUNRISE program for oral obesity drug VK2735, primary endpoint % change in body weight at 68 weeks",
+      "source": "https://www.rttnews.com/3698983/viking-launches-phase-3-sunrise-program-for-oral-obesity-drug-vk2735.aspx"
+    },
+    {
       "date": "2026-11-03",
       "type": "investor conference",
       "headline": "Viking announced participation in November/December healthcare investor conferences, including a UBS fireside chat (London, Nov 17) and a Jefferies fireside chat (New York, Dec 2)",
@@ -127,6 +156,12 @@
       "headline": "Viking Therapeutics reported Q3 2026 results: net loss widened to $183.2M (-$1.55/share, GAAP) on rising trial spending; cash/investments stood at $960M after a capital raise reported as ~$550M net proceeds by one source and ~$575M by another (combined common stock and convertible note offerings); VK2735 Phase 3 obesity programs continuing to advance. Company said available funds should support operations through at least 2027-12-31.",
       "impact": "Widening losses reflect ramp in late-stage trial costs; runway extended via the Q3 capital raise.",
       "source": "https://www.mitrade.com/insights/news/live-news/article-0-2207197-20261029"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "earnings",
+      "headline": "Viking Q3 2026: net loss $183.2M (-$1.55/share) vs -$0.81/share Q3 2025, missing consensus by ~42-46%; R&D expense $166.8M vs $90.0M YoY; G&A $20.3M vs $8.6M YoY; cash/equivalents/ST investments $960M as of 2026-09-30",
+      "source": "https://www.securities.io/viking-therapeutics-q3-net-loss-widens-to-183-2-million/"
     },
     {
       "date": "2026-10-28",
@@ -203,10 +238,32 @@
       "source": "https://www.prnewswire.com/news-releases/viking-therapeutics-reports-second-quarter-2026-financial-results-and-provides-corporate-update-302838212.html"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Current price: Motley Fool $31.38 (2026-11-25) vs undated CoinGecko $24.61, Kraken $34.80, Robinhood $34.05",
+    "Market cap vs shares outstanding math doesn't reconcile: Motley Fool ~$4.00B at $31.38 implies ~127M shares, while an undated Google Finance snapshot cites 116.11M shares and ~$3.39B market cap at a lower ~$28-30 price",
+    "Next earnings date: FXEmpire projects 2027-02-09 while Earnings Whispers still showed a stale already-past Oct 26 2026 date (vs actual Oct 28, 2026 report)"
+  ],
   "pendingFilings": [],
-  "notes": "Quiet PM full pass: no new dated catalysts found beyond the ObesityWeek 2026 presentations and takeover-speculation reversal already on file. The Nov 13 buyout-speculation price move was independently re-confirmed via a second source (Trefis), but no catalyst for the move itself (reason) was identified by either source. Record otherwise unchanged.",
+  "notes": "Pre-revenue clinical-stage obesity/metabolic biotech (VK2735 GLP-1/GIP dual agonist, subcutaneous and oral).",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -580,10 +637,20 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

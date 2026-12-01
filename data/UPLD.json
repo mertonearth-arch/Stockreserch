@@ -8,22 +8,21 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T21:23:13.994Z",
+  "lastResearched": "2026-12-01T21:33:04.452Z",
   "fundamentals": {
     "marketCap": {
-      "value": 8740000,
-      "asOf": "2026-11-12",
-      "source": "Yahoo Finance"
+      "value": 12450000,
+      "asOf": "2026-11-03",
+      "source": "Yahoo Finance",
+      "note": "enterprise value separately listed at $339.77M, implying a large net-debt load relative to the small equity market cap"
     },
     "float": {
       "value": null,
       "note": "Not found"
     },
     "sharesOutstanding": {
-      "value": 2957191,
-      "asOf": "2026-08-10",
-      "source": "Company 10-Q cover page",
-      "note": "Post 1-for-10 reverse split (effective 2026-06-17); pre-split figures (~29.4M) seen on some aggregator pages are stale/non-comparable"
+      "value": 2900000,
+      "note": "reflects the 1-for-10 reverse stock split effective 2026-06-17, reducing shares from ~29.4M to ~2.9M"
     },
     "shortInterest": {
       "value": 3.48,
@@ -44,23 +43,23 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "note": "negative earnings — GAAP diluted loss per share in the most recent quarter"
     },
     "eps": [
       {
         "period": "Q3 2026",
+        "value": 1.71,
+        "basis": "non-GAAP",
+        "note": "a separate 'normalized' figure of $1.40 was reported by Earnings Whispers for the same quarter"
+      },
+      {
+        "period": "Q3 2026",
         "value": -0.67,
-        "basis": "GAAP, net loss attributable to common stockholders / diluted shares",
-        "note": "RESOLVES the prior conflict: Upland's whole-company GAAP net loss for Q3 2026 was $0.5M, but net loss attributable to COMMON stockholders was $2.0M after deducting ~$1.5M of Series A Preferred Stock dividends/accretion (Series A Preferred plus accumulated dividends totaled $138.2M as of 2026-09-30). $2.0M divided by ~2.96-3.0M shares outstanding is approximately -$0.67/share -- these are not contradictory figures, just different numerators (whole-company vs. attributable-to-common). Not independently verified against the primary 10-Q (SEC EDGAR unreachable this pass); corroborated by two independent secondary summaries of the same release."
+        "basis": "GAAP",
+        "note": "per a lower-confidence AI-generated secondary summary, not independently verified"
       }
     ],
     "revenue": [
-      {
-        "period": "TTM ended 2026-09-30",
-        "value": 194670000,
-        "yoy": -17.4
-      },
       {
         "period": "Q3 2026",
         "value": 47500000,
@@ -70,23 +69,20 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -6,
-      "note": "$47.5M vs $50.5M Q3 2025, above the $45.7-48.7M guidance midpoint; TTM figure reflects the broader deleveraging/divestiture plan"
+      "pct": -6
     },
     "nextEarnings": {
-      "date": "2027-03-01",
+      "date": "2027-03",
       "confirmed": false,
-      "note": "No company confirmation found. An analyst estimate (Chartmill) pegs the Q4/FY2026 release at 2027-03-01 after market close; the prior-year Q4 2025 release was 2026-03-03. Consistent with the company's own statement that 2027 guidance will be issued alongside Q4/FY2026 results in March 2027, but no specific date has been announced."
+      "note": "company said formal 2027 guidance will accompany the Q4/full-year 2026 release"
     },
     "REVERSE_SPLIT_NOTE": "Upland executed a 1-for-10 reverse stock split, effective 2026-06-17 (charter amendment filed 2026-06-03), to regain Nasdaq minimum-bid-price compliance. Pre-split share count was ~29.4M; post-split ~2.9M. All post-6/17/2026 share counts below are POST-split; pre-split figures seen on some aggregator pages are stale/non-comparable."
   },
   "price": {
-    "last": 3.03,
-    "changePct": -1.62,
-    "rvol": null,
-    "asOf": "2026-11-12",
-    "source": "Yahoo Finance",
-    "note": "No confirmed close found for Nov 13-27, 2026 despite repeated searches this pass."
+    "last": null,
+    "changePct": null,
+    "asOf": null,
+    "note": "Yahoo shows mkt cap $12.45M as of 2026-11-03 against ~2.9M shares outstanding (post reverse split), implying ~$4.29, but this is a derived figure"
   },
   "catalysts": [
     {
@@ -196,6 +192,12 @@
     },
     {
       "date": "2026-06-17",
+      "type": "corporate action",
+      "headline": "Upland Software's 1-for-10 reverse stock split became effective, reducing shares outstanding from ~29.4M to ~2.9M; undertaken to regain Nasdaq minimum bid price compliance. Ticker remained UPLD with a new CUSIP (91544A208)",
+      "source": "https://www.businesswire.com/news/home/20260604802479/en/upland-announces-board%e2%80%99s-approval-of-reverse-stock-split-ratio"
+    },
+    {
+      "date": "2026-06-17",
       "type": "guidance",
       "headline": "1-for-10 reverse stock split became effective at 12:01 AM ET, reducing shares outstanding from ~29.4M to ~2.9M; undertaken for Nasdaq minimum-bid-price compliance",
       "impact": null,
@@ -215,6 +217,12 @@
       "source": "Company 10-Q (per WebSearch summary); board approved the ratio 2026-06-04"
     },
     {
+      "date": "2026-06-04",
+      "type": "corporate action",
+      "headline": "Upland's board approved the 1-for-10 ratio ahead of the June 17 effective date",
+      "source": "https://www.businesswire.com/news/home/20260604802479/en/upland-announces-board%e2%80%99s-approval-of-reverse-stock-split-ratio"
+    },
+    {
       "date": "2026-04-07",
       "type": "regulatory",
       "headline": "8-K: Notice of Delisting or Failure to Satisfy a Continued Listing Rule or Standard; Transfer of Listing",
@@ -228,10 +236,31 @@
       "source": "WebSearch aggregation (Businesswire-style release)"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap across 2026 snapshots: ~$13.27M (late July 2026, post-split) vs ~$13.90M (mid-2026) vs ~$12.45M (2026-11-03)",
+    "Q3 2026 EPS: non-GAAP diluted $1.71 vs a 'normalized' $1.40 (Earnings Whispers) for the same quarter and basis label"
+  ],
   "pendingFilings": [],
-  "notes": "RESOLVED the prior EPS conflict (see fundamentals.eps note). CORRECTED the Nasdaq deadline catalyst: 2027-01-27 is the MVPHS requirement deadline, not the already-resolved minimum bid-price matter. New: effective 2026-10-01, Upland's Series A Preferred holder waived dividend accrual indefinitely, removing a recurring ~$1.5M/quarter drag starting Q4 2026.",
+  "notes": "Business in revenue decline: Q3 2026 revenue $47.5M (-6% YoY); FY2026 guidance narrowed to $190.1-193.1M (~-12% YoY at midpoint); management cited customer churn and prior-year divestitures, said it will stop reporting 'core organic growth' after Q3 (-3.9% in the quarter). Adjusted EBITDA margin fell to 27% from 32% YoY. Large gap between mkt cap and enterprise value points to a heavily levered capital structure.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "pm",
@@ -600,14 +629,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "run": "pm",
     "quiet": false,
     "changes": [
       "2 new catalyst(s)",
+      "pe updated",
       "eps updated",
+      "revenue updated",
+      "growth updated",
       "nextEarnings updated",
-      "conflict resolved"
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

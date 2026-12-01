@@ -8,12 +8,12 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover after Q3 2026 results reported to have topped estimates",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T21:23:13.986Z",
+  "lastResearched": "2026-12-01T21:33:04.428Z",
   "fundamentals": {
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-15",
       "confirmed": false,
-      "note": "Q4/FY2026 report date not yet announced. Last year's pattern: the date-announcement press release came 2026-02-05 for a 2026-02-26 report, so a similar early-February 2027 announcement for a late-February 2027 release is a pattern-based estimate only, not confirmed."
+      "note": "estimated"
     },
     "marketCap": {
       "value": null,
@@ -22,10 +22,9 @@
       "note": "Conflicting figures across aggregators ($21.69B-$61.6B depending on share-count basis and snapshot date); not reconciled, see conflicts."
     },
     "sharesOutstanding": {
-      "value": 527000000,
-      "asOf": "2026-08",
-      "note": "CompaniesMarketCap figure; conflicts with TipRanks (~447.6M), Motley Fool (~548.87M), and SimplyWall St (~525.69M)",
-      "source": "CompaniesMarketCap"
+      "value": 551540000,
+      "source": "StockAnalysis",
+      "note": "undated"
     },
     "cash": {
       "value": null,
@@ -40,30 +39,26 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Negative earnings; no forward EPS consensus established",
-      "asOf": "2026-09-30"
+      "note": "negative earnings (net loss widened to $709M in Q3 2026)"
     },
     "eps": [
       {
         "period": "Q3 2026",
         "value": -1.27,
-        "basis": "GAAP",
-        "note": "Reported 2026-11-10: loss per share $1.27 vs. consensus estimate of a loss of $1.17. GAAP net loss widened to $709M from $110M a year earlier. Fills a gap -- this report was not previously reflected in the record."
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 3660000000,
-        "yoy": 168,
-        "note": "~$3.66B, +168% YoY, beat consensus of ~$3.54-3.55B. Backlog reached $132.5B at quarter end. Non-GAAP adjusted operating income $379M (10% margin) vs $217M a year ago."
+        "yoy": 168
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 168,
-      "note": "Company raised FY2026 revenue guidance to $13.0B-$13.3B and FY2026 capex guidance to $37B-$39B."
+      "pct": 168
     },
     "float": {
       "value": null,
@@ -128,6 +123,13 @@
     {
       "date": "2026-11-10",
       "type": "earnings",
+      "headline": "CoreWeave reported Q3 2026 revenue of $3.66B, up 168% YoY, beating consensus; raised FY2026 revenue guidance to $13.0-13.3B and capex guidance to $37-39B",
+      "impact": "Shares reportedly rose 5-14% after hours (sources differ); backlog reached $132.5B; top 3 customers were 72% of quarter revenue",
+      "source": "https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
       "headline": "CoreWeave reported Q3 2026 results: revenue $3.66B (+168% YoY, beat consensus); GAAP EPS loss of $1.27 (wider than the -$1.17 estimate); raised FY2026 revenue guidance to $13.0B-$13.3B; backlog $132.5B.",
       "impact": "Stock reaction reported inconsistently across sources (one outlet said shares rose >5% in late trading, another nearly 14% after-hours) -- not independently reconciled.",
       "source": "https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/"
@@ -175,11 +177,28 @@
     }
   ],
   "conflicts": [
-    "Today's (11-30) % move: sources disagree substantially -- ~10.87%, ~7.09% (to $47.28), ~6.51% (to $47.02), and ~11% across different snapshots. No price field recorded this pass rather than picking one.",
-    "Shares outstanding / market cap: conflict persists and widened this pass (shares cited from ~447.6M to ~551.5M; market cap from ~$32.7B to ~$61.6B depending on source and stale price points). No newer authoritative figure located."
+    "Q3 2026 revenue consensus cited as $3.54B by one source, $3.55B by another",
+    "Price/market cap snapshots found (CoinGecko $82.95/$45.255B; Seeking Alpha $89.74 2026-04-08; YCharts ~$95.11/$47.39B undated) could not be reliably dated to Dec 2026"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "pm",
@@ -377,17 +396,19 @@
       "from": "daily"
     }
   ],
-  "notes": "Confirmed today's move is a new, distinct event from the earlier +8.4% move dated 2026-11-19 on file. Also newly captured: full Q3 2026 earnings (reported 2026-11-10), which was previously missing from the record.",
+  "notes": "Could not confirm current price, market cap, float, short interest, cash, or debt this pass.",
   "lastPass": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "1 new catalyst(s)",
+      "pe updated",
       "eps updated",
       "revenue updated",
       "growth updated",
       "nextEarnings updated",
+      "sharesOutstanding updated",
       "conflicts updated"
     ],
     "tradingDay": true

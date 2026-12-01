@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.515Z",
+  "lastResearched": "2026-12-01T21:33:04.456Z",
   "fundamentals": {
     "marketCap": {
       "value": 12140000000,
       "asOf": "2026-11-18",
-      "source": "Fox Business"
+      "source": "Fox Business / Schwab"
     },
     "float": {
       "value": null,
@@ -47,23 +47,25 @@
     "eps": [
       {
         "period": "Q3 2026",
-        "value": 1.77,
-        "basis": "non-GAAP",
-        "note": "beat $1.71 consensus, -5% YoY"
+        "value": 0.77,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
-        "value": 0.77,
-        "basis": "GAAP",
-        "note": "-21% YoY"
+        "value": 1.77,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "Q3 2025",
+        "value": 0.97,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1100000000,
-        "yoy": 6,
-        "note": "revenue missed consensus by ~$18M despite the YoY growth"
+        "value": 1122000000,
+        "yoy": 6
       }
     ],
     "growth": {
@@ -72,20 +74,33 @@
       "pct": 6
     },
     "nextEarnings": {
-      "date": "2027-02-16",
+      "date": "2027-02-17",
       "confirmed": false,
-      "note": "two independent estimate sources (stockevents.app and MarketScreener) now agree on this date"
+      "note": "inferred from prior-year Q4 2025 report timing"
     }
   },
   "price": {
     "last": 84.64,
     "changePct": 2.9,
-    "rvol": null,
-    "asOf": "2026-11-17",
-    "source": "Yahoo Finance (re-confirmed this pass)",
-    "note": "Same level as already on file (previously dated 2026-11-18); no quote newer than this was located despite searching."
+    "asOf": "2026-11-18",
+    "source": "Fox Business",
+    "note": "up from $73.68 immediately post-Q3-earnings (2026-11-05), a partial recovery"
   },
   "catalysts": [
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Akamai Q3 2026: revenue $1.122B (+6% YoY, +7% cc); Security revenue $622M (+9% YoY); Cloud Infrastructure Services (CIS) revenue $109M (+34% YoY); non-GAAP EPS $1.77 beat $1.67 consensus; GAAP diluted EPS $0.77 down from $0.97 YoY; non-GAAP op margin 25%; Q3 capex $464M (41% of revenue)",
+      "impact": "Revenue/EPS beat but falling margins and a sharp capex ramp; shares fell ~5.7% to $73.68 on the print",
+      "source": "https://www.morningstar.com/news/globe-newswire/9871603/akamai-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "guidance",
+      "headline": "Q4 2026 guidance: revenue $1.145B-$1.170B, non-GAAP EPS $1.50-$1.70; FY2027 guidance: total revenue growth 17-22% cc, CIS revenue $1.1B-$1.3B; 2028 revenue guided above $7.0B; cited >$14B of multi-year CIS commitments signed YTD including an $11.6B, 7-year Anthropic commitment",
+      "impact": "Guidance came in below Street consensus on Q4 revenue and EPS",
+      "source": "https://247wallst.com/cards/akamai-q3-2026-earnings-akam-01m6ptd8er3dsv9bj89zwst2xj"
+    },
     {
       "date": "2026-11-05",
       "type": "earnings",
@@ -236,8 +251,22 @@
   ],
   "conflicts": [],
   "pendingFilings": [],
-  "notes": "Otherwise quiet pass. No new earnings or contract news found beyond the 2026-11-05 Q3 2026 print and Anthropic cloud deal already on file.",
+  "notes": "Akamai issued convertible senior notes in Q2 2026 to help fund the AI/cloud infrastructure capex ramp — flagged by some commentary as a margin/financing risk. Current P/E not established this pass.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -598,10 +627,16 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated"
+    ],
     "tradingDay": true
   }
 }

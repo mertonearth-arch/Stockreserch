@@ -8,21 +8,22 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.516Z",
+  "lastResearched": "2026-12-01T21:33:04.459Z",
   "fundamentals": {
     "marketCap": {
-      "value": 9090000,
-      "asOf": "2026-11-19",
-      "source": "Morningstar"
+      "value": 17260000,
+      "asOf": "2026-11-24",
+      "source": "Motley Fool"
     },
     "float": {
       "value": null,
       "note": "not disclosed separately from shares outstanding"
     },
     "sharesOutstanding": {
-      "value": 19180000,
-      "asOf": "2026-11-19",
-      "source": "Morningstar"
+      "value": 14518468,
+      "asOf": "2026-06-22",
+      "source": "Company disclosure (14,488,560 Class A + 29,908 Class B)",
+      "note": "far above the ~3.6M shares projected immediately after the April 2026 1-for-80 reverse split, implying substantial issuance since"
     },
     "shortInterest": {
       "value": 1.5,
@@ -31,9 +32,10 @@
       "source": "MarketBeat"
     },
     "cash": {
-      "value": 7500000,
-      "asOf": "2026-09-30",
-      "source": "Fiscal Q2 2027 8-K earnings release"
+      "value": 1300000,
+      "asOf": "FY2025 year-end",
+      "source": "secondary analysis of FY2025 annual results",
+      "note": "down 84% YoY; tied to the auditor's going-concern modification"
     },
     "debt": {
       "value": 98100000,
@@ -43,30 +45,26 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative/distressed earnings; no reliable EPS figure found",
-      "asOf": "2026-11-19"
+      "note": "negative earnings / not meaningful given distressed financials"
     },
     "eps": [],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
-      "pct": null,
-      "note": "revenue/financial statement detail not found in available sources"
+      "metric": "cash YoY",
+      "period": "FY2025",
+      "pct": -84
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "not found; fiscal year has historically ended March 31"
+      "confirmed": false
     }
   },
   "price": {
-    "last": 0.49,
-    "changePct": -6.15,
-    "rvol": null,
-    "asOf": "2026-11-19",
-    "source": "Morningstar (re-confirmed this pass; most recent individual-session figure found was $0.56 on 2026-11-17)",
-    "note": "No quote newer than 2026-11-19 located despite searching."
+    "last": 0.92,
+    "changePct": null,
+    "asOf": "2026-11-24",
+    "note": "market cap on this date calculated from publicly traded Class A float shares only",
+    "source": "Motley Fool"
   },
   "catalysts": [
     {
@@ -168,6 +166,12 @@
     {
       "date": "2026-08-14",
       "type": "earnings",
+      "headline": "Fiscal Q1 2027 earnings call: management reiterated substantial doubt about going concern, citing liquidity constraints, upcoming debt maturities, and a large arbitration award; pursuing asset sales and settlement options",
+      "source": "https://quartr.com/events/beneficient-benf-q1-2027_Fe5Uv1jb"
+    },
+    {
+      "date": "2026-08-14",
+      "type": "earnings",
       "headline": "Beneficient reports fiscal Q1 2027 (quarter ended 2026-06-30) results: $12.2M revenue, $377,000 net loss",
       "impact": "Narrow net loss relative to revenue",
       "source": null
@@ -193,6 +197,12 @@
       "source": "https://www.globenewswire.com/news-release/2026/09/23/3367391/0/en/beneficient-announces-strategy-to-eliminate-hclp-debt-and-heppner-equity-interests.html"
     },
     {
+      "date": "2026-04-18",
+      "type": "offering/dilution",
+      "headline": "1-for-80 reverse stock split effective, cutting shares outstanding from ~287.9M pre-split toward ~3.6M to regain Nasdaq minimum bid price compliance",
+      "source": "https://www.barchart.com/story/news/36569518/beneficient-announces-reverse-stock-split-to-regain-compliance-with-nasdaqs-minimum-bid-price"
+    },
+    {
       "date": "2026-01-05",
       "type": "regulatory",
       "headline": "Beneficient regained compliance with Nasdaq's minimum bid price / listing requirements",
@@ -206,10 +216,33 @@
       "source": "search aggregation (iTiger/TipRanks)"
     }
   ],
-  "conflicts": [],
-  "pendingFilings": [],
-  "notes": "This earnings report (cash/debt figures) was already reflected in the fundamentals on file but had not previously been logged as a dated catalyst; added this pass. No new Nasdaq-compliance or legal update found beyond the 2026-11-05/11-12 notice and the Heppner sentencing date already on file.",
+  "conflicts": [
+    "Shares outstanding: ~3.6M projected immediately post-split vs 14,518,468 actually disclosed as of 2026-06-22 — large gap not explained",
+    "Price/market cap: $0.92/~$17.26M (2026-11-24) vs ~$3-$3.50/~$46M-$51M (April-July 2026) — >3x divergence, consistent with continued issuance and price decline"
+  ],
+  "pendingFilings": [
+    "Form 424B3 prospectus registering up to 71.0M Class A shares under a Standby Equity Purchase Agreement — potential future dilution"
+  ],
+  "notes": "Underwent two reverse splits within ~5 months (1-for-8 effective 2025-12-15; 1-for-80 effective 2026-04-18), alongside going-concern disclosures. Revenue, EPS and total-debt figures not found this pass.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -556,10 +589,20 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

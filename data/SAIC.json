@@ -8,12 +8,13 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.526Z",
+  "lastResearched": "2026-12-01T21:33:04.481Z",
   "fundamentals": {
     "marketCap": {
-      "value": 6350000000,
-      "asOf": "2026-11-06",
-      "note": "Unchanged this pass; not re-derived from the unconfirmed Nov 16 intraday price."
+      "value": 5300000000,
+      "asOf": "2026-09-04",
+      "source": "Yahoo Finance",
+      "note": "stale; price has since risen to ~$146-150, likely understates current cap"
     },
     "float": {
       "value": null,
@@ -39,33 +40,46 @@
       "note": "Unchanged this pass."
     },
     "pe": {
-      "trailing": null,
-      "forward": 13.7,
-      "note": "Unchanged this pass; derived from $147.03 price / $10.70 FY2027 adj. EPS guidance midpoint.",
-      "asOf": "2026-11-06"
+      "trailing": 14.75,
+      "forward": 10,
+      "asOf": "2026-07-31"
     },
     "eps": [
       {
-        "period": "Q2 FY2026",
-        "value": 2.71,
+        "period": "FY2026 (adjusted)",
+        "value": 10.75,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "FY2025 (adjusted)",
+        "value": 9.13,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "FY2026 (GAAP)",
+        "value": 7.7,
         "basis": "GAAP"
       },
       {
-        "period": "Q2 FY2027",
-        "value": 2.38,
+        "period": "FY2025 (GAAP)",
+        "value": 7.17,
         "basis": "GAAP"
+      },
+      {
+        "period": "Q2 FY2027 (adjusted)",
+        "value": 3.01,
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q2 FY2026",
-        "value": 1769000000,
-        "yoy": null
-      },
-      {
         "period": "Q2 FY2027",
         "value": 1880000000,
         "yoy": 6.3
+      },
+      {
+        "period": "Q1 FY2027",
+        "value": 1910000000
       }
     ],
     "growth": {
@@ -74,15 +88,16 @@
       "pct": 6.3
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2026-12-02",
       "confirmed": false,
-      "note": "Still not company-confirmed. This pass surfaced three different unconfirmed estimates: Earnings Whispers / Tickzen ~2026-11-30 or 2026-12-02 (pre-market); Unusual Whales / TheRightTrader ~2026-12-03 (explicitly labeled a projection); a separate Earnings Whispers listing ~2026-12-07 (pre-market). A Seeking Alpha page citing 'Dec 4' is dated to the prior year (2025) and was discarded."
+      "note": "third-party (Bullstory/Benzinga) estimate for Q3 FY2027; not confirmed on SAIC's IR site"
     }
   },
   "price": {
-    "last": 147.03,
-    "asOf": "2026-11-06",
-    "note": "No clean confirmed closing price located for the Nov 16-25, 2026 window this pass either; undated snapshots this pass (Google Finance ~$118.56, TradingView ~$129.90, Investing.com ~$120.37) could not be reconciled or dated, so the file's last confirmed figure is carried forward unchanged."
+    "last": 146.3,
+    "changePct": null,
+    "asOf": "2026-11-08",
+    "source": "Bullstory"
   },
   "catalysts": [
     {
@@ -91,6 +106,12 @@
       "headline": "SAIC appointed Jeffrey Little to lead its Army and Navy business (Group President, Army & Navy Group)",
       "impact": "",
       "source": "https://www.helpareporter.com/news-releases/saic-appoints-jeffrey-little-to-lead-its-army-and-navy-business"
+    },
+    {
+      "date": "2026-11-13",
+      "type": "offering",
+      "headline": "SAIC closed a $500 million offering of 6.75% Senior Notes due 2034",
+      "source": "WebSearch snippet (Bullstory)"
     },
     {
       "date": "2026-11-13",
@@ -117,6 +138,12 @@
       "type": "analyst action",
       "headline": "Goldman Sachs raised price target to $103 (Sell)",
       "impact": "bearish signal despite PT raise -- rating remains Sell"
+    },
+    {
+      "date": "2026-09-03",
+      "type": "earnings",
+      "headline": "SAIC Q2 FY2027: revenue $1.88B (+6.3% YoY, 5.3% organic); adjusted diluted EPS $3.01 vs $3.63 prior year; guidance raised to FY2027 revenue $7.2-7.3B (from $7.0-7.2B) and adjusted diluted EPS $10.65-10.75",
+      "source": "https://investors.saic.com/news-releases/news-release-details/saic-announces-second-quarter-fiscal-year-2027-results"
     },
     {
       "date": "2026-09-01",
@@ -175,18 +202,46 @@
     {
       "date": "2026-08-05",
       "type": "contract",
+      "headline": "SAIC won a $400 million recompete contract with a U.S. intelligence agency",
+      "source": "https://www.globenewswire.com/news-release/2026/08/05/3339286/0/en/SAIC-Wins-400-Million-Recompete-Contract-with-U-S-Intelligence-Agency.html"
+    },
+    {
+      "date": "2026-08-05",
+      "type": "contract",
       "headline": "Won $400M recompete contract supporting a U.S. intelligence agency (ground-based IC systems engineering/technical integration/mission support)",
       "impact": "positive, backlog-supportive",
       "source": "https://investors.saic.com/news-releases/news-release-details/saic-wins-400-million-recompete-contract-us-intelligence-agency"
+    },
+    {
+      "date": "2026-06-09",
+      "type": "contract",
+      "headline": "US Air Force awarded SAIC a leading position on a $192M ABMS Digital Infrastructure Network Developer contract",
+      "source": "investors.saic.com"
     }
   ],
   "conflicts": [
-    "Next earnings date still unresolved: this pass's searches again surfaced Dec 2, 2026 (FXEmpire/Chartmill, both labeled estimates) as the most frequently repeated candidate among the four unconfirmed dates already on file (Nov 30 / Dec 2 / Dec 3 / Dec 7); no company confirmation located.",
-    "Undated price snapshots this pass (~$118.56, ~$129.90, ~$120.37) disagree with each other and with the file's dated $147.03 (2026-11-06) figure; none adopted."
+    "Trailing P/E: Yahoo Finance 14.75 (as of 2026-07-31) vs Google Finance 13.35 (~early Aug 2026, EPS cited as $8.90)",
+    "Price: Bullstory $146.30 (2026-11-08) vs undated quotes of $149.35 and $149.88 found in the same search batch"
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalysts found beyond the 2026-11-19 Jeffrey Little leadership appointment already on file.",
+  "notes": "46.5M FY2026 vs 50.5M FY2025 share counts cited are weighted-average diluted counts from EPS disclosures, not a reported shares-outstanding/float figure — omitted rather than mislabeled. Cash/debt balance-sheet figures beyond the Nov 2026 notes offering not established.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -560,10 +615,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -7,22 +7,23 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-11-30T05:30:49.518Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-01T21:33:04.466Z",
   "fundamentals": {
     "marketCap": {
-      "value": 48270000,
-      "asOf": "2026-10-26",
-      "source": "Massive.com quote aggregator"
+      "value": 50380000,
+      "asOf": "2026-10-23",
+      "source": "Fox Business"
     },
     "float": {
       "value": null,
       "note": "Not disclosed separately from shares outstanding"
     },
     "sharesOutstanding": {
-      "value": 62970000,
-      "asOf": "2026-10-26",
-      "source": "Massive.com"
+      "value": 62963853,
+      "asOf": "2026-04-30",
+      "source": "Q1 2026 10-Q",
+      "note": "share count has grown over 2026 (56,442,308 at 2025-12-31 to 62,711,690 at 2026-03-31 to 62,963,853 at 2026-04-30), consistent with dilutive financing"
     },
     "shortInterest": {
       "value": 5.6,
@@ -32,7 +33,7 @@
     "cash": {
       "value": 19500000,
       "asOf": "2026-09-30",
-      "source": "biopharmawatch.com / panabee.com (summarizing Connect Biopharma's Q3 2026 release; primary GlobeNewswire release not located in this sandbox, exact publish date unconfirmed but after 2026-11-13)"
+      "note": "cash/short-term investments; down from $44.3M at 2025-12-31 (-56%)"
     },
     "debt": {
       "value": null,
@@ -41,27 +42,39 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Pre-revenue clinical-stage biotech"
+      "note": "negative earnings; clinical-stage, pre-revenue"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "Q1 2026",
+        "value": -0.34,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "Q2 2026",
+        "value": -0.27,
+        "basis": "non-GAAP",
+        "note": "vs -0.31 estimate"
+      }
+    ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
-      "pct": null,
-      "note": "Pre-revenue clinical-stage company (lead asset rademikibart/CBP-201)"
+      "metric": "cash position change (9-month)",
+      "period": "9M 2026",
+      "pct": -56,
+      "note": "pre-revenue biotech; nine-month R&D expense rose to $44.1M, driving a nine-month net loss of $52.8M"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Conflicting/unclear this pass: Benzinga lists an estimated Q3 2026 report around 2026-11-24 (EPS est. -$0.26, revenue est. $4.7M, unconfirmed); EarningsWhispers separately listed an expected 2026-11-11 after-close date, which has already passed with no confirmed release located; a BiopharmaWatch headline referencing 'Connect Biopharma Reports Third Quarter 2026 Financial Results' was found but is undated and could not be confirmed as already-published. Next pass should re-check for an actual Q3 2026 press release."
+      "note": "Q3 2026 results (cash position, trial updates) appear to have already been reported per secondary coverage, but an exact report date could not be confirmed"
     }
   },
   "price": {
-    "last": 0.6013,
-    "asOf": "2026-11-20",
-    "source": "Benzinga (carried forward; no newer confirmed price located this pass)",
-    "note": "No price dated after Nov 20 located despite repeated searches."
+    "last": 0.66,
+    "changePct": null,
+    "asOf": "2026-11-25",
+    "note": "52-week range $0.55-$3.82 per The Motley Fool"
   },
   "catalysts": [
     {
@@ -115,6 +128,12 @@
     },
     {
       "date": "2026-06-17",
+      "type": "clinical trial",
+      "headline": "Completed enrollment in Phase 2 Seabreeze STAT Asthma study of rademikibart for acute asthma exacerbations; interim efficacy reviewed with no change to sample size and no safety concerns; asthma topline guided for early September 2026, COPD enrollment to complete the same month",
+      "source": "https://www.biospace.com/press-releases/connect-biopharma-announces-completion-of-enrollment-of-phase-2-seabreeze-stat-asthma-study-evaluating-rademikibart-for-the-treatment-of-acute-exacerbations-in-asthma"
+    },
+    {
+      "date": "2026-06-17",
       "type": "guidance",
       "headline": "Company press release set expected timing: Phase 2 Seabreeze STAT asthma topline in early September 2026, with Phase 2 COPD companion study topline to follow",
       "source": "https://connectbiopharma.gcs-web.com/news-releases/news-release-details/connect-biopharma-announces-completion-enrollment-phase-2"
@@ -124,12 +143,42 @@
       "type": "guidance",
       "headline": "Company press release set expected timing: Phase 2 Seabreeze STAT asthma topline in early September 2026, with Phase 2 COPD companion study topline to follow soon after",
       "source": "https://connectbiopharma.gcs-web.com/news-releases/news-release-details/connect-biopharma-announces-completion-enrollment-phase-2"
+    },
+    {
+      "date": "2026-03-31",
+      "type": "financing",
+      "headline": "Closed a $20.2 million private placement financing",
+      "impact": "guided cash runway into 2H 2027 at the time",
+      "source": "finviz.com (Connect Biopharma Q1 2026 coverage)"
     }
   ],
-  "conflicts": [],
-  "pendingFilings": [],
-  "notes": "Quiet pass -- no new dated catalysts or fundamentals beyond what's already on file. The Q3 2026 cash ($19.5M as of 9/30/26) and Phase 2 COPD (81% treatment-failure reduction) figures already on file resurfaced in search results via a Panabee recap but added nothing new; a Benzinga Q3 2026 report-date estimate of 2026-11-24 could not be corroborated with an actual results release this pass.",
+  "conflicts": [
+    "Market cap: Fox Business $50.38M (2026-10-23) vs StockAnalysis $169M (2026-04-16, reflects the stock's subsequent ~80% decline, not a same-date disagreement)"
+  ],
+  "pendingFilings": [
+    "Nasdaq minimum bid price compliance deadline: 2027-05-11"
+  ],
+  "notes": "Secondary sources reference Q3 2026 results showing an 81% COPD treatment-failure reduction and $19.5M in liquidity, corroborating the cash figure, but no confirmed report date or primary source link was found. An asthma topline (66% reduction in 28-day treatment failure vs placebo, not statistically significant, but statistically significant FEV1 improvement at one week) was reported but no exact ISO date confirmed, so omitted from catalysts.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -434,10 +483,21 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

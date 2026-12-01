@@ -8,31 +8,36 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.525Z",
+  "lastResearched": "2026-12-01T21:33:04.478Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Not recomputed — no confirmed current price to pair with the 70,294,615-share count."
+      "value": 17030000,
+      "asOf": "2026-11-23",
+      "source": "Yahoo Finance",
+      "note": "most recent dated figure found; see conflicts for materially different earlier-2026 figures"
     },
     "float": null,
     "sharesOutstanding": {
-      "value": 70294615,
-      "asOf": "2026-08-12",
-      "source": "Quoin 10-Q cover page (SEC EDGAR)",
-      "note": "Ordinary shares; 1 ADS = 35 ordinary shares since the 2025-04-09 1-for-35 reverse ADS split."
+      "value": null,
+      "note": "irreconcilable across sources: 588,166 (StockAnalysis, likely stale) vs 2.01M (Google Finance) vs 2.49M (CompaniesMarketCap, end-2025) vs 2.83M (CompaniesMarketCap, Aug 2026) vs 5.05M (Simply Wall St)"
     },
     "shortInterest": null,
     "cash": {
-      "value": 33200000,
-      "asOf": "2026-09-30",
-      "source": "company Q3 2026 corporate update"
+      "value": 14040000,
+      "asOf": "~2026-06-30 (most recent quarter per source)",
+      "source": "Yahoo Finance (Total Cash, mrq)",
+      "note": "predates the Nov 5, 2026 announced private placement of up to $50.0M"
     },
-    "debt": null,
+    "debt": {
+      "value": 2620000,
+      "asOf": "unclear, possibly 2025",
+      "source": "StockAnalysis",
+      "note": "likely stale"
+    },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-20"
+      "note": "negative earnings"
     },
     "eps": [
       {
@@ -51,20 +56,29 @@
     "revenue": [],
     "growth": {
       "metric": "revenue YoY",
+      "period": "Q3 2026",
       "pct": null,
-      "note": "pre-revenue clinical-stage company"
+      "note": "pre-revenue clinical-stage biotech"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "a third-party estimate of Nov 13, 2026 appears stale/incorrect since Q3 2026 results were already reported Nov 5, 2026"
     }
   },
   "price": {
     "last": null,
-    "asOf": "2026-11-25",
-    "note": "Still no reliable single-day dated close located. New undated sightings this pass: eToro ~$4.02 (described as +0.25% over trailing 24h, no date given), Kraken $4.20 with a stated previous close of $4.21 (undated). Neither resolves to a specific trading date, consistent with the file's standing note that no confirmed current price has been established."
+    "changePct": null,
+    "asOf": "2026-12-01",
+    "note": "sources gave irreconcilable prices across the year ($0.73 to $7.94) and share-count figures used to infer price from market cap also disagree heavily; not reporting a specific last price rather than guessing"
   },
   "catalysts": [
+    {
+      "date": "2026-11-05",
+      "type": "earnings/clinical",
+      "headline": "Quoin Pharmaceuticals Q3 2026 corporate update: positive interim Phase 2/3 data for QRX003 in Netherton Syndrome, with primary and key secondary endpoints meeting a pre-specified alpha-adjusted significance threshold; announced private placement financing of up to $50.0M with healthcare-focused institutional investors",
+      "source": "https://finviz.com/news/416995/quoin-pharmaceuticals-provides-corporate-update-and-reports-third-quarter-2026-financial-results"
+    },
     {
       "date": "2026-11-05",
       "type": "regulatory",
@@ -194,11 +208,30 @@
     }
   ],
   "conflicts": [
-    "Price sightings this pass remain scattered and mostly undated: eToro ~$4.02 vs Kraken $4.20/prior-close $4.21, neither dated to a specific session; consistent with the unresolved share-count/price conflicts already on file."
+    "Company underwent a 1:35 reverse stock split effective 2025-04-09; combined with further share issuance/dilution through 2026, aggregator snapshots disagree sharply on both share count (588K to 5.05M) and price ($0.73 to $7.94) across the year, not reconcilable from available sources",
+    "Market cap: Yahoo $17.03M (2026-11-23, most recent) vs Benzinga $12.56M (2026-09-27) vs Yahoo $8.435M (June 2026) — directionally rising, consistent with the Nov 5 financing news, but underlying share counts inconsistent"
   ],
   "pendingFilings": [],
-  "notes": "One previously unrecorded financing item located (Nov 4 ATM facility with Leerink Partners, following the S-3 shelf's effectiveness same day) — added as a catalyst. No other news found dated after the 2026-11-06 'Netherton Now' video already on file.",
+  "notes": "After quarter-end (per the Nov 5 update): FDA cleared the first IND for Peeling Skin Syndrome (PSS) and granted Rare Pediatric Disease and Fast Track designations to QRX003 for PSS, EMA granted orphan drug designation for PSS — none had a specific date in sources, so not listed as dated catalysts. All QNRX monetary figures should be treated as indicative only pending a direct SEC filing check.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -597,10 +630,20 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

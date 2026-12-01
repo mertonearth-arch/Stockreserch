@@ -8,19 +8,22 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.519Z",
+  "lastResearched": "2026-12-01T21:33:04.468Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "extremely wide, unreconciled conflicts ($1.48B-$5.9B across aggregators) — see conflicts"
+      "value": 4650000000,
+      "asOf": "2026-11-09",
+      "source": "The Motley Fool",
+      "note": "calculated using publicly traded shares only"
     },
     "float": {
       "value": null,
       "note": "not disclosed in sources reviewed"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "conflicting figures (~98.5M vs ~109M) — not reconciled, see conflicts"
+      "value": 134366950,
+      "asOf": "2026-11-09",
+      "source": "Fidelity / The Motley Fool"
     },
     "shortInterest": {
       "value": null,
@@ -37,8 +40,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "pre-revenue clinical-stage biopharma, negative earnings expected",
-      "asOf": "2026-11-13"
+      "note": "negative earnings; clinical-stage, pre-revenue"
     },
     "eps": [
       {
@@ -51,23 +53,20 @@
     "revenue": [],
     "growth": {
       "metric": "revenue YoY",
-      "period": null,
       "pct": null,
-      "note": "pre-revenue clinical-stage biopharma; no product revenue disclosed"
+      "note": "pre-revenue; company (formerly MindMed, rebranded to Definium Therapeutics, re-ticked DFTX effective 2026-01-15) has no commercial product. One headline referenced cash sufficient to fund operations into 2028, but no balance or statement date found"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "not retrieved this pass"
+      "confirmed": false
     }
   },
   "price": {
-    "last": 34.05,
+    "last": 35.39,
     "changePct": null,
-    "rvol": null,
     "asOf": "2026-11-09",
-    "source": "Benzinga (via search)",
-    "note": "Supersedes the file's stale 2026-10-29 $38.10 figure. No quote newer than 2026-11-09 located despite searching; one secondary aggregator referenced an inter-earnings low near $30.17 around 2026-11-05 but this could not be independently corroborated or precisely dated, so it was not used."
+    "note": "Yahoo Finance UK separately showed $34.47 at close 2026-11-11",
+    "source": "The Motley Fool"
   },
   "catalysts": [
     {
@@ -112,6 +111,13 @@
     {
       "date": "2026-09-14",
       "type": "clinical trial",
+      "headline": "Phase 3 Panorama study of DT120 ODT (lysergide) in generalized anxiety disorder met its primary and key secondary endpoints; 100µg dose group showed a 5.1-point placebo-adjusted improvement on HAM-A at week 12",
+      "impact": "stock climbed as high as 12% intraday on the data",
+      "source": "https://finviz.com/news/391440/definium-therapeutics-announces-positive-topline-results-from-phase-3-panorama-study-of-dt120-odt-in-generalized-anxiety-disorder"
+    },
+    {
+      "date": "2026-09-14",
+      "type": "clinical trial",
       "headline": "Positive Phase 3 Panorama topline for DT120 ODT in generalized anxiety disorder: 100µg dose showed 5.1-point placebo-adjusted HAM-A improvement at Week 12 (p<0.0001, Cohen's d=0.64); DT120 holds FDA Breakthrough Therapy designation for GAD and MDD; pre-NDA meeting planned 4Q 2026, NDA filing planned 1H 2027",
       "impact": "Shares reportedly up ~20% on the session",
       "source": "https://secure.businesswire.com/news/home/20260914329364/en/Definium-Therapeutics-Announces-Positive-Topline-Results-from-Phase-3-Panorama-Study-of-DT120-ODT-in-Generalized-Anxiety-Disorder"
@@ -143,6 +149,12 @@
       "headline": "Positive Phase 3 Voyage topline for DT120 ODT in generalized anxiety disorder (second positive Phase 3 GAD trial)",
       "source": null,
       "note": "Exact date within August 2026 could not be pinned down more precisely in this sandbox; placeholder day used, treat month/year as the confirmed part."
+    },
+    {
+      "date": "2026-06-22",
+      "type": "clinical trial",
+      "headline": "Phase 3 Emerge study of DT120 ODT in major depressive disorder: positive topline results, 35% MADRS response rate at Week 6 vs 7% placebo (n=149); FDA subsequently granted Breakthrough Therapy designation for MDD",
+      "source": "https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-3-emerge-study-of-dt120-odt-in-major-depressive-disorder"
     },
     {
       "date": "2026-06-22",
@@ -188,10 +200,34 @@
       "source": "https://www.businesswire.com/news/home/20260113531574/en/ ; https://ir.definiumtx.com/about/faq"
     }
   ],
-  "conflicts": [],
-  "pendingFilings": [],
-  "notes": "Weekly full pass: added the Nov 5-8 NEI Fall Congress DT120 presentation (new since the 2026-11-18 pass) and a Q3 2026 EPS figure (-$0.46, beat consensus) not previously on file. Market cap, shares outstanding, cash and debt remain unreconciled per prior passes' wide-dispersion conflicts; no new data found this pass to resolve them, so they were left as-is rather than re-asserted. Price updated to the most recent confirmed figure located ($34.05, 2026-11-09).",
+  "conflicts": [
+    "Phase 3 Voyage (GAD) topline (positive, 5.4-point placebo-adjusted HAM-A improvement at 12 weeks, n=214) was dated only to 'August 2026' with no specific day in available sources, omitted from dated catalysts despite being material",
+    "Historical price range (Trefis): $21.88 (2026-04-30) rising to $43.27 (2026-08-24), vs ~$35 seen in November — large swings consistent with a string of binary trial readouts"
+  ],
+  "pendingFilings": [
+    "FDA pre-NDA meeting planned for Q4 2026 (no exact date found)",
+    "NDA filing planned for H1 2027",
+    "Phase 3 Ascend study (MDD) ongoing; topline expected 2027"
+  ],
+  "notes": "Company was formerly MindMed; ticker changed from MNMD to DFTX effective 2026-01-15 alongside the Definium Therapeutics rebrand. Three of four Phase 3 psychedelic-derived CNS trials have now read out positively in 2026 (Emerge/MDD, Voyage/GAD, Panorama/GAD).",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -461,10 +497,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

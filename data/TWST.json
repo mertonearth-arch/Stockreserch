@@ -7,13 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 2,
-  "lastResearched": "2026-11-30T05:30:49.527Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-01T21:33:04.485Z",
   "fundamentals": {
     "marketCap": {
-      "value": 7950000000,
-      "asOf": "2026-11-06",
-      "source": "MarketChameleon (via search)"
+      "value": 6240000000,
+      "asOf": "2026-11-11",
+      "source": "Nasdaq quote page (paired with the $122.59 close)"
     },
     "float": {
       "value": null,
@@ -21,25 +21,27 @@
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "Not found"
+      "note": "conflicting: Motley Fool/Fox Business 65.83M, Google Finance 62.27M, an older Motley Fool page 61.31M"
     },
     "shortInterest": {
-      "value": null,
-      "note": "Not found"
+      "value": 9590000,
+      "asOf": null,
+      "note": "StockAnalysis ~16% of shares outstanding, but the page referenced a stale May 2025 earnings date; Fox Business shows N/A and Motley Fool shows 0.00%, neither credible"
     },
     "cash": {
-      "value": 582000000,
-      "asOf": "2026-09-30 (fiscal Q4/FY2026 close)",
-      "source": "Twist Bioscience FY2026 Q4 earnings release (via search)",
-      "note": "Reflects roughly $425M raised via equity and at-the-market offerings during the year."
+      "value": 166800000,
+      "asOf": "2026-06-30",
+      "source": "Motley Fool"
     },
     "debt": {
-      "value": null,
-      "note": "Not found in reachable sources this pass"
+      "value": 93590000,
+      "asOf": "2026-06-30",
+      "source": "Motley Fool total debt"
     },
     "pe": {
       "trailing": null,
-      "note": "negative earnings (company's first-ever positive quarterly adjusted EBITDA was reported in Q4 FY2026; GAAP net loss continued)",
+      "forward": null,
+      "note": "negative earnings (GAAP net loss in FY2025 and Q4 FY2026)",
       "asOf": "2026-11-12"
     },
     "eps": [
@@ -54,41 +56,48 @@
         "basis": "GAAP"
       },
       {
-        "period": "Q4 FY2026",
+        "period": "Q4 2026 (fiscal, ended 2026-09-30)",
         "value": -0.32,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "FY2026 (full year)",
+        "period": "FY2024",
+        "value": 313000000
+      },
+      {
+        "period": "FY2025",
+        "value": 376600000,
+        "yoy": 20
+      },
+      {
+        "period": "FY2026",
         "value": 459400000,
         "yoy": 22
       },
       {
-        "period": "Q4 FY2026",
+        "period": "Q4 2026 (fiscal Q4)",
         "value": 126600000,
-        "yoy": 27.9
+        "yoy": 28
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q4 FY2026",
-      "pct": 27.9
+      "period": "Q4 FY2026 (ended 2026-09-30)",
+      "pct": 28
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "No company-announced Q1 FY2027 report date found (unchanged from file); FY2027 guidance already issued (see catalysts)."
+      "note": "fiscal Q1 2027 likely early February 2027 based on prior-year pattern, not confirmed"
     }
   },
   "price": {
-    "last": 111.6,
-    "changePct": -2.29,
-    "rvol": null,
-    "asOf": "2026-11-13",
-    "source": "247wallst.com (via search)",
-    "note": "Supersedes the file's 2026-11-11 $122.59 figure. Per 247wallst, shares fell 6.83% on 2026-11-12 (the earnings-reaction session) and a further 2.29% on 2026-11-13, closing at $111.60 -- this pins the previously-undated $110-120 post-earnings pullback range on file to confirmed dates. No quote newer than 2026-11-13 located despite searching."
+    "last": 122.59,
+    "changePct": null,
+    "asOf": "2026-11-11",
+    "note": "Nasdaq quote page close is the most reliably dated figure found; other sources (CoinGecko $151.87, Yahoo $125.52) are undated and likely less current. No December 2026 price confirmed"
   },
   "catalysts": [
     {
@@ -104,6 +113,18 @@
       "headline": "Fiscal Q4 and full-year 2026 results (fiscal year ended 2026-09-30): Q4 revenue grew 28% YoY to $126.6 million per an SEC Form 8-K Exhibit 99.1 filing; FY2026 full-year revenue guidance had previously been raised to a $456M-$457M range; company had targeted adjusted EBITDA breakeven in fiscal Q4 and planned to issue FY2027 guidance with this release",
       "impact": "Key test of whether AI-driven drug-discovery order growth and a recovery in NGS segment growth materialized",
       "source": "https://www.sec.gov/Archives/edgar/data/0001581280/000158128026000053/twst-2026930xex991.htm"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Twist Bioscience fiscal Q4 2026 (ended 2026-09-30): revenue $126.6M (+28% YoY, beat ~$124M consensus), GAAP loss $0.32/share (consensus comparison disputed across sources), adjusted EBITDA positive $2.2M. FY2026 revenue $459.4M (+22% YoY), gross margin 52.4%",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001581280/000158128026000053/twst-2026930xex991.htm"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "guidance",
+      "headline": "Twist issued FY2027 revenue guidance of $550M-$560M and Q1 FY2027 guidance of $130M-$132M, implying deceleration from 22-28% growth to roughly 20% at the low end",
+      "source": "https://247wallst.com/cards/twist-bioscience-q4-2026-earnings-twst-01m77vd4vbpqpff6f984k0yg2s"
     },
     {
       "date": "2026-11-12",
@@ -157,12 +178,44 @@
       "type": "earnings",
       "headline": "Fiscal Q3 2026 results: record revenue $118.4M (+23% YoY, beat $114.6M consensus); GAAP net loss $35.1M / -$0.56 EPS (vs. $0.18 loss consensus); cash & short-term investments ~$167M; FY2026 revenue guidance raised to $456-457M",
       "source": "https://www.genomeweb.com/business-news/twist-bioscience-fiscal-q3-revenue-grows-23-percent-firm-projects-boost-ai-drug ; https://www.rttnews.com/3682164/twist-bioscience-twst-q3-revenue-jumps-23-as-fy2026-guidance-raised.aspx"
+    },
+    {
+      "date": "2025-11-14",
+      "type": "earnings",
+      "headline": "Twist FY2025 (ended 2025-09-30): net loss $77.7M (-$1.30/share) vs $208.7M (-$3.60/share) FY2024; revenue $376.6M vs $313.0M; gross margin 50.7% vs 42.6%",
+      "source": "https://www.sec.gov/Archives/edgar/data/1581280/000162828025003387/twst-20241231xex991.htm"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Current price: Nasdaq $122.59 (2026-11-11) vs CoinGecko $151.87 (undated) vs Yahoo $125.52 (undated) vs much lower stale snapshots ($31-50, late 2025/early 2026)",
+    "Market cap: dated Nasdaq ~$6.24B (2026-11-11) vs CoinGecko $10.06B (undated) vs an earlier July 2026 figure of $5.7-5.8B vs PitchBook $5.7B (2026-07-31)",
+    "Q4 FY2026 EPS vs consensus: one source cites a $0.20 loss estimate (making the $0.32 actual a miss), Earnings Whispers cites a $0.43 loss consensus (making it a beat) — both recorded verbatim",
+    "Cash: one Motley Fool page shows $166.8M (2026-06-30) while another shows $533.99M attributed to 'most recent results' without a clear date"
+  ],
   "pendingFilings": [],
-  "notes": "Quiet PM full pass on new events, but this pass newly dated the post-earnings pullback (-6.83% Nov 12, -2.29% Nov 13, closing $111.60), resolving the file's prior note about an undated $110-120 range. No new dated catalysts found beyond the fiscal Q4/FY2026 earnings and FY2027 guidance already on file.",
+  "notes": "Synthetic DNA/silicon-platform synthetic biology company; theme label 'Advanced Materials' reused as instructed though the business is more precisely synthetic biology/DNA synthesis. High dispersion across data sources this cycle; recommend validating price/market cap from a live terminal.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -465,10 +518,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -8,30 +8,31 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T21:23:13.992Z",
+  "lastResearched": "2026-12-01T21:33:04.449Z",
   "fundamentals": {
     "marketCap": {
       "value": 3500000000,
       "asOf": "2026-11-18",
-      "source": "Trefis (at $17.11/share)"
+      "source": "Trefis"
     },
     "float": {
       "value": null,
       "note": "Not found"
     },
     "sharesOutstanding": {
-      "value": 203860000,
-      "asOf": "2026-11-17",
-      "source": "aggregator estimate (pre-offering)"
+      "value": 202000000,
+      "asOf": "2026-11-18",
+      "note": "share count has risen substantially during 2026 (from ~99.78M in May 2025 to ~196.63M by June 2026 to ~202M by November 2026) due to warrant exercises and dilutive financing"
     },
     "shortInterest": {
-      "value": null,
-      "note": "Unreconciled conflict across 2026 snapshots (~27-33% of float range); no single figure usable"
+      "value": 55280000,
+      "asOf": "2026-07-15",
+      "note": "~28.2-28.5% of public float, 8.79 days to cover (Fintel)"
     },
     "cash": {
-      "value": 134700000,
-      "asOf": "2026-09-30",
-      "source": "company Q3 2026 earnings release"
+      "value": 71800000,
+      "asOf": "2025-12-31",
+      "note": "from FY2025 year-end report; company separately raised ~$26.5M via warrant exercises afterward"
     },
     "debt": {
       "value": null,
@@ -40,8 +41,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-27"
+      "note": "negative earnings — pre-commercial clinical-stage biotech"
     },
     "eps": [
       {
@@ -59,23 +59,20 @@
     "revenue": [],
     "growth": {
       "metric": "revenue YoY",
-      "period": null,
       "pct": null,
-      "note": "Pre-revenue clinical-stage biotech"
+      "note": "pre-revenue; principal near-term value driver is the Phase 3 REGAL trial (galinpepimut-S in AML) event-count readout"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "No confirmed Q4/FY2026 date located; Q3 2026 already reported 2026-11-12"
+      "confirmed": false
     }
   },
   "price": {
     "last": 17.11,
     "changePct": null,
-    "rvol": null,
     "asOf": "2026-11-18",
     "source": "Trefis",
-    "note": "No confirmed close found for Nov 19-27, 2026 despite repeated WebSearch queries this pass; changePct/rvol not stated by any source found for this date."
+    "note": "separate undated reports of a close near $11.32 and $12.31 appear to be from an earlier period"
   },
   "catalysts": [
     {
@@ -303,12 +300,29 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: the prior pass's 203.86M 'pre-offering estimate' does not match two hard data points found this pass (186,032,574 as of 2026-05-11 10-Q cover page; ~196.6M as of 2026-06-02 per an SEC-filing-sourced report). No confirmed post-offering total (after the Nov 17-20, 2026 $150M deal closed) was located. Reporting all three pre-offering readings rather than picking one.",
-    "Price in the Nov 19 window is inconsistently reported across sources ($14.88 vs $15.71 within the same morning) -- not reconciled."
+    "Market cap: Trefis $3.5B (2026-11-18) vs Coinglass $2.89B (2026-08-24) vs Fox Business $2.45B (undated) — all using similar share counts, implying very different price assumptions",
+    "Price: $17.11 (2026-11-18) vs undated reports of ~$11.32 and ~$12.31 from an apparently earlier period"
   ],
   "pendingFilings": [],
-  "notes": "Extremely news-dense two-week window: 2026-11-17 positive pivotal Phase 3 REGAL data (GPS/galinpepimut-S) drove a ~156% single-day surge, with a same-day $150M offering announcement that priced 2026-11-18 at a ~28% discount. Separately clarified: the Dec catalyst already on file is SELLAS presenting Phase 2 SLS009 (tambiciclib) combination data at ASH 2026 on 2026-12-12 (New Orleans) -- a different drug program from GPS. Post-offering share count not confirmed this pass.",
+  "notes": "Confirmed due catalyst: Phase 3 REGAL trial had reportedly reached 78 of 80 required survival events; readout to follow the 80th trigger event, no confirmed date.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "pm",
@@ -648,11 +662,17 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
       "conflicts updated"
     ],
     "tradingDay": true

@@ -8,25 +8,27 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.521Z",
+  "lastResearched": "2026-12-01T21:33:04.470Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3660000000,
+      "value": 3880000000,
       "asOf": "2026-11-13",
-      "source": "quantisnow.com (carried forward)"
+      "source": "Fox Business (price $22.67)"
     },
     "float": {
-      "value": null,
-      "note": "Not disclosed separately"
+      "value": 150330000,
+      "asOf": "2026-11-13",
+      "source": "Fox Business"
     },
     "sharesOutstanding": {
-      "value": 166380000,
-      "asOf": "2026-05-06",
-      "source": "MarketBeat"
+      "value": 165770000,
+      "asOf": "2026-11-13",
+      "source": "Fox Business"
     },
     "shortInterest": {
-      "value": null,
-      "note": "Not found for a recent date"
+      "value": 19300000,
+      "asOf": "2026-11-13",
+      "source": "Equibles (11.7% of shares out, 5.7 days to cover)"
     },
     "cash": {
       "value": null,
@@ -37,42 +39,40 @@
       "note": "Not found"
     },
     "pe": {
-      "trailing": null,
-      "forward": null,
-      "note": "No reliable current multiple found; only stale 2024-2025 forward-PE figures (70x-141x) and a pre-earnings 'above 60x forward' commentary located, none current.",
-      "asOf": "2026-11-19"
+      "trailing": 62.45,
+      "forward": 50,
+      "note": "trailing per Fox Business; forward ~50x per TIKR consensus estimate",
+      "asOf": "2026-11-13"
     },
     "eps": [
       {
         "period": "Q3 2026",
         "value": 0.1,
-        "basis": "GAAP",
-        "note": "Beat consensus $0.07"
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 190700000,
-        "yoy": 26
+        "yoy": 25.7
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 26
+      "pct": 25.7
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "Still no confirmed Q4/FY2026 date. Precedent found this pass: FIGS' Q4/FY2025 call was held Feb 26, 2026, with the date announced Feb 5, 2026 (about 3 weeks prior). Following that cadence, a Q4/FY2026 date announcement would likely come in early February 2027, with the call itself in late February 2027 -- still an inference, not a confirmed date."
+      "confirmed": false
     }
   },
   "price": {
-    "last": 20.07,
-    "asOf": "2026-11-23",
-    "source": "Investing.com",
-    "note": "Day range $19.45-$20.31; previous close also $20.07; average 12-month analyst target cited as $23.22. Supersedes the 2026-11-13 $21.95 figure on file. No Nov 24-25 close confirmed."
+    "last": 21.95,
+    "changePct": null,
+    "asOf": "2026-11-13",
+    "note": "Benzinga 7:47pm EST; no reliable same-day quote sourced for Dec 1"
   },
   "catalysts": [
     {
@@ -86,6 +86,13 @@
       "type": "analyst coverage",
       "headline": "Barclays and KeyBanc both maintained Overweight ratings on FIGS following the Q3 2026 beat-and-raise print.",
       "source": "https://www.nasdaq.com/articles/figs-consensus-price-target-increased-1572-2346"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "FIGS Q3 2026 revenue rose 25.7% YoY to $190.7M (vs ~$182.8M est.); GAAP EPS $0.10 (vs $0.07 est.); net income more than doubled to $19.3M; fourth straight beat-and-raise quarter, FY26 revenue growth outlook raised to ~23.5% from ~20%",
+      "impact": "stock rose double digits on the print",
+      "source": "https://finance.yahoo.com/news/figs-nyse-figs-q3-strong-215233598.html"
     },
     {
       "date": "2026-11-05",
@@ -170,11 +177,33 @@
     }
   ],
   "conflicts": [
-    "Price (same date, 2026-11-13): quantisnow.com $22.05 vs Benzinga $21.95"
+    "Market cap: Fox Business $3.88B (2026-11-13) vs StockStory ~$3.65B vs Massive $3.36B (2026-10-26)",
+    "Shares outstanding: Fox Business 165.77M (2026-11-13) vs Chartmill 167.05M (undated) vs Massive 157.86M (2026-10-26) vs Macrotrends 196M (2026-03-31, inconsistent)",
+    "Short interest: Equibles 19.3M/11.7% of float (2026-11-13) vs ChartExchange FINRA official 14.09M/9.36% (2026-04-30) vs Massive 16.53M (2026-09-30)"
   ],
   "pendingFilings": [],
-  "notes": "Price refreshed and one new dated analyst-coverage catalyst added; no change to fundamentals already on file.",
+  "notes": "Supply constraint flagged on the Q3 call: a Jordan import restriction caused late-quarter stock-outs; management says impact peaks in Q4 2026 and lingers into H1 2027. FY2024/FY2025 annual EPS not found this pass.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -490,10 +519,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

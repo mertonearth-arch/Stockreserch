@@ -8,23 +8,21 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T21:23:13.986Z",
+  "lastResearched": "2026-12-01T21:33:04.436Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "Aggregator figures conflict wildly and are mostly stale relative to the current ~1.34M-share post-reverse-split count; see conflicts."
+      "value": 3940000,
+      "asOf": "2026-10-14",
+      "source": "Google Finance"
     },
     "float": {
       "value": null,
       "note": "Not disclosed separately from shares outstanding"
     },
     "sharesOutstanding": {
-      "value": 1342766,
-      "asOf": "Q3 2026",
-      "source": "Q3 2026 8-K exhibit (unchanged from prior pass)",
-      "note": "A separate undated aggregator this pass cites ~1.44M shares alongside a ~$3.4M market cap -- a loose, undated corroboration, not a precise update; keeping the 8-K-sourced figure as primary."
+      "value": 1440000,
+      "asOf": "2026-10-14",
+      "source": "Google Finance"
     },
     "shortInterest": {
       "value": null,
@@ -43,60 +41,48 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (net loss in both FY2024, FY2025, and Q3 2026)",
-      "asOf": "2026-11-13"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -2.09,
-        "basis": "GAAP",
-        "note": "Figure as restated/presented in the company's 2025 full-year results release; the original March 2025 release for FY2024 itself reported -$2.10 on a different pre-restatement share-count basis. See conflicts."
-      },
-      {
-        "period": "FY2025",
-        "value": -0.69,
-        "basis": "GAAP",
-        "note": "Weighted-average diluted shares used: 6,647,702 (FY2025) vs 2,059,884 (FY2024 as restated) — not directly comparable to post-April-2026-reverse-split share counts."
-      },
-      {
-        "period": "Q3 2026",
-        "value": -4.01,
-        "basis": "GAAP",
-        "note": "Includes a one-time $4.5M non-cash deemed dividend tied to an August 2026 warrant inducement; excluding that item, net loss was $(886,083) vs $(964,849) in Q3 2025"
+        "period": "Q2 2026",
+        "value": -0.56,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q2 2026",
-        "value": 1920000,
-        "yoy": null
+        "period": "FY2025",
+        "value": 6100000,
+        "yoy": -12.04
       },
       {
-        "period": "Q3 2026",
-        "value": 1480000,
-        "yoy": -4.5
+        "period": "Q1 2026",
+        "value": 2150000,
+        "yoy": 34
+      },
+      {
+        "period": "Q2 2026",
+        "value": 1900000,
+        "yoy": 13
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": -4.5,
-      "note": "Software license fees (86% of revenue) grew +39% YoY; overall revenue declined on a drop in hardware revenue"
+      "metric": "revenue YoY (9-month YTD 2026)",
+      "period": "YTD through Q3 2026",
+      "pct": 14
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03-15",
       "confirmed": false,
-      "note": "Not found; Q4/FY2026 full-year results would typically report in Q1 2027 based on prior-year timing (late March), but no specific date has been announced"
+      "note": "estimated; BKYI has historically reported annual results in March"
     }
   },
   "price": {
-    "last": 2.12,
-    "changePct": -17.83,
-    "rvol": null,
-    "asOf": "2026-11-13",
-    "source": "Equibles",
-    "note": "This is the already-recorded post-earnings decline (see catalysts); no newer confirmed quote found. RVOL not statable."
+    "last": 2.79,
+    "changePct": -1.47,
+    "asOf": "2026-10-14",
+    "source": "Google Finance"
   },
   "catalysts": [
     {
@@ -250,11 +236,29 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: undated aggregator figure of ~1.44M vs. the Q3 2026 8-K exhibit figure of 1,342,766 already on file -- not reconciled."
+    "Price/share-count pattern consistent with an undisclosed reverse stock split between January and July 2026: Google Finance showed $0.573/$6.21M mkt cap on 2026-01-09 (implying ~10.8M shares) vs $4.69/$5.10M mkt cap on 2026-07-31 (implying ~1.09M shares) — no source confirms a split or ratio, flagged rather than assumed",
+    "Shares outstanding: 1.44M (2026-10-14) vs 1.09M implied (2026-07-31) vs ~10.8M implied (Jan 2026)"
   ],
   "pendingFilings": [],
-  "notes": "NO NEWS FOUND explaining today's (2026-11-30) -17.83% session move, despite checking SEC EDGAR filing search, general news search, and stock-news aggregators. Recent (mid-November) company news on record -- a Q3 2026 revenue miss/wider loss, continued Middle East PortalGuard contract wins, a US casino/gaming customer win, FIDO Alliance full certification for Passkey:YOU, and an Oct 30, 2026 shareholder vote approving a warrant-related share issuance -- none carry a 2026-11-30 date, so none can be confirmed as today's cause. This is a known illiquid nano-cap (~$3-3.4M market cap) prone to large single-day swings without company-specific news; that illiquidity itself is the most likely explanation but is inference, not a sourced fact.",
+  "notes": "Thinly-traded micro-cap (~$4M mkt cap). Q3 2026 snippets found (license fee revenue +39% YoY to ~$1.3M; YTD revenue +14%; net loss down 42% YoY; retired remaining note, now debt-free; gross margin improved to 90% from 77% YoY) but no exact ISO report date located, so omitted from catalysts per date requirement.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "pm",
@@ -641,10 +645,16 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
       "sharesOutstanding updated",
       "conflicts updated"
     ],

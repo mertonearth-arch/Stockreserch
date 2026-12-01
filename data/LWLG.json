@@ -8,12 +8,12 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket decliner on reported foundry integration delays",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T21:23:13.990Z",
+  "lastResearched": "2026-12-01T21:33:04.446Z",
   "fundamentals": {
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q3 2026 results already released 2026-11-10; a Q4/FY2026 report date has not been announced in sources reviewed"
+      "note": "a stale third-party estimate of 2026-11-18 conflicts with the company's own confirmed 2026-11-10 Q3 2026 call"
     },
     "marketCap": {
       "value": 463270000,
@@ -22,14 +22,13 @@
       "note": "Predates the 2026-11-23 price move; not recomputed against $2.92 for lack of a confirmed current share count."
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Not established in sources reviewed"
+      "value": 154100000,
+      "note": "approximate; consistent across Google Finance (154.08M), Fox Business and Motley Fool"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings — development-stage/pre-commercial company with recurring net losses (Q3 2026 net loss $7.2M)",
-      "asOf": "2026-11-23"
+      "note": "negative earnings"
     },
     "float": {
       "value": 151110000,
@@ -45,7 +44,8 @@
     "cash": {
       "value": 87800000,
       "asOf": "2026-09-30",
-      "note": "Cash, cash equivalents and marketable securities per Q3 2026 release (+27% vs 2025-12-31); company says this funds operations through March 2028."
+      "source": "Lightwave Logic Q3 2026 results",
+      "note": "cash, equivalents and marketable securities combined"
     },
     "debt": {
       "value": null,
@@ -65,26 +65,20 @@
         "period": "Q3 2026",
         "value": 38000,
         "yoy": 29
-      },
-      {
-        "period": "9M 2026",
-        "value": 99418,
-        "yoy": null
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 29
+      "pct": 29,
+      "note": "revenue remains immaterial at $38,000/quarter; pre-commercial, volume production now guided to begin in 2028"
     }
   },
   "price": {
-    "last": 2.92,
-    "changePct": 12.74,
-    "rvol": null,
-    "asOf": "2026-11-23",
-    "source": "StockInvest.us / StockAnalysis.com / Morningstar (mutually consistent readings)",
-    "note": "Previous close $2.59. No confirmed close located for Nov 24-27, 2026 despite additional search this pass."
+    "last": 4.9383,
+    "changePct": null,
+    "asOf": "2026-11-09",
+    "source": "Benzinga"
   },
   "catalysts": [
     {
@@ -100,6 +94,24 @@
       "headline": "Lightwave Logic fell on reports that foundry integration delays pushed expected volume production back to 2028",
       "impact": "-13% premarket",
       "source": "https://investing.com/news/stock-market-news/premarket-movers-coreweave-nvidia-rally-fossil-tandy-leather-jump-5018694"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Lightwave Logic Q3 2026: net loss widened 41% YoY to $7.2M; revenue rose 29% YoY to $38,000; R&D spend rose 49% YoY to $4.3M; cash/equivalents/marketable securities totaled $87.8M",
+      "source": "https://capital.com/en-au/news/lightwave-logic-q3-2026-net-loss-widens-41-to-7-2"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "guidance",
+      "headline": "Management now expects volume production to begin in 2028, a timeline push-out",
+      "source": "https://capital.com/en-au/news/lightwave-logic-q3-2026-net-loss-widens-41-to-7-2"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "commercial progress",
+      "headline": "Five customer programs reached prototype-to-final-product stage, including programs with Foxconn and Marvell",
+      "source": "https://capital.com/en-au/news/lightwave-logic-q3-2026-net-loss-widens-41-to-7-2"
     },
     {
       "date": "2026-11-10",
@@ -144,11 +156,28 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding remains unresolved: Companiesmarketcap/Macrotrends ~148.1M (dated Aug 2026 / Mar-2026 quarter-end) vs Fidelity 154,167,255 (undated) vs TipRanks 129,439,990 (appears stale, late 2025).",
-    "Could not independently re-verify the prior pass's logged '+12.74% move on 2026-11-23' as a distinct event, nor find any evidence of a new move specifically dated 2026-11-30 -- see notes."
+    "Market cap: dated snapshots show $1.11B (2026-03-13) and $1.14B (2026-08-17); undated snapshots show $1.034B, $1.06B, $610.50M and $682.96M — wide spread, most pre-date the stock's reported ~22% decline from 2026-10-06 to 2026-11-06",
+    "Short interest: Benzinga reports 19.85M shares short (16.3% of float) at a cited price of ~$1.44 (far below all other 2026 price readings, likely stale); MarketBeat separately reports 11.86% of float short citing a stale August 2025 earnings date"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "pm",
@@ -334,14 +363,19 @@
       "from": "daily"
     }
   ],
-  "notes": "No new catalyst or price move confirmed specifically for today (2026-11-30). The flagged move (dated 2026-11-23 on file) is directionally consistent with the broader post-Q3-earnings decline already on record (~$4.94 on 11-09 falling to ~$3.00-3.16 by 11-16/18) rather than a fresh event -- treating this pass as having found nothing new on the price-move front, while filling the float and short-interest gaps.",
+  "notes": "No reverse split indicated; wide price/mkt-cap spread appears to reflect stale aggregator snapshots from different months rather than a corporate action. Revenue remains immaterial, consistent with a pre-commercial materials company.",
   "lastPass": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "float updated",
-      "shortInterest updated",
+      "3 new catalyst(s)",
+      "pe updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "sharesOutstanding updated",
+      "cash updated",
       "conflicts updated"
     ],
     "tradingDay": true

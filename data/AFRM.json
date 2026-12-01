@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.515Z",
+  "lastResearched": "2026-12-01T21:33:04.455Z",
   "fundamentals": {
     "marketCap": {
-      "value": 23000000000,
-      "asOf": "2026-11-11",
-      "source": "Motley Fool (publicly traded shares only)"
+      "value": 24300000000,
+      "asOf": "2026-09-15",
+      "source": "Google Finance"
     },
     "float": {
       "value": null,
@@ -38,42 +38,49 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "not established this pass; GAAP profitability/trailing PE not confirmed"
+      "note": "sources disagree sharply (13.03 to 122.74 trailing, -37.16 to 131.23 forward across different dates) — not reliable enough to report a single figure"
     },
     "eps": [
       {
-        "period": "fiscal Q1 2027 (quarter ended ~2026-09-30)",
+        "period": "Q1 FY2027 (ended 2026-09-30)",
         "value": 0.47,
-        "basis": "non-GAAP",
-        "note": "beat consensus of $0.35; GAAP EPS reported elsewhere as $0.47-0.48 per shareholder letter coverage, sources vary"
+        "basis": "disputed — reported as both a GAAP-diluted miss and a non-GAAP beat across sources"
+      },
+      {
+        "period": "TTM (as of 2026-09-15)",
+        "value": 5.53,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "fiscal Q1 2027",
-        "value": 1262000000,
-        "yoy": null,
-        "note": "beat consensus of $1.22B; prior-year comparable revenue not found"
+        "period": "Q1 FY2027",
+        "value": 1260000000,
+        "yoy": 35
+      },
+      {
+        "period": "Q4 FY2026",
+        "value": 1170000000,
+        "yoy": null
       }
     ],
     "growth": {
-      "metric": "GMV YoY",
-      "period": "fiscal Q1 2027",
-      "pct": 34
+      "metric": "revenue YoY",
+      "period": "Q1 FY2027",
+      "pct": 35
     },
     "nextEarnings": {
-      "date": "2027-02-04",
+      "date": "2027-02-05",
       "confirmed": false,
-      "note": "unchanged TIKR estimate"
+      "note": "Gurufocus calendar estimate for fiscal Q2 2027"
     }
   },
   "price": {
-    "last": 59.44,
-    "changePct": -5.2,
-    "rvol": null,
-    "asOf": "2026-11-17",
-    "source": "Trefis / Benzinga (re-confirmed this pass)",
-    "note": "No quote newer than 2026-11-17 could be confirmed despite searching; a Trefis article dated 2026-11-18 ('What Sent Affirm Stock Lower On Tuesday?') exists but its body/figures could not be retrieved this pass."
+    "last": 72.09,
+    "changePct": null,
+    "asOf": "2026-09-15",
+    "note": "most recent dated snapshot found; likely stale for Dec 1",
+    "source": "Google Finance"
   },
   "catalysts": [
     {
@@ -163,6 +170,12 @@
     {
       "date": "2026-08-27",
       "type": "earnings",
+      "headline": "Fiscal Q4 2026 results: revenue ~$1.17B vs ~$1.11B estimate; stock jumped ~9% after-hours on the beat and FY27 outlook; adjusted EPS figures conflicting across sources",
+      "source": "https://stocktwits.com/news-articles/markets/equity/afrm-stock-jumps-9-percent-after-hours-on-q4-earnings-beat-heres-what-affirm-expects-in-fy-27/cZYo1tyRJqY"
+    },
+    {
+      "date": "2026-08-27",
+      "type": "earnings",
       "headline": "Reported fiscal Q4 2026 results (qtr ended 2026-06-30): revenue $1.17B (+33.0% YoY, beat ~$1.11B consensus); adjusted operating income +49% to $353.4M (30.3% margin vs 27.0%); guided Q1 FY2027 GMV $13.7-14.0B, revenue $1.19-1.22B; FY2027 revenue guided to ~$5.43B. EPS figure disputed (see fundamentals.eps).",
       "impact": "Shares rose 8.6% to $84.16 from $77.49",
       "source": "https://www.earningswhispers.com/epsdetails/AFRM ; https://www.zacks.com/stock/news/2982799"
@@ -189,10 +202,31 @@
       "sourceName": "Investrade market review"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap: $24.3B (2026-09-15) vs $25.95B (late Aug 2026)",
+    "Trailing/forward P/E unreconciled across five sources spanning Jan-Sept 2026",
+    "Q1 FY2027 EPS of $0.47 described both as beating a $0.35 non-GAAP estimate and missing a $0.86 estimate across different outlets"
+  ],
   "pendingFilings": [],
-  "notes": "Quiet pass. No genuinely new dated information found since the 2026-11-05 fiscal Q1 2027 earnings and the 2026-11-17 price level already on file.",
+  "notes": "Fiscal Q1 2027 GMV was $14.4B (+34% YoY, 12th straight quarter of >30% GMV growth); Affirm Card GMV nearly doubled to $3.3B, active cardholders more than doubled to 6.0M. Exact Q1 FY2027 release date not confirmed (believed early November 2026), omitted from catalysts per no-invented-date rule.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -636,10 +670,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

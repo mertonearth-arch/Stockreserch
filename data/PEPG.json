@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "up ~122.9% premarket on positive mid-stage DMD trial data",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.525Z",
+  "lastResearched": "2026-12-01T21:33:04.478Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -21,10 +21,10 @@
       "note": "Predates the Nov 13 offering close; now stale given ~25M new shares issued"
     },
     "sharesOutstanding": {
-      "value": 69260000,
-      "asOf": "2026-10-23 (pre-offering)",
-      "source": "Fox Business",
-      "note": "A post-offering count (adding the 25M new shares, or 28.75M if the underwriter option was exercised) was not located from a primary source this pass; not reported here as current per the no-invented-numbers rule."
+      "value": 69200000,
+      "asOf": "2026-10-23",
+      "source": "Fox Business / Google Finance / Simply Wall St",
+      "note": "pre-dates the Nov 11, 2026 priced offering of 25M new shares (plus up to 3.75M greenshoe); post-offering count not independently confirmed"
     },
     "shortInterest": {
       "value": 3900000,
@@ -35,8 +35,8 @@
     "cash": {
       "value": 104800000,
       "asOf": "2026-09-30",
-      "source": "PepGen Q3 2026 results release (2026-11-10)",
-      "note": "Company guided this (pre-offering) cash position to fund operations into 2028"
+      "source": "Q3 2026 earnings release",
+      "note": "company states this funds operations into 2028; does not yet include November 2026 offering proceeds"
     },
     "debt": {
       "value": null,
@@ -45,8 +45,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-20"
+      "note": "negative earnings"
     },
     "eps": [
       {
@@ -61,24 +60,24 @@
       }
     ],
     "growth": {
-      "metric": "cash runway / clinical progress",
-      "period": null,
+      "metric": "revenue YoY",
+      "period": "Q3 2026",
       "pct": null,
-      "note": "Pre-revenue clinical-stage company; runway extended into 2028 as of Q3 2026, and further extended by the Nov 2026 offering"
+      "note": "pre-revenue clinical-stage biotech"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03-04",
       "confirmed": false,
-      "note": "Q3 2026 was reported 2026-11-10; no Q4 2026 date located"
+      "note": "YCharts estimate"
     },
     "revenue": []
   },
   "price": {
     "last": 3.93,
-    "changePct": 2.61,
+    "changePct": null,
     "asOf": "2026-11-19",
-    "source": "AAII",
-    "note": "No confirmed closing price for the Nov 20-25, 2026 window was located this pass despite multiple searches (WebFetch to Yahoo/Finviz/MarketWatch/Nasdaq/AAII/Benzinga/StockTitan/SEC was blocked at the network layer this session — all returned DNS/connection failures). This Nov 19 AAII reading remains the most recent confirmed-dated figure. A same-day Kalkine intraday snapshot of $4.16 (+8.82%) is already flagged as an unreconciled conflict in the existing record."
+    "note": "stock spiked to $5.26 (+14.1%) on 2026-11-11 on offering/data news, then fell back below the $5.00 offering price",
+    "source": "AAII"
   },
   "catalysts": [
     {
@@ -87,6 +86,12 @@
       "headline": "PepGen closed its previously announced $125M public offering of 25,000,000 shares at $5.00/share",
       "impact": "",
       "source": "https://www.goodwinlaw.com/en/news-and-events/news/2026/11/announcements-lifesciences-goodwin-advises-pepgen-public-offering"
+    },
+    {
+      "date": "2026-11-11",
+      "type": "offering",
+      "headline": "PepGen priced public offering: 25,000,000 shares at $5.00/share (~$125M gross); underwriters granted a 30-day option for up to 3,750,000 additional shares; expected to close around Nov 13, 2026",
+      "impact": "dilutive financing; stock initially rose on combined data/financing news then fell back near/below the offering price"
     },
     {
       "date": "2026-11-11",
@@ -115,6 +120,12 @@
       "headline": "PepGen's lead candidate (PGN-EDO51, Duchenne muscular dystrophy program) reported to have achieved the highest splicing correction yet seen in its mid-stage trial, per aggregator coverage; underlying primary source (company release / trial data) not independently located this session.",
       "impact": "+122.9% premarket on ~29M shares",
       "source": "https://benzinga.com/trading-ideas/movers/26/11/63080101/why-sanmina-shares-are-trading-higher-by-around-19-here-are-20-stocks-moving-premarket"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026 results and new Phase 2 data for PGN-EDODM1 (myotonic dystrophy type 1); cash $104.8M as of Sept 30, 2026, guided to fund operations into 2028",
+      "source": "https://finviz.com/news/420311/pepgen-reports-phase-2-myotonic-dystrophy-trial-results-and-1048-million-cash-position"
     },
     {
       "date": "2026-11-10",
@@ -153,10 +164,27 @@
     }
   ],
   "conflicts": [
-    "No source located this pass with a clean, dated close for Nov 20 through Nov 25, 2026; the $3.93 (2026-11-19, AAII) figure is carried forward as the best-available dated price. Existing Nov 19 three-way conflict ($3.93 vs $3.94 vs $4.16) remains unresolved."
+    "Market cap: Fox Business $188.39M (2026-10-23, pre-offering) vs Yahoo/YCharts ~$301.98M (mid-Nov) vs Yahoo valuation table $350.46M (2026-11-12)",
+    "Shares outstanding figures range ~69.12M-69.26M depending on source/date, none reflect the Nov 11 share issuance"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -327,12 +355,20 @@
       "from": "daily"
     }
   ],
-  "notes": "Genuinely quiet this pass — no catalysts found dated after the 2026-11-13 offering close already on file. No company announcement located explaining any move between Nov 19 and Nov 25.",
+  "notes": "An unresolved U.S. clinical hold on part of the program was referenced in one source as a 'material issue' without further dated detail; Q3 2026 EPS/net-loss-per-share not found.",
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

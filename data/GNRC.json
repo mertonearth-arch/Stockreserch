@@ -7,22 +7,23 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 2,
-  "lastResearched": "2026-11-30T05:30:49.521Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-01T21:33:04.472Z",
   "fundamentals": {
     "marketCap": {
-      "value": 11550000000,
+      "value": 11250000000,
       "asOf": "2026-11-16",
-      "source": "financialcontent.com"
+      "source": "Ortex (last close $190.77)"
     },
     "float": {
-      "value": null,
-      "note": "not disclosed separately from shares outstanding"
+      "value": 57970000,
+      "asOf": "2026-11-11",
+      "source": "Fox Business"
     },
     "sharesOutstanding": {
-      "value": 59000000,
-      "asOf": "2026-10-26",
-      "note": "carried forward, consistent across sources"
+      "value": 58990000,
+      "asOf": "2026-11-16",
+      "source": "Ortex / Fox Business"
     },
     "shortInterest": {
       "value": null,
@@ -34,30 +35,38 @@
       "source": "SEC Form 8-K exhibit (carried forward)"
     },
     "debt": {
-      "value": 1400000000,
-      "asOf": "2026-03-31",
-      "note": "carried forward; conflicts with other sources (see prior pass's conflicts)"
+      "value": 1250000000,
+      "asOf": "2026-06-30",
+      "note": "net debt inferred from Yahoo enterprise value ($12.05B) vs mkt cap ($10.80B), not a direct balance-sheet figure"
     },
     "pe": {
-      "trailing": 35.87,
-      "forward": null,
-      "asOf": "2026-11-10",
-      "note": "carried forward"
+      "trailing": null,
+      "forward": 16.2,
+      "note": "forward figure computed from S&P consensus FY2026 adjusted EPS estimate of $11.75 and $190.75 price — not a directly published multiple",
+      "asOf": "2026-10-28"
     },
     "eps": [
       {
+        "period": "FY2025",
+        "value": 8.86,
+        "basis": "non-GAAP (adjusted, consensus baseline)"
+      },
+      {
         "period": "Q3 2026",
         "value": 2.54,
-        "basis": "Adjusted (non-GAAP)",
-        "note": "Beat estimates (consensus cited as $2.38 or $2.43 depending on source)"
+        "basis": "non-GAAP (adjusted)"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 1.83,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 1290000000,
-        "yoy": 16,
-        "note": "Missed the ~$1.32B consensus despite the YoY increase."
+        "yoy": 16
       }
     ],
     "growth": {
@@ -66,18 +75,16 @@
       "pct": 16
     },
     "nextEarnings": {
-      "date": "2027-02-09",
+      "date": "2027-02-10",
       "confirmed": false,
-      "note": "Conflicting unconfirmed estimates persist: FXEmpire projects Feb 9, 2027 (on file, unchanged); separate aggregator coverage (Fool/Zacks-linked) projects Feb 10, 2027 with consensus EPS ~$2.61 and revenue ~$1.4B. Neither is confirmed by company IR."
+      "note": "per Benzinga listing, not confirmed by a company press release"
     }
   },
   "price": {
-    "last": 204.9,
+    "last": 194,
     "changePct": null,
-    "rvol": null,
-    "asOf": "2026-11-18",
-    "source": "Charles Schwab (intraday, 2:45pm ET)",
-    "note": "No fresher dated close located this pass despite a dedicated search."
+    "asOf": "2026-11-11",
+    "note": "Benzinga closing price"
   },
   "catalysts": [
     {
@@ -99,6 +106,13 @@
       "headline": "Management reaffirms data-center backlog strength, says 2027 data-center revenue should well exceed $2 billion",
       "impact": "Reinforces the data-center growth narrative that has been driving the stock's 2026 re-rating.",
       "source": "Webull (\"Is Generac Holdings (GNRC) Fairly Valued Following Strong Earnings And Reaffirmed Guidance\")"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "earnings",
+      "headline": "Generac Q3 2026: adjusted EPS $2.54 (vs $2.38 est.) beat; GAAP EPS $1.83 (vs $1.12 prior year); net sales rose 16% YoY to a record $1.29B but missed revenue estimates (~$1.32-1.33B est.); C&I segment sales +28% to $552M; data-center product backlog reached ~$4.5B including a $2.4B supply agreement with Amazon.com for 2027-2028 deliveries; residential sales +9% to $743M; FY2026 net sales growth guidance maintained at mid-to-high teens",
+      "impact": "shares initially fell on the revenue miss despite the EPS beat (sources disagree on exact immediate price reaction)",
+      "source": "https://www.zacks.com/stock/news/3017552/generac-q3-earnings-beat-estimates-on-c-i-strength-revenues-miss"
     },
     {
       "date": "2026-10-28",
@@ -169,11 +183,32 @@
     }
   ],
   "conflicts": [
-    "nextEarnings date estimates for Q4/FY2026 differ by a day across aggregators: Feb 9, 2027 (FXEmpire) vs. Feb 10, 2027 (other aggregator coverage)."
+    "Market cap: Ortex $11.25B (2026-11-16) vs Fox Business $11.13B (2026-11-11) vs an undated StockStory figure of $11.44B",
+    "Immediate post-earnings share reaction: one source says shares fell ~1.5% to $190.75, another says shares rose 3.9%, a third cites a -15.26% move from Oct 29 to Nov 5 — not reconciled",
+    "Revenue vs consensus: Barchart cites $1.33B consensus, another source cites $1.32B — both exceed the reported $1.29B, confirming a miss but with a disputed exact figure"
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass -- no new dated catalyst found since the Nov 23 pass. Analyst price-target aggregation this pass (undated, not treated as a catalyst): consensus clusters around $283-293 across Google Finance (14 Buy/5 Hold/0 Sell, avg $293), Fox Business (avg ~$292.88 across 24 ratings), StockAnalysis (avg $283.88, 21 analysts), consistent with the Amazon data-center-backlog growth narrative already on file.",
+  "notes": "Data-center demand (Amazon agreement, C&I backlog) is the dominant forward catalyst disclosed. Analyst ratings/price targets excluded per no-opinions policy.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -520,10 +555,21 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

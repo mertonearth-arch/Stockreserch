@@ -8,18 +8,16 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover on a reported Q3 2026 turnaround to profitability",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.527Z",
+  "lastResearched": "2026-12-01T21:33:04.483Z",
   "fundamentals": {
     "nextEarnings": {
-      "date": "2027-03-03",
-      "confirmed": false,
-      "note": "Third-party estimate (Stockcircle); no official company date located."
+      "date": null,
+      "confirmed": false
     },
     "marketCap": {
-      "value": 21300000,
-      "asOf": "2026-08-26",
-      "source": "MarketChameleon",
-      "note": "Stale. A separate undated Yahoo Finance snapshot found this pass shows $23.23M, consistent with the higher $2.27 price, but is itself undated so not substituted as the dated figure -- see conflicts."
+      "value": 18600000,
+      "asOf": "2026-11-12",
+      "source": "Motley Fool"
     },
     "sharesOutstanding": {
       "value": 8067502,
@@ -33,13 +31,14 @@
     "cash": {
       "value": 5700000,
       "asOf": "2026-09-30",
-      "source": "Tandy Leather Factory 8-K / Q3 2026 earnings release (via search)"
+      "source": "Panabee, citing Q3 FY2026 release",
+      "note": "down ~65% YTD"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Trailing 12-month EPS not established; Q3 2026 alone returned to profit.",
-      "asOf": "2026-11-10"
+      "note": "negative trailing EPS (TTM -$0.20) despite a profitable Q3",
+      "asOf": "2026-11-12"
     },
     "eps": [
       {
@@ -51,6 +50,11 @@
         "period": "Q3 2025",
         "value": -0.17,
         "basis": "GAAP"
+      },
+      {
+        "period": "TTM (as of 2026-11-12)",
+        "value": -0.2,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
@@ -58,6 +62,10 @@
         "period": "Q3 2026",
         "value": 18500000,
         "yoy": 7.3
+      },
+      {
+        "period": "Q3 2025",
+        "value": 17300000
       }
     ],
     "growth": {
@@ -77,10 +85,8 @@
   "price": {
     "last": 2.27,
     "changePct": null,
-    "rvol": null,
     "asOf": "2026-11-12",
-    "source": "Motley Fool / Yahoo Finance (via search)",
-    "note": "No confirmed quote newer than 2026-11-12 located this pass despite searching; results returned only undated or stale late-October snapshots. Carried forward unchanged from the existing record."
+    "source": "Motley Fool"
   },
   "catalysts": [
     {
@@ -96,6 +102,12 @@
       "headline": "Tandy Leather reported a sharp turnaround in third-quarter (2026) profitability, per aggregator coverage; specific figures not independently located this session (Q3 2025 a year earlier had shown a $1.4M net loss)",
       "impact": "+10.7% premarket",
       "source": "https://investing.com/news/stock-market-news/premarket-movers-coreweave-nvidia-rally-fossil-tandy-leather-jump-5018694"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Tandy Leather Factory Q3 FY2026 (ended Sept 30, 2026): revenue $18.5M (+7.3% YoY) vs $17.3M prior year; returned to profit with EPS $0.06 vs -$0.17 prior year; gross margin up ~350bps to 62.4%; opened a new store in Charleston, SC; cash fell ~65% YTD to $5.7M; shares reportedly rose on the print",
+      "source": "https://www.quiverquant.com/news/Tandy+Leather+Factory+Reports+%2418.5+Million+Third-Quarter+Revenue"
     },
     {
       "date": "2026-11-10",
@@ -126,9 +138,30 @@
       "source": "https://www.sec.gov/Archives/edgar/data/0000909724/000114036126043052/ef20085096_ex99-1.htm"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap: Motley Fool $18.60M (2026-11-12) vs Yahoo Finance (SG) $17.78M (2026-10-30) vs Investing.com $20.93M at price $2.555 (~early Oct 2026)",
+    "Q3 FY2026 revenue growth: most sources report $18.5M/+7.3% YoY, but LeatherBiz reports revenue roughly flat at ~$18M/+1.5% YoY for the same quarter",
+    "52-week range: Yahoo Finance (US) lists $2.56-$5.48, above the most recently reported price of $2.27 — likely a stale/uncalculated range rather than a reverse split, since the move is a continued decline to new lows"
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -282,12 +315,21 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet PM full pass: no new dated catalysts found beyond the Nov 10-12 Q3 2026 earnings/rally sequence already on file. No insider buying or selling located in reviewed sources (one undated aggregator snapshot says none in the trailing 90 days). Fundamentals and catalysts left unchanged; only price was re-checked (no newer confirmed figure found).",
+  "notes": "Part of the YoY improvement attributed by the company and Zacks to a one-time prior-year distribution-center closure and nonrecurring tariff refunds in the current quarter; growth rate may not be a clean run-rate comparison. Shares outstanding, float, debt, short interest not found as directly-reported figures.",
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

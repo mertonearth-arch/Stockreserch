@@ -8,13 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T21:23:13.987Z",
+  "lastResearched": "2026-12-01T21:33:04.441Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "Sources disagree ($23.43B Motley Fool vs $23.08B Equibles vs $21.97B TipRanks, the last apparently stale) — not reconciled."
+      "value": 22840000000,
+      "asOf": "2026-11-10",
+      "source": "Fox Business"
     },
     "float": {
       "value": null,
@@ -43,17 +42,22 @@
       "note": "Long-term debt including current maturities; plus $1.804B current portion and $190M line-of-credit separately listed"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 6.3,
       "forward": null,
-      "note": "Company is profitable, but a reconciled trailing-twelve-month EPS basis was not located this pass (only full fiscal-year and single-quarter figures found, not a TTM roll-up); FY2026 core EPS guidance of $5.90-$6.20 was reaffirmed with Q3 2026 results",
-      "asOf": "2026-10-29"
+      "note": "trailing figure conflicts with other dated snapshots, see conflicts",
+      "asOf": "2026-11-10"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": 1.92,
-        "basis": "core (non-GAAP)",
-        "note": "GAAP EPS was $1.88 for the quarter. Core EPS down from $2.34 in Q3 2025, mainly due to a $0.55 one-time true-up from the SCE GRC final decision in the year-ago quarter."
+        "period": "TTM (as of 2026-11-10)",
+        "value": 9.45,
+        "basis": "unclear (GAAP vs core not specified)"
+      },
+      {
+        "period": "Q2 2026",
+        "value": 1.54,
+        "basis": "unclear",
+        "note": "beat estimate of $1.21"
       }
     ],
     "revenue": [
@@ -71,22 +75,20 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -15,
-      "note": "Revenue missed consensus (estimates ranged $5.34B-$5.53B across sources) even as core EPS beat ($1.92 vs ~$1.81-$1.83 consensus); FY2026 core EPS guidance of $5.90-$6.20 and 5-7% annual core EPS growth target through 2030 were both reaffirmed"
+      "pct": null,
+      "note": "actual Q3 2026 revenue YoY not found; only a Q4 2026 analyst revenue estimate ($4.89B) was found"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-16",
       "confirmed": false,
-      "note": "Q3 2026 already reported (2026-10-29); Q4/FY2026 date not yet announced. Prior-year Q4/FY results were reported in mid-to-late February, suggesting a similar window for FY2026, but this is inference, not a confirmed date."
+      "note": "FXEmpire estimate; last year's Q4 report was 2026-02-18"
     }
   },
   "price": {
-    "last": 60.17,
-    "changePct": 0.3,
-    "rvol": null,
-    "asOf": "2026-11-13",
-    "source": "AAII",
-    "note": "No reconciled close newer than 2026-11-13 found; only stale snapshots (e.g., a Sept 4 Coinglass figure) turned up, not usable as current. RVOL not statable."
+    "last": 60.15,
+    "changePct": null,
+    "asOf": "2026-11-10",
+    "source": "Fox Business"
   },
   "catalysts": [
     {
@@ -109,6 +111,13 @@
       "headline": "Deadline for the Wildfire Recovery Compensation Program, which had issued over 3,200 offers totaling ~$1.1B as of October 2026 (its strongest month to date)",
       "impact": "Ongoing wildfire-liability resolution milestone",
       "source": "https://www.webull.com/news/15721344756229120"
+    },
+    {
+      "date": "2026-11-15",
+      "type": "regulatory",
+      "headline": "Constitutional deadline for California legislature to act on a wildfire liability reform/cap bill; legislature had not advanced Gov. Newsom's proposal as of September 2026",
+      "impact": "If reform is not achieved in 2026, management said the effort continues into 2027, prolonging liability-cap uncertainty",
+      "source": "https://www.utilitydive.com/news/wildfire-reform-sce-edison-international-earnings/873322/"
     },
     {
       "date": "2026-11-15",
@@ -213,6 +222,13 @@
       "type": "analyst action",
       "headline": "Jefferies downgrade to Sell, price target cut to $42",
       "impact": "negative"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "litigation/liability",
+      "headline": "SCE had recorded $1.8 billion in losses related to Eaton Fire settlements as of Sept 30, 2026, per Q3 2026 10-Q",
+      "impact": "SCE and EIX named in ~2,000 lawsuits from ~38,000 plaintiffs over the 2025 Eaton Fire",
+      "source": "https://www.utilitydive.com/news/eix-california-utilities-credit-rating-wildfire-earnings/819026/"
     },
     {
       "date": "2026-09-30",
@@ -329,11 +345,31 @@
     }
   ],
   "conflicts": [
-    "Market cap: prior unresolved conflict persists ($23.43B vs $23.08B vs $21.97B across sources); new readings this pass ($22.84B at $60.15/share on 2026-11-10; $21.17B and $22.83B from undated/mid-September Google Finance snapshots) do not resolve it."
+    "Market cap: Fox Business ~$22.84B at $60.15 (2026-11-10) vs other undated snapshots ranging ~$21B-$29B",
+    "Trailing P/E: Fox Business 6.30 (2026-11-10) vs other undated snapshots ranging 5.6-8.2"
   ],
-  "pendingFilings": [],
-  "notes": "Wildfire Recovery claim-filing deadline confirmed accurate for today, with added detail (18,200+ filers as of Nov 13; separate Jan 2028 litigation deadline; bellwether trial 2027-03-08). TTM GAAP EPS / trailing P/E still not established -- only quarterly and full-year figures found, no clean TTM roll-up this pass.",
+  "pendingFilings": [
+    "First jury trial tied to Eaton Fire litigation reportedly set for January 2027 (secondary report, not independently confirmed)"
+  ],
+  "notes": "Full annual EPS breakdown, float, short interest, cash and debt not found this pass. Analyst price targets found in search results were excluded per no-ratings policy.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "pm",
@@ -807,12 +843,17 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "2 new catalyst(s)",
+      "pe updated",
       "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "new filing(s)",
       "conflicts updated"
     ],
     "tradingDay": true

@@ -8,7 +8,7 @@
   "addedOn": "2026-10-30",
   "addedReason": "Q3 2026 earnings beat drove a ~23% premarket move on 2026-10-30 (day after the print); regular-session confirmation not independently verified this pass.",
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.524Z",
+  "lastResearched": "2026-12-01T21:33:04.476Z",
   "fundamentals": {
     "revenue": [
       {
@@ -21,7 +21,12 @@
       {
         "period": "Q3 2026",
         "value": 0.2,
-        "basis": "GAAP (diluted)"
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 0.35,
+        "basis": "non-GAAP"
       }
     ],
     "growth": {
@@ -30,10 +35,9 @@
       "pct": 12
     },
     "sharesOutstanding": {
-      "value": 36890000,
-      "asOf": "2026-11-13",
-      "source": "massive.com",
-      "note": "Consistent with the 36.85M already on file"
+      "value": 36850000,
+      "asOf": "2026-10-23",
+      "source": "Fox Business / Fidelity"
     },
     "shortInterest": {
       "value": null,
@@ -49,20 +53,21 @@
       "value": null
     },
     "pe": {
-      "trailing": null,
+      "trailing": 10.59,
       "forward": null,
-      "note": "Conflicting trailing P/E found previously; no reliable current forward P/E located",
-      "asOf": "2026-11-18"
+      "note": "Fidelity's same-period snapshot showed 11.66 instead",
+      "asOf": "2026-10-23"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-25",
       "confirmed": false,
-      "note": "FY2026 results would typically follow around Feb 2027; still not announced"
+      "note": "estimated by analogy to prior year"
     },
     "marketCap": {
-      "value": 823120000,
-      "asOf": "2026-11-13",
-      "source": "massive.com"
+      "value": 695400000,
+      "asOf": "2026-10-23",
+      "source": "Fox Business",
+      "note": "predates the November price move to ~$22"
     },
     "float": {
       "value": null
@@ -71,12 +76,15 @@
   "price": {
     "last": 22.05,
     "changePct": -2.99,
-    "rvol": null,
     "asOf": "2026-11-17",
-    "source": "AAII (carried forward from prior pass)",
-    "note": "No newer confirmed price found this pass; search returned only an internally inconsistent $20.15 figure (financialcontent, timestamped 10/29/26 but with mismatched bid/ask) and other undated snapshots ($10.69-$17.85 range) not usable as a current reading."
+    "note": "two AAII snapshots for the same day gave $22.000 and $22.050"
   },
   "catalysts": [
+    {
+      "date": "2026-11-13",
+      "type": "dividend",
+      "headline": "Dividend record date (payable 2026-12-04)"
+    },
     {
       "date": "2026-11-13",
       "type": "dividend",
@@ -88,6 +96,12 @@
       "type": "analyst action",
       "headline": "B. Riley raised its price target on OneSpan to $32 from $22, kept Buy rating",
       "source": "MarketBeat headline (via WebSearch)"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "earnings",
+      "headline": "OneSpan Q3 2026: revenue $63.9M (+12% YoY from $57.1M); non-GAAP EPS $0.35 (vs $0.33 PY, beat consensus) and GAAP EPS $0.20 (vs $0.17 PY); FY2026 revenue guidance raised to $254M-$258M from $248M-$252M; adjusted EBITDA guidance raised to $72M-$76M from $67M-$71M; ARR guidance raised to $197M-$201M from $194M-$198M",
+      "source": "https://www.financialcontent.com/article/bizwire-2026-10-29-onespan-reports-third-quarter-2026-financial-results"
     },
     {
       "date": "2026-10-29",
@@ -122,9 +136,28 @@
       "source": "Webull / company announcement (via WebSearch)"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Trailing P/E: Fox Business 10.59 vs Fidelity 11.66 for similar-period snapshots",
+    "Market cap/price: early-2026 Yahoo snapshots showed mkt cap ~$407.6M-$420.6M vs late-Oct 2026 Fox/Fidelity ~$695.4M, reflecting a large share-price run-up (52-week range ~$10-$20.7 per one source, but AAII's November data shows highs near $25.88)"
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -369,12 +402,20 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated catalyst found beyond the Oct 29 earnings and Nov 13 dividend declaration already on file. No newer confirmed price located this pass.",
+  "notes": "TTM EPS of $1.81 cited by Fox Business could not be confirmed as GAAP or non-GAAP basis. FY2024/FY2025 EPS and float/short-interest data not found this pass.",
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

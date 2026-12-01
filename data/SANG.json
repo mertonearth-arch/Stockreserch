@@ -8,11 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.526Z",
+  "lastResearched": "2026-12-01T21:33:04.481Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Not found; deal enterprise value (~$204M) remains the disclosed reference figure."
+      "value": 123020000,
+      "asOf": "2026-06-26",
+      "source": "Yahoo Finance"
     },
     "float": {
       "value": 24020000,
@@ -20,8 +21,9 @@
       "note": "Unchanged this pass."
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Not found this pass."
+      "value": 33280000,
+      "asOf": "2026-06",
+      "source": "ROIC.ai"
     },
     "shortInterest": {
       "value": null,
@@ -36,49 +38,50 @@
     "debt": {
       "value": 22200000,
       "asOf": "2026-09-30",
-      "source": "Sangoma Q1 FY2027 results (6-K)"
+      "source": "Sangoma Q1 FY2027 earnings release",
+      "note": "down from $42.8M prior year"
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "Not found this pass",
-      "asOf": "2026-11-19"
+      "forward": 121.95,
+      "note": "negative trailing earnings; forward PE reflects depressed forward earnings, not a meaningful multiple",
+      "asOf": "2026-06-26"
     },
     "eps": [
       {
-        "period": "Q1 FY2026",
-        "value": -0.08,
-        "basis": "GAAP diluted"
-      },
-      {
         "period": "Q1 FY2027",
         "value": -0.09,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q1 FY2026",
+        "value": -0.08,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q1 FY2027",
-        "value": 50100000,
-        "yoy": -1,
-        "note": "vs $50.3M in Q1 FY2026"
+        "value": 50100000
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q1 FY2027",
-      "pct": -1
+      "pct": null,
+      "note": "exact YoY% not located; free cash flow grew 115% YoY to $6.9M per the company's Nov 5, 2026 release"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Unchanged: guidance/earnings calls suspended pending the BRC Group Holdings acquisition."
+      "note": "company suspended guidance and earnings calls due to pending acquisition by BRC Group Holdings"
     }
   },
   "price": {
-    "last": 4.77,
-    "asOf": "2026-11-13",
-    "note": "No newer confirmed, dated price located this pass."
+    "last": 3.9,
+    "changePct": null,
+    "asOf": "2026-08-17",
+    "source": "Benzinga"
   },
   "catalysts": [
     {
@@ -87,6 +90,12 @@
       "headline": "Sangoma filed its management information circular for the special shareholder meeting to approve the BRC Group Holdings plan of arrangement; shareholders of record as of Nov 3, 2026 are entitled to vote.",
       "impact": "Procedural step toward closing the pending acquisition; special meeting appears scheduled around Nov 17, 2026, though an exact meeting date/result was not confirmed.",
       "source": "https://finviz.com/news/420952/sangoma-technologies-corporation-files-management-information-circular-for-its-special-meeting-of-shareholders-to-approve-proposed-plan-of-arrangement-with-brc-group-holdings-inc"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Sangoma Q1 FY2027 (ended Sept 30, 2026): revenue $50.1M, gross profit $35.0M (70% margin), net loss $2.9M (-$0.09/sh) vs $2.6M (-$0.08/sh) prior year; Adjusted EBITDA $7.3M (15% of revenue); free cash flow $6.9M (+115% YoY); total debt cut to $22.2M from $42.8M; churn 1.22%; no guidance or earnings call given pending M&A",
+      "source": "WebSearch snippets (Panabee, company release via BusinessWire)"
     },
     {
       "date": "2026-11-05",
@@ -124,6 +133,12 @@
     {
       "date": "2026-09-28",
       "type": "M&A",
+      "headline": "Sangoma agreed to be acquired by BRC Group Holdings in a deal valuing the company at an enterprise value of approximately US$204 million; close expected early 2027",
+      "source": "WebSearch snippet (Futurum Group / Panabee)"
+    },
+    {
+      "date": "2026-09-28",
+      "type": "M&A",
       "headline": "BRC Group Holdings agreed to acquire Sangoma Technologies at an enterprise value of approximately $204M (C$289M); Sangoma holders to receive $4.925 cash plus 0.04767 of a BRC share per Sangoma share (Sangoma shareholders would hold ~4% of BRC post-close); both boards unanimously approved; deal expected to close early 2027, after which Sangoma delists from TSX and Nasdaq",
       "impact": "Establishes full deal terms, supersedes the prior vague 'pending BRC Group Holdings acquisition' references on file",
       "source": "https://secure.businesswire.com/news/home/20260928333255/en/Sangoma-Technologies-Corporation-Enters-into-Definitive-Agreement-to-be-Acquired-by-BRC-Group-Holdings-Inc."
@@ -144,17 +159,32 @@
     }
   ],
   "conflicts": [
-    "Current share price still unconfirmed with a reliable date: ~$4.77-$4.95 (various undated sightings this pass) vs the deal's implied ~$5.225/share value set at the 2026-09-28 announcement."
+    "Price: Benzinga $3.90 (2026-08-17) vs Tickeron $3.94 (2026-08-01) vs Tickergate previous close $5.44 (undated)",
+    "Market cap: Value Research $120M (2026-06-12) vs Yahoo Finance $123.02M (2026-06-26) vs Macrotrends ~$140M (2026-07-16) vs StockAnalysis $156.19M (2026-01-28, older)",
+    "EPS: a Zacks/Yahoo Finance article reports a Q1 FY2027 loss of $0.06/share vs a $0.04 consensus, conflicting with the company's own release reporting $0.09/share loss"
   ],
-  "pendingFilings": [
-    {
-      "date": "2026-12-08",
-      "type": "shareholder vote",
-      "description": "Special meeting of Sangoma shareholders (record date 2026-11-03) to vote on the statutory plan of arrangement with BRC Group Holdings, Inc. Requires 2/3 of votes cast plus a simple majority excluding MI 61-101-interested shares. Date confirmed via the Nov 11, 2026 management information circular, resolving the file's prior approximate ('~Nov 17, 2026') estimate."
-    }
-  ],
-  "notes": "Special-meeting date for the BRC Group Holdings acquisition vote is now confirmed as 2026-12-08, 10:00am, superseding the file's prior unconfirmed ~Nov 17 estimate. No other news located dated after the 2026-11-11 management information circular filing already on file; deal terms and closing timeline (early 2027) are otherwise unchanged.",
+  "pendingFilings": [],
+  "notes": "Pending acquisition by BRC Group Holdings (announced 2026-09-28, ~$204M EV, expected close early 2027) makes this effectively a deal-arbitrage situation; company has stopped giving guidance/earnings calls. Float, cash, short interest not established.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -405,10 +435,21 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

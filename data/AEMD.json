@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.515Z",
+  "lastResearched": "2026-12-01T21:33:04.454Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -19,17 +19,17 @@
       "note": "not disclosed in sources reviewed"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Still not established with confidence. This pass found a company 8-K estimate of only ~649,914 shares outstanding immediately after the Aug 2026 1-for-5 reverse split, but that figure is now stale given subsequent dilution/merger-related issuances and is not used as current."
+      "value": 1604095,
+      "source": "Fidelity, corroborated by Fox Business/Motley Fool at ~1.60M"
     },
     "shortInterest": {
       "value": null,
       "note": "not retrieved this pass"
     },
     "cash": {
-      "value": 6487000,
-      "asOf": "2026-09-30",
-      "source": "Aethlon Medical Q2 FY2027 press release (via Barchart/Securities.io), up from $5,026,000 at 2026-03-31"
+      "value": 4930000,
+      "asOf": "2026-06-30",
+      "source": "Company press release (Q1 FY2027 results, released 2026-08-13)"
     },
     "debt": {
       "value": null,
@@ -38,40 +38,38 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (pre-revenue clinical-stage biotech)"
+      "note": "negative earnings; clinical-stage, no profitability",
+      "asOf": "2026-08-13"
     },
     "eps": [
       {
-        "period": "FY2026 (ended 2026-03-31)",
-        "value": null,
-        "basis": "GAAP",
-        "note": "loss confirmed but per-share figure not retrieved"
+        "period": "Q1 FY2027 (ended 2026-06-30)",
+        "value": -4.02,
+        "basis": "GAAP"
       },
       {
-        "period": "Q2 FY2027 (ended 2026-09-30)",
-        "value": null,
-        "basis": "GAAP",
-        "note": "reported 2026-11-12 per catalysts on file; per-share figure still not retrieved"
+        "period": "Q1 FY2026 (ended 2025-06-30)",
+        "value": -42.42,
+        "basis": "GAAP"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "cash balance change since prior fiscal year-end",
-      "period": "2026-03-31 to 2026-09-30",
-      "pct": 29.1
+      "metric": "net loss YoY (narrowing)",
+      "period": "Q1 FY2027",
+      "pct": -12
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-11",
       "confirmed": false,
-      "note": "Q2 FY2027 (quarter ended 2026-09-30) was already reported 2026-11-12 per catalysts on file; next would be Q3 FY2027, ~Feb 2027, not yet dated."
+      "note": "Motley Fool estimate, likely Q3 FY2027"
     }
   },
   "price": {
-    "last": 5.55,
-    "changePct": 1.1,
-    "rvol": 0.3,
-    "asOf": "2026-11-10",
-    "note": "No newer dated quote located this pass; carried forward unchanged. Search budget for this batch was exhausted before a fresh price could be confirmed."
+    "last": null,
+    "changePct": null,
+    "asOf": "2026-09-27",
+    "note": "Sept 27, 2026 range was $5.00-$5.46 (Benzinga) but other undated sources show $1.77-$2.26 — possible reverse-split distortion"
   },
   "catalysts": [
     {
@@ -152,6 +150,12 @@
     {
       "date": "2026-08-13",
       "type": "earnings",
+      "headline": "Q1 FY2027 results: net loss narrowed 12% YoY to $1.55M (-$4.02/share) from $1.76M (-$42.42/share); opex down 11.9% to ~$1.6M; cash $4.93M at June 30, 2026",
+      "source": "https://www.aethlonmedical.com/news-media/press-releases/detail/528/aethlon-medical-reports-q1-fiscal-2027-results-and-progress"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "earnings",
       "headline": "Q1 FY2027 results (qtr ended 2026-06-30): zero revenue, GAAP loss $4.02/share vs $4.05 consensus, opex down 11.9% YoY to ~$1.6M, cash $4.93M",
       "impact": "shares reported up ~37.8% premarket",
       "source": "aggregator coverage (Benzinga/BioPharmaWatch)"
@@ -204,10 +208,31 @@
       "source": "https://seekingalpha.com/pr/20398581"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap: $4.48M (Benzinga, 2026-09-27) vs $8.10M (Motley Fool, stale ~Oct 2025) vs $1.771M (Yahoo, undated)",
+    "Price: $5.00-$5.46 (2026-09-27) vs $2.26 (undated) vs $1.910 (2026-06-05) — large swings suggest a reverse split or stale data, no ratio confirmed",
+    "EPS: Q1 FY2027 -$4.02/share vs Q1 FY2026 -$42.42/share implies a ~10x change in share count between periods, not reconciled"
+  ],
   "pendingFilings": [],
-  "notes": "Quiet pass. No new dated news found beyond the Q2 FY2027 earnings (2026-11-12) and North Immunology merger (agreed 2026-09-17, targeting Q1 2027 close) already on file; no merger-progress update located.",
+  "notes": "Clinical-stage, essentially pre-revenue (Hemopurifier blood-filtration device), FDA Breakthrough Device Designation previously granted for oncology and life-threatening viral infection indications. Going-concern language has appeared in disclosures.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -612,10 +637,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

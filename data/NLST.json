@@ -8,13 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-30T05:30:49.523Z",
+  "lastResearched": "2026-12-01T21:33:04.474Z",
   "fundamentals": {
     "marketCap": {
       "value": 1770000000,
       "asOf": "2026-08-21",
-      "source": "equibles.com",
-      "note": "Likely stale given subsequent settlements and chip-sector selloff; no newer figure found this pass"
+      "source": "Equibles (close $5.07, 349.58M shares)"
     },
     "float": {
       "value": null,
@@ -23,13 +22,12 @@
     "sharesOutstanding": {
       "value": 349580000,
       "asOf": "2026-08-21",
-      "source": "equibles.com"
+      "source": "Equibles"
     },
     "shortInterest": {
       "value": 36400000,
       "asOf": "2026-08-21",
-      "source": "equibles.com",
-      "note": "21.1 days to cover; a 2026-08-03 reading gave 11.50% of float instead"
+      "source": "Equibles (10.4% of float, 21.1 days to cover, described as falling)"
     },
     "cash": {
       "value": null,
@@ -42,15 +40,14 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Q3 2026 net income positive ($85.4M) but driven by one-time license revenue; no reliable multiple found",
-      "asOf": "2026-11-13"
+      "note": "Q3 2026 EPS was lifted by a one-time ~$44M income tax benefit, making a clean multiple unavailable"
     },
     "eps": [
       {
         "period": "Q3 2026",
         "value": 0.22,
         "basis": "GAAP",
-        "note": "Aided by a roughly $44M tax benefit"
+        "note": "includes a roughly $44M one-time income tax benefit; not a clean operating figure"
       }
     ],
     "revenue": [
@@ -61,23 +58,20 @@
       }
     ],
     "growth": {
-      "metric": "net sales YoY",
+      "metric": "revenue YoY",
       "period": "Q3 2026",
       "pct": 149
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "Q3 2026 already reported ~2026-11-10; Q4/FY2026 date not yet announced."
+      "confirmed": false
     }
   },
   "price": {
-    "last": 4.07,
+    "last": 4.105,
     "changePct": null,
-    "rvol": null,
-    "asOf": "2026-11-25",
-    "source": "Robinhood (intraday)",
-    "note": "Same-day intraday reading; day range $3.88-$4.20, volume approximately 899K shares. Source notes NLST is not currently listed on a national exchange (OTC). No confirmed closing print or day-over-day percent change independently established this pass."
+    "asOf": "2026-11-26",
+    "note": "Investing.com (prior close $4.245); traded OTC (OTCQB)"
   },
   "catalysts": [
     {
@@ -191,6 +185,12 @@
     },
     {
       "date": "2026-08-12",
+      "type": "legal",
+      "headline": "Netlist initiated new ITC legal proceedings seeking exclusion and cease-and-desist orders against Micron, Supermicro, HPE, and Lenovo over AI memory patents",
+      "source": "https://www.barchart.com/story/news/3801351/netlist-files-patent-infringement-action-against-micron-in-the-u-s-international-trade-commission"
+    },
+    {
+      "date": "2026-08-12",
       "type": "litigation",
       "headline": "Netlist filed new patent infringement action against Micron at the ITC over DDR5 RDIMM/MRDIMM patents (also naming Supermicro, HPE, Lenovo in a related California case)",
       "source": "placera.se press release; barchart.com"
@@ -222,6 +222,12 @@
       "source": "storagenewsletter.com/2026/07/02"
     },
     {
+      "date": "2026-06-17",
+      "type": "legal",
+      "headline": "Netlist initiated new legal proceedings against Samsung and expanded its existing action against Google over AI memory patents",
+      "source": "https://www.barchart.com/story/news/2527272/netlist-expands-legal-action-against-samsung-and-google-for-infringement-of-new-ai-memory-patents"
+    },
+    {
       "date": "2026-04-21",
       "type": "litigation",
       "headline": "Markman hearing held in Netlist's ITC investigation against Samsung (DDR5 memory modules / HBM patents); company was awaiting the Markman order afterward",
@@ -236,11 +242,31 @@
     }
   ],
   "conflicts": [
-    "The 2026-11-25 intraday reading of $4.07 (Robinhood) sits well below other recent-dated figures found this pass: $6.99 (ChartExchange, 2026-10-28), $6.015 (Investing.com, 2026-10-22), $3.82 (Google Finance, undated 'Aug 6' close) -- a large, unreconciled spread across sources and dates."
+    "Shares outstanding: Equibles 349.58M (2026-08-21) vs 333.32M (2026-07-23) vs StockAnalysis 317.92M (undated)",
+    "Price/market cap: Equibles $5.07/$1.77B (2026-08-21) vs $2.48/$826.63M (2026-07-23) vs Investing.com $4.105 (2026-11-26)",
+    "Short interest trend direction conflicts between two Equibles snapshots dated close together"
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found this pass beyond what is already on file (SK hynix licensing remains an unsigned, verbally-indicated talk per the CEO's Nov 10 earnings-call remarks already on record). Price remains difficult to pin down across sources; this pass's best-dated figure is a same-day (2026-11-25) intraday Robinhood quote of $4.07, reported with the same reconciliation caveats as prior passes.",
+  "notes": "Q3 2026 results (quarter ended 2026-09-26) came after settlement/licensing agreements with Samsung and Micron; management guided Q4 2026 operating income and product sales substantially higher, combined Samsung/Micron license revenue expected around $73M/quarter starting Q4 2026, with a possible SK Hynix licensing deal in progress (CEO hint, unconfirmed). Exact Q3 2026 earnings date and the Micron settlement's dollar value/date not confirmed.",
   "history": [
+    {
+      "date": "2026-12-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-11-30",
       "run": "am",
@@ -632,10 +658,20 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-30",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-01",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
