@@ -4,40 +4,46 @@
   "sector": "Healthcare (biotechnology)",
   "theme": "Biotech Catalyst",
   "themeLabel": "story stock",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": "2026-11-06",
   "addedReason": "First-ever FDA product approval (VOCERYQ, accelerated approval) sent shares sharply higher this week off a 52-week-low base; surfaced in this pass's closing-movers sweep",
   "quietRuns": 0,
-  "lastResearched": "2026-11-25T21:17:33.534Z",
+  "lastResearched": "2026-12-02T21:23:48.356Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Not established — stockanalysis.com/Finviz/Yahoo blocked or returned stale snapshots; no reliable current figure."
+      "value": 329660000,
+      "asOf": "2026-11-20",
+      "source": "Massive.com"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Conflicting figures (82.27M, 81.59M, 103.40M, pre-offering 69.44M); no reconciled post-offering total found."
+      "value": 103397518,
+      "asOf": "2026-08-10",
+      "source": "10-Q cover page"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Clinical-stage biotech, negative earnings"
+      "note": "negative earnings",
+      "asOf": "2026-11"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "Q3 2026 already reported Nov 10, 2026; Q4/FY2026 date not announced."
+      "confirmed": false
     },
     "cash": {
       "value": 48400000,
       "asOf": "2026-09-30",
-      "source": "Company Q3 2026 release (via finviz/biopharmawatch)",
-      "note": "Excludes ~$80.5M net proceeds from the Nov 2026 public offering and ~$10.9M from warrant exercises received after quarter-end, both cited as additions to the cash runway."
+      "source": "INOVIO Q3 2026 earnings release (excludes ~$80.5M Nov 2026 offering and $10.9M warrant-exercise proceeds received after quarter-end)"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -0.87,
+        "period": "FY2024",
+        "value": -3.95,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -1.81,
         "basis": "GAAP"
       },
       {
@@ -47,34 +53,44 @@
       }
     ],
     "growth": {
-      "metric": "cash runway / net proceeds raised",
-      "period": "Nov 2026 offering",
-      "pct": null,
-      "note": "Pre-revenue clinical-stage company; raised ~$75M gross (~$80.5M net) via Nov 2026 public offering."
+      "metric": "cash burn / pipeline milestone",
+      "period": "Q3 2026",
+      "pct": null
     },
     "shortInterest": {
-      "value": 21300000,
-      "asOf": "2026-10-15",
-      "note": "FINRA settlement-date figure; reported variably as 22.2%, 18.6%, 19.3% of float across sources."
+      "value": 19.34,
+      "asOf": "2026-09-30",
+      "source": "5.29 days to cover; a separate tracker shows 21.3M shares short for 2026-10-15 settlement"
     },
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q3 2026",
+        "value": 300000,
+        "yoy": null
+      }
+    ],
     "float": {
-      "value": null,
-      "note": "Not disclosed"
+      "value": 82570000,
+      "asOf": "2026 (undated)",
+      "source": "Equibles/stock tracker"
     },
     "debt": {
       "value": null
     }
   },
   "price": {
-    "last": 1.67,
-    "changePct": null,
+    "last": 1.76,
+    "changePct": 2.92,
     "rvol": null,
-    "asOf": "2026-11-17",
-    "source": "Benzinga quote page",
-    "note": "No fresher dated close located this pass."
+    "asOf": "2026-11-20"
   },
   "catalysts": [
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $0.3M (collaboration only), GAAP net loss $49.2M ($0.50/sh, incl. $26.9M non-cash warrant fair-value loss); cash $48.4M at 9/30/26 (excl. subsequent raises); extended runway into late Q4 2027 including ~$80.5M Nov offering and $10.9M warrant proceeds",
+      "source": "https://s21.q4cdn.com/283306112/files/doc_news/INOVIO-Reports-Third-Quarter-2026-Financial-Results-and-Recent-Business-Highlights-2026.pdf"
+    },
     {
       "date": "2026-11-11",
       "type": "other",
@@ -147,6 +163,18 @@
       "source": "https://finviz.com/news/412878/inovio-announces-fda-accelerated-approval-of-voceryq-an-immunotherapy-to-reduce-the-frequency-of-surgery-in-adults-with-recurrent-respiratory-papillomatosis-rrp"
     },
     {
+      "date": "2026-11-01",
+      "type": "offering",
+      "headline": "~$80.5M net proceeds public offering (plus ~$10.9M from warrant exercises), both used to extend cash runway",
+      "source": "https://www.earningswhispers.com/article/INO/r2478"
+    },
+    {
+      "date": "2026-10-30",
+      "type": "regulatory",
+      "headline": "FDA grants accelerated approval of VOCERYQ (INO-3107) + CELLECTRA 5PSP delivery device to reduce surgery frequency in adults with recurrent respiratory papillomatosis (RRP) - Inovio's first FDA-approved product, described as first FDA-approved DNA medicine; commercial shipments expected ~60 days post-approval, full launch Q1 2027; confirmatory-study draft protocol due to FDA by end of 2026",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001055726/000105572626000030/ino-93026x8kex991.htm"
+    },
+    {
       "date": "2026-10-30",
       "type": "regulatory",
       "headline": "INOVIO's VOCERYQ granted accelerated approval by the FDA",
@@ -165,13 +193,42 @@
       "headline": "FDA granted accelerated approval of VOCERYQ (a plasmid DNA immunotherapy delivered with Inovio's CELLECTRA 5PSP device) to reduce the frequency of surgery in adults with recurrent respiratory papillomatosis (RRP) -- Inovio's first-ever FDA-approved product. Approval is based on the RRP-001 study (32 adult patients). FDA requires a confirmatory trial; Inovio must submit a draft protocol by end of 2026. Company guides to shipping availability in ~60 days and full commercial launch in Q1 2027.",
       "impact": "Shares rallied sharply off a 52-week low near $0.56-$0.60; secondary coverage describes single-session moves as large as roughly +200% to +283% across 2026-10-30 through 2026-11-02, though outlets disagree on exact timing and magnitude (see conflicts)",
       "source": "https://www.sec.gov/Archives/edgar/data/0001055726/000119312526442648/d150457d8k.htm"
+    },
+    {
+      "date": "2026-03-12",
+      "type": "earnings",
+      "headline": "FY2025 results: net loss $84.9M ($1.81/sh) vs FY2024 net loss $107.3M ($3.95/sh); opex fell from $112.6M to $86.9M",
+      "source": "https://ir.inovio.com/news-releases/news-releases-details/2026/INOVIO-Reports-Fourth-Quarter-and-Full-Year-2025-Financial-Results-and-Recent-Business-Highlights/default.aspx"
     }
   ],
   "conflicts": [
-    "Price (2026-11-06): Fox Business close $1.45 (-16.21%) vs. same-page secondary figure $1.22; vs. Benzinga $1.6085 (2026-11-04); vs. Debelegger $0.60 (2026-10-30, pre-FDA-approval, likely stale/erroneous rather than a split)."
+    "Market cap: PitchBook ~$133M (2026-09-10) vs Motley Fool ~$339M (2026-11-23, price $1.81) vs Massive.com $329.66M (2026-11-20) - large divergence likely reflects the large share-count increase from the Nov 2026 offering plus warrant exercises diluting share count from ~69M (year-end 2025) to ~103M (Aug 2026 10-Q) and higher still after the November raise.",
+    "Shares outstanding: ~69M (year-end 2025) vs 103.4M (10-Q cover, 2026-08-10) vs ~82M cited elsewhere - unsettled pending next 10-Q.",
+    "Cash runway: company guidance implies runway into late Q4 2027, but one aggregator states cash runway of only ~3 months, directly contradicting the company's own release - unresolved."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-11-25",
       "run": "pm",
@@ -335,12 +392,25 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass -- no new dated catalyst found beyond the Nov 11 investor-conference item and Nov 10 Q3 2026 results already on file. One secondary source (IFR) this pass characterizes Inovio's post-offering cash as sufficient into late Q4 2027, past the planned Q1 2027 VOCERYQ commercial launch, and separately notes a competing RRP therapy (Papzimeos, approved mid-2025) has drawn regulator scrutiny toward VOCERYQ's accelerated-approval status -- no specific new date attached to either point, so not added as catalysts per standing rules.",
+  "notes": "Major positive catalyst this period: first-ever FDA product approval (VOCERYQ, accelerated approval, 2026-10-30) immediately followed by a dilutive capital raise. Stock has been highly volatile (~$0.56-$2.98 52-week range across sources). Next earnings date (Q4/FY2026) not confirmed.",
   "lastPass": {
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

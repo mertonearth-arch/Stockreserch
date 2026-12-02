@@ -4,16 +4,16 @@
   "sector": "Consumer Discretionary (hardware)",
   "theme": "Consumer Hardware",
   "themeLabel": "story stock",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-25T21:17:33.534Z",
+  "lastResearched": "2026-12-02T21:23:48.355Z",
   "fundamentals": {
     "marketCap": {
-      "value": 148140000,
-      "asOf": "2026-11-13",
-      "source": "Fox Business"
+      "value": 184010000,
+      "asOf": "2026-11-11",
+      "source": "Robinhood (price $0.77 x shares)"
     },
     "float": {
       "value": 151800000,
@@ -21,13 +21,14 @@
       "source": "Fox Business"
     },
     "sharesOutstanding": {
-      "value": 214690000,
-      "asOf": "2026-11-13",
-      "source": "Fox Business / Motley Fool (agree)"
+      "value": 181850000,
+      "asOf": "2026-06-30",
+      "source": "YCharts"
     },
     "shortInterest": {
-      "value": null,
-      "note": "Not established"
+      "value": 17.49,
+      "asOf": "2026-10",
+      "source": "Equibles (% of float, ~32.3M shares short, 1.0 days to cover)"
     },
     "cash": {
       "value": 27300000,
@@ -41,50 +42,77 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings"
+      "forward": 6.62,
+      "note": "negative earnings",
+      "asOf": "2026-08-14 (Yahoo, stale)"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -0.17,
+        "period": "FY2024",
+        "value": -2.82,
         "basis": "GAAP"
+      },
+      {
+        "period": "FY2024",
+        "value": -2.42,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.59,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.3,
+        "basis": "non-GAAP"
       },
       {
         "period": "Q3 2026",
         "value": -0.44,
-        "basis": "GAAP",
-        "note": "Net loss $85.8M vs $27.4M in Q3 2025; non-GAAP loss was -$0.24 vs -$0.09 a year earlier"
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.24,
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 96200000,
-        "yoy": -41
+        "yoy": -40.9
+      },
+      {
+        "period": "FY2025",
+        "value": 651500000,
+        "yoy": -19
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": -41,
-      "note": "Revenue $96.2M vs $162.9M in Q3 2025; hardware revenue -49.5%, subscription/services revenue +3.1%"
+      "period": "Q3 2026 (qtr ended 2026-09-30)",
+      "pct": -40.9
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "Q3 2026 (delayed) was finally reported Nov 16, 2026 with no earnings call and no guidance given, due to the pending Starman Optical merger; Q4/FY date not yet set"
+      "confirmed": false
     }
   },
   "price": {
-    "last": 0.65,
+    "last": 0.9,
     "changePct": null,
     "rvol": null,
-    "asOf": "2026-11-13",
-    "source": "Fox Business",
-    "note": "No fresher dated close located this pass."
+    "asOf": "2026-11-06"
   },
   "catalysts": [
+    {
+      "date": "2026-11-16",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $96.2M (-41% YoY), GAAP diluted loss $0.44/sh, net loss $85.8M; no call/guidance held due to pending merger",
+      "source": "https://s21.q4cdn.com/291350743/files/doc_news/GoPro-Announces-Third-Quarter-Results-2026.pdf"
+    },
     {
       "date": "2026-11-16",
       "type": "earnings",
@@ -110,6 +138,12 @@
       "type": "regulatory",
       "headline": "GoPro filed a revised preliminary proxy statement with the SEC in connection with the proposed Starman Optical merger.",
       "source": null
+    },
+    {
+      "date": "2026-11-12",
+      "type": "M&A amendment",
+      "headline": "GoPro and Starman Optical amend merger agreement, extending closing deadline from Dec 31, 2026 to March 31, 2027",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001500435/000162828026059839/gpro2026-09x01exhibit991.htm"
     },
     {
       "date": "2026-11-11",
@@ -190,6 +224,12 @@
     {
       "date": "2026-09-01",
       "type": "M&A",
+      "headline": "GoPro to be acquired by Starman Optical for $285M ($1.14/share), ~10% of combined company retained by existing holders, ~$92M GoPro debt repaid at closing; pivot toward AI/defense optics",
+      "source": "https://techcrunch.com/2026/09/01/gopro-to-be-acquired-for-285m-will-remain-a-public-company/"
+    },
+    {
+      "date": "2026-09-01",
+      "type": "M&A",
       "headline": "GoPro announces $285M cash merger/recapitalization with Starman Optical, a privately held photonics company",
       "impact": "Would add a U.S. onshore optical-transceiver business; GoPro would remain listed on Nasdaq.",
       "source": "company announcement coverage (TipRanks)"
@@ -251,6 +291,12 @@
       "source": "https://news.bloomberglaw.com/business-and-practice/gopro-warns-about-going-concern-in-filing-shares-fall"
     },
     {
+      "date": "2026-03-05",
+      "type": "earnings",
+      "headline": "Q4/FY2025 results: FY2025 revenue $651.5M (-19% YoY), GAAP net loss $93.5M ($0.59/sh) vs FY2024 net loss $432.3M ($2.82/sh, incl. $294.9M tax valuation allowance)",
+      "source": "https://investor.gopro.com/press-releases/press-release-details/2026/GoPro-Announces-Fourth-Quarter-and-2025-Results/"
+    },
+    {
       "date": "2025-11-06",
       "type": "earnings",
       "headline": "Q3 2025 results: revenue $163 million (-37% YoY); GAAP net loss $21 million (EPS -$0.13); adjusted EBITDA -$8 million",
@@ -258,11 +304,33 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding/market cap: Fox Business & Motley Fool agree on 214.69M shares (~$148-194M cap depending on price used) vs Stockanalysis ~179.75M shares vs older Equibles ~144.72M (undated) -- wide spread across sources."
+    "Price: Motley Fool $0.51 (2026-11-24) vs Robinhood $0.77 (2026-11-11) vs Investing.com $0.6882 (~2026-11-08) vs deal price $1.14/share (2026-09-01) - stock trades at a persistent discount to the announced merger consideration, consistent with deal-closing risk, not a split artifact.",
+    "Market cap: Yahoo $112.12M (2026-03-31) vs Fool $170.98M (undated) vs Robinhood $184.01M (2026-11-11).",
+    "Shares outstanding: YCharts 181.85M (2026-06-30) vs Google Finance 146.74M (undated) vs Fool's implied ~240M.",
+    "Cash/net-cash: Equibles shows both -$45.39M and +$319.9M net cash on what is described as the same latest balance sheet; a July 2026 snapshot showed +$5.4M net cash - not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass -- no new dated catalyst found beyond the Nov 15-16 going-concern/lender-waiver and delayed-Q3 disclosures already on file. The Starman Optical merger's special-meeting date and record date remain unset in the preliminary proxy materials per sources reviewed this pass (PRER14A filed ~2026-10-20; DEFA14A supplements in late October); outside closing date remains March 31, 2027 per the Nov 6 amendment already on file.",
+  "notes": "GoPro is under a definitive merger agreement (announced 2026-09-01, amended 2026-11-12) to be acquired by Starman Optical for $1.14/share cash; deal now expected to close by 2026-03-31 instead of 2026-12-31. No Q3 2026 earnings call/guidance was held due to the pending deal, and GoPro will likely not report a 'normal' Q4/FY2026 earnings date. Live Dec 2 2026 price/volume not obtainable.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-11-25",
       "run": "pm",
@@ -699,10 +767,21 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -4,76 +4,108 @@
   "sector": "Healthcare",
   "theme": "Biotech Catalyst",
   "themeLabel": "hype sector",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-25T21:17:33.538Z",
+  "lastResearched": "2026-12-02T21:23:48.357Z",
   "fundamentals": {
     "marketCap": {
-      "value": 1388000000,
-      "asOf": "2026-11-06",
-      "source": "derived: 63.07M shares (equibles, 2026-09-11) x $22.00",
-      "note": "Materially lower than the file's prior $2.41B (at $23.45, 2026-10-01) and $2.81B (at $44.51, 2026-09-11) readings — consistent with a declining share price if share count is stable, but not independently confirmed against a primary source this pass."
+      "value": 1420000000,
+      "asOf": "2026-11-18",
+      "source": "Motley Fool (price $20.30)"
     },
-    "float": null,
+    "float": {
+      "value": 64460000,
+      "asOf": "2026-10-02",
+      "source": "Finviz (conflicts with MarketBeat's 60.13M free float)"
+    },
     "sharesOutstanding": {
-      "value": 63070000,
-      "asOf": "2026-09-11",
-      "source": "equibles.com"
+      "value": 69330000,
+      "asOf": "2026-10-02",
+      "source": "Finviz (via aggregator); conflicts with CompaniesMarketCap's 62.74M for year-end 2026"
     },
     "shortInterest": {
-      "value": 9900000,
-      "asOf": "2026-09-30",
-      "source": "equibles.com",
-      "note": "~15.7% of float; ~8.1 days to cover"
+      "value": 15.39,
+      "asOf": "2026-10-02",
+      "source": "Finviz (9.92M shares short, 5.14 short ratio); Massive.com shows 8.51M shares short/6.4 days to cover as of 2026-10-30"
     },
     "cash": {
       "value": 768400000,
       "asOf": "2026-09-30",
-      "source": "uniQure Q3 2026 results release (2026-11-04)",
-      "note": "Company guided this to fund operations into 2030"
+      "source": "uniQure Q3 2026 earnings release (funds operations into 2030); one aggregator shows a conflicting $811.9M figure"
     },
     "debt": null,
     "pe": {
       "trailing": null,
       "forward": null,
       "note": "negative earnings",
-      "asOf": "2026-11-20"
+      "asOf": "2026-11"
     },
     "eps": [
       {
+        "period": "FY2024",
+        "value": -4.92,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -3.46,
+        "basis": "GAAP"
+      },
+      {
         "period": "Q3 2026",
         "value": -0.88,
-        "basis": "not specified in source"
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 5200000,
-        "yoy": null,
-        "note": "missed the ~$7.15M consensus estimate by ~27.3%; prior-year Q3 2025 comparable not located this pass"
+        "yoy": null
+      },
+      {
+        "period": "FY2025",
+        "value": 16100000,
+        "yoy": -40.6
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": 40.5,
-      "note": "Q3 2026 revenue $5.2M vs $3.7M Q3 2025 per one source; another source frames the $5.2M as a miss vs. consensus (consensus cited as either $7.15M or $6.21M depending on source)."
+      "metric": "cash runway / pipeline milestone",
+      "period": "as of Q3 2026",
+      "pct": null
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-26",
       "confirmed": false
     }
   },
   "price": {
-    "last": 22,
-    "asOf": "2026-11-06",
-    "source": "Benzinga",
-    "note": "No newer confirmed price located this pass; Benzinga's $22.00 figure (last updated 2026-11-06 5:39pm ET) is unchanged from the figure already on file. Other sightings this pass (Investing.com ~$18.03, Stocktwits ~$15.53) are undated/stale snapshots from earlier in 2026 and are not used."
+    "last": 19.35,
+    "changePct": -4.35,
+    "rvol": null,
+    "asOf": "2026-11-20"
   },
   "catalysts": [
+    {
+      "date": "2026-11-10",
+      "type": "clinical data",
+      "headline": "Stock came under pressure after 4-year AMT-130 data described as mixed - 48-month cUHDRS slowing of 44% that was not statistically significant versus the primary measure",
+      "source": "https://247wallst.com"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $5.2M (all Hemgenix royalty/license income), GAAP diluted EPS $(0.88) (missed estimates); SG&A rose to $23.9M (from $19.4M) on AMT-130 launch hiring; R&D $35.5M; cash $768.4M as of 9/30/26, said to fund operations into 2030",
+      "source": "https://finviz.com/news/415282/uniqure-announces-third-quarter-2026-financial-results-and-provides-company-update"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "regulatory",
+      "headline": "FDA granted priority review of the AMT-130 (Huntington's disease gene therapy) BLA, with PDUFA target action date of 2027-05-01",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001590560/000110465926055242/qure-20260505xex99d1.htm"
+    },
     {
       "date": "2026-11-04",
       "type": "earnings",
@@ -194,12 +226,34 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: $2.81B at $44.51 (2026-09-11) vs $2.41B at $23.45 (2026-10-01) vs ~$1.39B at $22.00 (2026-11-06, this pass's derived figure) — a roughly 50%+ price decline over ~2 months with no single news item found that fully explains it.",
-    "Revenue 'miss' comparison basis varies: consensus cited as $7.15M by one source, $6.21M by another, against the same $5.2M actual Q3 2026 revenue."
+    "Price: $46.29 (StockAnalysis, 2026-06-18, cap $2.92B) vs $20.30 (Fool, 2026-11-18) vs $19.35 (Massive.com, 2026-11-20) vs $22.00 (Benzinga, 2026-11-06) - June figure far above all November figures; flagged rather than treated as a split (no split reported in any source), likely a stale/mis-cached page.",
+    "Cash: company-reported $768.4M (9/30/26) vs an aggregator's $811.9M for the same period - not reconciled.",
+    "Shares outstanding: 69.33M (Finviz, 2026-10-02) vs 62.74M (CompaniesMarketCap, year-end 2026) - gap likely reflects a June 2026 public offering, not resolved to a single number."
   ],
   "pendingFilings": [],
-  "notes": "Genuinely quiet this pass — no uniQure-specific news located dated after the 2026-11-04 Q3 earnings/FDA BLA Priority Review acceptance already on file. The FDA's tentative plan to hold an advisory committee meeting on AMT-130 is reconfirmed by secondary coverage, but still with no meeting date set, so not recorded as a new dated catalyst.",
+  "notes": "Two major catalysts: Q3 2026 earnings (miss on both lines) and FDA priority review/PDUFA date (2027-05-01) for AMT-130 in Huntington's disease, uniQure's lead pipeline asset, both landed 2026-11-04. Stock sold off meaningfully into late November on data-quality concerns around AMT-130's 4-year readout despite the positive regulatory pathway. Debt not found in any reachable source and omitted rather than guessed.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-11-25",
       "run": "pm",
@@ -556,10 +610,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

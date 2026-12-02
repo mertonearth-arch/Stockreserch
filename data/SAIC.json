@@ -8,21 +8,21 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-02T05:31:45.521Z",
+  "lastResearched": "2026-12-02T21:23:48.348Z",
   "fundamentals": {
     "marketCap": {
-      "value": 5300000000,
-      "asOf": "2026-09-04",
-      "source": "Yahoo Finance",
-      "note": "stale; price has since risen to ~$146-150, likely understates current cap"
+      "value": 6010000000,
+      "asOf": "2026-10-26",
+      "source": "Fox Business"
     },
     "float": {
       "value": null,
       "note": "Not disclosed separately in sources reviewed."
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Unchanged conflict: ~41.90M (undated) vs FY2026 weighted-avg diluted 46.5M."
+      "value": 41900000,
+      "asOf": "unknown",
+      "source": "Fox Business/Motley Fool"
     },
     "shortInterest": {
       "value": 5.6,
@@ -30,45 +30,34 @@
       "note": "Unchanged this pass; see prior conflicts."
     },
     "cash": {
-      "value": 109000000,
-      "asOf": "2026-05-31 (approx.)",
-      "note": "Unchanged this pass; Q2 FY2027 balance sheet still not independently confirmed."
+      "value": 126000000,
+      "asOf": "unknown (most recent 10-Q per Motley Fool)"
     },
     "debt": {
-      "value": 2675000000,
-      "asOf": "2026-05-31 (approx.)",
-      "note": "Unchanged this pass."
+      "value": 2710000000,
+      "asOf": "unknown (most recent 10-Q per Motley Fool)"
     },
     "pe": {
-      "trailing": 14.75,
-      "forward": 10,
-      "asOf": "2026-07-31"
+      "trailing": null,
+      "forward": null,
+      "note": "could not compute reliably given conflicting price/share-count data",
+      "asOf": "2026-12-02"
     },
     "eps": [
       {
-        "period": "FY2026 (adjusted)",
-        "value": 10.75,
-        "basis": "non-GAAP"
+        "period": "Q1 FY2027",
+        "value": 3.23,
+        "basis": "non-GAAP/adjusted"
       },
       {
-        "period": "FY2025 (adjusted)",
-        "value": 9.13,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "FY2026 (GAAP)",
-        "value": 7.7,
+        "period": "Q2 FY2027",
+        "value": 2.38,
         "basis": "GAAP"
       },
       {
-        "period": "FY2025 (GAAP)",
-        "value": 7.17,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q2 FY2027 (adjusted)",
+        "period": "Q2 FY2027",
         "value": 3.01,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP/adjusted"
       }
     ],
     "revenue": [
@@ -76,10 +65,6 @@
         "period": "Q2 FY2027",
         "value": 1880000000,
         "yoy": 6.3
-      },
-      {
-        "period": "Q1 FY2027",
-        "value": 1910000000
       }
     ],
     "growth": {
@@ -88,16 +73,16 @@
       "pct": 6.3
     },
     "nextEarnings": {
-      "date": "2026-12-02",
-      "confirmed": false,
-      "note": "third-party (Bullstory/Benzinga) estimate for Q3 FY2027; not confirmed on SAIC's IR site"
+      "date": "2026-12-03",
+      "confirmed": true,
+      "note": "SAIC's own press release schedules Q3 FY2027 results for before market open 2026-12-03; results were NOT yet available as of 2026-12-02 despite the due-list's '0d' estimate"
     }
   },
   "price": {
-    "last": 146.3,
+    "last": null,
     "changePct": null,
-    "asOf": "2026-11-08",
-    "source": "Bullstory"
+    "rvol": null,
+    "asOf": "2026-12-02"
   },
   "catalysts": [
     {
@@ -202,6 +187,12 @@
     {
       "date": "2026-08-05",
       "type": "contract",
+      "headline": "SAIC Wins $400 Million Recompete Contract with U.S. Intelligence Agency",
+      "source": "https://www.globenewswire.com/news-release/2026/08/05/3339286/0/en/SAIC-Wins-400-Million-Recompete-Contract-with-U-S-Intelligence-Agency.html"
+    },
+    {
+      "date": "2026-08-05",
+      "type": "contract",
       "headline": "SAIC won a $400 million recompete contract with a U.S. intelligence agency",
       "source": "https://www.globenewswire.com/news-release/2026/08/05/3339286/0/en/SAIC-Wins-400-Million-Recompete-Contract-with-U-S-Intelligence-Agency.html"
     },
@@ -215,17 +206,44 @@
     {
       "date": "2026-06-09",
       "type": "contract",
+      "headline": "U.S. Air Force awards SAIC leading position on ~$192M Advanced Battle Management System (ABMS) Digital Infrastructure Network Developer contract",
+      "source": "https://investors.saic.com/news-releases/news-release-details/us-air-force-awards-saic-leading-position-192m-abms-digital"
+    },
+    {
+      "date": "2026-06-09",
+      "type": "contract",
       "headline": "US Air Force awarded SAIC a leading position on a $192M ABMS Digital Infrastructure Network Developer contract",
       "source": "investors.saic.com"
     }
   ],
   "conflicts": [
-    "Trailing P/E: Yahoo Finance 14.75 (as of 2026-07-31) vs Google Finance 13.35 (~early Aug 2026, EPS cited as $8.90)",
-    "Price: Bullstory $146.30 (2026-11-08) vs undated quotes of $149.35 and $149.88 found in the same search batch"
+    "Market cap: Fox Business $6.01B (2026-10-26) vs Yahoo key-statistics $5.30B vs StockAnalysis $5.45B (dates for latter two unconfirmed).",
+    "Shares outstanding: Fox Business/Motley Fool 41.90M vs StockAnalysis 46.87M.",
+    "Debt: Motley Fool $2.71B vs StockAnalysis $2.44B. Cash: Motley Fool $126.00M vs StockAnalysis $47.00M.",
+    "FY2027 revenue guidance timeline conflicting across sources (one implies $7.0-7.2B post-Q1, another a raise to $7.2-7.3B, a separate undated report says guidance was cut ~5% after losing two recompetes) - sequence not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "46.5M FY2026 vs 50.5M FY2025 share counts cited are weighted-average diluted counts from EPS disclosures, not a reported shares-outstanding/float figure — omitted rather than mislabeled. Cash/debt balance-sheet figures beyond the Nov 2026 notes offering not established.",
+  "notes": "Current stock price could not be confirmed from any reachable source. Full fiscal-year (FY2025/FY2026) annual EPS not located and omitted rather than guessed.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-02",
       "run": "am",
@@ -624,9 +642,20 @@
   },
   "lastPass": {
     "date": "2026-12-02",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

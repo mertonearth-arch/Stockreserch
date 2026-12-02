@@ -8,21 +8,20 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-02T05:31:45.517Z",
+  "lastResearched": "2026-12-02T21:23:48.345Z",
   "fundamentals": {
     "marketCap": {
-      "value": 22840000000,
-      "asOf": "2026-11-10",
-      "source": "Fox Business"
+      "value": 20870000000,
+      "asOf": "2026-10-05",
+      "source": "Google Finance"
     },
     "float": {
       "value": null,
       "note": "Not disclosed in sources reviewed"
     },
     "sharesOutstanding": {
-      "value": 384790000,
-      "asOf": "2026-11",
-      "source": "Motley Fool / Equibles (both agree)"
+      "value": 384800000,
+      "asOf": "2026-03-31"
     },
     "shortInterest": {
       "value": null,
@@ -31,33 +30,48 @@
     },
     "cash": {
       "value": 168000000,
-      "asOf": "2026-Q1",
-      "source": "Motley Fool",
-      "note": "Stale; no 2026-09-30 cash figure located"
+      "asOf": "2026-03-31"
     },
     "debt": {
-      "value": 40806000000,
-      "asOf": "2026-09-30",
-      "source": "Equibles, citing the 10-Q filed 2026-10-29",
-      "note": "Long-term debt including current maturities; plus $1.804B current portion and $190M line-of-credit separately listed"
+      "value": 42700000000,
+      "asOf": "2026-03-31"
     },
     "pe": {
-      "trailing": 6.3,
-      "forward": null,
-      "note": "trailing figure conflicts with other dated snapshots, see conflicts",
-      "asOf": "2026-11-10"
+      "trailing": 5.67,
+      "forward": 8.45,
+      "note": "variance across sources from GAAP vs non-GAAP 'core' EPS basis",
+      "asOf": "2026-06-30"
     },
     "eps": [
       {
-        "period": "TTM (as of 2026-11-10)",
-        "value": 9.45,
-        "basis": "unclear (GAAP vs core not specified)"
+        "period": "FY2024",
+        "value": 3.33,
+        "basis": "GAAP"
       },
       {
-        "period": "Q2 2026",
-        "value": 1.54,
-        "basis": "unclear",
-        "note": "beat estimate of $1.21"
+        "period": "FY2024",
+        "value": 4.93,
+        "basis": "non-GAAP (core)"
+      },
+      {
+        "period": "FY2025",
+        "value": 11.58,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": 6.55,
+        "basis": "non-GAAP (core)"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 1.88,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 1.92,
+        "basis": "non-GAAP (core)"
       }
     ],
     "revenue": [
@@ -73,24 +87,28 @@
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "core EPS YoY",
       "period": "Q3 2026",
-      "pct": null,
-      "note": "actual Q3 2026 revenue YoY not found; only a Q4 2026 analyst revenue estimate ($4.89B) was found"
+      "pct": -17.9
     },
     "nextEarnings": {
-      "date": "2027-02-16",
-      "confirmed": false,
-      "note": "FXEmpire estimate; last year's Q4 report was 2026-02-18"
+      "date": "2027-02-17",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 60.15,
-    "changePct": null,
-    "asOf": "2026-11-10",
-    "source": "Fox Business"
+    "last": 59.99,
+    "changePct": 0.1,
+    "rvol": null,
+    "asOf": "2026-11-12"
   },
   "catalysts": [
+    {
+      "date": "2026-11-30",
+      "type": "deadline",
+      "headline": "Deadline to submit a claim to SCE's voluntary Eaton Fire claims-resolution program passed",
+      "source": null
+    },
     {
       "date": "2026-11-30",
       "type": "regulatory",
@@ -138,6 +156,12 @@
       "type": "analyst action",
       "headline": "Mizuho cut its price target on Edison International to $63, citing ongoing California wildfire-liability-reform uncertainty.",
       "source": "https://www.trefis.com/data/companies/EIX?from=section_ticker"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "earnings",
+      "headline": "Edison Intl reports Q3 2026: core EPS $1.92 beats $1.83 est. (GAAP EPS $1.88); revenue $4.89B misses $5.53B est.; reaffirms FY2026 core EPS guidance of $5.90-$6.20",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000827052/000082705226000072/eix-2026x0930exx991.htm"
     },
     {
       "date": "2026-10-29",
@@ -220,6 +244,12 @@
     {
       "date": "2026-10-02",
       "type": "analyst action",
+      "headline": "Jefferies downgrades Edison International to Sell, price target $42.00",
+      "source": null
+    },
+    {
+      "date": "2026-10-02",
+      "type": "analyst action",
       "headline": "Jefferies downgrade to Sell, price target cut to $42",
       "impact": "negative"
     },
@@ -244,6 +274,12 @@
       "headline": "Eaton Fire settlement charge of $9M (after-tax) recorded cumulatively through Q3 2026; company states it still cannot estimate total Eaton Fire losses but says SCE has identified funding sources to resolve claims. Bellwether jury trials are set for January, May, and September 2027; SCE has filed a motion to continue the January 2027 trial to June 2027.",
       "impact": "Liability remains unquantified",
       "source": "SEC Form 10-Q FY2026 Q3"
+    },
+    {
+      "date": "2026-09-25",
+      "type": "regulatory",
+      "headline": "California legislature ends session without wildfire liability reform; utility shares fall as Edison pushes for a special session",
+      "source": "https://www.insurancejournal.com/news/west/2026/09/25/886804.htm"
     },
     {
       "date": "2026-09-24",
@@ -345,14 +381,32 @@
     }
   ],
   "conflicts": [
-    "Market cap: Fox Business ~$22.84B at $60.15 (2026-11-10) vs other undated snapshots ranging ~$21B-$29B",
-    "Trailing P/E: Fox Business 6.30 (2026-11-10) vs other undated snapshots ranging 5.6-8.2"
+    "Market cap: $20.87B (Google Finance, 2026-10-05, price $54.24) vs $22.83B (2026-09-08, price $59.33) vs undated $26.29B (Yahoo) - different dates during a volatile period.",
+    "Trailing/forward P/E: Yahoo trailing 5.67/forward 8.45 (2026-06-30) vs Investing.com trailing 6.71-7.26 vs Fox Business trailing 6.30 (undated) - likely GAAP vs core basis plus differing snapshot dates.",
+    "Total debt: Motley Fool $42.70B vs Barchart ~$41.5B (LT $37.3B + ST $4.24B), both dated to the March 2026 quarter."
   ],
-  "pendingFilings": [
-    "First jury trial tied to Eaton Fire litigation reportedly set for January 2027 (secondary report, not independently confirmed)"
-  ],
-  "notes": "Full annual EPS breakdown, float, short interest, cash and debt not found this pass. Analyst price targets found in search results were excluded per no-ratings policy.",
+  "pendingFilings": [],
+  "notes": "No December 2026 price found; most recent dated quote 2026-11-12/13 (~$60). Next earnings date is an estimate based on FY2025 Q4 cadence; not company-confirmed.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-02",
       "run": "am",
@@ -852,9 +906,20 @@
   },
   "lastPass": {
     "date": "2026-12-02",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

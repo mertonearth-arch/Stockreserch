@@ -4,80 +4,96 @@
   "sector": "Financial Services",
   "theme": "Fintech & Consumer Credit",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-25T21:17:33.531Z",
+  "lastResearched": "2026-12-02T21:23:48.352Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4430000000,
-      "asOf": "2026-10-30",
-      "source": "aggregator snapshot"
-    },
-    "float": {
-      "value": 23190000,
+      "value": 4480000000,
       "asOf": "2026-10-23",
       "source": "Fox Business"
+    },
+    "float": {
+      "value": 23520000,
+      "asOf": "unknown (undated snapshot)"
     },
     "sharesOutstanding": {
       "value": 24900000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business"
+      "asOf": "2026-10-23"
     },
     "shortInterest": {
-      "value": 1810000,
-      "asOf": "2026-10-15",
-      "note": "~7-9% of float, 5.3 days to cover"
+      "value": 8.3,
+      "asOf": "2026-08-19"
     },
     "cash": {
-      "value": null,
-      "note": "not retrieved this pass"
+      "value": 105960000,
+      "asOf": "2026-09-30"
     },
     "debt": {
-      "value": null,
-      "note": "not retrieved this pass"
+      "value": 5410000000,
+      "asOf": "2026-09-30"
     },
     "pe": {
-      "trailing": 12.74,
-      "forward": 9.33,
-      "asOf": "~2026-10-30",
-      "source": "Stockanalysis.com",
-      "note": "Page's own 'last earnings date' field was stale, so treat with some caution"
+      "trailing": 13.35,
+      "forward": null,
+      "asOf": "2026-10-23"
     },
     "eps": [
       {
+        "period": "FY2024",
+        "value": 7.43,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2024",
+        "value": 9.15,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": 11.52,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": 12.96,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 4.06,
+        "basis": "GAAP"
+      },
+      {
         "period": "Q3 2026",
         "value": 4.48,
-        "basis": "adjusted/non-GAAP (per Zacks consensus comparison)",
-        "note": "Beat the Zacks consensus estimate of $4.46; a separate aggregator listing described Q3 results as a miss (dated around 2026-10-22 in search results) — not reconciled, see conflicts."
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1009000000,
-        "yoy": null,
-        "note": "described as the company's first $1 billion revenue quarter in its history; exact YoY % not found"
+        "value": 1010000000,
+        "yoy": 26
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": null,
-      "note": "exact YoY % not found; described qualitatively as a record first-$1B revenue quarter (+26% YoY per file)"
+      "pct": 26
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "Conflicting unconfirmed estimates found this pass: Benzinga lists 2027-01-26 (EPS est. $4.59, revenue est. ~$1.1B); the file's prior pass cited a Halo Technologies estimate of 2027-02-04. Neither is company-confirmed."
+      "date": "2027-01-21",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 171.16,
-    "asOf": "2026-11-11",
-    "source": "aggregator snapshot (quiverquant.com)",
-    "note": "Supersedes the 2026-11-09 $168.34 figure on file. No price dated after Nov 11 located despite repeated searches; an undated/unreconciled '$119.49' figure found in a prior pass remains excluded."
+    "last": 176.69,
+    "changePct": -6.65,
+    "rvol": null,
+    "asOf": "2026-10-23"
   },
   "catalysts": [
     {
@@ -98,6 +114,12 @@
       "headline": "Enova reported Q3 2026 adjusted EPS of $4.48 (narrowly beat $4.46 consensus, missed a $4.60 whisper number by 2.6%) on record revenue of $1.009B, its first $1B quarter",
       "impact": "Modest EPS beat; coverage flagged rising delinquencies and above-plan marketing spend as ongoing concerns",
       "source": "https://zacks.com/stock/news/3013347/enova-international-enva-beats-q3-earnings-and-revenue-estimates"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $1.01B (+26% YoY, topped $1B for first time); GAAP diluted EPS $4.06 (+34% YoY); adjusted EPS $4.48 (+33% YoY, beat $4.46 consensus); net charge-off ratio improved to 8.1% from 8.5%; originations +31%; repurchased $46M of stock in quarter with $252M buyback capacity entering Q4",
+      "source": "https://www.pymnts.com/consumer-insights/2026/enova-tops-1-billion-quarterly-revenue-as-online-lending-surges/"
     },
     {
       "date": "2026-10-22",
@@ -166,13 +188,36 @@
     }
   ],
   "conflicts": [
-    "ENVA price: one search result attributes a '$119.49' figure to a 2026-11-18 low, but this conflicts sharply with other dated points in the same window (2026-10-30: $174.09; 2026-11-09: $168.34) and appears to match figures elsewhere described as a 52-week-low reference (~$115–$118 cited by other sources) rather than an actual 2026-11-18 trade. Not reconciled; not used as the reported price.",
-    "ENVA next earnings date: Benzinga estimates 2027-01-26 vs. a Halo Technologies estimate (on file from a prior pass) of 2027-02-04 — both are unconfirmed third-party estimates, not reconciled.",
-    "ENVA Q3 2026 EPS: Zacks describes a beat ($4.48 actual vs. $4.46 est.); a separate aggregator listing (dated around 2026-10-22 in search snippet) describes a miss. Not reconciled."
+    "Price: Fox Business $176.69 (2026-10-23) vs Google Finance $184.12 (2026-10-07) vs Motley Fool $254.38 (2026-08-19) - large Aug-Oct 2026 decline; no stock split found, treated as a real price move not a data error, but not independently confirmed with a live quote.",
+    "Market cap: Fox Business $4.48B (2026-10-23) vs Google Finance $4.58B (2026-10-07).",
+    "Trailing EPS/PE: Fox Business EPS $14.29/PE 13.35 (2026-10-23) vs Google Finance EPS $13.48 (2026-10-07) vs Yahoo ~$11.16 (undated, earlier).",
+    "Cash/debt: Q3 2026 snapshot cash $105.96M/debt $5.41B vs an earlier undated snapshot cash $71.71M/debt $4.53B."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass -- no new dated catalysts found beyond the Nov 10 $500M buyback authorization already on file.",
+  "notes": "Weekly routine check. Fundamentals (revenue/EPS growth, credit quality) look strong; the sharp Aug-Oct price pullback appears tied to market reaction around Q3 earnings commentary about the 'loss of its bank catalyst' narrative, not a confirmed negative event. No price/data newer than 2026-10-23 was obtainable.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-11-25",
       "run": "pm",
@@ -465,10 +510,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -4,33 +4,31 @@
   "sector": "Healthcare",
   "theme": "Biotech Catalyst",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-25T21:17:33.530Z",
+  "lastResearched": "2026-12-02T21:23:48.352Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "conflicting figures found this pass: Yahoo $2.796B (intraday) vs Motley Fool $3.00B (undated, publicly-traded shares only) — not reconciled, see conflicts"
+      "value": 2796000000,
+      "asOf": "unknown",
+      "source": "Yahoo Finance (undated intraday snapshot)"
     },
     "float": {
       "value": null,
       "note": "not disclosed in sources reviewed"
     },
     "sharesOutstanding": {
-      "value": 78492070,
-      "asOf": "undated (recent)",
-      "source": "TipRanks"
+      "value": 78530000
     },
     "shortInterest": {
       "value": null,
       "note": "not retrieved this pass"
     },
     "cash": {
-      "value": 650300000,
-      "asOf": "2026-09-30",
-      "source": "Celldex Q3 2026 results (biospace.com/capital.com); funds operations through 2028"
+      "value": 489700000,
+      "asOf": "2025-12-31"
     },
     "debt": {
       "value": null,
@@ -40,36 +38,50 @@
       "trailing": null,
       "forward": null,
       "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "asOf": "2026-11-05"
     },
     "eps": [
       {
+        "period": "Q2 2026",
+        "value": -0.94,
+        "basis": "GAAP"
+      },
+      {
         "period": "Q3 2026",
         "value": -0.96,
-        "basis": "GAAP",
-        "note": "diluted; beat the -$1.02 consensus estimate"
+        "basis": "GAAP"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q3 2026",
+        "value": 0,
+        "yoy": null
+      }
+    ],
     "growth": {
-      "metric": "no material product revenue (clinical-stage)",
+      "metric": "net loss YoY (clinical-stage, no commercial revenue)",
       "period": "Q3 2026",
-      "pct": null
+      "pct": 13
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "no confirmed Q4/FY2026 report date found; stale aggregator pages variously list Aug 6, 2026 or Nov 9, 2026, both already passed"
+      "date": "2027-02-25",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 26.24,
-    "changePct": -0.61,
-    "asOf": "2026-11-21",
-    "source": "NASDAQ delayed quote via debelegger.nl",
-    "note": "Supersedes the 2026-11-06 $28.27 figure on file; continues the post-earnings decline. No Nov 22-25 close confirmed this pass."
+    "last": 35.61,
+    "changePct": null,
+    "rvol": null,
+    "asOf": "unknown (undated Yahoo Finance snapshot, internally consistent with 78.53M shares implying ~$2.796B market cap)"
   },
   "catalysts": [
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Q3 2026: net loss $75.56M ($0.96/share GAAP), beating consensus estimates of -$1.02/share and -$81.01M net loss; revenue $0; R&D expense $67.4M (vs $62.9M YoY); G&A expense $14.8M (vs $10.7M YoY); net loss widened 13% YoY",
+      "source": "https://www.biospace.com/press-releases/celldex-reports-third-quarter-financial-results-and-provides-corporate-update"
+    },
     {
       "date": "2026-11-05",
       "type": "earnings",
@@ -122,6 +134,12 @@
     {
       "date": "2026-08-06",
       "type": "earnings",
+      "headline": "Q2 2026: EPS -$0.94, beating consensus estimate of -$1.07",
+      "source": "https://www.nextearningsdate.com/celldex-therapeutics.html"
+    },
+    {
+      "date": "2026-08-06",
+      "type": "earnings",
       "headline": "Celldex reports Q2 2026 results: net loss ~$73.5M (-$0.94/share), up ~30% YoY on higher R&D spend for barzolvolimab trials; revenue fell ~97% YoY to ~$22K; cash/marketable securities of $717.6M at quarter-end said to fund operations through 2028",
       "impact": "Confirms well-capitalized balance sheet heading into the Phase 3 EMBARQ readout",
       "source": "company Q2 2026 press release (summarized via quartr.com/ir.celldex.com search results); exact release link: https://ir.celldex.com/node/16736/html"
@@ -156,14 +174,32 @@
     }
   ],
   "conflicts": [
-    "Market cap: Yahoo $2.796B (intraday, undated) vs Motley Fool $3.00B (undated) — not reconciled.",
-    "Q3 2026 report date: November 5, 2026 (biospace.com/finviz.com) vs November 10, 2026 (GuruFocus) — carried forward, not reconciled.",
-    "Q3 2026 net loss: $75.56M, +13% YoY (capital.com) vs $67M widened (itiger.com) — carried forward, not reconciled.",
-    "Price: $30.15 (2026-10-27, Benzinga) vs $27.53 (2026-10-16) vs two new undated snapshots ($27.87, $28.57) vs $35.61 (undated) — no confirmed November 2026 close found."
+    "Market cap: Yahoo Finance snapshots show both $2.317B (52-week range $22.10-$45.14) and $2.796B (implied price ~$35.61); Fool.com separately shows $2.37B. None carries a clear as-of date.",
+    "Shares outstanding: Fool.com ~78.53M/78.46M vs StockAnalysis 66.34M (flagged by that source itself as possibly stale).",
+    "Current (Dec 2026) stock price could not be confirmed this pass."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass -- no new dated catalysts found beyond the Nov 5 Q3 2026 earnings/Phase 3 barzolvolimab update already on file; only the price was refreshed.",
+  "notes": "Major pipeline catalyst: in September 2026 (exact day not confirmed) Celldex reported positive/best-in-disease Phase 3 topline results for barzolvolimab in chronic spontaneous urticaria (EMBARQ-CSU1 and -CSU2), with a BLA submission anticipated in 2027; Phase 3 cold urticaria/symptomatic dermographism enrollment ongoing, atopic dermatitis topline data expected late 2026 - omitted from dated catalysts only because no exact calendar date was established. Full FY2024/FY2025 annual EPS not established this pass.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-11-25",
       "run": "pm",
@@ -388,10 +424,21 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~30% premarket after Q3 2026 results",
   "quietRuns": 0,
-  "lastResearched": "2026-12-02T05:31:45.514Z",
+  "lastResearched": "2026-12-02T21:23:48.341Z",
   "fundamentals": {
     "marketCap": {
       "value": 224580000,
@@ -18,17 +18,17 @@
     },
     "float": {
       "value": 25760000,
-      "note": "approximate, source Fox Business, exact as-of date unclear"
+      "asOf": "2026 (undated)",
+      "source": "Fox Business"
     },
     "sharesOutstanding": {
       "value": 43860000,
-      "note": "approximate, consistent across Fox Business and Equibles"
+      "asOf": "2026 (undated)"
     },
     "shortInterest": {
-      "value": 1211016,
-      "asOf": "2026-09-15 settlement",
-      "source": "Equibles (FINRA data)",
-      "note": "~2.8% of shares outstanding; 3.50 days to cover. No fresher settlement data located this pass."
+      "value": 2.8,
+      "asOf": "2026-09-15",
+      "source": "FINRA settlement via equibles.com"
     },
     "cash": {
       "value": 21300000,
@@ -43,15 +43,19 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (trailing EPS roughly -$0.60 to -$0.70 per conflicting sources)",
-      "asOf": "2026-10-23"
+      "note": "negative earnings (FY2025 net loss $49.4M / -$1.13 EPS; Q3 2026 also a net loss)",
+      "asOf": "2026-11-10"
     },
     "eps": [
       {
-        "period": "TTM (late Oct 2026)",
-        "value": -0.6,
-        "basis": "GAAP",
-        "note": "Fox Business; Yahoo separately showed -$0.70 for a similar period"
+        "period": "FY2024",
+        "value": 0.35,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -1.13,
+        "basis": "GAAP"
       }
     ],
     "growth": {
@@ -60,9 +64,8 @@
       "pct": 361.3
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "no confirmed FY2026/Q4 2026 report date found"
+      "date": "2027-03",
+      "confirmed": false
     },
     "revenue": [
       {
@@ -73,12 +76,18 @@
     ]
   },
   "price": {
-    "last": 2.84,
-    "changePct": -43.98,
-    "asOf": "2026-11-10",
-    "source": "Kalkine, reaction to Q3 2026 earnings"
+    "last": 3.12,
+    "changePct": -38.46,
+    "rvol": null,
+    "asOf": "2026-11-10"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "dividend",
+      "headline": "FutureFuel declares Q4 2026 cash dividend of $0.01/share; record date 2026-12-04, payable 2026-12-18",
+      "source": "https://www.quiverquant.com/news/FutureFuel+Corp.+Declares+Fourth+Quarter+2026+Cash+Dividend+of+%240.01+Per+Share"
+    },
     {
       "date": "2026-12-18",
       "type": "other",
@@ -118,6 +127,12 @@
       "headline": "FutureFuel fell ~30% premarket after its Q3 2026 results; no further detail (reported figures, consensus comparison) located beyond the aggregator mover headline this session.",
       "impact": "-30% premarket",
       "source": "https://benzinga.com/trading-ideas/movers/26/11/63080101/why-sanmina-shares-are-trading-higher-by-around-19-here-are-20-stocks-moving-premarket"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "FutureFuel Q3 2026 revenue jumps 361.3% YoY to $104.7M but company posts a net loss of $8.4M; stock craters ~38-44% intraday/close",
+      "source": "https://kalkine.ca/news/industrials/why-did-futurefuel-nyseff-slump-4398-on-the-market-movers-list-on-november-10-2026"
     },
     {
       "date": "2026-11-10",
@@ -203,11 +218,30 @@
     }
   ],
   "conflicts": [
-    "Trailing EPS: Fox Business -$0.60 vs Yahoo Finance -$0.70; an older Motley Fool July 2026 snapshot showed TTM EPS -$1.19",
-    "Short interest: Stockanalysis 672,167 shares (1.53% of shares outstanding) vs Fintel 1,211,016 shares (4.65% of float), no common as-of date"
+    "Nov 10 2026 closing price: $3.12 down 38.46% vs $2.84 down 43.98% (Kalkine) for the same trading day.",
+    "Market cap figures found ($243.88M, $202.21M, $253.969M) all predate the Nov 10 crash and likely overstate current market cap.",
+    "Float: Fox Business 25.76M vs stockanalysis.com 43.09M (latter appears to be stale 2025 figure)."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "move -38.46%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-02",
       "run": "am",
@@ -437,12 +471,22 @@
       "from": "daily"
     }
   ],
-  "notes": "Price/market cap figures before and after the 2026-11-10 earnings-day crash are not directly comparable; no single source gives both current price and market cap together post-selloff.",
+  "notes": "Q3 2026 EPS specifically not located (only $8.4M net loss figure). Current price not confirmed; last verified ~$3.12 (or $2.84) on 2026-11-10, with a further move to ~$2.91 reported morning of 2026-11-13. Dividend record date corrected to 2026-12-04 / payable 2026-12-18 per company release (due-list date of 2026-12-18 was the pay date, not an event date).",
   "lastPass": {
     "date": "2026-12-02",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "move -38.46%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

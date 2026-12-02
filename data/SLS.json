@@ -8,21 +8,20 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-02T05:31:45.523Z",
+  "lastResearched": "2026-12-02T21:23:48.349Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3500000000,
-      "asOf": "2026-11-18",
-      "source": "Trefis"
+      "value": 2860000000,
+      "asOf": "2026-11-11 (near reported earnings date)",
+      "source": "Yahoo Finance (via search synthesis)"
     },
     "float": {
       "value": null,
       "note": "Not found"
     },
     "sharesOutstanding": {
-      "value": 202000000,
-      "asOf": "2026-11-18",
-      "note": "share count has risen substantially during 2026 (from ~99.78M in May 2025 to ~196.63M by June 2026 to ~202M by November 2026) due to warrant exercises and dilutive financing"
+      "value": 201950000,
+      "asOf": "unknown (Google Finance/Fox Business snapshot)"
     },
     "shortInterest": {
       "value": 55280000,
@@ -41,7 +40,8 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings — pre-commercial clinical-stage biotech"
+      "note": "negative earnings (pre-commercial biotech)",
+      "asOf": "2026-12-02"
     },
     "eps": [
       {
@@ -58,23 +58,29 @@
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "pipeline milestone (Phase 3 REGAL trial topline readout)",
+      "period": "November 2026",
       "pct": null,
-      "note": "pre-revenue; principal near-term value driver is the Phase 3 REGAL trial (galinpepimut-S in AML) event-count readout"
+      "note": "Galinpepimut-S (GPS) met the primary overall-survival endpoint in the Phase 3 REGAL trial in AML: hazard ratio 0.59 (41% reduction in risk of death), two-sided p=0.035; median OS 24.0 months (GPS) vs 14.7 months (best available treatment)"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03-01",
       "confirmed": false
     }
   },
   "price": {
-    "last": 17.11,
-    "changePct": null,
-    "asOf": "2026-11-18",
-    "source": "Trefis",
-    "note": "separate undated reports of a close near $11.32 and $12.31 appear to be from an earlier period"
+    "last": 13.66,
+    "changePct": -8.11,
+    "rvol": null,
+    "asOf": "2026-11-20"
   },
   "catalysts": [
+    {
+      "date": "2026-12-14",
+      "type": "conference",
+      "headline": "Confirmed: SELLAS will present Phase 2 tambiciclib data at an upcoming medical conference",
+      "source": null
+    },
     {
       "date": "2026-12-14",
       "type": "regulatory",
@@ -104,6 +110,12 @@
       "source": null
     },
     {
+      "date": "2026-11-20",
+      "type": "price move",
+      "headline": "SLS shares pulled back ~8.1% as the stock took a breather following its large post-REGAL-data run-up",
+      "source": "https://www.fool.com/quote/NASDAQ/SLS"
+    },
+    {
       "date": "2026-11-18",
       "type": "offering",
       "headline": "Offering priced: 11,538,462 shares at $13.00/share (a ~28% discount to the prior day's close); J.P. Morgan and TD Cowen joint book-running managers; expected to close 2026-11-20.",
@@ -123,6 +135,12 @@
       "headline": "Priced the public offering: 11,538,462 shares at $13.00/share (gross ~$150.0M), plus underwriters' 30-day option for up to 1,730,769 additional shares; J.P. Morgan and TD Cowen lead, Mizuho as additional bookrunner; closing expected 2026-11-20",
       "impact": null,
       "source": "SEC 8-K Exhibit 99.1 (sec.gov/Archives/edgar/data/0001390478/000110465926130331/)"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "clinical trial results",
+      "headline": "SELLAS Life Sciences Announces Positive Pivotal Phase 3 REGAL Trial Data: GPS shows statistically significant, clinically meaningful OS improvement in AML (HR 0.59, p=0.035; median OS 24.0 vs 14.7 months); company plans FDA discussions on accelerated filing and BLA submission in H1 2027",
+      "source": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Positive-Pivotal-Phase-3-REGAL-Trial-Data-Showing-Immunotherapeutic-Cancer-Vaccine-Galinpepimut-S-GPS-Demonstrated-a-Statistically-Significant-and-Clinically-Meaningful-Improvement-in-Overall-Survival-in-Patients-with-A/default.aspx"
     },
     {
       "date": "2026-11-17",
@@ -221,6 +239,12 @@
     },
     {
       "date": "2026-10-28",
+      "type": "clinical trial milestone",
+      "headline": "SELLAS Life Sciences Reaches 80th Event in Phase 3 REGAL Trial of Galinpepimut-S (GPS) in Acute Myeloid Leukemia, Triggering Final Analysis",
+      "source": "https://www.globenewswire.com/news-release/2026/10/28/3390187/0/en/index.html"
+    },
+    {
+      "date": "2026-10-28",
       "type": "regulatory",
       "headline": "Phase 3 REGAL trial of galinpepimut-S reached its pre-specified 80th death event, triggering database lock/unblinding and the final OS primary-endpoint analysis",
       "impact": "Shares fell ~18% per one source (TIKR) vs ~13% per another (Insider Monkey) -- not reconciled",
@@ -300,12 +324,30 @@
     }
   ],
   "conflicts": [
-    "Market cap: Trefis $3.5B (2026-11-18) vs Coinglass $2.89B (2026-08-24) vs Fox Business $2.45B (undated) — all using similar share counts, implying very different price assumptions",
-    "Price: $17.11 (2026-11-18) vs undated reports of ~$11.32 and ~$12.31 from an apparently earlier period"
+    "Market cap: Motley Fool ~$1.59B (publicly traded shares only) vs Yahoo intraday ~$2.86B vs another aggregator ~$3.12B (undated) - large discrepancies driven by differing share-count methodology/dates.",
+    "Shares outstanding: Google Finance/Fox Business 201.95M vs Fidelity 196,632,574 - minor but unreconciled difference.",
+    "Press-release date for the REGAL topline results: SELLAS's own IR page dated 2026-11-17 while syndicated coverage is dated 2026-11-18."
   ],
   "pendingFilings": [],
-  "notes": "Confirmed due catalyst: Phase 3 REGAL trial had reportedly reached 78 of 80 required survival events; readout to follow the 80th trigger event, no confirmed date.",
+  "notes": "Pre-revenue biotech - 'growth' metric used is the Phase 3 REGAL trial topline readout rather than revenue YoY. Cash, debt, EPS and short interest not confirmed from reachable sources and omitted. Next earnings date is an estimate.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "move -8.11%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-02",
       "run": "am",
@@ -671,9 +713,18 @@
   },
   "lastPass": {
     "date": "2026-12-02",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "move -8.11%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-02T05:31:45.521Z",
+  "lastResearched": "2026-12-02T21:23:48.348Z",
   "fundamentals": {
     "marketCap": {
       "value": 30500000000,
@@ -41,46 +41,58 @@
     },
     "pe": {
       "trailing": null,
-      "forward": 21.07,
-      "note": "forward PE from an undated/stale source"
+      "forward": null,
+      "note": "not established from reachable sources",
+      "asOf": "2026-12-02"
     },
     "eps": [
       {
-        "period": "Q3 FY2026",
-        "value": 0.82,
-        "basis": "non-GAAP"
+        "period": "Q3 FY2027",
+        "value": 0.67,
+        "basis": "GAAP"
       },
       {
-        "period": "Q3 FY2026",
-        "value": 0.24,
-        "basis": "GAAP"
+        "period": "Q3 FY2027",
+        "value": 1.04,
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 FY2026",
-        "value": 742000000,
+        "period": "Q3 FY2027",
+        "value": 834000000,
         "yoy": 12
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2026",
+      "period": "Q3 FY2027",
       "pct": 12
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "a dated stock pop on 2026-11-18 (+11.34%) suggests a more recent quarter may have just been reported, but figures for it could not be retrieved this pass"
+      "date": "2027-03-03",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 194.33,
-    "changePct": 11.34,
-    "asOf": "2026-11-18",
-    "source": "Schwab intraday quote"
+    "last": null,
+    "changePct": 11.3,
+    "rvol": null,
+    "asOf": "2026-12-02"
   },
   "catalysts": [
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Okta Announces Third Quarter Fiscal Year 2027 Financial Results: revenue $834M (+12% YoY, slightly below ~$837.8M consensus); non-GAAP diluted EPS $1.04 (vs $0.82 YoY) beats estimates; cRPO +15% YoY to $2.671B; raises FY2027 revenue guide to $3.241-3.245B and non-GAAP EPS guide to $3.98-$4.00",
+      "source": "https://www.businesswire.com/news/home/20261201745011/en/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results"
+    },
+    {
+      "date": "2026-11-18",
+      "type": "price move",
+      "headline": "Okta shares rose ~12% as cybersecurity peers rallied amid sector-wide outage fears and strong Palo Alto Networks results (no Okta-specific news)",
+      "source": "https://www.trefis.com/stock/okta/articles/626897/why-is-okta-stock-going-up/2026-11-19"
+    },
     {
       "date": "2026-11-18",
       "type": "other",
@@ -229,6 +241,12 @@
     {
       "date": "2026-08-26",
       "type": "earnings",
+      "headline": "Okta announces second quarter fiscal 2027 results: revenue $805M (+11% YoY), non-GAAP diluted EPS $1.05, raised guidance",
+      "source": "https://www.okta.com/en-gb/newsroom/press-releases/okta-announces-second-quarter-2027-financial-results/"
+    },
+    {
+      "date": "2026-08-26",
+      "type": "earnings",
       "headline": "Q2 FY2027: GAAP diluted EPS $0.65, non-GAAP EPS $1.05 vs $0.96-$0.97 consensus; revenue $805M (+10.6% YoY) vs ~$793M est; raised FY27 revenue growth outlook to 10-11% and adj. operating margin target to 26%; remaining performance obligations +17% YoY to $4.858B; operating cash flow $234M, FCF $227M",
       "impact": "Stock surged 12-29% depending on measurement window",
       "source": "https://www.okta.com/newsroom/press-releases/okta-announces-second-quarter-2027-financial-results/"
@@ -279,11 +297,28 @@
     }
   ],
   "conflicts": [
-    "Price: Schwab $194.33 (+11.34%, 2026-11-18) vs stale snapshots of $90.76 (2026-01-26), $74.22 (2026-04-30), $213.05 (~2026-10-23) — do not reconcile into a clean history"
+    "The due-list flagged an 11.3% session move; no reachable live-quote source independently confirmed that exact percentage for 2026-12-02. Qualitative coverage (Fool.com 'Okta's Record Deals Highlight Accelerating Growth', dated 2026-12-02) confirms a strong positive market reaction to the Dec 1 Q3 FY2027 earnings release, consistent with a double-digit rally, but the precise figure is unverified."
   ],
   "pendingFilings": [],
-  "notes": "EPS/revenue shown are from fiscal Q3 2026 (quarter ended ~2025-10-31); WebFetch unavailable, WebSearch budget exhausted before current mkt cap, float, short interest, cash, debt could be confirmed.",
+  "notes": "Market cap, shares outstanding, float, short interest, cash, debt, full FY2025/FY2026 EPS, and a verified current price could not be established this pass and are omitted rather than guessed.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "move 11.3%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-02",
       "run": "am",
@@ -718,9 +753,18 @@
   },
   "lastPass": {
     "date": "2026-12-02",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "move 11.3%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -4,50 +4,52 @@
   "sector": "Healthcare",
   "theme": "Biotech Catalyst",
   "themeLabel": "story stock",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-25T21:17:33.530Z",
+  "lastResearched": "2026-12-02T21:23:48.352Z",
   "fundamentals": {
     "marketCap": {
-      "value": 7410000000,
-      "asOf": "2026-11-16",
-      "source": "Motley Fool"
+      "value": 9130000000,
+      "asOf": "2026-09-29",
+      "source": "Google Finance"
     },
     "float": {
       "value": null,
       "note": "not disclosed in sources reviewed"
     },
     "sharesOutstanding": {
-      "value": 124432565,
-      "asOf": "2026-05-04",
-      "source": "SEC 10-Q"
+      "value": 139300000,
+      "asOf": "2026-09-30 (Q3 2026 10-Q)"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found this pass"
+      "value": 12.9,
+      "asOf": "2026-11"
     },
     "cash": {
       "value": 1600000000,
-      "asOf": "2026-09-30",
-      "source": "Cytokinetics Q3 2026 earnings press release (carried forward, unchanged)"
+      "asOf": "2026-09-30"
     },
     "debt": {
       "value": 1300000000,
-      "asOf": "~2026-09-30",
-      "source": "secondary aggregator (unconfirmed, carried forward)"
+      "asOf": "2026-09-30 (third-party estimate, unconfirmed against 10-Q; company discloses three convertible note tranches: 4% due 2026, 3.50% due 2027, 1.75% due 2031/$750M issued Sep 2025)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
       "note": "negative earnings",
-      "asOf": "2026-11-19"
+      "asOf": "2026-11"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -2.55,
+        "period": "FY2024",
+        "value": -5.26,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -6.54,
         "basis": "GAAP"
       },
       {
@@ -58,37 +60,34 @@
     ],
     "revenue": [
       {
-        "period": "Q2 2026",
-        "value": 25000000,
-        "yoy": null,
-        "note": "MYQORZO net product revenue only, per press release"
-      },
-      {
         "period": "Q3 2026",
         "value": 47600000,
-        "yoy": null,
-        "note": "Total revenue: $44.5M MYQORZO (aficamten) net product revenue ($43.1M US + $1.4M Europe) + $3.1M collaboration revenue"
+        "yoy": 2405
       }
     ],
     "growth": {
-      "metric": "Total revenue, sequential (Q2 2026 -> Q3 2026)",
+      "metric": "total revenue YoY",
       "period": "Q3 2026",
-      "pct": 76
+      "pct": 2405
     },
     "nextEarnings": {
-      "date": "2027-02-23",
-      "confirmed": false,
-      "note": "Benzinga earnings-calendar estimate for Q4/FY2026 results; not yet company-confirmed."
+      "date": "2027-02-22",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 51.65,
-    "changePct": -2.9,
-    "asOf": "2026-11-17",
-    "source": "NASDAQ delayed quote (carried forward)",
-    "note": "No price dated after Nov 17 located despite repeated searches."
+    "last": 62.99,
+    "changePct": -0.51,
+    "rvol": null,
+    "asOf": "2026-10-30"
   },
   "catalysts": [
+    {
+      "date": "2026-11-17",
+      "type": "regulatory",
+      "headline": "FDA approves supplemental application adding head-to-head MAPLE-HCM data (aficamten/MYQORZO vs. metoprolol) to label",
+      "source": "https://www.hcplive.com/view/fda-updates-aficamten-label-with-maple-hcm-data-in-obstructive-hcm"
+    },
     {
       "date": "2026-11-16",
       "type": "regulatory/label update",
@@ -122,6 +121,12 @@
       "headline": "FDA PDUFA target action date for aficamten (MYQORZO) supplemental NDA covering MAPLE-HCM data, which would expand the oHCM label",
       "impact": "Pending regulatory decision",
       "source": "Company 8-K / shareholder letter (SEC EDGAR)"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $47.6M (vs $1.9M prior year, beat consensus ~$42.0M), GAAP net loss $190.1M / -$1.37 per share (narrower than -$1.50 consensus); MYQORZO product revenue $44.5M, up 76% q/q",
+      "source": "https://finviz.com/news/416343/cytokinetics-beats-as-myqorzo-sales-jump-76-but-a-flat-operating-loss-and-slumping-shares-keep-the-bar-high"
     },
     {
       "date": "2026-11-04",
@@ -226,14 +231,35 @@
     }
   ],
   "conflicts": [
-    "Price: Stockanalysis $62.99 (2026-10-30) vs Benzinga $61.23 (2026-10-23) vs Motley Fool $53.17 (2026-11-16) — a steep decline across dated points; many other quotes ($66-$82) are undated and excluded.",
-    "Market cap: Motley Fool $7.41B (2026-11-16, implying ~139M shares at $53.17) vs ~$10.5-10.8B in August 2026 at ~$77-78 — reflects price decline, not a same-date disagreement, but share-count math doesn't cleanly reconcile with the 124.4M SEC share count.",
-    "Shares outstanding: SEC 10-Q 124.43M (2026-05-04) vs Simply Wall St 135.77M (undated, looks like an outlier) vs CompaniesMarketCap ~123.27M (Aug 2026)",
-    "Trailing EPS: Motley Fool -$6.04 vs Google Finance -$6.84 (both undated TTM figures)"
+    "Market cap: Yahoo ~$8.57B (undated) vs Google Finance $9.13B (2026-09-29) vs Motley Fool $11.01B (2026-08-26).",
+    "Shares outstanding: Q3 2026 10-Q ~139.3M vs YCharts 124.24M (2026-03-31) vs Massive.com 124.43M (undated).",
+    "Price: stockanalysis.com $62.99 (2026-10-30) vs investing.com (AU) $80.74 (undated) vs Google Finance $78.85 (~2026-08-05) - no quote newer than 2026-10-30 found.",
+    "Short interest: equibles.com 12.9% of shares (~Nov 2026) vs massive.com 19.33M shares short/8.4 days to cover (2026-09-30) - different metric basis."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass -- no new dated catalysts found beyond the Nov 16 FDA aficamten label update already on file.",
+  "notes": "Weekly routine check. MYQORZO (aficamten) commercial launch (approved Dec 2025) driving the revenue ramp; no negative catalysts found in window beyond normal label-update news.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-11-25",
       "run": "pm",
@@ -664,10 +690,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

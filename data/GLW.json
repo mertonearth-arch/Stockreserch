@@ -4,16 +4,16 @@
   "sector": "Industrials",
   "theme": "Advanced Materials",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-25T21:17:33.533Z",
+  "lastResearched": "2026-12-02T21:23:48.354Z",
   "fundamentals": {
     "marketCap": {
-      "value": 91420000000,
+      "value": 102310000000,
       "asOf": "2026-11-06",
-      "source": "Marketchameleon (carried forward)"
+      "source": "Fox Business"
     },
     "float": {
       "value": null,
@@ -37,17 +37,15 @@
       "note": "Not found"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 48.17,
       "forward": null,
-      "note": "No reliable current multiple established; forward-PE estimates found this pass ranged 38x-50x across undated sources",
-      "asOf": "2026-11-19"
+      "asOf": "2026-11-06"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": 0.91,
-        "basis": "non-GAAP (core)",
-        "note": "Beat estimates of $0.89/$0.88"
+        "period": "TTM (as of 2026-11-06)",
+        "value": 2.5,
+        "basis": "GAAP (basis not explicitly confirmed by source)"
       }
     ],
     "revenue": [
@@ -70,12 +68,10 @@
     }
   },
   "price": {
-    "last": 94.38,
-    "changePct": null,
+    "last": 103.44,
+    "changePct": 2.58,
     "rvol": null,
-    "asOf": "2026-11-21",
-    "source": "Investing.com",
-    "note": "Independently re-confirmed this pass via a separate WebSearch (same $94.38 last / $105.97 prior-close figures as already on file). No close dated after Nov 21 was located."
+    "asOf": "2026-11-06"
   },
   "catalysts": [
     {
@@ -160,11 +156,27 @@
     }
   ],
   "conflicts": [
-    "nextEarnings date for Q4 2026: estimates cluster around Jan 26-27, 2027 (Walnut Invest / Zacks-linked coverage) vs. an outlying Apr 26, 2027 figure from Chartmill that appears mislabeled -- unresolved, carried over from the prior pass."
+    "Price: Fox Business $103.44 (2026-11-06) vs Google Finance $175.06 (~mid-Aug 2026) vs Yahoo Finance implied by $135.89B cap (2026-08-10) - roughly a 40% decline from August to November with no stock split found; given Corning's 2025-2026 rally on AI/data-center optical demand a pullback is plausible but not confirmed against a live quote.",
+    "Market cap: Fox Business $102.31B (2026-11-06) vs Google Finance $151.02B (~mid-Aug 2026) vs Yahoo Finance $135.89B (2026-08-10) vs an earlier Yahoo intraday figure of $190.244B (date unclear).",
+    "Trailing P/E: Fox Business 48.17 (2026-11-06) vs Yahoo Finance 72.70 (2026-08-10).",
+    "52-week high consistently ~$271.78 across sources; 52-week low varies from ~$51 to ~$77 depending on source."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass -- no new dated catalyst found since the Nov 24 pass. For context only (not a dated catalyst): Investing.com's consensus page shows an average 12-month analyst target of $171.89 (high $220 / low $120, 15 of a larger analyst set rated Buy), well above the current price; this sits alongside the already-on-file Jefferies ($134 target, Buy) and Bernstein ($120 target, Market Perform) actions.",
+  "notes": "Could not be researched as thoroughly as peers this pass - web-search budget ran out before shares outstanding, float, short interest, cash, debt, EPS by fiscal year, a growth figure, next-earnings date, or any dated (Jun-Dec 2026) catalyst could be established. Fundamentals above are a single stale (2026-11-06) snapshot with unresolved conflicts against earlier-2026 data; flag for a follow-up pass.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-11-25",
       "run": "pm",
@@ -493,10 +505,15 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "marketCap updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

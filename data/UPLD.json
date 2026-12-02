@@ -8,27 +8,24 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-02T05:31:45.524Z",
+  "lastResearched": "2026-12-02T21:23:48.350Z",
   "fundamentals": {
     "marketCap": {
-      "value": 12450000,
-      "asOf": "2026-11-03",
-      "source": "Yahoo Finance",
-      "note": "enterprise value separately listed at $339.77M, implying a large net-debt load relative to the small equity market cap"
+      "value": 4660000,
+      "asOf": "2026-11-27",
+      "source": "Yahoo Finance"
     },
     "float": {
       "value": null,
       "note": "Not found"
     },
     "sharesOutstanding": {
-      "value": 2900000,
-      "note": "reflects the 1-for-10 reverse stock split effective 2026-06-17, reducing shares from ~29.4M to ~2.9M"
+      "value": 2960000,
+      "asOf": "2026-06-17"
     },
     "shortInterest": {
-      "value": 3.48,
-      "asOf": "2026-09-11",
-      "source": "equibles.com",
-      "note": "Unit (percent of float vs. days-to-cover) not specified by the source"
+      "value": 2.16,
+      "asOf": "2026-05-29"
     },
     "cash": {
       "value": 28900000,
@@ -37,26 +34,24 @@
     },
     "debt": {
       "value": 225400000,
-      "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release"
+      "asOf": "2026-09-30"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings — GAAP diluted loss per share in the most recent quarter"
+      "note": "sources conflict on whether the reported $1.71 Q3 2026 diluted EPS is GAAP or non-GAAP, so a reliable P/E could not be computed",
+      "asOf": "2026-11-04"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": 1.71,
-        "basis": "non-GAAP",
-        "note": "a separate 'normalized' figure of $1.40 was reported by Earnings Whispers for the same quarter"
+        "period": "Q3 2025",
+        "value": 2.97,
+        "basis": "non-GAAP diluted"
       },
       {
         "period": "Q3 2026",
-        "value": -0.67,
-        "basis": "GAAP",
-        "note": "per a lower-confidence AI-generated secondary summary, not independently verified"
+        "value": 1.71,
+        "basis": "non-GAAP diluted (one source labels this GAAP; see conflicts)"
       }
     ],
     "revenue": [
@@ -72,19 +67,24 @@
       "pct": -6
     },
     "nextEarnings": {
-      "date": "2027-03",
-      "confirmed": false,
-      "note": "company said formal 2027 guidance will accompany the Q4/full-year 2026 release"
+      "date": "2027-03-01",
+      "confirmed": false
     },
     "REVERSE_SPLIT_NOTE": "Upland executed a 1-for-10 reverse stock split, effective 2026-06-17 (charter amendment filed 2026-06-03), to regain Nasdaq minimum-bid-price compliance. Pre-split share count was ~29.4M; post-split ~2.9M. All post-6/17/2026 share counts below are POST-split; pre-split figures seen on some aggregator pages are stale/non-comparable."
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": null,
-    "note": "Yahoo shows mkt cap $12.45M as of 2026-11-03 against ~2.9M shares outstanding (post reverse split), implying ~$4.29, but this is a derived figure"
+    "last": 1.64,
+    "changePct": 7.19,
+    "rvol": null,
+    "asOf": "2026-11-27"
   },
   "catalysts": [
+    {
+      "date": "2027-01-27",
+      "type": "listing compliance",
+      "headline": "CORRECTED: the 2027-01-27 deadline is for the Nasdaq Minimum Value of Publicly Held Shares (MVPHS, $15M) listing requirement - a forward compliance deadline, not a past catalyst",
+      "source": null
+    },
     {
       "date": "2027-01-27",
       "type": "regulatory",
@@ -124,6 +124,12 @@
       "type": "capital structure",
       "headline": "Upland agreed to waive the 4.5% paid-in-kind dividend on preferred stock held by Ulysses Aggregator indefinitely, to support deleveraging",
       "source": "https://www.panabee.com/news/upland-software-dividend-q4-2026-news"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Q3 2026: revenue $47.5M (above guidance midpoint, -6% YoY); Adjusted EBITDA $12.6M (27% margin) vs $16.0M (32%) YoY; non-GAAP diluted EPS $1.71 vs $2.97 YoY; operating cash flow $2.8M vs $6.9M YoY; term loan balance $225.4M at 9/30/26",
+      "source": "https://investingnews.com/upland-software-reports-third-quarter-2026-financial-results/"
     },
     {
       "date": "2026-11-04",
@@ -192,6 +198,12 @@
     },
     {
       "date": "2026-06-17",
+      "type": "reverse split",
+      "headline": "1-for-10 reverse stock split became effective",
+      "source": "https://finviz.com/news/417198/upland-software-resets-the-story-churn-turns-organic-growth-negative-and-pushes-growth-to-2028-leaving-a-35-margin-target-to-carry-the-thesis"
+    },
+    {
+      "date": "2026-06-17",
       "type": "corporate action",
       "headline": "Upland Software's 1-for-10 reverse stock split became effective, reducing shares outstanding from ~29.4M to ~2.9M; undertaken to regain Nasdaq minimum bid price compliance. Ticker remained UPLD with a new CUSIP (91544A208)",
       "source": "https://www.businesswire.com/news/home/20260604802479/en/upland-announces-board%e2%80%99s-approval-of-reverse-stock-split-ratio"
@@ -237,12 +249,31 @@
     }
   ],
   "conflicts": [
-    "Market cap across 2026 snapshots: ~$13.27M (late July 2026, post-split) vs ~$13.90M (mid-2026) vs ~$12.45M (2026-11-03)",
-    "Q3 2026 EPS: non-GAAP diluted $1.71 vs a 'normalized' $1.40 (Earnings Whispers) for the same quarter and basis label"
+    "Market cap: Yahoo $8.601M on one snapshot (flagged by the source as possibly an error), $11.68M via Fool.com (price $3.95, 2026-10-23), $4.66M via Yahoo (price $1.64, 2026-11-27).",
+    "Price history $3.95 (2026-10-23) -> $3.03 (2026-11-12) -> $1.64 (2026-11-27), a ~58% decline over 5 weeks - plausible for a distressed micro-cap post reverse-split, internally consistent with the $4.66M cap/2.96M shares, but not corroborated with a live Dec 2026 quote.",
+    "EPS basis conflict: Stocktwits labels the $1.71 Q3 2026 figure as GAAP diluted EPS; other sources treat it as non-GAAP compared against $2.97 non-GAAP in Q3 2025."
   ],
   "pendingFilings": [],
-  "notes": "Business in revenue decline: Q3 2026 revenue $47.5M (-6% YoY); FY2026 guidance narrowed to $190.1-193.1M (~-12% YoY at midpoint); management cited customer churn and prior-year divestitures, said it will stop reporting 'core organic growth' after Q3 (-3.9% in the quarter). Adjusted EBITDA margin fell to 27% from 32% YoY. Large gap between mkt cap and enterprise value points to a heavily levered capital structure.",
+  "notes": "Company disclosed a Nasdaq MVPHS listing requirement of $15M to be met by January 2027; at the ~$4.66M-11.68M market caps found, this listing-compliance risk looks live but is a forward deadline, so not included as a dated past catalyst. Full FY2024/FY2025 annual EPS not established this pass.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-02",
       "run": "am",
@@ -638,9 +669,19 @@
   },
   "lastPass": {
     "date": "2026-12-02",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

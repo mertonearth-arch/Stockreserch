@@ -8,31 +8,30 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-02T05:31:45.520Z",
+  "lastResearched": "2026-12-02T21:23:48.347Z",
   "fundamentals": {
     "marketCap": {
-      "value": 189100000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business"
+      "value": 312220000,
+      "asOf": "2026-07-22",
+      "source": "Robinhood (price $0.94, stale)"
     },
     "float": {
-      "value": null,
-      "note": "Not established"
+      "value": 206170000,
+      "asOf": "unknown (Chartmill snapshot)"
     },
     "sharesOutstanding": {
-      "value": 385920000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business"
+      "value": 332032946,
+      "asOf": "unknown (Chartmill snapshot)"
     },
     "shortInterest": {
-      "value": 5.16,
+      "value": 5.2,
       "asOf": "2026-11-04",
-      "note": "~19.8M shares, ~5.16% of shares outstanding; a separate Ortex reading of 8.35% of free float (2026-10-20) uses a different base — not reconciled"
+      "source": "equibles.com"
     },
     "cash": {
-      "value": 71300000,
-      "asOf": "2026-10-31",
-      "note": "usable cash; company stated insufficient to meet obligations over next 12 months without additional financing (going-concern warning)"
+      "value": 124400000,
+      "asOf": "2026-09-30",
+      "source": "Microvast Q3 2026 earnings release (8-K)"
     },
     "debt": {
       "value": 177000000,
@@ -42,14 +41,19 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (net loss $76.8M in Q3 2026)"
+      "note": "negative earnings",
+      "asOf": "2026-11-09"
     },
     "eps": [
       {
         "period": "Q3 2026",
-        "value": null,
-        "basis": "GAAP",
-        "note": "Net loss $76.8M disclosed; a per-share EPS figure was not located in sources reviewed"
+        "value": -0.2,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.2,
+        "basis": "non-GAAP"
       }
     ],
     "growth": {
@@ -58,9 +62,8 @@
       "pct": -62.8
     },
     "nextEarnings": {
-      "date": "2027-03-01",
-      "confirmed": false,
-      "note": "estimated"
+      "date": "2027-03-10",
+      "confirmed": false
     },
     "revenue": [
       {
@@ -71,19 +74,30 @@
     ]
   },
   "price": {
-    "last": 0.5,
-    "changePct": null,
-    "asOf": "2026-10-23",
-    "note": "pre-Q3-earnings price; stock reportedly fell ~64.3% after the 2026-11-09 earnings release per a secondary source, but a confirmed post-earnings quote was not found",
-    "source": "Fox Business"
+    "last": 0.22,
+    "changePct": -6.6,
+    "rvol": null,
+    "asOf": "2026-11-14"
   },
   "catalysts": [
+    {
+      "date": "2027-01-31",
+      "type": "debt maturity",
+      "headline": "Upcoming: $41.7M convertible bonds mature; company negotiating refinancing amid going-concern doubt",
+      "source": null
+    },
     {
       "date": "2027-01-31",
       "type": "other",
       "headline": "Upcoming: $41.7M convertible bonds mature; a missed payment would trigger default/acceleration and lender enforcement rights against the company's principal Chinese operating subsidiary (MPS).",
       "impact": "Key near-term solvency catalyst to watch.",
       "source": "Secondary summaries of the Q3 2026 earnings call"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Microvast Q3 2026: revenue $45.8M (-62.8% YoY, missed consensus by ~38%); net loss widens to $76.8M incl. $35.7M impairment; going-concern language; cash $124.4M at quarter end",
+      "source": "https://finviz.com/news/419688/microvasts-revenue-collapses-63-and-going-concern-warning-turns-the-story-from-growth-to-survival"
     },
     {
       "date": "2026-11-09",
@@ -150,13 +164,30 @@
     }
   ],
   "conflicts": [
-    "Share price trail: Fox Business (2026-10-23) $0.50/$189.10M mkt cap; Motley Fool (2026-09-08) $0.68/$262.33M; Yahoo (2026-08-04) $0.8637/$287.75M — 52-week range cited as $0.47-$5.91",
-    "Shares outstanding: Fox Business 385.92M vs StockAnalysis 384.53M vs a Google Finance cached ~333.16M (likely stale)"
+    "Market cap/price: Robinhood $312.22M at $0.94/share (2026-07-22); Kraken (undated) implied ~$473M at $1.42/share; most recent located price $0.22 (MEXC, 2026-11-14) implies a market cap near $73M at ~332M shares outstanding - a live, confirmed 2026-12-02 price/market cap could not be obtained.",
+    "Short interest: equibles.com 5.2% of shares (2026-11-04) and 6.1% of float (2026-09-18); Chartmill 10.38% of float (undated); MarketBeat/Benzinga (older/undated) 14.6%-15.94% - vary widely by date/float definition."
   ],
-  "pendingFilings": [
-    "$41.7M convertible bonds mature 2027-01-31 — refinancing/repayment risk alongside going-concern warning"
-  ],
+  "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-02",
       "run": "am",
@@ -377,12 +408,23 @@
       "from": "daily"
     }
   ],
-  "notes": "Europe revenue fell 64% to $27.8M, Asia-Pacific fell 65% to $13.5M, U.S. fell 31% to $4.5M (partly a pull-forward of 2025 US orders ahead of tariffs).",
+  "notes": "Company disclosed going-concern doubt and is negotiating refinancing of near-term debt including a January 2027 bond maturity (amount not independently confirmed).",
   "lastPass": {
     "date": "2026-12-02",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

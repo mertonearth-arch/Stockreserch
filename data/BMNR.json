@@ -1,18 +1,19 @@
 {
   "ticker": "BMNR",
-  "name": "Bitmine Immersion Technologies, Inc.",
+  "name": "BitMine Immersion Technologies, Inc.",
   "sector": "Financials",
   "theme": "Crypto Treasury & Miners",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-11-25T21:17:33.528Z",
+  "lastResearched": "2026-12-02T21:23:48.351Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "could not reconcile conflicting figures"
+      "asOf": "2026-11-15",
+      "note": "no single reliable market cap figure for Nov/Dec 2026 - see conflicts"
     },
     "float": {
       "value": null,
@@ -23,12 +24,12 @@
       "note": "conflicting figures; not established with confidence"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found in available sources this pass"
+      "value": 6.7,
+      "asOf": "2026-10-06"
     },
     "cash": {
-      "value": null,
-      "note": "company does not report a simple GAAP 'cash' line comparable to an operating company; see its combined treasury figure in growth/notes instead"
+      "value": 448000000,
+      "asOf": "2026-11-15"
     },
     "debt": {
       "value": null,
@@ -37,30 +38,34 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "not a meaningful metric for this crypto-treasury vehicle; value tracks ETH holdings/NAV rather than operating earnings"
+      "note": "insufficient data to establish GAAP earnings/loss for a reliable P/E (crypto treasury company with fair-value ETH accounting)",
+      "asOf": "2026-11-15"
     },
     "eps": [],
     "revenue": [],
     "growth": {
-      "metric": "Ethereum (ETH) treasury holdings",
-      "period": "as of 2026-11-15",
-      "pct": null,
-      "note": "unchanged from last pass: 6.08 million ETH held (~4.97% of ETH supply); total crypto+cash+marketable securities holdings $11.8B at ETH ~$1,823/token, down sharply from $14.3B (Nov 8) and $14.5B (Nov 1) on falling ETH spot price"
+      "metric": "ETH holdings",
+      "period": "Nov 2025 to Nov 2026",
+      "pct": 69
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "company issues frequent standalone ETH-holdings press releases rather than a clearly identified quarterly earnings date"
+      "date": "2027-02-01",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 13.4,
+    "last": 21.23,
     "changePct": null,
     "rvol": null,
-    "asOf": "2026-11-20",
-    "note": "No quote newer than 2026-11-20 could be confirmed this pass; sources found were conflicting and largely undated (consistent with the issue already flagged on file). Carried forward unchanged."
+    "asOf": "2026-10-26"
   },
   "catalysts": [
+    {
+      "date": "2026-11-15",
+      "type": "treasury update",
+      "headline": "Announced ETH holdings reached 6,077,745 tokens (4.97% of total ETH supply) as of 2026-11-15, having added 7,653 ETH over the prior week; total crypto, cash and marketable securities holdings of ~$11.8 billion, including $448M cash/marketable securities; 5,227,037 ETH staked (~86% of holdings)",
+      "source": "https://chainwire.org/2026/11/16/bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-08-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-11-8-billion/"
+    },
     {
       "date": "2026-11-15",
       "type": "other",
@@ -163,6 +168,12 @@
       "source": "secondary coverage (search aggregation)"
     },
     {
+      "date": "2026-07-27",
+      "type": "treasury update",
+      "headline": "Stock rose on news that BitMine's ETH treasury held 4.8% of circulating ETH supply (120.7M ETH); company guided to annualized staking revenue of $254M (rising to $299M once fully staked)",
+      "source": "https://www.nasdaq.com/articles/why-bitmine-stock-popped-today"
+    },
+    {
       "date": "2026-06-26",
       "type": "index inclusion",
       "headline": "BitMine Immersion Technologies joined the Russell 1000 index",
@@ -170,10 +181,32 @@
       "source": "https://www.panabee.com/news/11-2-billion-treasury-bitmine-immersion-owns-3-of-eth-supply-targets-5"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap estimates for Oct-Nov 2026 range from $8.5B (The Block, undated) to $9.53B (Investing.com UK, undated) to $14.161B (CoinGecko) to $14.80B (Kraken) - none reliably dated, and they don't reconcile with the ~$21-24 price range found.",
+    "Shares outstanding: ~455.36M (Equibles, undated) vs 570-603M (MarketBeat, Apr-Jul 2026) vs 39.67M (GuruFocus, likely stale/erroneous) - not resolved to a single current count.",
+    "Short interest percent of float ranges from ~1.0% days-to-cover implied 34.72M shares short (2026-09-30) to 6.7%-9.21% of float depending on source/denominator; reported here as the mid-range 6.7% (2026-10-06) figure, approximate.",
+    "Next earnings date disagreement: Investing.com/FXEmpire list 2026-11-20 as upcoming, while another source says results were already reported ~2026-11-10. BMNR's fiscal year ends Aug 31, so FY2026 Q4/annual likely already reported in Nov 2026, making the next report (Q1 FY2027) the one outstanding - dated here as an estimate only."
+  ],
   "pendingFilings": [],
-  "notes": "Quiet pass. No ETH-holdings press release found past the 2026-11-15 one already on file (6.08M ETH / 6,077,745 tokens, ~4.97% of supply, $11.8B total crypto+cash+securities, $448M cash & marketable securities, ETH ~$1,823/token); this matches the record on file, no update.",
+  "notes": "No confirmed current (2026-12-02) stock price could be established; $21.23 is the most recently dated quote found (2026-10-26) but is over a month old; multiple undated snapshots show $17-$28. Market cap deliberately left null rather than guessed given the scale of disagreement.",
   "history": [
+    {
+      "date": "2026-12-02",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-11-25",
       "run": "pm",
@@ -520,10 +553,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-11-25",
+    "date": "2026-12-02",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "shortInterest updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
