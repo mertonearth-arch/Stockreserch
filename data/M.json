@@ -1,15 +1,59 @@
 {
   "ticker": "M",
   "name": "Macy's, Inc.",
-  "sector": null,
+  "sector": "Consumer Discretionary",
   "theme": "Consumer Apparel & Retail",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "down ~13.4% on a sales/guidance miss amid tariff pressure",
   "quietRuns": 0,
-  "lastResearched": "2026-12-03T05:30:49.614Z",
-  "fundamentals": {},
+  "lastResearched": "2026-12-03T21:13:45.354Z",
+  "fundamentals": {
+    "marketCap": {
+      "value": 5780000000,
+      "asOf": "2026-11",
+      "note": "Undated recent snapshot (~$21.96/share); predates 2026-12-02 post-earnings move, direction of which is itself disputed by source — see conflicts"
+    },
+    "sharesOutstanding": {
+      "value": 263040000,
+      "asOf": "2026-11"
+    },
+    "pe": {
+      "trailing": null,
+      "forward": 9.65,
+      "note": "Forward P/E is a rough calc: price ~$21.96 / raised FY2026 adjusted EPS guidance midpoint $2.275 (guide range $2.20-2.35). Not a reported figure; trailing TTM GAAP EPS not established this pass."
+    },
+    "eps": [
+      {
+        "period": "Q3 FY2026 (ended 2026-11-01)",
+        "value": -0.06,
+        "basis": "adjusted"
+      },
+      {
+        "period": "Q3 FY2026 (ended 2026-11-01)",
+        "value": 0.06,
+        "basis": "GAAP"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "Q3 FY2026",
+        "value": 4700000000,
+        "yoy": -0.3
+      }
+    ],
+    "growth": {
+      "metric": "net sales YoY",
+      "period": "Q3 FY2026",
+      "pct": -0.3
+    },
+    "nextEarnings": {
+      "date": null,
+      "confirmed": false,
+      "note": "Q4 FY2026 report expected ~March 2027 based on prior-year cadence; no confirmed date found"
+    }
+  },
   "price": {
     "last": null,
     "changePct": -13.42,
@@ -20,13 +64,45 @@
     {
       "date": "2026-12-02",
       "type": "earnings",
+      "headline": "Macy's reports Q3 FY2026 (ended 2026-11-01): net sales ~$4.7B (-0.3% YoY, +0.4% ex fiscal-2025 store closures); comparable sales +1.0% (6th straight quarter of growth; Bloomingdale's +5.8%, Bluemercury +2.1%, Macy's banner flat); adjusted EPS -$0.06 (beat -$0.17 consensus), GAAP EPS $0.06; raised FY2026 guidance a third time: net sales to $21.725-21.825B, comp sales to +1.2-1.6%, adjusted diluted EPS to $2.20-2.35 (low end raised from $2.15)",
+      "source": "https://www.macysinc.com/newsroom/news/news-details/2026/Macys-Inc--Builds-on-Strong-Performance-with-Third-Quarter-2026-Results/"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "earnings reaction",
+      "headline": "Despite the beat-and-raise print above, broader market recap reported Macy's shares fell, framed around weak Q4 guidance / tariff pressure amid investor rotation out of retail",
+      "source": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "earnings",
       "headline": "Macy's tumbles after missing sales growth and warning on profits/weak Q4 guidance amid tariff pressure",
       "source": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Stock reaction to Q3 FY2026 print: company's own release and several outlets (Investing.com, stockanalysis.com) frame it as a beat with raised guidance; a separate market-recap source (Fool, already on file) frames the same-day move as a decline tied to weak Q4 guidance/tariffs. Both are from 2026-12-02; not reconciled — the beat was on trailing Q3 figures while the stock move may reflect forward-looking guidance nuance not captured by either headline alone."
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-03",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-03",
       "run": "am",
@@ -50,9 +126,19 @@
   "notes": "New to the watchlist via the daily closing-movers scan. Only the day's guidance-miss headline was researched this pass; full fundamentals not yet established - due for a full pass.",
   "lastPass": {
     "date": "2026-12-03",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

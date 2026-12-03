@@ -1,34 +1,59 @@
 {
   "ticker": "GTLB",
   "name": "GitLab Inc.",
-  "sector": null,
+  "sector": "Technology",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "up ~15.6% on a Q3 FY2026 earnings beat and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-03T05:30:49.614Z",
+  "lastResearched": "2026-12-03T21:13:45.353Z",
   "fundamentals": {
     "eps": [
       {
-        "period": "Q3 FY2026",
+        "period": "Q3 FY2027 (ended ~2026-10-31)",
         "value": 0.24,
-        "basis": "non-GAAP (vs $0.20 est.)"
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "Q3 FY2026 (year-ago quarter)",
+        "value": 0.25,
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 FY2026",
-        "value": 294000000,
-        "yoy": null
+        "period": "Q3 FY2027",
+        "value": 293600000,
+        "yoy": 20.2
       }
     ],
     "growth": {
-      "metric": "revenue vs estimate",
-      "period": "Q3 FY2026",
-      "pct": null,
-      "note": "revenue $294M vs $282M consensus; YoY % not established this pass"
+      "metric": "revenue YoY",
+      "period": "Q3 FY2027",
+      "pct": 20.2
+    },
+    "marketCap": {
+      "value": 6160000000,
+      "asOf": "2026-08-04",
+      "source": "PitchBook",
+      "note": "Stale — predates the 2026-12-02 post-earnings jump; price has moved materially higher since. No current-dated market cap located."
+    },
+    "sharesOutstanding": {
+      "value": 169000000,
+      "asOf": "2026-08-04",
+      "source": "PitchBook / companiesmarketcap (169.0-169.95M, consistent across Aug 2026 sources)"
+    },
+    "pe": {
+      "trailing": null,
+      "forward": null,
+      "note": "GAAP operating margin negative (-14% in Q2 FY2027, -5% in Q3 FY2026); no clean TTM GAAP EPS located. Non-GAAP profitable but GAAP basis for P/E not established this pass."
+    },
+    "nextEarnings": {
+      "date": null,
+      "confirmed": false,
+      "note": "Q4 FY2027 expected ~March 2027 (fiscal year ends Jan 31) based on prior-year cadence; no confirmed date found"
     }
   },
   "price": {
@@ -41,6 +66,12 @@
     {
       "date": "2026-12-02",
       "type": "earnings",
+      "headline": "GitLab shares jump after Q3 FY2027 beat (non-GAAP EPS $0.24 vs $0.20 est.; revenue $293.6M/+20.2% YoY vs $282M est., 4.1% above guidance midpoint); strong Flex adoption shifted ~$6M of revenue recognition timing; 1,800+ customers now committed >$135M; non-GAAP operating margin 14.8%, operating cash flow $63.5M",
+      "source": "https://grafa.com/en/news/united-states/gitlab-q3-fiscal-2027-revenue-rises-20-percent"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "earnings",
       "headline": "GitLab shares jump after Q3 FY2026 beat (EPS $0.24 vs $0.20 est.; revenue $294M vs $282M est.) and raised full-year guidance",
       "source": "https://www.benzinga.com/trading-ideas/movers/26/12/63794090/donaldson-gitlab-asana-ooma-and-other-big-stocks-moving-higher-on-wednesday"
     }
@@ -48,6 +79,23 @@
   "conflicts": [],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-03",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-03",
       "run": "am",
@@ -71,12 +119,21 @@
       "from": "daily"
     }
   ],
-  "notes": "New to the watchlist via the daily closing-movers scan. Only the day's earnings-beat headline was researched this pass; full fundamentals (market cap, P/E, EPS history, balance sheet) not yet established - due for a full pass.",
+  "notes": "Prior Q3 guidance (from Q2 release, 2026-09-01): revenue $281-283M, non-GAAP EPS $0.19-0.20; FY2027 guide was revenue $1.129-1.133B, non-GAAP EPS $0.85-0.87. Updated FY guide post-Q3 not located this pass.",
   "lastPass": {
     "date": "2026-12-03",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated"
+    ],
     "tradingDay": true
   }
 }

@@ -1,15 +1,55 @@
 {
   "ticker": "OOMA",
   "name": "Ooma, Inc.",
-  "sector": null,
+  "sector": "Technology",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "up ~13.0% on better-than-expected quarterly results and raised FY27 guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-03T05:30:49.618Z",
-  "fundamentals": {},
+  "lastResearched": "2026-12-03T21:13:45.354Z",
+  "fundamentals": {
+    "marketCap": {
+      "value": null,
+      "asOf": "2026-12-02",
+      "note": "No current-dated figure; rough calc from catalyst price $20.36 x ~27.6M shares ≈ $562M, not a sourced figure. Sourced snapshots: $466.44M at $16.90 (Fool, 2026-11-20) and $550M at 27.6M shares (PitchBook, 2026-10-30) — see conflicts"
+    },
+    "sharesOutstanding": {
+      "value": 27600000,
+      "asOf": "2026-10-30",
+      "source": "PitchBook / Fox Business / TipRanks (consistent ~27.6M)"
+    },
+    "pe": {
+      "trailing": null,
+      "forward": null,
+      "note": "GAAP trailing EPS not established this pass; company reports non-GAAP profitability only in sourced results"
+    },
+    "eps": [
+      {
+        "period": "Q3 FY2027 (ended Oct 2026)",
+        "value": 0.36,
+        "basis": "non-GAAP"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "Q3 FY2027",
+        "value": 86100000,
+        "yoy": 27
+      }
+    ],
+    "growth": {
+      "metric": "revenue YoY",
+      "period": "Q3 FY2027",
+      "pct": 27
+    },
+    "nextEarnings": {
+      "date": null,
+      "confirmed": false,
+      "note": "Fiscal year ends Jan 31; Q4 FY2026 was reported 2026-03-04, so Q4 FY2027 expected similar window in March 2027. No confirmed date found."
+    }
+  },
   "price": {
     "last": 20.36,
     "changePct": 13,
@@ -22,11 +62,37 @@
       "type": "earnings",
       "headline": "Ooma gains to $20.36 after better-than-expected quarterly results and raised FY27 adjusted EPS/sales guidance above estimates",
       "source": "https://www.benzinga.com/trading-ideas/movers/26/12/63794090/donaldson-gitlab-asana-ooma-and-other-big-stocks-moving-higher-on-wednesday"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Ooma reports Q3 FY2027 (ended Oct 2026): revenue $86.1M (+27% YoY) vs $84.02M consensus; non-GAAP EPS $0.36 vs $0.34 consensus; adjusted EBITDA $12.6M vs $8.6M YoY; guides Q4 FY2027 revenue $86.3-86.9M, non-GAAP EPS $0.35-0.36",
+      "source": "https://www.barchart.com/story/news/4135632/ooma-reports-fiscal-second-quarter-2027-financial-results"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap: Fool (2026-11-20) $466.44M at $16.90/share vs PitchBook (2026-10-30) $550M — different dates/prices, not reconciled"
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-03",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-03",
       "run": "am",
@@ -50,9 +116,19 @@
   "notes": "New to the watchlist via the daily closing-movers scan. Only the day's earnings-beat headline was researched this pass; full fundamentals not yet established - due for a full pass.",
   "lastPass": {
     "date": "2026-12-03",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

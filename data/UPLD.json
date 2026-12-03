@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-03T05:30:49.624Z",
+  "lastResearched": "2026-12-03T21:13:45.363Z",
   "fundamentals": {
     "marketCap": {
       "value": 4660000,
@@ -249,13 +249,21 @@
     }
   ],
   "conflicts": [
-    "Market cap: Yahoo $8.601M on one snapshot (flagged by the source as possibly an error), $11.68M via Fool.com (price $3.95, 2026-10-23), $4.66M via Yahoo (price $1.64, 2026-11-27).",
-    "Price history $3.95 (2026-10-23) -> $3.03 (2026-11-12) -> $1.64 (2026-11-27), a ~58% decline over 5 weeks - plausible for a distressed micro-cap post reverse-split, internally consistent with the $4.66M cap/2.96M shares, but not corroborated with a live Dec 2026 quote.",
-    "EPS basis conflict: Stocktwits labels the $1.71 Q3 2026 figure as GAAP diluted EPS; other sources treat it as non-GAAP compared against $2.97 non-GAAP in Q3 2025."
+    "Market cap: Yahoo Finance $4.66M (2026-11-27, on file) vs computed ~$11.66M using Benzinga last price $4.02 (2026-10-27) x post-reverse-split shares outstanding ~2.9M (per Upland's June 2026 1-for-10 reverse split press release / FY2026 10-Q cover). Neither figure confirmed as of the same date; not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "Company disclosed a Nasdaq MVPHS listing requirement of $15M to be met by January 2027; at the ~$4.66M-11.68M market caps found, this listing-compliance risk looks live but is a forward deadline, so not included as a dated past catalyst. Full FY2024/FY2025 annual EPS not established this pass.",
+  "notes": "PM pass 2026-12-03: no news beyond existing file on the Nasdaq MVPHS $15M deadline (2027-01-27) or the already-regained minimum-bid-price compliance (July 2026). Quiet on catalysts.",
   "history": [
+    {
+      "date": "2026-12-03",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-03",
       "run": "am",
@@ -677,9 +685,11 @@
   },
   "lastPass": {
     "date": "2026-12-03",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

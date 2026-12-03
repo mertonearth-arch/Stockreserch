@@ -1,15 +1,64 @@
 {
   "ticker": "ASAN",
   "name": "Asana, Inc.",
-  "sector": null,
+  "sector": "Technology",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "up ~14.3% on upbeat Q3 results and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-03T05:30:49.599Z",
-  "fundamentals": {},
+  "lastResearched": "2026-12-03T21:13:45.352Z",
+  "fundamentals": {
+    "marketCap": {
+      "value": null,
+      "asOf": "2026-12-03",
+      "note": "Sources conflict sharply on share count: Fool (Nov 24) shows 159.44M shares / $2.12B cap; a separate Oct 23 snapshot shows 228.97M shares / $2.63B cap; Fool's July snapshot shows 230.51M shares. Likely different bases (publicly-traded shares only vs. total incl. dual-class). No single current figure established."
+    },
+    "sharesOutstanding": {
+      "value": null,
+      "note": "See marketCap note — conflicting figures 159.44M vs 228.97M vs 230.51M across sources/dates"
+    },
+    "shortInterest": {
+      "value": 18430000,
+      "asOf": "2026-11-24",
+      "note": "Shares short, Fool; percent-of-float conflicting (one page 38.6% mid-2026, stale; another 33.63% of float undated) — see conflicts"
+    },
+    "pe": {
+      "trailing": null,
+      "forward": null,
+      "note": "negative earnings; TTM EPS -$0.65, net income -$154.24M (Fool)"
+    },
+    "eps": [
+      {
+        "period": "Q3 FY2027 (ended 2026-10-31)",
+        "value": 0.09,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "TTM",
+        "value": -0.65,
+        "basis": "GAAP"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "Q3 FY2027",
+        "value": 219260000,
+        "yoy": 9.07
+      }
+    ],
+    "growth": {
+      "metric": "revenue YoY",
+      "period": "Q3 FY2027",
+      "pct": 9.07
+    },
+    "nextEarnings": {
+      "date": null,
+      "confirmed": false,
+      "note": "Q4 FY2027 (ending ~2027-01-31) report date not found"
+    }
+  },
   "price": {
     "last": 11,
     "changePct": 14.3,
@@ -20,13 +69,46 @@
     {
       "date": "2026-12-02",
       "type": "earnings",
+      "headline": "Asana rises to $11.00 after upbeat Q3 FY2027 results and raised guidance",
+      "source": "https://www.benzinga.com/trading-ideas/movers/26/12/63794090/donaldson-gitlab-asana-ooma-and-other-big-stocks-moving-higher-on-wednesday"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "earnings",
       "headline": "Asana rises to $11.00 after upbeat Q3 results and raised guidance",
       "source": "https://www.benzinga.com/trading-ideas/movers/26/12/63794090/donaldson-gitlab-asana-ooma-and-other-big-stocks-moving-higher-on-wednesday"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Asana reports Q3 FY2027 (quarter ended 2026-10-31): revenue $219.26M (+9.07% YoY) vs ~$218.21M consensus; non-GAAP EPS $0.09 vs $0.08 consensus; non-GAAP operating margin ~10%, up ~230bps YoY; raised FY2027 revenue and non-GAAP operating income outlook",
+      "source": "https://www.earningswhispers.com/epsdetails/ASAN/202610"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Shares outstanding: Fool (2026-11-24) 159.44M vs Fool/other (2026-10-23) 228.97M vs Fool (2026-07) 230.51M — not reconciled this pass"
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-03",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-03",
       "run": "am",
@@ -47,12 +129,23 @@
       "from": "daily"
     }
   ],
-  "notes": "New to the watchlist via the daily closing-movers scan. Only the day's earnings-beat headline was researched this pass; full fundamentals not yet established - due for a full pass.",
+  "notes": "Prior FY27 guidance (pre-Q3 raise, from Sept release): non-GAAP EPS ~$0.37 on revenue $858.5-863.5M for the full year; updated post-Q3 figures not located this pass.",
   "lastPass": {
     "date": "2026-12-03",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
