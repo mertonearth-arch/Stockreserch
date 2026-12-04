@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.919Z",
+  "lastResearched": "2026-12-04T21:25:49.827Z",
   "fundamentals": {
     "marketCap": {
       "value": 6010000000,
@@ -39,11 +39,21 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "could not compute reliably given conflicting price/share-count data",
-      "asOf": "2026-12-02"
+      "forward": 12.4,
+      "note": "Forward P/E is a rough estimate: stale 2026-11-20 price ($142.27) divided by ~$11.50 new FY2027 adjusted diluted EPS guidance midpoint, reported by several secondary aggregators of the Dec 3, 2026 call. Primary SEC exhibit could not be fetched (host blocked) — indicative only, not exact.",
+      "asOf": "2026-12-03"
     },
     "eps": [
+      {
+        "period": "Q2 FY2027",
+        "value": 2.38,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "Q2 FY2027",
+        "value": 3.01,
+        "basis": "Adjusted diluted"
+      },
       {
         "period": "Q3 FY2027",
         "value": 2.27,
@@ -60,13 +70,18 @@
         "period": "Q2 FY2027",
         "value": 1880000000,
         "yoy": 6.3
+      },
+      {
+        "period": "Q3 FY2027",
+        "value": 1930000000,
+        "yoy": 3.5
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
       "pct": 3.5,
-      "note": "organic growth 3.0%; total growth 3.5% per company release"
+      "note": "Organic growth 3.0%; total growth 3.5% per company release dated 2026-12-03."
     },
     "nextEarnings": {
       "date": null,
@@ -75,12 +90,25 @@
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "rvol": null,
-    "asOf": "2026-12-02"
+    "last": 142.27,
+    "changePct": -0.74,
+    "asOf": "2026-11-20",
+    "source": "Global Banking & Finance Review (via WebSearch aggregation)",
+    "note": "Pre-earnings price; no price after the 2026-12-03 Q3 FY2027 earnings/guidance-raise could be confirmed this pass (sec.gov, investors.saic.com, finance.yahoo.com, finviz.com, benzinga.com, stocktitan.net all unreachable from this sandbox)."
   },
   "catalysts": [
+    {
+      "date": "2026-12-03",
+      "type": "guidance",
+      "headline": "On its Q3 FY2027 call, SAIC raised full-year FY2027 guidance to approximately: revenue ~$7.375B (from $7.2-7.3B), adjusted EBITDA ~$770M at ~10.5% margin (from $750-755M), adjusted diluted EPS ~$11.50 (from $10.65-10.75); FCF guidance >$600M reiterated",
+      "source": "Aggregated from multiple earnings-call-transcript summaries of the 2026-12-03 call (fool.com, biggo.com, equibles.com, gurufocus.com); primary SEC 8-K exhibit could not be fetched directly this pass"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "earnings",
+      "headline": "SAIC reports Q3 FY2027 results: revenue $1.93B (+3.5% YoY, +3.0% organic), net income $97M, GAAP diluted EPS $2.27, adjusted diluted EPS $3.07, adjusted EBITDA $203M (10.5% margin), operating cash flow $169M, free cash flow $160M, net bookings $2.0B (book-to-bill 1.0x; TTM 0.8x)",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001571123/000157112326000154/saic12032026ex991earningsr.htm"
+    },
     {
       "date": "2026-12-03",
       "type": "earnings",
@@ -94,6 +122,12 @@
       "headline": "SAIC appointed Jeffrey Little to lead its Army and Navy business (Group President, Army & Navy Group)",
       "impact": "",
       "source": "https://www.helpareporter.com/news-releases/saic-appoints-jeffrey-little-to-lead-its-army-and-navy-business"
+    },
+    {
+      "date": "2026-11-13",
+      "type": "offering",
+      "headline": "SAIC's $500M offering of 6.75% senior notes due 2034 closed; net proceeds ~$493M used with cash on hand to redeem existing 4.875% senior notes due 2028 (debt refinancing, not dilutive to equity)",
+      "source": "https://kalkine.com/news/announcements/saic-closes-500m-6750-senior-notes-due-2034"
     },
     {
       "date": "2026-11-13",
@@ -223,11 +257,28 @@
     "Market cap: Fox Business $6.01B (2026-10-26) vs Yahoo key-statistics $5.30B vs StockAnalysis $5.45B (dates for latter two unconfirmed).",
     "Shares outstanding: Fox Business/Motley Fool 41.90M vs StockAnalysis 46.87M.",
     "Debt: Motley Fool $2.71B vs StockAnalysis $2.44B. Cash: Motley Fool $126.00M vs StockAnalysis $47.00M.",
-    "FY2027 revenue guidance timeline conflicting across sources (one implies $7.0-7.2B post-Q1, another a raise to $7.2-7.3B, a separate undated report says guidance was cut ~5% after losing two recompetes) - sequence not reconciled."
+    "FY2027 revenue guidance timeline conflicting across sources (one implies $7.0-7.2B post-Q1, another a raise to $7.2-7.3B, a separate undated report says guidance was cut ~5% after losing two recompetes) - sequence not reconciled.",
+    "Most recently confirmed price is $142.27 on 2026-11-20 (pre-earnings); no price after the 2026-12-03 earnings/guidance raise could be confirmed this pass.",
+    "The updated FY2027 guidance figures (~$7.375B revenue / ~$11.50 adjusted EPS / ~$770M adjusted EBITDA) come from secondary aggregator summaries of the Dec 3 call, not SAIC's own primary SEC exhibit or IR release (both unreachable this pass) — treat as indicative, not exact."
   ],
   "pendingFilings": [],
   "notes": "Exact NEW FY2027 guidance ranges (post-Q3 raise) could not be located via WebSearch this pass — only the prior Q2-set range is confirmed on file (revenue $7.2-7.3B, adj. EBITDA $750-755M, adj. diluted EPS $10.65-10.75). No current share price/market reaction to the Dec 3 print could be confirmed from reachable sources — marketCap left unchanged from file ($6.01B, 2026-10-26, stale).",
   "history": [
+    {
+      "date": "2026-12-04",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -674,9 +725,16 @@
   },
   "lastPass": {
     "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

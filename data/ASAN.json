@@ -8,16 +8,16 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~14.3% on upbeat Q3 results and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.913Z",
+  "lastResearched": "2026-12-04T21:25:49.818Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "asOf": "2026-12-03",
-      "note": "Sources conflict sharply on share count: Fool (Nov 24) shows 159.44M shares / $2.12B cap; a separate Oct 23 snapshot shows 228.97M shares / $2.63B cap; Fool's July snapshot shows 230.51M shares. Likely different bases (publicly-traded shares only vs. total incl. dual-class). No single current figure established."
+      "asOf": "2026-12-04",
+      "note": "Share-count/market-cap sources still irreconcilable: Fool (Nov 24) 159.44M shares/$2.12B; Fox Business (~Nov 9) 228.97M shares/$2.56B; stockanalysis 230.51M shares; Simply Wall St 237.10M shares; Google Finance shows Class A only at 160.97M. Likely mixes Class A-only vs. total incl. dual-class founder shares. Not resolved."
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "See marketCap note — conflicting figures 159.44M vs 228.97M vs 230.51M across sources/dates"
+      "note": "See marketCap note — 159.44M to 237.10M depending on source/share-class basis"
     },
     "shortInterest": {
       "value": 18430000,
@@ -31,6 +31,26 @@
     },
     "eps": [
       {
+        "period": "FY2025 (ended 2025-01-31)",
+        "value": -1.11,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025 (ended 2025-01-31)",
+        "value": -0.13,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "FY2026 (ended 2026-01-31)",
+        "value": -0.8,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2026 (ended 2026-01-31)",
+        "value": 0.27,
+        "basis": "non-GAAP"
+      },
+      {
         "period": "Q3 FY2027 (ended 2026-10-31)",
         "value": 0.09,
         "basis": "non-GAAP"
@@ -42,6 +62,11 @@
       }
     ],
     "revenue": [
+      {
+        "period": "FY2026 (full year)",
+        "value": 790800000,
+        "yoy": 9
+      },
       {
         "period": "Q3 FY2027",
         "value": 219260000,
@@ -86,10 +111,25 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: Fool (2026-11-24) 159.44M vs Fool/other (2026-10-23) 228.97M vs Fool (2026-07) 230.51M — not reconciled this pass"
+    "Shares outstanding/market cap: Fool (2026-11-24) 159.44M shares vs Fox Business (~2026-11-09) 228.97M vs stockanalysis 230.51M vs Simply Wall St 237.10M vs Google Finance Class-A-only 160.97M — not reconciled this pass.",
+    "Short interest % of float: stockanalysis 33.63% vs Fintel 38.67% (undated/different float bases) — not reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-04",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "eps updated",
+        "revenue updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -140,9 +180,15 @@
   "notes": "Prior FY27 guidance (pre-Q3 raise, from Sept release): non-GAAP EPS ~$0.37 on revenue $858.5-863.5M for the full year; updated post-Q3 figures not located this pass.",
   "lastPass": {
     "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "eps updated",
+      "revenue updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

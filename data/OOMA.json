@@ -8,7 +8,7 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~13.0% on better-than-expected quarterly results and raised FY27 guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.916Z",
+  "lastResearched": "2026-12-04T21:25:49.822Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -21,9 +21,10 @@
       "source": "PitchBook / Fox Business / TipRanks (consistent ~27.6M)"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 43.6,
       "forward": null,
-      "note": "GAAP trailing EPS not established this pass; company reports non-GAAP profitability only in sourced results"
+      "note": "Trailing P/E per Motley Fool (43.60 at $16.90/share, 2026-11-20); conflicts with Fox Business (51.21, undated) — basis (GAAP vs non-GAAP) not stated by either source. Forward P/E not found.",
+      "asOf": "2026-11-20"
     },
     "eps": [
       {
@@ -48,6 +49,21 @@
       "date": null,
       "confirmed": false,
       "note": "Fiscal year ends Jan 31; Q4 FY2026 was reported 2026-03-04, so Q4 FY2027 expected similar window in March 2027. No confirmed date found."
+    },
+    "float": {
+      "value": 24250000,
+      "asOf": "unknown",
+      "source": "Fox Business (undated snapshot)"
+    },
+    "cash": {
+      "value": 17532000,
+      "asOf": "2026-07-31",
+      "source": "Ooma Q2 FY2027 10-Q"
+    },
+    "debt": {
+      "value": 47000000,
+      "asOf": "2026-07-31 (end of Q2 FY2027)",
+      "source": "Ooma Q2 FY2027 press release (outstanding term-loan balance)"
     }
   },
   "price": {
@@ -71,10 +87,25 @@
     }
   ],
   "conflicts": [
-    "Market cap: Fool (2026-11-20) $466.44M at $16.90/share vs PitchBook (2026-10-30) $550M — different dates/prices, not reconciled"
+    "Market cap: Fool $466.44M at $16.90/share (2026-11-20) vs PitchBook $550M (2026-10-30) vs Fox Business $547.86M (undated) vs Google Finance $605.55M (Aug 2026) — different dates/prices, not reconciled.",
+    "Trailing P/E: Motley Fool 43.60 vs Fox Business 51.21 — different dates/prices, basis unstated, not reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-04",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "float updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -124,9 +155,15 @@
   "notes": "New to the watchlist via the daily closing-movers scan. Only the day's earnings-beat headline was researched this pass; full fundamentals not yet established - due for a full pass.",
   "lastPass": {
     "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "float updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

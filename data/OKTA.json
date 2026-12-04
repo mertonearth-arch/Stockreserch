@@ -1,14 +1,14 @@
 {
   "ticker": "OKTA",
   "name": "Okta, Inc.",
-  "sector": "Technology",
+  "sector": "Technology (identity & access management / cybersecurity)",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.919Z",
+  "lastResearched": "2026-12-04T21:25:49.826Z",
   "fundamentals": {
     "marketCap": {
       "value": 30500000000,
@@ -32,12 +32,14 @@
       "note": "4.7% of float; 2.2 days to cover"
     },
     "cash": {
-      "value": null,
-      "note": "Not located"
+      "value": 2251000000,
+      "asOf": "2026-10-31",
+      "source": "Okta Q3 FY2027 earnings release (cash, cash equivalents and short-term investments combined)",
+      "note": "Down from $2.463B a year earlier, consistent with buybacks and the Aug 2026 cash settlement of the 2026 Convertible Notes. Fills the previously-null cash field."
     },
     "debt": {
       "value": null,
-      "note": "Not located; company settled remaining $350M principal of its 2026 Convertible Notes in cash on 2026-08-27, leaving no convertible debt outstanding"
+      "note": "No convertible debt outstanding after the $350M 2026 Convertible Notes were settled in cash on 2026-08-27; no other debt balance located."
     },
     "pe": {
       "trailing": null,
@@ -81,6 +83,18 @@
     "asOf": "2026-12-02"
   },
   "catalysts": [
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Okta Q3 FY2027 results: revenue $834M (+12% YoY); GAAP EPS $0.67, non-GAAP EPS $1.04 (+27% YoY); total RPO topped $5B for the first time (+17% YoY to $5.019B; cRPO +15% YoY to $2.671B); raised FY2027 revenue guidance to $3.241-3.245B and non-GAAP EPS guidance to $3.98-$4.00; guided Q4 FY2027 non-GAAP EPS to $0.97-$0.99 (below the $1.04 just reported)",
+      "source": "https://www.businesswire.com/news/home/20261201745011/en/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "other",
+      "headline": "Despite the Q3 beat and raised full-year guidance, Okta shares reportedly fell more than 8% in after-hours trading, as softer-than-expected Q4 EPS guidance overshadowed the beat; CEO Todd McKinnon said forward indicators remain 'very healthy'",
+      "source": "https://siliconangle.com/?p=856319"
+    },
     {
       "date": "2026-12-01",
       "type": "earnings",
@@ -132,6 +146,12 @@
       "type": "price move",
       "headline": "Total return -21.5% over the Oct 12 - Nov 10, 2026 window vs S&P 500 -3.6% over the same window; shares fell 6.14% from a prior close of $221.86 to $208.24 in one session in this stretch",
       "source": "Trefis (via WebSearch)"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "index",
+      "headline": "Okta's addition to the S&P 500 became effective before market open, replacing Kenvue Inc.; moved up from the S&P MidCap 400",
+      "source": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
     },
     {
       "date": "2026-11-04",
@@ -297,11 +317,25 @@
     }
   ],
   "conflicts": [
-    "The due-list flagged an 11.3% session move; no reachable live-quote source independently confirmed that exact percentage for 2026-12-02. Qualitative coverage (Fool.com 'Okta's Record Deals Highlight Accelerating Growth', dated 2026-12-02) confirms a strong positive market reaction to the Dec 1 Q3 FY2027 earnings release, consistent with a double-digit rally, but the precise figure is unverified."
+    "MATERIAL PRICE-REACTION CONFLICT: the existing record (and the due-list trigger) shows a +11.3% move dated 2026-12-02, sourced only to a qualitative Fool.com headline. This pass found a dated, sourced report (SiliconAngle, 2026-12-01) that Okta shares instead FELL more than 8% in after-hours trading on 2026-12-01 because of soft Q4 EPS guidance — the opposite direction. +11.34% is also the exact magnitude the file attributes elsewhere to the 2026-11-18 cybersecurity-sector rally (Palo Alto Networks-driven), raising the possibility the +11.3%/Dec-2 figure on file is actually that Nov 18 sector-rally figure mis-dated to the Dec 1 earnings reaction. NOT RESOLVED — needs a live regular-session closing-price check for 2026-12-01 through 2026-12-03 before price.changePct is trusted.",
+    "Consensus figures cited for the Q3 FY2027 revenue beat differ by source: one characterization describes revenue as 'slightly below ~$837.8M consensus' while another (SiliconAngle, citing FactSet) describes the same $834M print as beating an $815.5M consensus — these cannot both be the same estimate."
   ],
   "pendingFilings": [],
   "notes": "Researched — no new catalyst or fundamentals found beyond the 2026-12-01 Q3 FY2027 earnings beat already on file. Quiet this pass.",
   "history": [
+    {
+      "date": "2026-12-04",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -777,9 +811,14 @@
   },
   "lastPass": {
     "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

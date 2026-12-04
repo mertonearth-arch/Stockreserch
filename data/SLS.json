@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.917Z",
+  "lastResearched": "2026-12-04T21:25:49.823Z",
   "fundamentals": {
     "marketCap": {
       "value": 2860000000,
@@ -21,7 +21,8 @@
     },
     "sharesOutstanding": {
       "value": 201950000,
-      "asOf": "unknown (Google Finance/Fox Business snapshot)"
+      "asOf": "unknown (pre-dates Nov 2026 offering)",
+      "note": "This figure likely predates the Nov 18-20, 2026 public offering that added 13,269,231 new shares; a current post-offering count (~215M+) was not independently confirmed this pass."
     },
     "shortInterest": {
       "value": 55280000,
@@ -29,9 +30,10 @@
       "note": "~28.2-28.5% of public float, 8.79 days to cover (Fintel)"
     },
     "cash": {
-      "value": 71800000,
-      "asOf": "2025-12-31",
-      "note": "from FY2025 year-end report; company separately raised ~$26.5M via warrant exercises afterward"
+      "value": 134700000,
+      "asOf": "2026-09-30",
+      "source": "SELLAS Q3 2026 earnings release",
+      "note": "Corrects the stale $71.8M (2025-12-31) figure that was previously on file."
     },
     "debt": {
       "value": null,
@@ -75,6 +77,12 @@
     "asOf": "2026-11-20"
   },
   "catalysts": [
+    {
+      "date": "2026-12-14",
+      "type": "regulatory",
+      "headline": "SELLAS to present Phase 2 tambiciclib (SLS009) relapsed/refractory AML data as a poster at ASH 2026 (68th ASH Annual Meeting, New Orleans, Dec 12-15), Abstract 5155, Session 616 (Poster III)",
+      "source": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-to-Present-Positive-Phase-2-Data-Demonstrating-Encouraging-Response-and-Survival-Outcomes-with-SLS009-Combination-in-High-Risk-AML-at-ASH-2026/default.aspx"
+    },
     {
       "date": "2026-12-14",
       "type": "conference",
@@ -347,11 +355,26 @@
   "conflicts": [
     "Market cap: Motley Fool ~$1.59B (publicly traded shares only) vs Yahoo intraday ~$2.86B vs another aggregator ~$3.12B (undated) - large discrepancies driven by differing share-count methodology/dates.",
     "Shares outstanding: Google Finance/Fox Business 201.95M vs Fidelity 196,632,574 - minor but unreconciled difference.",
-    "Press-release date for the REGAL topline results: SELLAS's own IR page dated 2026-11-17 while syndicated coverage is dated 2026-11-18."
+    "Press-release date for the REGAL topline results: SELLAS's own IR page dated 2026-11-17 while syndicated coverage is dated 2026-11-18.",
+    "Price/direction: a secondary source describes a Friday session at $13.66 (+7%, ~2026-11-27, 'up 41% for November'), while the existing record dates the same $13.66 price to -8.11% on 2026-11-20 — identical price, opposite direction/date, not reconciled. No 2026-12-01 through 2026-12-04 price was found this pass.",
+    "Shares outstanding (201.95M) and short interest (55.28M shares, 2026-07-15) likely predate the Nov 18-20, 2026 public offering (13,269,231 new shares) and the Nov 17 REGAL Phase 3 data; neither was refreshed to a post-offering figure this pass."
   ],
   "pendingFilings": [],
   "notes": "Could not confirm a dated, company-specific explanation for the -8.11% session move cited in the due-list (no news found dated 2026-12-02 for SLS specifically); broader tech/growth-stock weakness was reported market-wide that session (see M, MRVL same date), which may be a factor but is not confirmed as SLS-specific. Also could not independently source the 2026-12-14 ASH conference presentation of Phase 2 tambiciclib (SLS009) data already on file — leaving its source as previously recorded (null) rather than guessing an attribution.",
   "history": [
+    {
+      "date": "2026-12-04",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -760,9 +783,14 @@
   },
   "lastPass": {
     "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "sharesOutstanding updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
