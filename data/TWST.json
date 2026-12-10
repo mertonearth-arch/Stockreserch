@@ -8,98 +8,94 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.940Z",
+  "lastResearched": "2026-12-10T21:35:42.818Z",
   "fundamentals": {
     "marketCap": {
-      "value": 6240000000,
-      "asOf": "2026-11-11",
-      "source": "Nasdaq quote page (paired with the $122.59 close)"
+      "value": null,
+      "asOf": null,
+      "source": null,
+      "note": "not confirmed this pass"
     },
     "float": {
       "value": null,
-      "note": "Not found"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "conflicting: Motley Fool/Fox Business 65.83M, Google Finance 62.27M, an older Motley Fool page 61.31M"
+      "asOf": null,
+      "source": null,
+      "note": "not found this pass"
     },
     "shortInterest": {
-      "value": 9590000,
+      "value": null,
       "asOf": null,
-      "note": "StockAnalysis ~16% of shares outstanding, but the page referenced a stale May 2025 earnings date; Fox Business shows N/A and Motley Fool shows 0.00%, neither credible"
+      "source": null
     },
     "cash": {
-      "value": 166800000,
-      "asOf": "2026-06-30",
-      "source": "Motley Fool"
+      "value": 148600000,
+      "asOf": "2025-12-31",
+      "note": "from 10-Q for quarter ended 2025-12-31, down from $183.0M at 2025-09-30; this is over a year stale relative to Dec 2026 — a current cash figure (post FY2026 Q4) was not found"
     },
     "debt": {
-      "value": 93590000,
-      "asOf": "2026-06-30",
-      "source": "Motley Fool total debt"
+      "value": null,
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (GAAP net loss in FY2025 and Q4 FY2026)",
-      "asOf": "2026-11-12"
+      "note": "negative earnings",
+      "asOf": "2026-09-30"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -3.6,
-        "basis": "GAAP"
-      },
-      {
         "period": "FY2025",
-        "value": -1.3,
-        "basis": "GAAP"
+        "value": null,
+        "basis": null
       },
       {
-        "period": "Q4 2026 (fiscal, ended 2026-09-30)",
+        "period": "FY2026 Q4 (qtr ended 2026-09-30)",
         "value": -0.32,
-        "basis": "GAAP"
+        "basis": "reported loss per share"
       }
     ],
     "revenue": [
       {
-        "period": "FY2024",
-        "value": 313000000
-      },
-      {
-        "period": "FY2025",
-        "value": 376600000,
-        "yoy": 20
-      },
-      {
-        "period": "FY2026",
-        "value": 459400000,
-        "yoy": 22
-      },
-      {
-        "period": "Q4 2026 (fiscal Q4)",
+        "period": "FY2026 Q4 (qtr ended 2026-09-30)",
         "value": 126600000,
         "yoy": 28
+      },
+      {
+        "period": "FY2026 (full year)",
+        "value": 459400000,
+        "yoy": 22
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q4 FY2026 (ended 2026-09-30)",
+      "period": "FY2026 Q4 (qtr ended 2026-09-30)",
       "pct": 28
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "fiscal Q1 2027 likely early February 2027 based on prior-year pattern, not confirmed"
+      "note": "Q1 FY2027 guidance ($130-132M revenue) given alongside Q4 results implies a report in early Feb 2027 by typical cadence; not confirmed"
     }
   },
   "price": {
-    "last": 122.59,
-    "changePct": null,
-    "asOf": "2026-11-11",
-    "note": "Nasdaq quote page close is the most reliably dated figure found; other sources (CoinGecko $151.87, Yahoo $125.52) are undated and likely less current. No December 2026 price confirmed"
+    "last": 103.32,
+    "changePct": -7.44,
+    "asOf": "2026-11-20",
+    "source": "schwab.wallst.com"
   },
   "catalysts": [
+    {
+      "date": "2026-11-20",
+      "type": "earnings",
+      "headline": "FY2026 Q4/full-year results (exact press-release date not independently confirmed, inferred from the price-move date): Q4 revenue $126.6M (+28% YoY, beat consensus ~$123.6-124M), FY2026 revenue $459.4M (+22% YoY vs $376.6M FY2025), Q4 loss per share -$0.32, adjusted EBITDA turned positive at $2.2M; FY2027 guidance revenue $550-560M, Q1 FY2027 guidance $130-132M, gross margin guided 52.5-53%",
+      "impact": "-7.44% single-session move to $103.32 close",
+      "source": "https://finviz.com/news/421550/twist-bioscience-announces-fiscal-2026-fourth-quarter-and-full-year-financial-results"
+    },
     {
       "date": "2026-11-13",
       "type": "guidance",
@@ -187,14 +183,34 @@
     }
   ],
   "conflicts": [
-    "Current price: Nasdaq $122.59 (2026-11-11) vs CoinGecko $151.87 (undated) vs Yahoo $125.52 (undated) vs much lower stale snapshots ($31-50, late 2025/early 2026)",
-    "Market cap: dated Nasdaq ~$6.24B (2026-11-11) vs CoinGecko $10.06B (undated) vs an earlier July 2026 figure of $5.7-5.8B vs PitchBook $5.7B (2026-07-31)",
-    "Q4 FY2026 EPS vs consensus: one source cites a $0.20 loss estimate (making the $0.32 actual a miss), Earnings Whispers cites a $0.43 loss consensus (making it a beat) — both recorded verbatim",
-    "Cash: one Motley Fool page shows $166.8M (2026-06-30) while another shows $533.99M attributed to 'most recent results' without a clear date"
+    "Price: Schwab $103.32 close on 2026-11-20 (-7.44%) vs Benzinga $133.26 as of 2026-11-10 vs Earnings Whispers $122.59 (undated) — large disagreement likely reflects different dates around the earnings move",
+    "Q4 EPS consensus: one source cites -$0.43 (framing -$0.32 as a beat) while another cites -$0.20 (framing the same actual as a miss) — both consensus figures recorded, actual result (-$0.32) consistent across sources"
   ],
   "pendingFilings": [],
-  "notes": "Synthetic DNA/silicon-platform synthetic biology company; theme label 'Advanced Materials' reused as instructed though the business is more precisely synthetic biology/DNA synthesis. High dispersion across data sources this cycle; recommend validating price/market cap from a live terminal.",
+  "notes": "Theme intentionally kept as 'Advanced Materials' per standing instruction, despite TWST being a Healthcare-sector DNA synthesis company. Earnings-release date inferred from the price-move date, not independently confirmed.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -542,10 +558,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

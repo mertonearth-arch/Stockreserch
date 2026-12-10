@@ -8,77 +8,89 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.935Z",
+  "lastResearched": "2026-12-10T21:35:42.813Z",
   "fundamentals": {
     "marketCap": {
-      "value": 28960000000,
-      "asOf": "2026-10-06",
-      "source": "Google Finance",
-      "note": "roughly consistent with 2.20B shares x ~$12.50-13"
+      "value": 28570000000,
+      "asOf": "2026-11-10",
+      "source": "Fox Business"
     },
-    "float": null,
+    "float": {
+      "value": null,
+      "asOf": null,
+      "source": null
+    },
     "sharesOutstanding": {
-      "value": 2200000000,
-      "asOf": "2026-10-06",
-      "source": "Google Finance"
+      "value": null,
+      "source": null,
+      "note": "Implied ~2.176B from mkt cap/price, not independently sourced"
     },
-    "shortInterest": null,
+    "shortInterest": {
+      "value": null,
+      "asOf": null,
+      "source": null
+    },
     "cash": {
       "value": null,
-      "note": "Q3 2026 release cited $5.8B 'liquidity', not a specific cash balance"
+      "asOf": null
     },
-    "debt": null,
+    "debt": {
+      "value": null,
+      "asOf": null,
+      "note": "Utility with a known large debt load; a specific current figure not sourced this session"
+    },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "could not compute reliably without a confirmed current price and trailing GAAP EPS",
-      "asOf": "2026-12-01"
+      "note": "Q3 2026 GAAP diluted EPS was positive ($0.34), but trailing P/E not computed; company guides on non-GAAP core EPS rather than GAAP",
+      "asOf": "2026-11-10"
     },
     "eps": [
       {
         "period": "9M 2026",
         "value": 1.24,
-        "basis": "non-GAAP (core)"
+        "basis": "non-GAAP core"
       },
       {
-        "period": "9M 2025",
-        "value": 1.14,
-        "basis": "non-GAAP (core)"
+        "period": "Q3 2025 (year-ago)",
+        "value": 0.5,
+        "basis": "non-GAAP core"
       },
       {
         "period": "Q3 2026",
         "value": 0.41,
-        "basis": "non-GAAP (core)"
+        "basis": "non-GAAP core"
       },
       {
-        "period": "Q3 2025",
-        "value": 0.5,
-        "basis": "non-GAAP (core)"
+        "period": "Q3 2026",
+        "value": 0.34,
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 6188000000,
-        "yoy": -0.99
+        "yoy": -1,
+        "note": "vs $6,250M in Q3 2025 (operating revenue)"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -0.99
+      "pct": -1
     },
     "nextEarnings": {
-      "date": "2027-02-10",
+      "date": null,
       "confirmed": false,
-      "note": "per FXEmpire/Quartr estimates; no official PG&E release confirming"
+      "note": "likely ~Feb 2027; a Yahoo quote page previously listed 2026-10-22 as 'next earnings date,' now past and stale"
     }
   },
   "price": {
-    "last": 12.5,
+    "last": 13.13,
     "changePct": null,
-    "asOf": "2026-10-06",
-    "note": "most recent dated quote found; no Nov/Dec 2026 quote retrieved"
+    "asOf": "2026-11-10",
+    "source": "Fox Business quote page"
   },
   "catalysts": [
     {
@@ -127,6 +139,13 @@
       "headline": "PG&E reaffirmed FY2026 non-GAAP core EPS guidance of $1.64-$1.66 and issued FY2027 guidance of $1.78-$1.82; announced a $2 billion cut to the 2027 capital plan",
       "impact": "Guidance reaffirmed despite the Q3 miss; capital-plan reduction may reflect cost discipline",
       "source": "StockTitan earnings coverage, 2026-10-22"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "other",
+      "headline": "Ex-dividend date for a $0.05/share cash dividend",
+      "impact": null,
+      "source": "Fox Business / Yahoo Finance quote-page headline reference"
     },
     {
       "date": "2026-09-30",
@@ -247,12 +266,37 @@
     }
   ],
   "conflicts": [
-    "Market cap: Google Finance ~$28.96B / Yahoo intraday ~$29.358B vs a separate Yahoo key-statistics snapshot showing $41.43B (appears from a different/stale period)",
-    "Exact Q3 2026 earnings report date could not be independently confirmed with certainty; 2026-10-22 used as best estimate"
+    "Q3 2026 consensus revenue estimate cited two ways: $6.59B (energynewsbeat) vs $6.82B (another outlet) — not reconciled.",
+    "Q3 2026 Wildfire Fund amortization expense rose from $86M to $141M per 10-Q commentary tied to a Southern California Edison disclosure about its own Wildfire Fund receivable — context only, not a standalone dated catalyst since the specific filing date was not captured."
   ],
-  "pendingFilings": [],
-  "notes": "No comprehensive wildfire-policy reform has been enacted as of the Q3 2026 report per the company. Cash, debt and current P/E not sourced this pass.",
+  "pendingFilings": [
+    "Q4 2026 / FY2026 results expected ~Feb 2027 (not confirmed)"
+  ],
+  "notes": "Q3 2026 GAAP net income reported in a secondary-source headline as $776M; core EPS fell to $0.41 from $0.50 YoY (missing a ~$0.42 consensus); 9-month core EPS $1.24 vs $1.14 PY; FY2026/FY2027 non-GAAP core EPS guidance reaffirmed at $1.64-$1.66 and $1.78-$1.82 respectively; FY2027 capital guidance cut by $2B to $11.4B amid high financing costs. Exact Q3 2026 earnings report date not independently confirmed, so not listed as a dated catalyst. California wildfire-liability-framework headlines appeared but could not be dated/verified, excluded as catalysts. Float, shares outstanding, short interest, cash and debt not independently confirmed this session.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -662,10 +706,25 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

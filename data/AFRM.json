@@ -8,79 +8,76 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.921Z",
+  "lastResearched": "2026-12-10T21:35:42.794Z",
   "fundamentals": {
     "marketCap": {
-      "value": 24300000000,
-      "asOf": "2026-09-15",
-      "source": "Google Finance"
+      "value": 20520000000,
+      "asOf": "2026-11-25",
+      "source": "Motley Fool (fool.com), ~339.01M shares outstanding basis"
     },
     "float": {
       "value": null,
-      "note": "not disclosed in sources reviewed"
+      "asOf": null,
+      "source": "not disclosed separately from shares outstanding in sources checked"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Conflicting: 339.02M (Motley Fool, 2026-10-28) vs 334.90M (Simply Wall St, 2026-07-29) vs 337.42M (Equibles, undated) vs 337.14M (DefiLlama, Q1 2026). Not reconciled."
+      "value": 339010000,
+      "asOf": "2026-11-25",
+      "source": "Motley Fool (fool.com)"
     },
     "shortInterest": {
       "value": null,
-      "note": "not retrieved this pass"
+      "asOf": null,
+      "source": "conflicting, undated figures only — see conflicts"
     },
     "cash": {
       "value": null,
-      "note": "not retrieved this pass"
+      "asOf": null
     },
     "debt": {
       "value": null,
-      "note": "not retrieved this pass"
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "sources disagree sharply (13.03 to 122.74 trailing, -37.16 to 131.23 forward across different dates) — not reliable enough to report a single figure"
+      "note": "mixed GAAP profitability across recent quarters; no clean trailing EPS or analyst-consensus forward figure established this pass",
+      "asOf": "2026-12-10"
     },
     "eps": [
       {
-        "period": "Q1 FY2027 (ended 2026-09-30)",
-        "value": 0.47,
-        "basis": "disputed — reported as both a GAAP-diluted miss and a non-GAAP beat across sources"
+        "period": "Q1 FY2026 (Jul-Sep 2025)",
+        "value": 0.23,
+        "basis": "GAAP, per Zacks"
       },
       {
-        "period": "TTM (as of 2026-09-15)",
-        "value": 5.53,
-        "basis": "GAAP"
+        "period": "Q1 FY2027 (Jul-Sep 2026)",
+        "value": 0.47,
+        "basis": "adjusted, per Zacks — beat $0.35 consensus"
       }
     ],
     "revenue": [
       {
-        "period": "Q1 FY2027",
-        "value": 1260000000,
-        "yoy": 35
-      },
-      {
-        "period": "Q4 FY2026",
-        "value": 1170000000,
-        "yoy": null
+        "period": "Q1 FY2026 (Jul-Sep 2025)",
+        "value": 933000000,
+        "yoy": 34
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q1 FY2027",
-      "pct": 35
+      "metric": "GMV (Gross Merchandise Volume) YoY",
+      "period": "Q1 FY2027 (Jul-Sep 2026)",
+      "pct": 34
     },
     "nextEarnings": {
-      "date": "2027-02-05",
-      "confirmed": false,
-      "note": "Gurufocus calendar estimate for fiscal Q2 2027"
+      "date": null,
+      "confirmed": false
     }
   },
   "price": {
-    "last": 72.09,
-    "changePct": null,
-    "asOf": "2026-09-15",
-    "note": "most recent dated snapshot found; likely stale for Dec 1",
-    "source": "Google Finance"
+    "last": 60.54,
+    "changePct": 1.86,
+    "asOf": "2026-11-25",
+    "source": "YCharts — stale; no December 2026 quote could be confirmed before search budget ran out"
   },
   "catalysts": [
     {
@@ -200,16 +197,45 @@
       "headline": "Q4 net income $1.62B, boosted by a tax valuation allowance release; revenue +33% YoY to $1.17B",
       "impact": "+0.35% on the 2026-08-28 close",
       "sourceName": "Investrade market review"
+    },
+    {
+      "date": "2025-11-06",
+      "type": "earnings",
+      "headline": "Fiscal Q1 2026: EPS $0.23, revenue $933M (+34% YoY), record GMV $10.8B (+42% YoY); raised FY26 GMV guidance to >$47.5B",
+      "impact": "stock rose on results",
+      "source": "https://www.americanbanker.com/payments/news/affirm-firing-on-all-cylinders-with-earnings-beat"
     }
   ],
   "conflicts": [
-    "Market cap: $24.3B (2026-09-15) vs $25.95B (late Aug 2026)",
-    "Trailing/forward P/E unreconciled across five sources spanning Jan-Sept 2026",
-    "Q1 FY2027 EPS of $0.47 described both as beating a $0.35 non-GAAP estimate and missing a $0.86 estimate across different outlets"
+    "Market cap: Motley Fool ~$20.52B (339.01M shares) vs TradingView ~$22.79B vs Yahoo Finance ~$19.0B (early June 2026) — different dates, not reconciled",
+    "Short interest: Benzinga 19.33M shares (~6.62% of public float) vs StockAnalysis 15.12M shares (~4.75% of shares outstanding) — undated/different reporting periods",
+    "Q1 FY2026 EPS vs consensus: Zacks says $0.23 beat an $0.11 estimate; another source says adjusted EPS $0.23 missed a $0.62 estimate; a third cites EPS $0.61 missing by $0.01 — sources disagree on which EPS basis (GAAP vs adjusted) and which consensus figure is being compared"
   ],
   "pendingFilings": [],
-  "notes": "Fiscal Q1 2027 GMV was $14.4B (+34% YoY, 12th straight quarter of >30% GMV growth); Affirm Card GMV nearly doubled to $3.3B, active cardholders more than doubled to 6.0M. Exact Q1 FY2027 release date not confirmed (believed early November 2026), omitted from catalysts per no-invented-date rule.",
+  "notes": "Most recent quarter is fiscal Q1 2027 (Jul-Sep 2026, reported ~early Nov 2026): adjusted EPS $0.47 beat $0.35 consensus, GMV $14.4B +34% YoY — exact report date not confirmed, so not listed as a dated catalyst; see eps/growth fields instead. Next earnings estimated ~2027-02-04 per Motley Fool, unconfirmed. Price/short-interest could not be refreshed to a December 2026 date before search budget was exhausted.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -694,10 +720,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

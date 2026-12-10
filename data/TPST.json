@@ -8,80 +8,80 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.939Z",
+  "lastResearched": "2026-12-10T21:35:42.818Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
       "asOf": null,
-      "note": "conflicting figures: Yahoo ~$17.86M (2026-08-27), Yahoo key-stats $12.49M, Google Finance $13.25M (undated), earlier $26.68M (2026-05-21)"
+      "source": null,
+      "note": "shares outstanding have likely increased since the May 2026 10-Q via Lincoln Park equity-line sales and a September 2026 private placement; current count not confirmed, so market cap not computed"
     },
     "float": {
-      "value": 10200000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 16890000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business / Fidelity (16,889,767 shares)"
+      "value": 14806997,
+      "asOf": "2026-05-08",
+      "source": "Q1 2026 10-Q",
+      "note": "stale — likely increased materially since this filing"
     },
     "shortInterest": {
-      "value": 341334,
-      "asOf": "2026-05-29 (FINRA settlement date)",
-      "note": "2.3% of shares outstanding, 3.6 days to cover; likely stale"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "cash": {
       "value": 900000,
       "asOf": "2026-09-30",
-      "source": "Tempest Q3 2026 press release",
-      "note": "down from $7.7M at 2025-12-31"
+      "note": "down from $7.7M at 2025-12-31; company disclosed substantial doubt about its ability to continue as a going concern"
     },
     "debt": {
-      "value": 7600,
-      "asOf": "2026-10-16",
-      "source": "Trade-Ideas"
+      "value": null,
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
       "note": "negative earnings",
-      "asOf": "2026-11-13"
+      "asOf": "2026-09-30"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -19.5,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -6.33,
+        "period": "Q3 2025",
+        "value": -0.79,
         "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": -0.21,
         "basis": "GAAP"
+      },
+      {
+        "period": "9M 2026",
+        "value": -2.54,
+        "basis": "GAAP"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "cash burn / cash position",
+      "metric": "cash position decline (clinical-stage, no product revenue)",
       "period": "Q3 2026 vs FY2025 year-end",
-      "pct": null,
-      "note": "pre-revenue clinical-stage biotech; cash fell from $7.7M (2025-12-31) to $0.9M (2026-09-30); one source flagged 'substantial doubt about going concern'"
+      "pct": -88.3,
+      "note": "derived from disclosed cash figures ($7.7M at 2025-12-31 to $0.9M at 2026-09-30)"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "sources disagree/stale (TipRanks Aug 17, Fintel Aug 10, Yahoo estimate Nov 5 2026 — none match actual Nov 13 2026 report date)"
+      "note": "clinical-stage company; no confirmed next report date found"
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": null,
-    "note": "search results for current price conflicted across dates (from ~$0.85 to $2.67 across different months in 2026) with no reliable December 2026 quote found. Last reasonably dated figure: ~$1.00 as of 2026-07-08, clearly stale"
+    "last": 0.271,
+    "changePct": -2.87,
+    "asOf": "2026-11-25",
+    "source": "Yahoo Finance snapshot"
   },
   "catalysts": [
     {
@@ -159,15 +159,31 @@
     }
   ],
   "conflicts": [
-    "Market cap and shares outstanding and float carry wide, unreconciled ranges (see fundamentals notes)",
-    "Price history implausible/volatile: quotes ranging $0.85-$2.67 across 2026 without clear chronology — may reflect a reverse split or thin-float volatility, could not confirm which, flagging rather than guessing a ratio",
-    "Next earnings date: multiple stale/conflicting estimates, none confirmed post Q3 report"
+    "Price data is highly stale/conflicting across sources: $1.86 (2026-05-21), ~$0.93/$0.88 (undated), $0.271 -2.87% (~2026-11-25) — the latter used as most recently dated, none confirmed current to 2026-12-10"
   ],
-  "pendingFilings": [
-    "TPST-2003 trial initiation / IND submission flagged as an upcoming catalyst by one aggregator, no exact date confirmed"
-  ],
-  "notes": "Micro-cap clinical-stage biotech with going-concern language per one summary and very thin cash ($0.9M at 2026-09-30).",
+  "pendingFilings": [],
+  "notes": "Q3 2026 business update (exact press-release date not confirmed, so not listed as a dated catalyst) disclosed: going-concern doubt, cash down to $0.9M, exclusive license of Senlang's CD7-targeted lentiviral in vivo CAR-T platform following Phase 1 data for lead candidate TPST-4903, and an investigator-initiated China trial of TPST-4003 in myasthenia gravis/MS expected to begin Q4 2026 (no specific date given). Company also sold shares to Lincoln Park under its equity line and raised capital via a September 2026 private placement, both likely diluting the share count above. Flagged for cadence attention given the going-concern disclosure.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -565,10 +581,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

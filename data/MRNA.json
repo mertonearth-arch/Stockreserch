@@ -8,51 +8,56 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.934Z",
+  "lastResearched": "2026-12-10T21:35:42.812Z",
   "fundamentals": {
     "marketCap": {
-      "value": 103150000000,
-      "asOf": "2026-11",
-      "source": "Fox Business (399.24M shares)"
+      "value": 21570000000,
+      "asOf": "2026-09-05",
+      "source": "Investing.com",
+      "note": "Same staleness caveat as price above"
     },
     "float": {
       "value": null,
-      "note": "Not found distinctly from shares outstanding"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 399240000,
-      "asOf": "2026-11",
-      "source": "Fox Business"
+      "value": null,
+      "source": null,
+      "note": "Implied ~397M from Sept 5 mkt cap/price, not independently sourced"
     },
     "shortInterest": {
       "value": null,
-      "note": "Sources disagree materially and are not clearly dated to the same settlement"
+      "asOf": null,
+      "source": null
     },
     "cash": {
       "value": 8000000000,
       "asOf": "2026-09-30",
-      "source": "Motley Fool (cash, equivalents, investments)"
+      "note": "Cash, equivalents and investments per Q3 2026 release; up from $6.9B at 2026-06-30, driven by $2.6B net proceeds from convertible notes, partly offset by a $950M litigation payment to Genevant Sciences/Arbutus Biopharma"
     },
     "debt": {
-      "value": 4180000000,
-      "asOf": "2026-Q3",
-      "source": "Motley Fool"
+      "value": null,
+      "asOf": null,
+      "note": "A $2.6B convertible-notes issuance was referenced; total outstanding debt not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "FY consensus EPS still forecast negative (improving from -$7.09 to -$6.46) despite a profitable Q3 2026 quarter"
+      "note": "Trailing 4-quarter EPS still loss-weighted (Q3 2025 was a $(0.51) loss); insufficient data to compute a trailing P/E despite the Q3 2026 GAAP profit",
+      "asOf": "2026-11-06"
     },
     "eps": [
       {
-        "period": "FY2025 (consensus actual)",
-        "value": -7.09,
-        "basis": "GAAP"
+        "period": "Q3 2025 (year-ago)",
+        "value": -0.51,
+        "basis": "GAAP diluted"
       },
       {
         "period": "Q3 2026",
         "value": 0.38,
-        "basis": "GAAP"
+        "basis": "GAAP diluted",
+        "note": "One secondary source labeled this non-GAAP, but company-sourced coverage describes it as GAAP"
       }
     ],
     "revenue": [
@@ -69,14 +74,16 @@
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Q4/FY2026 report typically in February; exact date not found"
     }
   },
   "price": {
-    "last": 256.75,
+    "last": 54.35,
     "changePct": null,
-    "asOf": "2026-11-09",
-    "note": "approximate post-earnings level per StockStory; no reliable same-day quote sourced for Dec 1"
+    "asOf": "2026-09-05",
+    "source": "Investing.com snapshot (previous close $48.54)",
+    "note": "Predates the Nov 6, 2026 Q3 earnings beat; secondary sources describe the stock as having risen sharply ('stock soars') on that report, but no post-earnings or December price was confirmed this session, so this likely understates the current price."
   },
   "catalysts": [
     {
@@ -92,6 +99,13 @@
       "headline": "Moderna Analyst Day",
       "impact": "Event occurred the day before this report; specific content/outcome of the Analyst Day could not be confirmed in this pass.",
       "source": "unconfirmed; mentioned in passing by Mitrade coverage"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $1.313B (+29% YoY, beat $885.7M consensus); GAAP diluted EPS $0.38 (vs -$0.51 PY, return to profitability); cash/investments $8.0B (up from $6.9B at 2026-06-30, aided by a $2.6B convertible-notes raise and offset by a $950M Genevant/Arbutus litigation payment); raised FY2026 revenue-growth guidance to 15-25% and ending-cash guidance to $8.1-8.3B",
+      "impact": "Stock reported to have risen sharply on the report per secondary coverage; magnitude not quantified in sources found",
+      "source": "https://247wallst.com/cards/moderna-q3-2026-earnings-mrna-01m6rb6wpqb93fhyyrsekf8shr"
     },
     {
       "date": "2026-11-06",
@@ -232,12 +246,35 @@
     }
   ],
   "conflicts": [
-    "Market cap: Fox Business $103.15B (399.24M shares) vs Motley Fool $85.81B (at $212.08/share, Sept 30 2026 basis)",
-    "Price: snapshots ranged $212.08-$266 across sources with inconsistent dating; one outlier (TipRanks) showed an implausible $375B mkt cap, disregarded"
+    "Analyst consensus EPS for Q3 2026 cited differently across sources: Zacks -$1.10, StockStory -$1.25, 247wallst -$1.28 — not reconciled.",
+    "Most recent confirmed price point (2026-09-05, $54.35) predates the Nov 6, 2026 earnings beat; current price/market cap above are very likely understated relative to actual current levels."
   ],
-  "pendingFilings": [],
-  "notes": "Q3 2026 (reported ~early November 2026, exact date not confirmed) showed Moderna's first quarterly GAAP profit ($0.38 EPS) in years on a 29% revenue beat. FDA approved mFLUSIVA (first mRNA flu vaccine) in August 2026 (exact day not found); analysts reportedly do not expect meaningful mFlusiva revenue until H2 2027 since Moderna missed the 2026 contracting cycle.",
+  "pendingFilings": [
+    "Q4 2026 / FY2026 results expected ~February 2027 (not confirmed)"
+  ],
+  "notes": "Float, shares outstanding, short interest and total debt not independently confirmed this session.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -655,10 +692,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

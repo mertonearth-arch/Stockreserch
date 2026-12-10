@@ -8,77 +8,87 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket decliner on reported foundry integration delays",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.933Z",
+  "lastResearched": "2026-12-10T21:35:42.811Z",
   "fundamentals": {
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "a stale third-party estimate of 2026-11-18 conflicts with the company's own confirmed 2026-11-10 Q3 2026 call"
+      "confirmed": false
     },
     "marketCap": {
-      "value": 463270000,
-      "asOf": "2026-11-16",
-      "source": "CoinGlass",
-      "note": "Predates the 2026-11-23 price move; not recomputed against $2.92 for lack of a confirmed current share count."
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 154100000,
-      "note": "approximate; consistent across Google Finance (154.08M), Fox Business and Motley Fool"
+      "value": null,
+      "source": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "Net losses — negative earnings, no trailing P/E",
+      "asOf": "2026-11-10"
     },
     "float": {
-      "value": 151110000,
+      "value": null,
       "asOf": null,
-      "source": "Fox Business quote page (undated 'Public Float 151.11M'); StockMarketWatch shows a similar ~149.5M, also undated.",
-      "note": "Fills a previously-missing figure, though neither source is dated."
+      "source": null
     },
     "shortInterest": {
-      "value": 26800000,
-      "asOf": "2026-10",
-      "note": "Equibles: 26.8M shares short / 17.4% of float / 8.9 days to cover, settlement data running through ~Oct 2026. Fills a previously-missing figure."
+      "value": null,
+      "asOf": null,
+      "source": null,
+      "note": "A paid/promotional source cited ~877,000 shares short as of 2026-10-15, but is compensated by the company and considered unreliable — not used."
     },
     "cash": {
       "value": 87800000,
-      "asOf": "2026-09-30",
-      "source": "Lightwave Logic Q3 2026 results",
-      "note": "cash, equivalents and marketable securities combined"
+      "asOf": "2026-11-10",
+      "note": "Cash, equivalents and marketable securities, per Q3 2026 earnings release; up 27% from year-end 2025; guides runway through March 2028"
     },
     "debt": {
       "value": null,
       "asOf": null,
-      "note": "No debt identified; company funds operations via an ATM equity program (~$51.4M) rather than debt"
+      "note": "Company funds via an at-the-market equity program rather than debt"
     },
     "eps": [
+      {
+        "period": "9M 2026",
+        "value": null,
+        "basis": "GAAP",
+        "note": "Net loss of $20.14M reported; per-share EPS not retrieved"
+      },
       {
         "period": "Q3 2026",
         "value": null,
         "basis": "GAAP",
-        "note": "Net loss widened 41% YoY to $7.2M; a per-share EPS figure was not disclosed in sources reviewed"
+        "note": "Net loss of $7.22M reported (vs $5.10M Q3 2025); per-share EPS not retrieved"
       }
     ],
     "revenue": [
       {
+        "period": "9M 2026",
+        "value": 99418,
+        "yoy": null
+      },
+      {
         "period": "Q3 2026",
-        "value": 38000,
-        "yoy": 29
+        "value": 37500,
+        "yoy": 28.6,
+        "note": "vs $29,166 in Q3 2025; de minimis pre-volume-production commercial revenue"
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": 29,
-      "note": "revenue remains immaterial at $38,000/quarter; pre-commercial, volume production now guided to begin in 2028"
+      "metric": "operating cash burn (nine-month)",
+      "period": "9M 2026",
+      "pct": 44,
+      "note": "Nine-month operating cash use rose 44% YoY to $15.0M"
     }
   },
   "price": {
     "last": 4.9383,
     "changePct": null,
     "asOf": "2026-11-09",
-    "source": "Benzinga"
+    "source": "Benzinga quote snapshot (via WebSearch)"
   },
   "catalysts": [
     {
@@ -94,6 +104,13 @@
       "headline": "Lightwave Logic fell on reports that foundry integration delays pushed expected volume production back to 2028",
       "impact": "-13% premarket",
       "source": "https://investing.com/news/stock-market-news/premarket-movers-coreweave-nvidia-rally-fossil-tandy-leather-jump-5018694"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026 results: net sales $37,500 (+28.6% YoY); net loss $7.22M (vs $5.10M PY); 9M net loss $20.14M; cash/investments $87.8M (+27% vs YE2025), runway guided through March 2028; volume-production timeline slipped from H2 2027 to 2028 citing foundry wafer schedules and customer qualification; ATM equity program has only $3,385 of remaining capacity, no shares sold under it in Q3",
+      "impact": null,
+      "source": "https://capital.com/en-au/news/lightwave-logic-q3-2026-net-loss-widens-41-to-7-2"
     },
     {
       "date": "2026-11-10",
@@ -156,11 +173,36 @@
     }
   ],
   "conflicts": [
-    "Market cap: dated snapshots show $1.11B (2026-03-13) and $1.14B (2026-08-17); undated snapshots show $1.034B, $1.06B, $610.50M and $682.96M — wide spread, most pre-date the stock's reported ~22% decline from 2026-10-06 to 2026-11-06",
-    "Short interest: Benzinga reports 19.85M shares short (16.3% of float) at a cited price of ~$1.44 (far below all other 2026 price readings, likely stale); MarketBeat separately reports 11.86% of float short citing a stale August 2025 earnings date"
+    "Price snapshots conflict widely across sources: $4.9383 (2026-11-09), $4.23 (2026-10-13), an undated 'Dec 12' close of $4.14, $8.39 (2026-04-08), and $16.27 (2026-05-04) — the $16.27/$8.39 figures look inconsistent with later 2026 trading; no reverse split confirmed in any source, flagged per the impossible-price rule rather than guessing a ratio."
   ],
-  "pendingFilings": [],
+  "pendingFilings": [
+    "10-Q for Q3 2026 (filed ~Nov 2026)",
+    "FY2026 10-K expected ~March 2027"
+  ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -387,12 +429,27 @@
       "from": "daily"
     }
   ],
-  "notes": "No reverse split indicated; wide price/mkt-cap spread appears to reflect stale aggregator snapshots from different months rather than a corporate action. Revenue remains immaterial, consistent with a pre-commercial materials company.",
+  "notes": "Market cap, shares outstanding and short interest not independently sourced this session. A Dec 6, 2026-dated commentary piece contained no new disclosed facts beyond the Q3 2026 release — consistent with the system's 'honest nothing new' design.",
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

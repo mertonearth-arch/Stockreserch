@@ -8,76 +8,59 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T21:25:49.823Z",
+  "lastResearched": "2026-12-10T21:35:42.784Z",
   "fundamentals": {
     "marketCap": {
-      "value": 371400000000,
-      "asOf": "2026-11-10",
-      "source": "Trefis"
+      "value": null,
+      "asOf": null,
+      "source": "not established this pass"
     },
     "float": {
       "value": null,
-      "note": "Not found"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 3020000000,
-      "asOf": "2026-11-05",
-      "source": "Arincen/Google Finance (post stock-offering)"
+      "value": null,
+      "asOf": null,
+      "source": "not established"
     },
     "shortInterest": {
       "value": null,
-      "note": "Not found / not meaningfully tracked for a large-cap of this size"
+      "asOf": null,
+      "source": "not established"
     },
     "cash": {
       "value": null,
-      "note": "Not found in reachable sources"
+      "asOf": null
     },
     "debt": {
-      "value": 125300000000,
-      "asOf": "2026-11",
-      "source": "Aggregator tracker (via WebSearch), citing Oracle's borrowings"
+      "value": null,
+      "asOf": null
     },
     "pe": {
-      "trailing": 17.32,
-      "forward": 14.19,
-      "asOf": "2026-11-19",
-      "note": "forward PE from a 2026-11-06 Yahoo snapshot, different date than trailing"
+      "trailing": null,
+      "forward": null,
+      "note": "not established this pass",
+      "asOf": null
     },
-    "eps": [
-      {
-        "period": "Q1 FY2027",
-        "value": 1.56,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q1 FY2027",
-        "value": 1.92,
-        "basis": "non-GAAP"
-      }
-    ],
-    "revenue": [
-      {
-        "period": "Q1 FY2027",
-        "value": 19300000000,
-        "yoy": 30
-      }
-    ],
+    "eps": [],
+    "revenue": [],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q1 FY2027 (ended Aug 2026)",
-      "pct": 30
+      "period": null,
+      "pct": null
     },
     "nextEarnings": {
-      "date": "2026-12-10",
-      "confirmed": false,
-      "note": "third-party calendars estimate Dec 9/10/14; Dec 10 most consistent with prior two years' cadence; no company confirmation found"
+      "date": "2026-12-14",
+      "confirmed": true
     }
   },
   "price": {
-    "last": 109.23,
-    "changePct": -1.1,
-    "asOf": "2026-12-01",
-    "source": "AAII (corroborated by a near-identical $109.33/-1.01% figure from journalarta for the same date)"
+    "last": null,
+    "changePct": null,
+    "asOf": null,
+    "source": "not established this pass; search budget exhausted"
   },
   "catalysts": [
     {
@@ -352,11 +335,32 @@
     }
   ],
   "conflicts": [
-    "Next earnings date for Q2 FY2027 remains UNCONFIRMED as of 2026-12-03: no official Oracle 'Sets the Date' press release found. Dec 14 2026 is the most widely repeated third-party estimate (Yahoo Finance, multiple calendars), but Dec 9 and Dec 10 2026 also circulate as data-vendor estimates. Same conflict as prior pass — not resolved this pass."
+    "This pass's work-list context assumed Oracle reports earnings 2026-12-10 (today); Oracle's own IR page instead confirms the actual next-earnings date is 2026-12-14 — correcting here for the cadence engine rather than fabricating a 'today' earnings catalyst"
   ],
   "pendingFilings": [],
-  "notes": "Re-checked for a confirmed earnings date and new catalysts this pass; none found beyond the existing unconfirmed-date conflict.",
+  "notes": "No ORCL-specific catalyst confirmed this pass. Live price and fundamentals not established — WebFetch blocked for all finance hosts, WebSearch budget exhausted before a current quote could be retrieved. Next earnings date corrected to 2026-12-14 (confirmed via Oracle IR), not today as the due-list context assumed.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "pm",
@@ -784,11 +788,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
+    "date": "2026-12-10",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)"
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

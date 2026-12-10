@@ -8,78 +8,83 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.937Z",
+  "lastResearched": "2026-12-10T21:35:42.815Z",
   "fundamentals": {
     "marketCap": {
-      "value": 25320000000,
-      "asOf": "2026-10-09",
-      "source": "Google Finance"
+      "value": 18770000000,
+      "asOf": "2026-12-04",
+      "source": "earlier-week snapshot (trefis.com / search context, ~Dec 1-4 window); likely moved with the subsequent Dec 8 price change"
     },
     "float": {
       "value": null,
-      "note": "Not disclosed separately in sources reviewed"
+      "asOf": null,
+      "source": "not found"
     },
     "sharesOutstanding": {
-      "value": 167370000,
-      "asOf": "2026-10-09",
-      "source": "Google Finance"
+      "value": null,
+      "asOf": null,
+      "source": "not found"
     },
     "shortInterest": {
-      "value": 13100000,
-      "asOf": "2026-09-30",
-      "source": "Aggregator citing FINRA settlement data"
+      "value": null,
+      "asOf": null,
+      "source": "not found"
     },
     "cash": {
-      "value": 1750000000,
-      "asOf": "2026-07-31",
-      "source": "Rubrik 10-Q (Q2 FY2027)"
+      "value": null,
+      "asOf": null
     },
     "debt": {
-      "value": 1150000000,
-      "asOf": "2026-07-31",
-      "source": "Rubrik 10-Q (Q2 FY2027)"
+      "value": null,
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (GAAP net loss)"
+      "note": "company not yet GAAP profitable; only non-GAAP EPS guidance available",
+      "asOf": null
     },
-    "eps": [
-      {
-        "period": "Q3 FY2026",
-        "value": 0.1,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "Q2 FY2027",
-        "value": 0.2,
-        "basis": "non-GAAP"
-      }
-    ],
-    "revenue": [
-      {
-        "period": "Q2 FY2027",
-        "value": 427260000,
-        "yoy": null
-      }
-    ],
+    "eps": [],
+    "revenue": [],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2026",
-      "pct": 48
+      "period": "Q3 FY2026 (fiscal quarter reported ~Dec 1, 2026)",
+      "pct": 32
     },
     "nextEarnings": {
-      "date": "2027-03",
-      "confirmed": false
+      "date": "2027-03-11",
+      "confirmed": false,
+      "note": "Motley Fool estimate; Rubrik has not yet officially announced its Q4 FY2026 report date"
     }
   },
   "price": {
-    "last": 105.75,
-    "changePct": null,
-    "rvol": null,
-    "asOf": "2026-11-06"
+    "last": 119.42,
+    "changePct": 8.1,
+    "asOf": "2026-12-08",
+    "source": "Unusual Whales"
   },
   "catalysts": [
+    {
+      "date": "2026-12-08",
+      "type": "other",
+      "headline": "Shares rose 8.1% intraday to $119.42 continuing a volatile post-earnings rebound, moving with cybersecurity-sector peers",
+      "impact": "+8.1%",
+      "source": "https://unusualwhales.com/news/rubrik-stock-rises-after-volatile-week-following-earnings-2026-12-08"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "other",
+      "headline": "Shares jumped 16.4% to $118.74, moving with a broader cybersecurity-sector rally",
+      "impact": "+16.4%",
+      "source": "https://www.trefis.com/stock/rbrk/articles/631470/why-is-rubrik-rbrk-stock-going-up/2026-12-04"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Fiscal Q3 FY2026 results: revenue +32% YoY, adjusted EPS beat estimates, but Q4 revenue guidance came in below the quarter just reported, triggering a selloff; full-year non-GAAP EPS guidance raised to $0.70-0.72 from $0.47-0.53",
+      "impact": "stock fell 13.2% to 15-16% depending on source (see conflicts)",
+      "source": "https://247wallst.com/investing/2026/12/01/rubrik-stock-plunges-15-after-hours-despite-32-revenue-growth-and-higher-guidance/"
+    },
     {
       "date": "2026-11-30",
       "type": "earnings",
@@ -202,12 +207,36 @@
     }
   ],
   "conflicts": [
-    "Market cap: Google Finance $25.32B at $122.15/share (2026-10-09) vs Yahoo intraday ~$22.03B (undated) vs a separate stale Yahoo snippet showing ~$10.81B 'as of 12/03/2026' which is inconsistent with the $105-122 price range elsewhere and likely mis-cached.",
-    "Price trajectory inconsistent across cached snapshots ($64.94 May 19, $73.41 Jun 7, $122.15 Oct 9, $105.75 Nov 6) - not fully reconciled."
+    "Magnitude of the Dec 1 post-earnings drop: 13.2% (Unusual Whales) vs 15% (247WallSt) vs 16%/16.4% (Motley Fool / Proactive Investors)",
+    "Dec 7 price action: one Unusual Whales page shows a close of $112.56 (-8.2%), which does not reconcile with the Dec 8 page's implied prior close of ~$110.47 - treat both as unverified",
+    "Year-to-date gain estimates ranged from ~31% to ~56% across sources, likely due to different measurement start dates"
   ],
   "pendingFilings": [],
-  "notes": "Could not confirm actual Q3 FY2027 (reported 2026-11-30) revenue/EPS figures, FY2025/FY2026 full-year EPS, current price, shares outstanding, float, short interest, cash or debt this pass - needs a follow-up pass to pin down the Nov 30 print once sources are reachable. P/E omitted (GAAP earnings widely reported as still negative but no hard figure confirmed).",
+  "notes": "Specific actual (not guided) EPS and revenue dollar figures for the Q3 FY2026 report were not retrieved with confidence this pass (sources gave the YoY growth rate and guidance figures but not a clean reported EPS number) - flagging as a gap rather than estimating. Float/short interest not found.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 8.1%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -672,10 +701,25 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move 8.1%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

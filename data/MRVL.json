@@ -8,84 +8,82 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T21:25:49.820Z",
+  "lastResearched": "2026-12-10T21:35:42.789Z",
   "fundamentals": {
     "marketCap": {
-      "value": 229770000000,
-      "asOf": "2026-09-29",
-      "source": "Google Finance (stale, predates price decline)"
+      "value": 136600000000,
+      "asOf": "2026-12-06",
+      "source": "Trefis"
     },
     "float": {
-      "value": 872400000,
-      "asOf": "2026 (undated)",
-      "source": "stockmarketwatch.com"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 874800000,
-      "asOf": "2026-05-21",
-      "source": "Marvell 10-Q"
+      "value": 899000000,
+      "source": "Trefis, 2026-12-06 snapshot (table also shows 897M on a nearby date)"
     },
     "shortInterest": {
-      "value": 3,
-      "asOf": "2026-11-13",
-      "source": "equibles.com (% of shares outstanding)"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "cash": {
-      "value": 3930000000,
-      "asOf": "2026-08 (Q2 FY2027)"
+      "value": null,
+      "asOf": null
     },
     "debt": {
-      "value": 4960000000,
-      "asOf": "2026-08 (Q2 FY2027)"
+      "value": null,
+      "asOf": null
     },
     "pe": {
-      "trailing": 86.47,
-      "forward": 59.52,
-      "note": "trailing as of 2026-09-29, forward as of 2026-08-28 - not contemporaneous, predate Q3 FY2027 report",
-      "asOf": "2026-09-29"
+      "trailing": 95.4,
+      "forward": null,
+      "note": "Trailing multiple varies sharply by source/date (79.28x per an August 2026 Motley Fool snapshot using TTM EPS $3.04, vs 95.4x per Trefis' Dec 5 2026 snapshot) — see conflicts.",
+      "asOf": "2026-12-05"
     },
     "eps": [
       {
         "period": "Q2 FY2027",
         "value": 0.94,
         "basis": "non-GAAP"
-      },
-      {
-        "period": "Q3 FY2027",
-        "value": 0.75,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 FY2027",
-        "value": 1.11,
-        "basis": "non-GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 FY2027",
-        "value": 3155000000,
-        "yoy": 52
+        "period": "Q2 FY2027",
+        "value": 2740000000,
+        "yoy": null,
+        "note": "Beat $2.71B estimate by ~1.05%; YoY figure not confirmed this pass."
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027 (ended ~Oct 2026)",
-      "pct": 52
+      "period": "Q3 FY2027",
+      "pct": null,
+      "note": "Actual Q3 FY2027 revenue and YoY% not confirmed in reachable sources. Company raised its FY2028 revenue outlook to over $22B and guided Q4 FY2027 revenue to $3.9B."
     },
     "nextEarnings": {
-      "date": "2027-03",
+      "date": "2027-03-04",
       "confirmed": false
     }
   },
   "price": {
-    "last": 196.4,
-    "changePct": -10.05,
-    "rvol": null,
-    "asOf": "2026-10-30",
-    "source": "WebSearch aggregation"
+    "last": 151.83,
+    "changePct": null,
+    "asOf": "2026-12-06",
+    "source": "Trefis snapshot",
+    "note": "Day-over-day change for this date not confirmed. Stock reportedly fell -10.05% on 2026-12-02 (day after Q3 FY2027 report); a separate undated 24/7 Wall St snapshot showed $140.18, -12.28% — see conflicts."
   },
   "catalysts": [
+    {
+      "date": "2026-12-02",
+      "type": "other",
+      "headline": "Stock fell the day after Q3 FY2027 results.",
+      "impact": "-10.05% (per prior watchlist record) vs -12.28% to $140.18 per an undated 24/7 Wall St snapshot — see conflicts",
+      "source": "https://247wallst.com/companies/MRVL/"
+    },
     {
       "date": "2026-12-02",
       "type": "other",
@@ -98,6 +96,13 @@
       "headline": "MRVL fell on heavy volume the day after Q3 FY2027 results despite the beat: Q4 FY2027 revenue guide of $3.9B (±5%) topped FactSet consensus of $3.74B but came in below the high end some analysts had modeled; selling was compounded by dilution concerns on the pending $115B all-stock Lumentum acquisition, where the fixed share-exchange ratio now implies roughly $657/share of value for Lumentum holders given MRVL's price decline since the deal was announced",
       "impact": "session move -10.05%; premarket losses reported over 8% before partial recovery",
       "source": "https://www.techtimes.com/articles/332042/20261203/marvell-earnings-hit-record-3155b-falling-stock-cuts-lumentum-deal-about-657-per-share.htm"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results reported; raised FY2028 revenue outlook to over $22B and guided Q4 FY2027 revenue to $3.9B.",
+      "impact": "See 2026-12-02 price move below",
+      "source": "https://investor.marvell.com/news-events/press-releases/detail/1041/marvell-technology-inc-announces-conference-call-to-review-third-quarter-of-fiscal-year-2027-financial-results"
     },
     {
       "date": "2026-12-01",
@@ -359,15 +364,38 @@
     }
   ],
   "conflicts": [
-    "Market cap: Google Finance $229.77B at $262.32/share (2026-09-29) is inconsistent with later price levels (~$122-196 range seen Oct-Nov 2026); not contemporaneous.",
-    "Short interest: equibles.com shows 3.0% of shares outstanding (2026-11-13) vs an earlier equibles snapshot of 4.1% of float vs Benzinga 4.56% of float (2026-06-30) - denominators and dates differ.",
-    "Float: stockmarketwatch.com ~872.4M (near total shares outstanding) vs Benzinga-implied float ~748M.",
-    "Shares outstanding: Marvell 10-Q (2026-05-21) 874.8M vs Macrotrends weighted-average for the quarter ended 2026-04-30 893M — not reconciled.",
-    "No contemporaneous closing price could be established this pass (WebFetch to Yahoo/Benzinga/Google Finance/stockanalysis all blocked); most recent confirmed closes found were $131.57 (2026-11-24) and $122.28 (2026-11-20), both predating the Dec 1-2 post-earnings reaction already on file."
+    "Market cap: $136.6B (Trefis, 12/6/2026, ~899M shares) vs $143.8B (24/7 Wall St, undated) vs ~$199-220B (Yahoo pages dated earlier in 2026) — likely different as-of dates.",
+    "Trailing P/E: 95.4x (Trefis, 12/5/2026) vs 79.28x (Motley Fool, ~Aug 2026 snapshot, TTM EPS $3.04).",
+    "Post-Q3-earnings price move: -10.05% (prior record) vs -12.28% (24/7 Wall St, undated, price $140.18)."
   ],
-  "pendingFilings": [],
-  "notes": "Market cap and P/E could not be refreshed this pass — live-quote hosts unreachable from this sandbox; prior 2026-09-29 marketCap figure remains stale and on file, flagged previously.",
+  "pendingFilings": [
+    "Q4 FY2027 earnings expected ~early March 2027 (unconfirmed)"
+  ],
+  "notes": "finance.yahoo.com, finviz.com, and sec.gov were unreachable via WebFetch in this sandbox; all figures sourced from WebSearch snippets only and carry mixed as-of dates. Recommend a direct-quote refresh next pass.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "pm",
@@ -871,11 +899,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
+    "date": "2026-12-10",
     "run": "pm",
     "quiet": false,
     "changes": [
       "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
       "conflicts updated"
     ],
     "tradingDay": true

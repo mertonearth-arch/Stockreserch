@@ -8,50 +8,63 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T21:25:49.827Z",
+  "lastResearched": "2026-12-10T21:35:42.792Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4660000,
-      "asOf": "2026-11-27",
-      "source": "Yahoo Finance"
+      "value": 119220000,
+      "asOf": "2026-10-27",
+      "source": "financialcontent.com",
+      "note": "Stale (~6 weeks old)."
     },
     "float": {
       "value": null,
-      "note": "Not found"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 2960000,
-      "asOf": "2026-06-17"
+      "value": 30400000,
+      "asOf": "2026-10-27",
+      "source": "Derived: $119.22M market cap / $3.92 price (same snapshot)",
+      "note": "Approximate/derived. Company completed a 1-for-10 reverse split effective 2026-06-17, which sharply reduced the share count."
     },
     "shortInterest": {
-      "value": 2.16,
-      "asOf": "2026-05-29"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "cash": {
       "value": 28900000,
       "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release"
+      "source": "Company Q3 2026 earnings release"
     },
     "debt": {
       "value": 225400000,
-      "asOf": "2026-09-30"
+      "asOf": "2026-09-30",
+      "source": "Company Q3 2026 earnings release",
+      "note": "Term-loan balance, down from $238.5M at FY2025 year-end; separate $30.0M revolver undrawn."
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "sources conflict on whether the reported $1.71 Q3 2026 diluted EPS is GAAP or non-GAAP, so a reliable P/E could not be computed",
-      "asOf": "2026-11-04"
+      "note": "GAAP diluted loss per share of -$0.67 in Q3 2026 — negative earnings, no multiple.",
+      "asOf": "2026-09-30"
     },
     "eps": [
       {
+        "period": "Q3 2026",
+        "value": -0.67,
+        "basis": "GAAP diluted"
+      },
+      {
         "period": "Q3 2025",
-        "value": 2.97,
-        "basis": "non-GAAP diluted"
+        "value": -0.9,
+        "basis": "GAAP diluted"
       },
       {
         "period": "Q3 2026",
         "value": 1.71,
-        "basis": "non-GAAP diluted (one source labels this GAAP; see conflicts)"
+        "basis": "non-GAAP diluted",
+        "note": "Down from $2.97 non-GAAP in Q3 2025."
       }
     ],
     "revenue": [
@@ -64,21 +77,31 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -6
+      "pct": -6,
+      "note": "Decline attributed to 2025 divestitures and Q3 2026 customer-churn events."
     },
     "nextEarnings": {
-      "date": "2027-03-01",
-      "confirmed": false
+      "date": null,
+      "confirmed": false,
+      "note": "likely Feb/March 2027"
     },
     "REVERSE_SPLIT_NOTE": "Upland executed a 1-for-10 reverse stock split, effective 2026-06-17 (charter amendment filed 2026-06-03), to regain Nasdaq minimum-bid-price compliance. Pre-split share count was ~29.4M; post-split ~2.9M. All post-6/17/2026 share counts below are POST-split; pre-split figures seen on some aggregator pages are stale/non-comparable."
   },
   "price": {
-    "last": 1.64,
-    "changePct": 7.19,
-    "rvol": null,
-    "asOf": "2026-11-27"
+    "last": 3.92,
+    "changePct": -0.51,
+    "asOf": "2026-10-27",
+    "source": "financialcontent.com (NQ:UPLD delayed quote)",
+    "note": "This is the most recent dated figure found this pass (~6 weeks stale); current (12/10) price not confirmed."
   },
   "catalysts": [
+    {
+      "date": "2027-01-27",
+      "type": "regulatory",
+      "headline": "Deadline to regain MVPHS compliance (confirmed per company's own 10-Q).",
+      "impact": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001505155/000150515526000079/upld-20260930.htm"
+    },
     {
       "date": "2027-01-27",
       "type": "regulatory",
@@ -140,6 +163,13 @@
     {
       "date": "2026-11-04",
       "type": "earnings",
+      "headline": "Q3 2026 results: revenue $47.5M (-6% YoY), subscription & support revenue $45.3M (-5%); adjusted EBITDA $12.6M (27% margin, down from 32% YoY); GAAP diluted loss/share -$0.67 (narrowed from -$0.90); non-GAAP diluted EPS $1.71 (down from $2.97). FY2026 guidance: revenue $190.1M-$193.1M, adjusted EBITDA $50.5M-$52.0M.",
+      "impact": null,
+      "source": "https://www.morningstar.com/news/business-wire/20261104129188/upland-software-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
       "headline": "Q3 2026: revenue $47.5M (above guidance midpoint, -6% YoY); Adjusted EBITDA $12.6M (27% margin) vs $16.0M (32%) YoY; non-GAAP diluted EPS $1.71 vs $2.97 YoY; operating cash flow $2.8M vs $6.9M YoY; term loan balance $225.4M at 9/30/26",
       "source": "https://investingnews.com/upland-software-reports-third-quarter-2026-financial-results/"
     },
@@ -191,6 +221,13 @@
     },
     {
       "date": "2026-07-31",
+      "type": "regulatory",
+      "headline": "Nasdaq deficiency notice issued for the Market Value of Publicly Held Shares (MVPHS) requirement; 180 days (until 2027-01-27) to regain compliance or face a delisting notice, appealable to a Nasdaq Hearings Panel.",
+      "impact": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001505155/000150515526000079/upld-20260930.htm"
+    },
+    {
+      "date": "2026-07-31",
       "type": "regulatory/listing",
       "headline": "Received Nasdaq notice of falling below the $15M minimum market value of publicly held shares requirement; 180-day cure period to 2027-01-27",
       "source": "SEC 8-K (per WebSearch summary of filing text)"
@@ -207,6 +244,20 @@
       "type": "regulatory/listing",
       "headline": "Nasdaq confirmed the minimum-bid-price noncompliance matter was closed (closing bid price had been >= $1.00 for the prior 10 consecutive business days as of 2026-07-02)",
       "source": "SEC 8-K / Barchart republication of company press release"
+    },
+    {
+      "date": "2026-07-02",
+      "type": "regulatory",
+      "headline": "Regained compliance with the $1.00 minimum bid-price requirement, resolving an April 2026 deficiency notice.",
+      "impact": null,
+      "source": "https://www.barchart.com/story/news/3184406/upland-software-inc-regains-compliance-with-nasdaq-minimum-bid-price-requirement"
+    },
+    {
+      "date": "2026-06-17",
+      "type": "other",
+      "headline": "1-for-10 reverse stock split effective.",
+      "impact": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/1505155/000150515526000015/upld-20260407.htm"
     },
     {
       "date": "2026-06-17",
@@ -261,11 +312,35 @@
     }
   ],
   "conflicts": [
-    "Market cap: Yahoo Finance $4.66M (2026-11-27, on file) vs computed ~$11.66M using Benzinga last price $4.02 (2026-10-27) x post-reverse-split shares outstanding ~2.9M (per Upland's June 2026 1-for-10 reverse split press release / FY2026 10-Q cover). Neither figure confirmed as of the same date; not reconciled."
+    "Current price/market cap not confirmed for December 2026; most recent dated figure found is 10/27/2026 ($3.92, $119.22M market cap). An undated regional page showed $4.52/$13.27M market cap, internally inconsistent with the 10/27 share count — treated as a data error and disregarded."
   ],
-  "pendingFilings": [],
-  "notes": "Share counts on file already reflect UPLD's 1-for-10 reverse stock split effective 2026-06-17 (undertaken for Nasdaq minimum-bid-price compliance; pre-split ~29.4M shares, post-split ~2.9M) — flagging per the reverse-split check, not a new conflict.",
+  "pendingFilings": [
+    "10-Q for quarter ended 2026-09-30 (filed, cited above)"
+  ],
+  "notes": "UPLD is working through dual Nasdaq compliance issues this year: minimum bid price (resolved July 2026 via reverse split) and now Market Value of Publicly Held Shares, with a January 27, 2027 deadline — this is the fresh catalyst flagged in the task context.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "pm",
@@ -714,11 +789,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
+    "date": "2026-12-10",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)"
+      "5 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

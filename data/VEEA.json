@@ -8,61 +8,73 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.940Z",
+  "lastResearched": "2026-12-10T21:35:42.819Z",
   "fundamentals": {
     "marketCap": {
-      "value": 6900000,
-      "asOf": "2026-11-10",
-      "source": "derived: $1.70 x 4,071,515 shares outstanding"
+      "value": 13970000,
+      "asOf": "2026-11-05",
+      "source": "fool.com, based on publicly traded shares only"
     },
     "float": {
       "value": null,
-      "note": "Not found"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 4071515,
-      "asOf": "2026-11-10"
+      "value": 3110000,
+      "asOf": "2026-11-05",
+      "source": "fool.com",
+      "note": "post-split count estimate; an older StockAnalysis snapshot of 50.41M shares is pre-split and not a real conflict"
     },
     "shortInterest": {
       "value": null,
-      "note": "Not found"
+      "asOf": null,
+      "source": null
     },
     "cash": {
-      "value": 1600000,
-      "asOf": "~2026-11 (commentary on Q3 2026 10-Q)",
-      "source": "Panabee/aggregator"
+      "value": null,
+      "asOf": null,
+      "note": "not found this pass"
     },
     "debt": {
-      "value": 0,
-      "asOf": "2026-09-30",
-      "source": "Form 10-Q (filed 2026-11-12)",
-      "note": "revolving line of credit balance was $0 at Sept 30, 2026, down from $14,000,000 at Dec 31, 2025"
+      "value": null,
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "note": "profitability/EPS data not found; likely unprofitable micro-cap",
+      "asOf": null
     },
     "eps": [],
     "revenue": [],
     "growth": {
-      "metric": "net loss YoY (commercial-stage; revenue not meaningfully disclosed in search results)",
-      "period": "Q3 2026",
-      "pct": null
+      "metric": null,
+      "period": null,
+      "pct": null,
+      "note": "not established this pass"
     },
     "nextEarnings": {
-      "date": "2027-03-01",
-      "confirmed": false
+      "date": null,
+      "confirmed": false,
+      "note": "StockAnalysis listed an estimated earnings date of 2026-11-13, which has likely already passed without a report being located"
     }
   },
   "price": {
-    "last": 1.7,
+    "last": 4.49,
     "changePct": null,
-    "rvol": null,
-    "asOf": "2026-08-31"
+    "asOf": "2026-11-05",
+    "source": "fool.com",
+    "note": "post 1-for-20 reverse split (effective 2026-08-28); conflicts with an undated Yahoo snapshot of $5.20 -9.18%"
   },
   "catalysts": [
+    {
+      "date": "2026-12-07",
+      "type": "other",
+      "headline": "Veea and NovaGen Longevity signed a definitive share exchange agreement under which NovaGen becomes a wholly-owned subsidiary of Veea (implied NovaGen value ~$1.08B including milestone shares, following a 2026-09-14 term sheet); NovaGen holders would receive preferred shares convertible into 70% (up to 95% with milestones) of Veea's fully-diluted common stock; Veea separately intends to spin off its non-healthcare cloud-managed edge infrastructure business; on the same date Veea amended its agreement with investor White Lion Capital, cancelling certain warrants and waiving rights that could have restricted a planned ATM equity offering with Roth Capital",
+      "impact": null,
+      "source": "https://www.morningstar.com/news/globe-newswire/9891407/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement"
+    },
     {
       "date": "2026-11-12",
       "type": "filing",
@@ -240,6 +252,13 @@
     },
     {
       "date": "2026-08-26",
+      "type": "other",
+      "headline": "Veea announced a 1-for-20 reverse stock split, effective after the close 2026-08-28, trading post-split from the 2026-08-31 open under the same ticker with new CUSIP 693489205",
+      "impact": null,
+      "source": "https://www.nasdaq.com/press-release/veea-inc-announces-reverse-stock-split-2026-08-26"
+    },
+    {
+      "date": "2026-08-26",
       "type": "corporate action",
       "headline": "Announced the reverse stock split (board approved ratio 2026-08-10; stockholders had approved a split range at the 2025-12-30 annual meeting)",
       "source": "Nasdaq.com press release"
@@ -259,12 +278,31 @@
     }
   ],
   "conflicts": [
-    "Price/market cap wildly inconsistent across sources and dates: TradingView ~$1.70 (likely post-split, referencing an Aug 31 2026 all-time-low of $1.34); Yahoo intraday $5.20 (undated); Yahoo Canada ~$4.45 (2026-09-21); Investing.com $3.33 (undated); pre-split snapshots of $0.49 (Apr 2026) and $0.21 (Jul 10 2026) are not comparable post the 2026-08-28 1-for-20 reverse split.",
-    "Shares outstanding also reported elsewhere as 50,407,567 (Q1 2026 10-Q, pre-split) and 55.12M (Google Finance, undated) - these predate or are inconsistent with the confirmed post-split Nov 2026 count of 4,071,515."
+    "Price/market cap: Fool $4.49/$13.97M market cap (2026-11-05) vs Yahoo $5.20 -9.18%/$16.16M market cap (undated)"
   ],
   "pendingFilings": [],
-  "notes": "No confirmed defense/government contract award found in the last 6 months despite the theme label - Veea's 2026 news flow is predominantly commercial (Telcel/Totalplay in Mexico, Telarus channel distribution, smart-community and unattended-retail deployments). A Q3 2026 net loss figure (~$36.6M per a secondary aggregator) could not be corroborated against the primary 10-Q text, so EPS/revenue left blank rather than guessed. Current price as of 2026-12-02 could not be confirmed.",
+  "notes": "Major structural development: the NovaGen share-exchange agreement (2026-12-07) is a reverse-merger-style transaction in which NovaGen holders would end up with majority (70-95%) fully-diluted ownership of the combined company — a material dilution/control event for existing VEEA shareholders, recorded as disclosed deal mechanics, not a trade call. NovaGen's therapies are investigational; NovaGen has not submitted an IND to the FDA. This is the largest new catalyst among this batch's tickers.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -653,10 +691,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

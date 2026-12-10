@@ -8,76 +8,67 @@
   "addedOn": "2026-11-11",
   "addedReason": "up ~122.9% premarket on positive mid-stage DMD trial data",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.936Z",
+  "lastResearched": "2026-12-10T21:35:42.814Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Not established with confidence post-offering; aggregator figures for this window ranged $122.3M-$170.4M on different dates/share counts, so none is used as a single current figure — see conflicts"
+      "value": 301300000,
+      "asOf": "2026-12-01",
+      "source": "computed: 69.26M shares (Fox Business) x $4.35 close; see conflicts for other source figures"
     },
     "float": {
-      "value": 61800000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business",
-      "note": "Predates the Nov 13 offering close; now stale given ~25M new shares issued"
+      "value": null,
+      "asOf": null,
+      "source": "not established"
     },
     "sharesOutstanding": {
-      "value": 69200000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business / Google Finance / Simply Wall St",
-      "note": "pre-dates the Nov 11, 2026 priced offering of 25M new shares (plus up to 3.75M greenshoe); post-offering count not independently confirmed"
+      "value": 69260000,
+      "source": "Fox Business (Oct 23, 2026 snapshot); Google Finance showed 69.17M (July)"
     },
     "shortInterest": {
-      "value": 3900000,
-      "asOf": "2026-10-02 settlement",
-      "source": "Equibles",
-      "note": "~5.6% of float, 5.2 days to cover; predates the offering"
+      "value": null,
+      "asOf": "2026-11-13",
+      "source": "TipRanks: 3.93M shares short, 1.0 days to cover (percent of float not given)"
     },
     "cash": {
-      "value": 104800000,
-      "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release",
-      "note": "company states this funds operations into 2028; does not yet include November 2026 offering proceeds"
+      "value": 148460000,
+      "asOf": null,
+      "note": "Yahoo Finance 'Total Cash (mrq)', date within quote not specified"
     },
     "debt": {
       "value": null,
-      "note": "Not established"
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings",
+      "asOf": null
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -0.52,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.28,
-        "basis": "GAAP"
+        "period": "most recent FY (unclear which FY)",
+        "value": -2.12,
+        "basis": "GAAP",
+        "note": "TipRanks figure; Fox Business annual table showed -2.1234 which appears to match"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
+      "period": null,
       "pct": null,
-      "note": "pre-revenue clinical-stage biotech"
+      "note": "clinical-stage, pre-revenue; no revenue growth metric available"
     },
     "nextEarnings": {
-      "date": "2027-03-04",
-      "confirmed": false,
-      "note": "YCharts estimate"
+      "date": null,
+      "confirmed": false
     },
     "revenue": []
   },
   "price": {
-    "last": 3.93,
-    "changePct": null,
-    "asOf": "2026-11-19",
-    "note": "stock spiked to $5.26 (+14.1%) on 2026-11-11 on offering/data news, then fell back below the $5.00 offering price",
-    "source": "AAII"
+    "last": 4.35,
+    "changePct": -1.36,
+    "asOf": "2026-12-01",
+    "source": "massive.com aggregator"
   },
   "catalysts": [
     {
@@ -164,11 +155,32 @@
     }
   ],
   "conflicts": [
-    "Market cap: Fox Business $188.39M (2026-10-23, pre-offering) vs Yahoo/YCharts ~$301.98M (mid-Nov) vs Yahoo valuation table $350.46M (2026-11-12)",
-    "Shares outstanding figures range ~69.12M-69.26M depending on source/date, none reflect the Nov 11 share issuance"
+    "changePct/direction: AAII headline (Dec 2, 2026) says stock down 12.53%, but article body says stock up 0.45% month-to-date - internally inconsistent source",
+    "Market cap: Fox Business $188.39M (Oct 23) vs Yahoo Finance $350.46M (Nov 12) vs another Yahoo snapshot $292.01M - wide divergence across dates",
+    "EPS: Fox Business showed -$1.31 vs TipRanks -$2.12 - unclear which period each reflects"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -379,12 +391,24 @@
       "from": "daily"
     }
   ],
-  "notes": "An unresolved U.S. clinical hold on part of the program was referenced in one source as a 'material issue' without further dated detail; Q3 2026 EPS/net-loss-per-share not found.",
+  "notes": "Stock reportedly +84.32% over trailing month as of Dec 1, 2026 per aggregator, but no specific dated company catalyst (earnings, trial data, FDA event) was identified this pass to explain the move - search budget was exhausted before a targeted PGN-EDODM1 data/next-earnings search could run. Undated items found but excluded per no-date rule: RA Capital increasing stake to ~29%; PepGen repricing underwater stock options; investor-law-firm investigation announcements (dated 'spring 2026', outside 6-month catalyst window anyway).",
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

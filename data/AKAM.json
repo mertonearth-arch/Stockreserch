@@ -8,63 +8,53 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.922Z",
+  "lastResearched": "2026-12-10T21:35:42.796Z",
   "fundamentals": {
     "marketCap": {
-      "value": 12140000000,
-      "asOf": "2026-11-18",
-      "source": "Fox Business / Schwab"
+      "value": 12100000000,
+      "asOf": "2026-11-05",
+      "source": "Trefis"
     },
     "float": {
       "value": null,
-      "note": "not disclosed in sources reviewed"
+      "asOf": null,
+      "source": "not established"
     },
     "sharesOutstanding": {
-      "value": 144230000,
-      "asOf": "2026-11-18",
-      "source": "Fox Business"
+      "value": 144000000,
+      "asOf": "2026-11-05",
+      "source": "Trefis"
     },
     "shortInterest": {
-      "value": 18740000,
-      "asOf": "2026-10-15",
-      "note": "shares short, not percentage; Massive also cites 3.7 days-to-cover. Equibles separately cited 13.75% of float / 19.8M shares as of August 2026",
-      "source": "Massive"
+      "value": null,
+      "asOf": null,
+      "source": "only a stale Feb-2025 figure (6.71%) found — excluded as not current"
     },
     "cash": {
       "value": null,
-      "note": "not retrieved this pass"
+      "asOf": null
     },
     "debt": {
       "value": null,
-      "note": "not retrieved this pass; see conflicts for prior wide range"
+      "asOf": null
     },
     "pe": {
-      "trailing": 32.63,
-      "forward": null,
-      "note": "TTM EPS $2.68 per Fox Business",
-      "asOf": "2026-11-18"
+      "trailing": null,
+      "forward": 12.8,
+      "note": "forward figure is price $83.9 / FY2026 non-GAAP EPS guidance midpoint $6.575 (company guidance, not analyst consensus); no GAAP trailing EPS found this pass",
+      "asOf": "2026-11-05"
     },
     "eps": [
       {
         "period": "Q3 2026",
-        "value": 0.77,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
         "value": 1.77,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "Q3 2025",
-        "value": 0.97,
-        "basis": "GAAP"
+        "basis": "non-GAAP — beat $1.67 consensus, down 5% YoY"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1122000000,
+        "value": 1100000000,
         "yoy": 6
       }
     ],
@@ -74,19 +64,24 @@
       "pct": 6
     },
     "nextEarnings": {
-      "date": "2027-02-17",
-      "confirmed": false,
-      "note": "inferred from prior-year Q4 2025 report timing"
+      "date": null,
+      "confirmed": false
     }
   },
   "price": {
-    "last": 84.64,
-    "changePct": 2.9,
-    "asOf": "2026-11-18",
-    "source": "Fox Business",
-    "note": "up from $73.68 immediately post-Q3-earnings (2026-11-05), a partial recovery"
+    "last": 83.9,
+    "changePct": null,
+    "asOf": "2026-11-05",
+    "source": "Trefis — stale; no December 2026 quote confirmed before search budget ran out"
   },
   "catalysts": [
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Q3 2026: revenue $1.1B (+6% YoY, +7% FX-adjusted); non-GAAP EPS $1.77 beat $1.67 consensus (down 5% YoY). Security revenue $622M (+9%); Cloud Infrastructure Services $109M (+34%). Guided Q4 2026 revenue $1.145-1.170B, non-GAAP EPS $1.50-1.70; FY2026 revenue $4.440-4.465B, non-GAAP EPS $6.47-6.68",
+      "impact": "n/a — not established",
+      "source": "https://www.morningstar.com/news/globe-newswire/9871603/akamai-reports-third-quarter-2026-financial-results"
+    },
     {
       "date": "2026-11-05",
       "type": "earnings",
@@ -186,6 +181,13 @@
       "source": "https://www.trefis.com/data/companies/AKAM?from=AMPH-2026-06-18"
     },
     {
+      "date": "2026-09-30",
+      "type": "other",
+      "headline": "Spent $616M over the nine months ended Sept 30, 2026 to repurchase 5M shares at a weighted-average price of $123.19",
+      "impact": "n/a",
+      "source": "https://www.morningstar.com/news/globe-newswire/9871603/akamai-reports-third-quarter-2026-financial-results"
+    },
+    {
       "date": "2026-09-24",
       "type": "contract",
       "headline": "Akamai signs 7-year, $11.6B compute/cloud deal with Anthropic (potentially up to ~$20B with additional commitments); issues Anthropic a warrant for up to ~5% of common shares at $111.33 strike (~2% vesting now)",
@@ -249,10 +251,33 @@
       "source": "https://www.investing.com/news/transcripts/earnings-call-transcript-akamai-q1-2026-sees-strong-growth-stock-surges-21-93CH-4675571"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap/shares: Trefis (Nov 5, 2026) $12.1B / 144M shares vs Google Finance (~July 2026) $16.75B / 145.38M shares — implies the stock declined materially between July and November 2026, not independently confirmed"
+  ],
   "pendingFilings": [],
-  "notes": "Akamai issued convertible senior notes in Q2 2026 to help fund the AI/cloud infrastructure capex ramp — flagged by some commentary as a margin/financing risk. Current P/E not established this pass.",
+  "notes": "Next earnings (Q4/FY2026 report) would typically fall ~early Feb 2027 but no confirmed date found. Buyback weighted-average price of $123.19 is well above the $83.9 Nov-5 quote, consistent with the stock having declined over 2026.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -651,10 +676,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

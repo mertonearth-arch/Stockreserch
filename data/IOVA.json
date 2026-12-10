@@ -8,59 +8,58 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.932Z",
+  "lastResearched": "2026-12-10T21:35:42.810Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4480000000,
-      "asOf": "2026-09-16",
-      "source": "Yahoo Finance analyst page",
-      "note": "most clearly dated figure found, though over two months old relative to 2026-12-01"
+      "value": null,
+      "asOf": null,
+      "source": "Source gave $2.59B, but that figure is inconsistent with the same source's stated share count (see conflicts) and so is not reported as a trusted value"
     },
     "float": {
       "value": null,
-      "note": "Not disclosed/found"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 452971432,
-      "asOf": "2026-07-29",
-      "source": "Company 10-Q"
+      "value": null,
+      "asOf": null,
+      "source": "Financial Content stated \"3B shares outstanding,\" which is inconsistent with its own $2.59B market cap at $8.48/share (implies ~305M shares) — treated as unreliable, see conflicts"
     },
     "shortInterest": {
       "value": null,
-      "note": "Not found in reachable sources this pass"
+      "asOf": null,
+      "source": "not found"
     },
     "cash": {
-      "value": 382300000,
+      "value": 382000000,
       "asOf": "2026-09-30",
-      "source": "Motley Fool"
+      "source": "Q3 2026 earnings release (cash, equivalents, short-term investments and restricted cash); up from $304M at 2026-06-30"
     },
     "debt": {
-      "value": 45210000,
-      "asOf": "2026-09-30",
-      "source": "Motley Fool"
+      "value": null,
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (narrowing losses, not yet profitable)",
-      "asOf": "2026-11"
+      "note": "negative earnings — Q3 2026 net loss $22.3M (-$0.05/diluted share)",
+      "asOf": "2026-09-30"
     },
     "eps": [
       {
-        "period": "FY2022",
-        "value": -2.49,
-        "basis": "GAAP"
+        "period": "FY2024",
+        "value": null,
+        "basis": null
       },
       {
-        "period": "FY2023",
-        "value": -1.89,
-        "basis": "GAAP"
+        "period": "FY2025",
+        "value": null,
+        "basis": null
       },
       {
         "period": "Q3 2026",
         "value": -0.05,
-        "basis": "GAAP",
-        "note": "beat consensus estimate of -$0.09"
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
@@ -71,27 +70,34 @@
       },
       {
         "period": "9M 2026",
-        "value": 292200000
+        "value": 292200000,
+        "yoy": null
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "product revenue YoY",
       "period": "Q3 2026",
       "pct": 80
     },
     "nextEarnings": {
-      "date": "2027-02-23",
-      "confirmed": false,
-      "note": "Motley Fool estimate, likely to cover FY2026 full-year results"
+      "date": null,
+      "confirmed": false
     }
   },
   "price": {
-    "last": null,
+    "last": 8.48,
     "changePct": null,
-    "asOf": null,
-    "note": "no reliably dated December 2026 price found; sources ranged from $3.86 (2026-03-19, stale) to $13.62 (dated '16 October', year unclear) to undated $4.28-$12.96"
+    "asOf": "2026-10-30",
+    "source": "Financial Content (markets.financialcontent.com); no more recent (Nov/Dec 2026) quote was found this pass"
   },
   "catalysts": [
+    {
+      "date": "2026-11-20",
+      "type": "other",
+      "headline": "Reported inducement stock-option grants under Nasdaq Listing Rule 5635(c)(4): 175,840 shares granted to 22 new non-executive employees at a $7.31 exercise price (routine compensation filing)",
+      "impact": null,
+      "source": "https://finviz.com/news/425914/iovance-biotherapeutics-reports-inducement-grants-under-nasdaq-listing-rule-5635c4"
+    },
     {
       "date": "2026-11-06",
       "type": "earnings",
@@ -117,6 +123,20 @@
       "headline": "Q3 2026 results: total revenue ~$122M (+80% YoY), Amtagvi product revenue +77% YoY, gross margin ~60% (vs 56% in Q2 2026); net loss narrowed to $22.3M (10-Q) from $91.3M in Q3 2025; R&D expenses down ~16% YoY; reaffirmed FY2026 total revenue guidance of $410-420M. Clinical updates cited in the release: 24.6% ORR in 69 patients with non-squamous metastatic NSCLC, and 55.6% ORR in the UPS/DDLPS sarcoma cohort. Quote attributed to Frederick Vogt, Interim CEO and President (no permanent CEO announcement found).",
       "impact": "Shares fell 8.41% in the session despite an apparent improvement on most reported metrics; this session could not locate a sourced explanation for the drop (direct access to SEC EDGAR and most news aggregators was blocked in this sandbox) -- flagged as unconfirmed, not guessed at.",
       "source": "SEC Form 8-K Ex-99.1 (filed 2026-11-05) and Form 10-Q for the period ended 2026-09-30, per WebSearch-relayed summaries of SEC EDGAR filings; direct WebFetch to sec.gov was blocked in this sandbox this session."
+    },
+    {
+      "date": "2026-10-28",
+      "type": "earnings",
+      "headline": "Q3 2026: product revenue ~$121.5M (+~80% YoY) vs ~$117.7M consensus (beat); U.S. Amtagvi revenue ~$102M, Proleukin ~$20M; net loss $22.3M (-$0.05/diluted share) vs -$91.3M (-$0.09/share) Q3 2025; gross margin ~60% (record); cash/investments $382M, up from $304M at end of Q2 2026; cash runway extended into 2029 (from prior guidance of 2H 2028); FY2026 revenue guidance reaffirmed at $410M-$420M (not raised despite the beat)",
+      "impact": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001425205/000110465926092145/tm2622463d1_ex99-1.htm"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "other",
+      "headline": "Presented positive data for its TIL therapy (Amtagvi) in non-small cell lung cancer",
+      "impact": null,
+      "source": "https://ir.iovance.com/"
     },
     {
       "date": "2026-10-26",
@@ -190,13 +210,34 @@
     }
   ],
   "conflicts": [
-    "Market cap: Yahoo $4.48B (2026-09-16) vs a separately cited $759.89M figure flagged by the same search as likely stale/mismatched",
-    "Shares outstanding: company 10-Q 452,971,432 (2026-07-29) vs Fool 462.65M vs StockAnalysis 446.50M vs TipRanks ~362M (stale)",
-    "Current price: no two sources agreed on a dated December 2026 figure; recorded null rather than guess"
+    "Financial Content's Oct 30, 2026 page reports both a $2.59B market cap and \"3B shares outstanding\" at an $8.48 price — those two figures are mathematically inconsistent (3B shares at $8.48 would be ~$25.4B, not $2.59B); neither market cap nor shares outstanding is reported as a trusted value here as a result",
+    "Iovance's investor-relations site lists an item described in search results only as a \"notice of settlement to shareholders\" around early November 2026; the content of this notice could not be retrieved or verified this pass, so it is not included as a catalyst (per the no-invented-facts rule) but is flagged here for follow-up"
   ],
   "pendingFilings": [],
-  "notes": "Commercial-stage cell-therapy company (Amtagvi for melanoma; Proleukin). Q3 2026 was a record quarter with narrowing losses; CEO reportedly interim (Frederick Vogt) per Q3 call commentary — a possible catalyst to watch but no formal announcement/date found this pass.",
+  "notes": "Nothing materially new found since the 2026-12-04 check beyond the already-known Oct 28 earnings and the Nov 20 routine inducement-grant filing. The unverified \"settlement notice to shareholders\" mentioned on Iovance's IR site is worth a direct follow-up read next pass.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -599,10 +640,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -8,56 +8,60 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.924Z",
+  "lastResearched": "2026-12-10T21:35:42.799Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "asOf": "2026-11-15",
-      "note": "no single reliable market cap figure for Nov/Dec 2026 - see conflicts"
+      "asOf": null,
+      "source": "sources disagree by ~$4B — see conflicts"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "asOf": null,
+      "source": "not established"
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "conflicting figures; not established with confidence"
+      "asOf": null,
+      "source": "not established"
     },
     "shortInterest": {
-      "value": 6.7,
-      "asOf": "2026-10-06"
+      "value": null,
+      "asOf": null,
+      "source": "not established"
     },
     "cash": {
-      "value": 448000000,
-      "asOf": "2026-11-15"
+      "value": null,
+      "asOf": null,
+      "note": "company reports combined crypto+cash treasury rather than traditional cash; see notes"
     },
     "debt": {
       "value": null,
-      "note": "not found in available sources this pass"
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "insufficient data to establish GAAP earnings/loss for a reliable P/E (crypto treasury company with fair-value ETH accounting)",
-      "asOf": "2026-11-15"
+      "note": "crypto treasury company; GAAP EPS dominated by unrealized ETH mark-to-market gains/losses — no meaningful comparison basis found this pass",
+      "asOf": "2026-12-10"
     },
     "eps": [],
     "revenue": [],
     "growth": {
-      "metric": "ETH holdings",
-      "period": "Nov 2025 to Nov 2026",
-      "pct": 69
+      "metric": "ETH treasury holdings (tokens)",
+      "period": "as of 2026-09-20",
+      "pct": null
     },
     "nextEarnings": {
-      "date": "2027-02-01",
+      "date": null,
       "confirmed": false
     }
   },
   "price": {
-    "last": 21.23,
+    "last": null,
     "changePct": null,
-    "rvol": null,
-    "asOf": "2026-10-26"
+    "asOf": null,
+    "source": "undated/conflicting snapshots only — see conflicts"
   },
   "catalysts": [
     {
@@ -135,6 +139,20 @@
       "source": "secondary coverage (search aggregation); on-file record cites a very similar, slightly later Oct 11 2026 update (6,028,946 ETH, $612M cash) — see conflicts"
     },
     {
+      "date": "2026-09-20",
+      "type": "other",
+      "headline": "8-K disclosed total ETH holdings of 5,983,940 tokens (up from 5,875,668 prior)",
+      "impact": "not established",
+      "source": "https://defillama.com/digital-asset-treasury/BMNR"
+    },
+    {
+      "date": "2026-09-08",
+      "type": "other",
+      "headline": "Company update reported 5,929,198 ETH held, described as 4.9% of total ETH supply",
+      "impact": "not established",
+      "source": "https://www.tradingview.com/news/tradingview:b08aa991af7f5:0-bitmine-reports-9-8b-crypto-cash-holdings-5-70m-eth-4-7-of-supply-added-to-russell-1000/"
+    },
+    {
       "date": "2026-09-08",
       "type": "crypto purchase",
       "headline": "Disclosed buying 28,086 ETH (~$69.5M at an average cost of $2,495/ETH), bringing total holdings to 5.93M ETH; company said it was 97% toward its goal of holding 5% of total ETH supply",
@@ -175,6 +193,13 @@
     },
     {
       "date": "2026-06-26",
+      "type": "index",
+      "headline": "Added to the Russell 1000 index",
+      "impact": "not established; date is an estimate based on the standard annual Russell reconstitution effective date and not independently confirmed",
+      "source": "https://www.tradingview.com/news/tradingview:b08aa991af7f5:0-bitmine-reports-9-8b-crypto-cash-holdings-5-70m-eth-4-7-of-supply-added-to-russell-1000/"
+    },
+    {
+      "date": "2026-06-26",
       "type": "index inclusion",
       "headline": "BitMine Immersion Technologies joined the Russell 1000 index",
       "impact": "Index-driven passive demand for shares",
@@ -182,14 +207,33 @@
     }
   ],
   "conflicts": [
-    "Market cap estimates for Oct-Nov 2026 range from $8.5B (The Block, undated) to $9.53B (Investing.com UK, undated) to $14.161B (CoinGecko) to $14.80B (Kraken) - none reliably dated, and they don't reconcile with the ~$21-24 price range found.",
-    "Shares outstanding: ~455.36M (Equibles, undated) vs 570-603M (MarketBeat, Apr-Jul 2026) vs 39.67M (GuruFocus, likely stale/erroneous) - not resolved to a single current count.",
-    "Short interest percent of float ranges from ~1.0% days-to-cover implied 34.72M shares short (2026-09-30) to 6.7%-9.21% of float depending on source/denominator; reported here as the mid-range 6.7% (2026-10-06) figure, approximate.",
-    "Next earnings date disagreement: Investing.com/FXEmpire list 2026-11-20 as upcoming, while another source says results were already reported ~2026-11-10. BMNR's fiscal year ends Aug 31, so FY2026 Q4/annual likely already reported in Nov 2026, making the next report (Q1 FY2027) the one outstanding - dated here as an estimate only."
+    "Market cap: CoinGecko $10.6B (mNAV 0.92x) vs TheBlock's treasury page $6.34B (mNAV 0.47x) vs TheBlock's stock page $8.5B — all undated relative to each other, not reconciled",
+    "Preferred stock offering size: one source describes a $274M upsized offering of 9.50% Series A Perpetual Preferred Stock; another describes 3,500,000 shares at $80.00 (= $280M) of the same security — figures don't reconcile and the exact closing date (approximately June 2026) is not confirmed",
+    "Separately reported: company moved its listing from NYSE American to NYSE at an unconfirmed 2026 date"
   ],
   "pendingFilings": [],
-  "notes": "No confirmed current (2026-12-02) stock price could be established; $21.23 is the most recently dated quote found (2026-10-26) but is over a month old; multiple undated snapshots show $17-$28. Market cap deliberately left null rather than guessed given the scale of disagreement.",
+  "notes": "This is a crypto-treasury holding company (Ethereum); 'revenue' and traditional 'cash/debt' fields are not directly meaningful — the company reports combined crypto+cash treasury value instead, which itself varies widely by release date ($9.8B to $15.6B across weekly updates seen) and was not reconcilable to a single December 2026 figure within this pass's search budget. A share repurchase program was reportedly funded by slowing weekly ETH purchases; no amount or date confirmed.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -569,10 +613,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

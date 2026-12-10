@@ -8,68 +8,73 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T21:25:49.826Z",
+  "lastResearched": "2026-12-10T21:35:42.791Z",
   "fundamentals": {
     "marketCap": {
-      "value": 30500000000,
-      "asOf": "2026-11-18",
-      "source": "Intraday quote snapshot, 2:42pm ET 2026-11-18, at $194.33/share with 174.8M shares outstanding",
-      "note": "Fills the previously-missing/stale market-cap gap. The underlying price has since moved higher (toward ~$207 by 11-19), so this figure is already a dated floor, not current."
+      "value": 40200000000,
+      "asOf": "2026-12-08",
+      "source": "Derived: ~174.8M total shares (Okta 10-Q cover page, 2026-08-24) x $230 (12/8 price)",
+      "note": "Approximate; not an officially reported figure."
     },
     "float": {
       "value": null,
-      "note": "Not separately disclosed"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 174820000,
-      "asOf": "2026-09-30",
-      "source": "equibles.com"
+      "value": 174820900,
+      "asOf": "2026-08-24",
+      "source": "Okta Q2 FY2027 10-Q cover page: Class A 167,139,757 + Class B 7,681,171"
     },
     "shortInterest": {
-      "value": 8200000,
-      "asOf": "2026-09-30",
-      "source": "equibles.com",
-      "note": "4.7% of float; 2.2 days to cover"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "cash": {
-      "value": 2251000000,
+      "value": 536000000,
       "asOf": "2026-10-31",
-      "source": "Okta Q3 FY2027 earnings release (cash, cash equivalents and short-term investments combined)",
-      "note": "Down from $2.463B a year earlier, consistent with buybacks and the Aug 2026 cash settlement of the 2026 Convertible Notes. Fills the previously-null cash field."
+      "source": "Okta Q3 FY2027 10-Q"
     },
     "debt": {
       "value": null,
-      "note": "No convertible debt outstanding after the $350M 2026 Convertible Notes were settled in cash on 2026-08-27; no other debt balance located."
+      "asOf": null
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "not established from reachable sources",
+      "forward": 53,
+      "note": "Forward figure is an approximate calculation from search commentary (price $210.34 on 12/2 / FY27 non-GAAP EPS guidance midpoint $3.99) — not an officially reported multiple.",
       "asOf": "2026-12-02"
     },
     "eps": [
       {
-        "period": "Q3 FY2027",
-        "value": 0.67,
-        "basis": "GAAP"
+        "period": "Q3 FY2027 (ended 2026-10-31)",
+        "value": 1.04,
+        "basis": "non-GAAP diluted"
       },
       {
-        "period": "Q3 FY2027",
-        "value": 1.04,
-        "basis": "non-GAAP"
+        "period": "Q3 FY2027 (ended 2026-10-31)",
+        "value": 0.67,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "Q3 FY2026 (ended 2025-10-31)",
+        "value": 0.82,
+        "basis": "non-GAAP diluted"
       }
     ],
     "revenue": [
       {
         "period": "Q3 FY2027",
         "value": 834000000,
-        "yoy": 12
+        "yoy": null,
+        "note": "Beat $816M consensus; total-revenue YoY% not explicitly stated. Subscription revenue was $819M, +13% YoY."
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "subscription revenue YoY",
       "period": "Q3 FY2027",
-      "pct": 12
+      "pct": 13
     },
     "nextEarnings": {
       "date": "2027-03-03",
@@ -77,12 +82,27 @@
     }
   },
   "price": {
-    "last": null,
-    "changePct": 11.3,
-    "rvol": null,
-    "asOf": "2026-12-02"
+    "last": 230,
+    "changePct": 10.2,
+    "asOf": "2026-12-08",
+    "source": "Unusual Whales",
+    "note": "Context flagged a +11.3% move; closest confirmed figure found is +10.2% to ~$230 on 12/8, attributed to a sector-wide cybersecurity rally (NSA post-quantum encryption advisory), not directly to Okta news."
   },
   "catalysts": [
+    {
+      "date": "2026-12-08",
+      "type": "other",
+      "headline": "Shares rose amid a broader cybersecurity-sector rally tied to an NSA post-quantum-encryption advisory.",
+      "impact": "+10.2% to ~$230",
+      "source": "https://unusualwhales.com/news/okta-stock-rises-biggest-gain-since-earnings-week-2026-12-08"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results: revenue $834M (vs $816M est.), non-GAAP EPS $1.04 (vs $0.93 est.), GAAP EPS $0.67, RPO >$5.0B (+17%), cRPO $2.67B (+15%). Guided Q4 revenue $837-841M (+10-11% YoY) and non-GAAP EPS $0.97-0.99.",
+      "impact": "See conflicting post-earnings moves below",
+      "source": "https://investingnews.com/okta-announces-third-quarter-fiscal-year-2027-financial-results/"
+    },
     {
       "date": "2026-12-01",
       "type": "earnings",
@@ -317,12 +337,34 @@
     }
   ],
   "conflicts": [
-    "MATERIAL PRICE-REACTION CONFLICT: the existing record (and the due-list trigger) shows a +11.3% move dated 2026-12-02, sourced only to a qualitative Fool.com headline. This pass found a dated, sourced report (SiliconAngle, 2026-12-01) that Okta shares instead FELL more than 8% in after-hours trading on 2026-12-01 because of soft Q4 EPS guidance — the opposite direction. +11.34% is also the exact magnitude the file attributes elsewhere to the 2026-11-18 cybersecurity-sector rally (Palo Alto Networks-driven), raising the possibility the +11.3%/Dec-2 figure on file is actually that Nov 18 sector-rally figure mis-dated to the Dec 1 earnings reaction. NOT RESOLVED — needs a live regular-session closing-price check for 2026-12-01 through 2026-12-03 before price.changePct is trusted.",
-    "Consensus figures cited for the Q3 FY2027 revenue beat differ by source: one characterization describes revenue as 'slightly below ~$837.8M consensus' while another (SiliconAngle, citing FactSet) describes the same $834M print as beating an $815.5M consensus — these cannot both be the same estimate."
+    "Post-Q3-earnings move: one source describes an ~8% after-hours decline on weaker FQ4 guidance; another reports a ~15% rise to a 52-week high of $242.38 by 12/3; a third attributes an ~11% pop to SailPoint's results boosting identity-security sentiment around 12/2-12/4 — not fully reconciled.",
+    "Price divergence across the week: $210.34 (12/2 close) vs $242.38 (12/3 high) vs ~$230 (12/8)."
   ],
   "pendingFilings": [],
-  "notes": "Researched — no new catalyst or fundamentals found beyond the 2026-12-01 Q3 FY2027 earnings beat already on file. Quiet this pass.",
+  "notes": "Direct-quote sources (Yahoo Finance, Finviz, stockanalysis.com) were unreachable via WebFetch in this sandbox; all figures sourced from WebSearch snippets of secondary coverage.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 10.2%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "pm",
@@ -810,13 +852,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
+    "date": "2026-12-10",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
       "cash updated",
       "debt updated",
+      "move 10.2%",
       "conflicts updated"
     ],
     "tradingDay": true

@@ -8,51 +8,48 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.935Z",
+  "lastResearched": "2026-12-10T21:35:42.813Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Conflicting figures across sources ($44.6M-$89.1M depending on share-count/price basis); not resolved this pass."
+      "value": 95390000,
+      "asOf": "2026-11-20",
+      "source": "massive.com aggregator"
     },
     "float": {
       "value": 54400000,
-      "asOf": "2026 (undated)",
+      "asOf": null,
       "source": "stockanalysis.com"
     },
     "sharesOutstanding": {
-      "value": 55971338,
-      "asOf": "2026-08-06",
-      "source": "Q2 2026 10-Q cover page",
-      "note": "likely increased since due to the November 2026 PIPE financing and NantWorks warrant exercise; post-financing count not found"
+      "value": 55820000,
+      "source": "stockanalysis.com / equibles.com (55,815,653)"
     },
     "shortInterest": {
       "value": null,
-      "note": "Conflicting figures ~3.3%-11.4% of float/shares across sources"
+      "asOf": null,
+      "source": "conflicting - see conflicts"
     },
     "cash": {
-      "value": 15200000,
-      "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release"
+      "value": null,
+      "asOf": null
     },
-    "debt": null,
+    "debt": {
+      "value": null,
+      "asOf": null
+    },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "pre-revenue clinical-stage biotech, negative earnings",
+      "asOf": null
     },
-    "eps": [
-      {
-        "period": "Q3 2026",
-        "value": -0.11,
-        "basis": "GAAP"
-      }
-    ],
+    "eps": [],
     "revenue": [],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
+      "period": null,
       "pct": null,
-      "note": "pre-revenue clinical-stage biotech"
+      "note": "pre-revenue; no commercial product"
     },
     "nextEarnings": {
       "date": null,
@@ -60,13 +57,19 @@
     }
   },
   "price": {
-    "last": 1.02,
+    "last": 1.71,
     "changePct": null,
-    "asOf": "2026-11-11",
-    "note": "Marketchameleon separately showed $1.23 on 2026-11-06; an undated RTTNews snippet claiming $0.24 down 65.59% does not reconcile with either and is treated as unreliable",
-    "source": "Benzinga"
+    "asOf": "2026-10-13",
+    "source": "aggregator snapshot (timothysykes/stockstotrade), no confirmed Dec 2026 quote found; WebFetch blocked for live quote sites"
   },
   "catalysts": [
+    {
+      "date": "2026-12-10",
+      "type": "other",
+      "headline": "NantWorks exercised warrants for ~17.7M shares at $0.22/share, ~$3.9M gross proceeds (warrants from Sept 2026 private placement)",
+      "impact": null,
+      "source": "https://finviz.com/news/420006/pds-biotech-announces-exercise-of-warrants-by-nantworks-for-approximately-39-million-in-gross-proceeds"
+    },
     {
       "date": "2026-11-13",
       "type": "earnings",
@@ -160,6 +163,13 @@
       "headline": "PDS Biotech announces publication of VERSATILE-002 Phase 2 results for PDS0101 + pembrolizumab in HPV16-positive recurrent/metastatic head & neck cancer in JAMA Oncology; first-line, ICI-naive, PD-L1 CPS>=1 population showed 39.3-month median overall survival vs. a historical benchmark of 17.9 months",
       "impact": "contributed to the ~68% single-day stock surge to $0.99, part of a 236% weekly gain",
       "source": "https://www.biospace.com/press-releases/pds-biotech-announces-publication-of-versatile-002-clinical-trial-results-of-pds0101-with-pembrolizumab-in-hpv16-positive-recurrent-and-or-metastatic-r-m-head-and-neck-cancer-in-jama-oncology"
+    },
+    {
+      "date": "2026-09-14",
+      "type": "offering",
+      "headline": "Initial closing of private placement raising ~$11.3M gross proceeds; warrants issued with $0.22 exercise price, 19.9% beneficial ownership cap",
+      "impact": null,
+      "source": "https://finviz.com/news/391714/pds-biotech-announces-initial-closing-of-up-to-223-million-pipe-financing-and-the-appointment-of-dr-patrick-soon-shiong-to-its-board-of-directors"
     },
     {
       "date": "2026-09-14",
@@ -259,11 +269,36 @@
     }
   ],
   "conflicts": [
-    "Price: Marketchameleon $1.23 (2026-11-06) vs Benzinga $1.02 (2026-11-11) vs an undated RTTNews figure of $0.24 — the last treated as unreliable/unreconciled"
+    "Market cap: Yahoo Finance snapshot ~$73M vs SoFi ~$31M vs equibles.com $44.61M (Oct) vs massive.com $95.39M (Nov 20) - undated/conflicting snapshots",
+    "Short interest: stockanalysis.com 1.85M shares / 3.39% of float vs equibles.com 6.4M shares / 11.4% of float vs Benzinga older 11.23% of float",
+    "Shares outstanding: most sources ~55.8M but one massive.com snapshot showed 105.01M and TipRanks showed 47,025,500 (likely stale)"
   ],
-  "pendingFilings": [],
-  "notes": "Pending catalyst: submission of a registrational Phase 3 protocol for PDS0301 to the FDA, which triggers a contingent PIPE milestone closing (no date disclosed yet).",
+  "pendingFilings": [
+    "Resale registration of PIPE/warrant shares (per release conditions)"
+  ],
+  "notes": "Date on the NantWorks warrant-exercise release is ambiguous in search snippet (month cut off, appears to read Dec 10 2026, same as today - verify exact filing date before citing with confidence). No specific EPS/GAAP figures retrieved this pass; company remains pre-revenue.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -685,10 +720,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

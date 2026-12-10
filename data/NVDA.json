@@ -8,53 +8,55 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.934Z",
+  "lastResearched": "2026-12-10T21:35:42.812Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4506796000000,
-      "asOf": "2026-11-13",
-      "source": "Value Research Online",
-      "note": "Will be materially stale given the subsequent price decline into Nov 16-17"
+      "value": null,
+      "asOf": null,
+      "source": null,
+      "note": "Not sourced this session — would require a confirmed current share count"
     },
     "float": {
-      "value": 23130000000,
-      "asOf": "undated recent snapshot",
-      "source": "Yahoo Finance key statistics"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 24150000000,
-      "source": "Yahoo Finance / StockAnalysis",
-      "note": "down ~1.04% YoY (buybacks)"
+      "value": null,
+      "source": null,
+      "note": "Not independently confirmed, despite buyback activity in the quarter ($28.1B returned via buybacks + dividends in Q3 FY2027)"
     },
     "shortInterest": {
-      "value": 301620000,
-      "asOf": "undated recent snapshot",
-      "source": "StockAnalysis (1.25% of shares out)"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "cash": {
       "value": null,
-      "note": "Could not obtain a reliable Q3 FY2027 balance; secondary aggregators disagree by billions"
+      "asOf": null,
+      "note": "Q3 FY2027 press-release headline figures did not include a balance-sheet breakdown; full 10-Q/SEC EDGAR unreachable (WebFetch blocked), WebSearch budget exhausted before a targeted follow-up could run — this was flagged as a priority gap and was NOT closed this session"
     },
     "debt": {
       "value": null,
-      "note": "Same sourcing problem as cash"
+      "asOf": null,
+      "note": "Same as cash above — not sourced this session"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "insufficient confirmed TTM EPS and current price data to compute reliably",
-      "asOf": "2026-12-01"
+      "note": "Insufficient trailing-4-quarter EPS data retrieved to compute a trailing P/E; no forward figure retrieved",
+      "asOf": "2026-10-25"
     },
     "eps": [
       {
-        "period": "Q3 FY2027",
+        "period": "Q3 FY2027 (quarter ended 2026-10-25)",
         "value": 2.7,
-        "basis": "GAAP"
+        "basis": "GAAP diluted"
       },
       {
-        "period": "Q3 FY2027",
+        "period": "Q3 FY2027 (quarter ended 2026-10-25)",
         "value": 2.68,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP diluted"
       }
     ],
     "revenue": [
@@ -66,22 +68,31 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027",
-      "pct": 103
+      "period": "Q3 FY2027 (ended 2026-10-25)",
+      "pct": 103,
+      "note": "Data Center revenue specifically was $107.6B, +110% YoY and +21% QoQ"
     },
     "nextEarnings": {
-      "date": "2027-02-25",
+      "date": null,
       "confirmed": false,
-      "note": "estimated by analogy to FY2026 pattern"
+      "note": "Q4 FY2027 report typically late February; exact date not found"
     }
   },
   "price": {
-    "last": 155.39,
+    "last": 204.64,
     "changePct": null,
-    "asOf": "2026-11-17",
-    "note": "day of Q3 FY27 earnings; large unreconciled discrepancy vs earlier 2026 prices, see conflicts — no split evidence found"
+    "asOf": "2026-10-30",
+    "source": "financialcontent.com (Nasdaq last trade, 10/30/26)",
+    "note": "Predates the Q3 FY2027 earnings report (quarter ended 2026-10-25); stock very likely moved materially since then, no post-earnings or December price confirmed this session."
   },
   "catalysts": [
+    {
+      "date": "2026-12-02",
+      "type": "other",
+      "headline": "Record date for next quarterly cash dividend of $0.25/share (payable 2026-12-23), declared alongside Q3 FY2027 earnings",
+      "impact": null,
+      "source": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"
+    },
     {
       "date": "2026-11-24",
       "type": "price move",
@@ -272,14 +283,37 @@
     }
   ],
   "conflicts": [
-    "Price: Investing.com $225.16 (2026-08-17 close) vs another snapshot $230.36 (2026-09-04) vs Q3 FY27 earnings-day close $155.39 (2026-11-17) — large unreconciled decline across sources/dates; no split evidence found",
-    "Market cap: Yahoo Finance ~$5.45T (undated, consistent with ~$225/share) is inconsistent with the Nov 17, 2026 closing price, which would imply ~$3.7T at ~24.15B shares",
-    "Float: Yahoo 23.13B shares vs StockAnalysis (older) 23.50B shares",
-    "Short interest: Yahoo 285.96M shares (2026-08-14) vs StockAnalysis 301.62M (more recent) vs ORTEX ~0.1% of free float (2026-11-02) — methodology appears to differ materially"
+    "Price snapshots conflict: $225.16 (2026-08-17) vs $204.64 (2026-10-30) — both predate the Q3 FY2027 earnings report, so neither reflects current trading.",
+    "UNVERIFIED, flagged not used as fact: a search result described Colette Kress as 'interim CEO' with a headline suggesting a board decision regarding 'a Huang return.' This was NOT corroborated by any other source found. Given the scale of the implied event, this needs direct verification from NVIDIA IR or a major wire service before being treated as fact."
   ],
-  "pendingFilings": [],
-  "notes": "AI infra deals with OpenAI, AWS and Thinking Machines Lab were reported without confirmable exact announcement dates, excluded from catalysts per instructions. Cash/debt not confirmed this pass.",
+  "pendingFilings": [
+    "10-Q for the quarter ended 2026-10-25 (if not yet accessible)",
+    "Q4 FY2027 report expected ~late Feb 2027 (not confirmed)"
+  ],
+  "notes": "Q3 FY2027 results (revenue $115.8B, Data Center $107.6B, GAAP EPS $2.70/non-GAAP $2.68, GAAP net income $65.3B, GAAP/non-GAAP gross margin 74.8%/74.9%, $28.1B returned to shareholders, ~$227.3B remaining buyback authorization, Q4 FY2027 revenue guide $130.0B ±3%) confirmed via NVIDIA's own IR release language, but exact announcement date not independently pinned down this session. Cash, debt, share count and market cap were not retrieved — clearest gap in this pass, should be prioritized next run.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -726,10 +760,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -3,78 +3,85 @@
   "name": "Connect Biopharma Holdings Limited",
   "sector": "Healthcare",
   "theme": "Biotech Catalyst",
-  "themeLabel": "established",
+  "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.926Z",
+  "lastResearched": "2026-12-10T21:35:42.802Z",
   "fundamentals": {
     "marketCap": {
-      "value": 50380000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business"
+      "value": 48270000,
+      "asOf": "2026-10-26",
+      "source": "Google Finance/aggregator snapshot; conflicts with a $53.23M same-period figure (stockanalysis.com) — see conflicts"
     },
     "float": {
-      "value": null,
-      "note": "Not disclosed separately from shares outstanding"
+      "value": 17100000,
+      "asOf": "2026-10-26",
+      "source": "Fox Business (Public Float)"
     },
     "sharesOutstanding": {
-      "value": 62963853,
-      "asOf": "2026-04-30",
-      "source": "Q1 2026 10-Q",
-      "note": "share count has grown over 2026 (56,442,308 at 2025-12-31 to 62,711,690 at 2026-03-31 to 62,963,853 at 2026-04-30), consistent with dilutive financing"
+      "value": 62970000,
+      "source": "Fox Business"
     },
     "shortInterest": {
-      "value": 5.6,
-      "asOf": "2026-10-02 settlement (reported 2026-10-27)",
-      "source": "Equibles"
+      "value": 6.13,
+      "asOf": "2026-10-27",
+      "source": "Equibles (6.13% of float, 1.7 days to cover); conflicts with a separate 3.5M-shares/1.0-day figure as of 2026-09-30 — see conflicts"
     },
     "cash": {
       "value": 19500000,
-      "asOf": "2026-09-30",
-      "note": "cash/short-term investments; down from $44.3M at 2025-12-31 (-56%)"
+      "asOf": "2026-09-30"
     },
     "debt": {
       "value": null,
-      "note": "Not established"
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings; clinical-stage, pre-revenue"
+      "note": "Clinical-stage biotech, net loss — negative earnings, no meaningful P/E",
+      "asOf": "2026-09-30"
     },
     "eps": [
       {
-        "period": "Q1 2026",
-        "value": -0.34,
-        "basis": "non-GAAP"
+        "period": "FY2024",
+        "value": null,
+        "basis": "not established this pass"
       },
       {
-        "period": "Q2 2026",
-        "value": -0.27,
-        "basis": "non-GAAP",
-        "note": "vs -0.31 estimate"
+        "period": "FY2025",
+        "value": null,
+        "basis": "not established this pass"
+      },
+      {
+        "period": "Q3 2026",
+        "value": null,
+        "basis": "not established — Q3 2026 release found but per-share figure not captured in available search snippets"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q3 2026",
+        "value": null,
+        "yoy": null
+      }
+    ],
     "growth": {
-      "metric": "cash position change (9-month)",
-      "period": "9M 2026",
-      "pct": -56,
-      "note": "pre-revenue biotech; nine-month R&D expense rose to $44.1M, driving a nine-month net loss of $52.8M"
+      "metric": "no commercial product revenue (clinical-stage)",
+      "period": "Q3 2026",
+      "pct": null
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "Q3 2026 results (cash position, trial updates) appear to have already been reported per secondary coverage, but an exact report date could not be confirmed"
+      "confirmed": false
     }
   },
   "price": {
-    "last": 0.66,
+    "last": 0.6,
     "changePct": null,
-    "asOf": "2026-11-25",
-    "note": "52-week range $0.55-$3.82 per The Motley Fool"
+    "asOf": "2026-11-20",
+    "source": "Benzinga (via WebSearch synthesis)"
   },
   "catalysts": [
     {
@@ -146,6 +153,13 @@
     },
     {
       "date": "2026-03-31",
+      "type": "other",
+      "headline": "Director James Huang (insider) bought 1,160,000 shares at avg $3.45 (~$4.0M total)",
+      "impact": null,
+      "source": "WebSearch aggregator (StreetInsider/Finviz lineage)"
+    },
+    {
+      "date": "2026-03-31",
       "type": "financing",
       "headline": "Closed a $20.2 million private placement financing",
       "impact": "guided cash runway into 2H 2027 at the time",
@@ -153,13 +167,39 @@
     }
   ],
   "conflicts": [
-    "Market cap: Fox Business $50.38M (2026-10-23) vs StockAnalysis $169M (2026-04-16, reflects the stock's subsequent ~80% decline, not a same-date disagreement)"
+    "Market cap: $48.27M (Oct 26, 2026 snapshot) vs $53.23M (stockanalysis.com, same approx. period, calculated on publicly traded shares only)",
+    "Short interest: 3.5M shares short / 1.0 days to cover as of 2026-09-30 vs 3.9M shares short / 6.13% of float / 1.7 days to cover as of 2026-10-27 — different providers, not reconciled",
+    "Asthma trial readout: company press release reports rademikibart met Phase 2b primary endpoint (FEV1 at Week 12, 322 patients) and a separate Seabreeze STAT study showed 66% reduction in treatment failure at 28 days; but FierceBiotech headline says the IL-4/IL-13 blocker 'flunks phase 2 asthma trial' / missed primary endpoint — these appear to describe different trials/endpoints and were not reconciled this pass",
+    "Price trajectory: $0.8489 (Oct 26, 2026) vs $0.60 (Nov 20, 2026) — roughly 30% decline over 3 weeks on a sub-$1 microcap; plausible but not independently confirmed with a single continuous source"
   ],
   "pendingFilings": [
-    "Nasdaq minimum bid price compliance deadline: 2027-05-11"
+    "Company plans to meet with FDA in December 2026 to align on a potential Phase 3 registrational asthma program (and Q1 2027 for COPD)"
   ],
-  "notes": "Secondary sources reference Q3 2026 results showing an 81% COPD treatment-failure reduction and $19.5M in liquidity, corroborating the cash figure, but no confirmed report date or primary source link was found. An asthma topline (66% reduction in 28-day treatment failure vs placebo, not statistically significant, but statistically significant FEV1 improvement at one week) was reported but no exact ISO date confirmed, so omitted from catalysts.",
+  "notes": "Distressed microcap biotech. Cash of $19.5M as of Sept 30, 2026 is thin relative to burn. No catalyst found dated between 2026-12-04 and 2026-12-10 in reachable sources.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -507,10 +547,25 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

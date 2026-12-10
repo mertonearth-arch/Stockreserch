@@ -8,72 +8,97 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.938Z",
+  "lastResearched": "2026-12-10T21:35:42.817Z",
   "fundamentals": {
     "marketCap": {
-      "value": 13100000000,
-      "asOf": "2026-10-08",
-      "source": "Google Finance"
+      "value": null,
+      "asOf": null,
+      "source": null,
+      "note": "Yahoo snapshot ~$12.3B predates the Nov 30 rally and the Oct 2026 AstraZeneca investment; treated as stale"
     },
     "float": {
       "value": null,
-      "note": "Not found"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 799730000,
-      "asOf": "2026-10-08"
+      "value": null,
+      "asOf": null,
+      "source": null,
+      "note": "shareholders approved doubling authorized common shares to 2 billion; actual shares outstanding count not found this pass"
     },
     "shortInterest": {
       "value": null,
-      "note": "Not found"
+      "asOf": null,
+      "source": null
     },
     "cash": {
       "value": 629800000,
       "asOf": "2026-09-30",
-      "source": "Summit Q3 2026 earnings release",
-      "note": "Pre-dates the AstraZeneca $2B investment, which closed 2026-10-05"
+      "note": "cash, equivalents and short-term investments, down from $690.7M at 2026-06-30; AstraZeneca's $2.0B investment closed 2026-10-05, after this quarter-end, so not reflected here"
     },
     "debt": {
       "value": null,
-      "note": "Not disclosed in sources reviewed"
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings",
+      "asOf": "2026-09-30"
     },
     "eps": [
+      {
+        "period": "FY2025",
+        "value": null,
+        "basis": null
+      },
       {
         "period": "Q3 2026",
         "value": -0.26,
         "basis": "GAAP"
       },
       {
-        "period": "Q3 2026",
+        "period": "Q3 2026 (non-GAAP)",
         "value": -0.2,
         "basis": "non-GAAP"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "GAAP net loss YoY",
-      "period": "Q3 2026",
-      "pct": -10.1,
-      "note": "net loss narrowed from $231.8M ($0.31/sh) in Q3 2025 to $208.4M ($0.26/sh) in Q3 2026; ivonescimab is commercialized in China via partner Akeso, not consolidated into Summit's reported financials"
+      "metric": "operating cash outflow (no product revenue yet)",
+      "period": "9M 2026",
+      "pct": null,
+      "note": "nine-month operating cash outflow ~$423.2M per an outside estimate (not primary source); Q3 GAAP opex $214.6M incl. R&D $169.1M"
     },
     "nextEarnings": {
-      "date": "2027-02",
-      "confirmed": false
+      "date": null,
+      "confirmed": false,
+      "note": "FY2026/Q4 results likely ~Feb 2027 based on FY2025 release timing (2026-02-23); not confirmed"
     }
   },
   "price": {
-    "last": 17.05,
+    "last": null,
     "changePct": null,
-    "asOf": "2026-10-08",
-    "source": "Google Finance",
-    "note": "a separate undated Motley Fool figure of $15.92 conflicts"
+    "asOf": null,
+    "source": null,
+    "note": "no current dated price confirmed this pass; stock rallied sharply on 2026-11-30 (magnitude disputed, see conflicts)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-01",
+      "type": "regulatory",
+      "headline": "At Citi Global Healthcare Conference, management discussed regulatory history: FDA previously declined an EGFR second-line filing after the HARMONi study narrowly missed its OS requirement at initial analysis, though a later OS analysis was described as positive",
+      "impact": null,
+      "source": "https://quartr.com/events/summit-therapeutics-inc-smmt-citi-2026-global-healthcare-conference_FkQBr7x8"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "regulatory",
+      "headline": "Phase 3 HARMONi-3 data: ivonescimab + chemo beat a Keytruda-based regimen in NSCLC, ~4-month median PFS benefit; company plans to discuss results with FDA and other regulators; more adverse-event deaths linked to the drug also reported",
+      "impact": "stock surged; magnitude disputed across sources (see conflicts)",
+      "source": "https://www.rttnews.com/3719169/summit-smmt-soars-over-80-on-phase-3-data-for-ivonescimab-in-nsclc-plans-marketing-applications.aspx"
+    },
     {
       "date": "2026-11-17",
       "type": "analyst",
@@ -180,6 +205,13 @@
     {
       "date": "2026-10-05",
       "type": "offering",
+      "headline": "AstraZeneca's $2.0 billion strategic equity investment in Summit closed (preferred shares convertible at $18.36/share), following the agreement announced 2026-09-28",
+      "impact": null,
+      "source": "https://secure.businesswire.com/news/home/20260928506972/en/AstraZeneca-Makes-%242-Billion-Strategic-Equity-Investment-in-Summit-Therapeutics"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "offering",
       "headline": "AstraZeneca completed its $2.0B strategic equity investment (Class A Convertible Preferred) in Summit Therapeutics.",
       "impact": "Gross proceeds of $2.0B before issuance costs; preferred converts into 108,955,369 common shares at $18.3561/share once conditions are met.",
       "source": "AstraZeneca press release; Summit Q3 2026 10-Q"
@@ -259,11 +291,33 @@
     }
   ],
   "conflicts": [
-    "Market cap: Google Finance $13.10B (2026-10-08, 799.73M shares) vs Motley Fool $11.97B (undated, 776.16M shares) vs StockAnalysis $9.25B (undated)"
+    "Nov 30, 2026 rally magnitude: RTTNews reports SMMT 'soars over 80%' vs Stocktwits 'jumped more than 67%' on the same HARMONi-3 NSCLC data",
+    "EGFR second-line regulatory status: a Feb 2026 release cited a PDUFA date of Nov 14, 2026 for a BLA based on the HARMONi study, while Dec 1, 2026 Citi-conference commentary states the FDA declined the EGFR second-line filing after the study narrowly missed its OS requirement — these appear to describe different filings/outcomes and should be confirmed against a primary filing"
   ],
   "pendingFilings": [],
-  "notes": "Shareholders approved doubling authorized common shares to 2 billion (date not confirmed). Partnership announcements with AstraZeneca+Daiichi Sankyo, GSK, and Arcus were reported without confirmed ISO dates in the window, so excluded from catalysts.",
+  "notes": "Current price/market cap/shares outstanding could not be confirmed this pass; treat market attention/cadence as still warranted given the major Nov 30 catalyst and open regulatory questions.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -635,10 +689,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

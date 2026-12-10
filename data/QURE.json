@@ -8,84 +8,83 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.936Z",
+  "lastResearched": "2026-12-10T21:35:42.814Z",
   "fundamentals": {
     "marketCap": {
-      "value": 1420000000,
-      "asOf": "2026-11-18",
-      "source": "Motley Fool (price $20.30)"
+      "value": null,
+      "asOf": null,
+      "note": "not directly found; weighted shares were 69.9M in Q3 2026, implying ~$1.7B at $24.46 but not an official reported figure"
     },
     "float": {
-      "value": 64460000,
-      "asOf": "2026-10-02",
-      "source": "Finviz (conflicts with MarketBeat's 60.13M free float)"
+      "value": null,
+      "asOf": null,
+      "source": "not established"
     },
     "sharesOutstanding": {
-      "value": 69330000,
-      "asOf": "2026-10-02",
-      "source": "Finviz (via aggregator); conflicts with CompaniesMarketCap's 62.74M for year-end 2026"
+      "value": 69900000,
+      "asOf": "2026-09-30",
+      "source": "Q3 2026 earnings release (weighted average diluted shares)"
     },
     "shortInterest": {
-      "value": 15.39,
-      "asOf": "2026-10-02",
-      "source": "Finviz (9.92M shares short, 5.14 short ratio); Massive.com shows 8.51M shares short/6.4 days to cover as of 2026-10-30"
+      "value": null,
+      "asOf": null,
+      "source": "not found"
     },
     "cash": {
       "value": 768400000,
       "asOf": "2026-09-30",
-      "source": "uniQure Q3 2026 earnings release (funds operations into 2030); one aggregator shows a conflicting $811.9M figure"
+      "source": "Q3 2026 earnings release; company states cash runway into 2030"
     },
-    "debt": null,
+    "debt": {
+      "value": null,
+      "asOf": null
+    },
     "pe": {
       "trailing": null,
       "forward": null,
       "note": "negative earnings",
-      "asOf": "2026-11"
+      "asOf": null
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -4.92,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -3.46,
-        "basis": "GAAP"
-      },
-      {
         "period": "Q3 2026",
         "value": -0.88,
-        "basis": "GAAP"
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "Q3 2025",
+        "value": -1.38,
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 5200000,
-        "yoy": null
+        "yoy": 40.5
       },
       {
-        "period": "FY2025",
-        "value": 16100000,
-        "yoy": -40.6
+        "period": "Q3 2025",
+        "value": 3700000,
+        "yoy": null
       }
     ],
     "growth": {
-      "metric": "cash runway / pipeline milestone",
-      "period": "as of Q3 2026",
-      "pct": null
+      "metric": "revenue YoY",
+      "period": "Q3 2026",
+      "pct": 40.5,
+      "note": "small base, license-revenue driven; not representative of core pipeline progress"
     },
     "nextEarnings": {
-      "date": "2027-02-26",
+      "date": null,
       "confirmed": false
     }
   },
   "price": {
-    "last": 19.35,
-    "changePct": -4.35,
-    "rvol": null,
-    "asOf": "2026-11-20"
+    "last": 24.46,
+    "changePct": 12.12,
+    "asOf": "2026-12-02",
+    "source": "koalagains.com (lower-tier aggregator; reported the move occurred with no accompanying press release, filing, or company announcement - treat with caution)"
   },
   "catalysts": [
     {
@@ -93,6 +92,13 @@
       "type": "clinical data",
       "headline": "Stock came under pressure after 4-year AMT-130 data described as mixed - 48-month cUHDRS slowing of 44% that was not statistically significant versus the primary measure",
       "source": "https://247wallst.com"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $5.2M (vs ~$3.7M PY), GAAP diluted EPS -$0.88 (vs -$1.38 PY), missed consensus on both lines; cash $768.4M, runway into 2030",
+      "impact": "stock slid to inter-period low of $20.33 around Oct 14 per EarningsWhispers (pre-date of this report; included for context)",
+      "source": "https://finviz.com/news/415282/uniqure-announces-third-quarter-2026-financial-results-and-provides-company-update"
     },
     {
       "date": "2026-11-04",
@@ -144,6 +150,13 @@
     {
       "date": "2026-11-02",
       "type": "regulatory",
+      "headline": "FDA accepted BLA for AMT-130 (Huntington's disease gene therapy) and granted Priority Review; PDUFA target date set for May 1, 2027; advisory committee meeting planned",
+      "impact": null,
+      "source": "https://www.biopharminternational.com/view/fda-accepts-uniqure-s-huntington-s-disease-gene-therapy-bla-for-priority-review"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "regulatory",
       "headline": "FDA accepted uniQure's BLA for AMT-130 (ifezuntirgene inilparvovec) in Huntington's disease under Priority Review with an accelerated-approval pathway; PDUFA target action date set at 2027-05-01. UK MHRA separately validated the corresponding Marketing Authorization Application",
       "impact": "FDA indicated it tentatively plans to hold an advisory committee meeting on the application; confirmatory trial patient screening expected to begin in the US by end of 2026",
       "source": "https://www.neurologylive.com/view/fda-grants-priority-review-to-huntington-disease-gene-therapy-bla"
@@ -191,6 +204,13 @@
     },
     {
       "date": "2026-09-29",
+      "type": "regulatory",
+      "headline": "uniQure provided 48-month AMT-130 Huntington's disease trial update; shares fell sharply",
+      "impact": "reported drop of 64% per one finviz headline vs 37% per another source - see conflicts",
+      "source": "https://finviz.com/news/396619/uniqure-shares-fall-64-after-48-month-amt-130-huntingtons-disease-trial-update"
+    },
+    {
+      "date": "2026-09-29",
       "type": "clinical data",
       "headline": "AMT-130 (Huntington's disease gene therapy) four-year topline data showed the slowing of disease progression fall from ~80% at 3 years to ~44% at 4 years in the 12-patient high-dose cohort, missing statistical significance; uniQure said it still plans to pursue FDA approval based on the stronger 3-year data already submitted",
       "impact": "Shares fell approximately 37% in a single session (reported variously as -37.14% to -37.3%); the following day (Sept 30) shares partially recovered +6.9% (already on file)",
@@ -223,16 +243,49 @@
       "headline": "Q2 2026 results: revenue $5.8M (vs. $5.3M Q2 2025), net loss $81.1M (-$1.22/share, GAAP); cash & investments $810.3M as of 2026-06-30 following a $259M follow-on offering completed in June 2026.",
       "impact": null,
       "source": "https://www.quiverquant.com/news/uniQure+Q2+Revenue+Rises+to+%245.8+Million+as+AMT-130+Filing+Nears"
+    },
+    {
+      "date": "2026-06-17",
+      "type": "regulatory",
+      "headline": "FDA confirmed uniQure could pursue accelerated approval pathway for AMT-130 using external natural history data",
+      "impact": "stock jumped 78.4%",
+      "source": "https://www.statnews.com/2026/06/17/huntingtons-disease-uniqure-drug-fda-review/"
     }
   ],
   "conflicts": [
-    "Price: $46.29 (StockAnalysis, 2026-06-18, cap $2.92B) vs $20.30 (Fool, 2026-11-18) vs $19.35 (Massive.com, 2026-11-20) vs $22.00 (Benzinga, 2026-11-06) - June figure far above all November figures; flagged rather than treated as a split (no split reported in any source), likely a stale/mis-cached page.",
-    "Cash: company-reported $768.4M (9/30/26) vs an aggregator's $811.9M for the same period - not reconciled.",
-    "Shares outstanding: 69.33M (Finviz, 2026-10-02) vs 62.74M (CompaniesMarketCap, year-end 2026) - gap likely reflects a June 2026 public offering, not resolved to a single number."
+    "Magnitude of Sept 29, 2026 Huntington's-update selloff: one source reports -64%, another -37%",
+    "EPS consensus for Q3 2026 cited as -$0.84 by one source and ~-$0.82 by another",
+    "Revenue consensus for Q3 2026 cited in a range from $5.0M to $7.15M depending on source"
   ],
-  "pendingFilings": [],
-  "notes": "Two major catalysts: Q3 2026 earnings (miss on both lines) and FDA priority review/PDUFA date (2027-05-01) for AMT-130 in Huntington's disease, uniQure's lead pipeline asset, both landed 2026-11-04. Stock sold off meaningfully into late November on data-quality concerns around AMT-130's 4-year readout despite the positive regulatory pathway. Debt not found in any reachable source and omitted rather than guessed.",
+  "pendingFilings": [
+    "Confirmatory trial (~200 patients, 2:1 randomization) - patient screening targeted to begin by end of 2026"
+  ],
+  "notes": "Dec 2 move (+12.12%) is sourced to a lower-reliability aggregator that itself states no company release explains it - flagging as unconfirmed/speculative rather than a verified catalyst. Next earnings date (FY2026/Q4) not found this pass.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 12.12%",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -626,10 +679,26 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move 12.12%",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

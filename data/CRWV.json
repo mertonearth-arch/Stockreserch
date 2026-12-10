@@ -8,38 +8,47 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover after Q3 2026 results reported to have topped estimates",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.927Z",
+  "lastResearched": "2026-12-10T21:35:42.802Z",
   "fundamentals": {
     "nextEarnings": {
-      "date": "2027-02",
+      "date": "2027-02-25",
       "confirmed": false
     },
     "marketCap": {
       "value": 24550000000,
-      "asOf": "2026-11-29"
+      "asOf": "2026-11-11 (approx)",
+      "source": "Motley Fool (public float only); conflicts with a $50.6B / 521.25M-share stockanalysis.com snapshot from an earlier, unspecified date — see conflicts"
     },
     "sharesOutstanding": {
-      "value": 521250000,
-      "asOf": "2026 (undated)",
-      "source": "stockanalysis.com (via WebSearch)"
+      "value": 556130000,
+      "asOf": "2026-11-11 (approx)",
+      "source": "Motley Fool; conflicts with ~447.57M (TipRanks) and ~521.25M (stockanalysis.com), different dates"
     },
     "cash": {
-      "value": 4200000000,
-      "asOf": "2026-09-30",
-      "source": "Trefis/Bernstein research note"
+      "value": null,
+      "asOf": null
     },
     "debt": {
-      "value": 66200000000,
-      "asOf": "2026-09-30",
-      "source": "Trefis/Bernstein research note"
+      "value": null,
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-10"
+      "note": "Negative earnings (Q3 2026 net loss) — one source displayed a negative trailing P/E (-9.37) but per system rules this is recorded as null, not a negative multiple",
+      "asOf": "2026-11-11"
     },
     "eps": [
+      {
+        "period": "FY2024",
+        "value": null,
+        "basis": "not applicable — CoreWeave IPO'd in 2025, limited pre-IPO public per-share history"
+      },
+      {
+        "period": "FY2025",
+        "value": null,
+        "basis": "not established this pass"
+      },
       {
         "period": "Q3 2026",
         "value": -1.27,
@@ -59,22 +68,21 @@
       "pct": 168
     },
     "float": {
-      "value": 254630000,
-      "asOf": "2026 (undated)",
-      "source": "stockanalysis.com (via WebSearch)"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "shortInterest": {
-      "value": 16.2,
-      "asOf": "2026-10-30",
-      "source": "Nasdaq short-interest settlement data, % of Class A shares"
+      "value": null,
+      "asOf": null,
+      "source": null
     }
   },
   "price": {
-    "last": 43.75,
+    "last": 44.1,
     "changePct": null,
-    "rvol": null,
-    "asOf": "2026-11-29",
-    "source": "WebSearch aggregator snapshot"
+    "asOf": "2026-11-11 (approx, post-earnings snapshot)",
+    "source": "Motley Fool quote snapshot (via WebSearch synthesis)"
   },
   "catalysts": [
     {
@@ -123,6 +131,13 @@
       "headline": "CoreWeave closed at $60.77, +$12.04 (+24.71%), its best day since June 2025, as the market digested strong Q3 2026 results and management's 'sold out through 2027' commentary",
       "impact": "+24.71%",
       "source": "https://www.webull.com/news/15910894375388160"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $3.66B (+168% YoY), beat ~$3.54-3.55B consensus; GAAP EPS -$1.27 (missed consensus of roughly -$1.17 to -$1.55 depending on provider); raised FY2026 revenue guidance to $13.0B-$13.3B; backlog grew to $132.5B; adjusted EBITDA margin 62%",
+      "impact": "Shares rose nearly 14% in after-hours trading on the report",
+      "source": "247wallst.com / investinglive.com / pulse2.com (via WebSearch synthesis, reporting on company release)"
     },
     {
       "date": "2026-11-10",
@@ -193,13 +208,34 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: stockanalysis.com 521.25M vs twelvedata.com 464.10M.",
-    "Float: stockanalysis.com 254.63M vs twelvedata.com 172.81M.",
-    "Short interest %: Nasdaq-derived 16.2% of Class A shares (2026-10-30) vs stockanalysis.com 18.33% of float vs fintel.io 20.46% of float - different bases/dates.",
-    "Price trajectory across cached snapshots disputed: $88 (Aug 25), ~$46 (Nov 19 PM), $43.75 (Nov 29) - treat as approximate."
+    "Q3 2026 EPS consensus cited as -$1.17 by one provider and -$1.55 by another — both describing the same quarter's 'miss' against -$1.27 actual",
+    "Market cap/shares outstanding snapshots range from $24.55B/556.13M shares (latest-looking) to $50.6B-$68.3B/447-521M shares (earlier, pre-Q3-earnings dated snapshots) — large dispersion likely reflects the stock's post-earnings price move plus differing share-count definitions (public float vs. total)"
   ],
-  "pendingFilings": [],
+  "pendingFilings": [
+    "None identified this pass"
+  ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -457,12 +493,25 @@
       "from": "daily"
     }
   ],
-  "notes": "CRWV IPO'd 2025; two full prior fiscal years of EPS not meaningfully available. Next earnings (Q4 2026) date estimated for Feb 2027. Could not confirm Dec 2 2026 price.",
+  "notes": "No CRWV-specific news dated after Nov 11, 2026 found in available search results before the search budget for this run was exhausted.",
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

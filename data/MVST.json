@@ -8,78 +8,84 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T21:25:49.826Z",
+  "lastResearched": "2026-12-10T21:35:42.790Z",
   "fundamentals": {
     "marketCap": {
-      "value": 312220000,
-      "asOf": "2026-07-22",
-      "source": "Robinhood (price $0.94, stale)"
+      "value": 166900000,
+      "asOf": "2026-12-04",
+      "source": "Derived: 384.54M shares outstanding (company disclosure as of 2026-08-03) x $0.434 price (2026-12-04)",
+      "note": "Two other sources show materially different figures — see conflicts."
     },
     "float": {
-      "value": 206170000,
-      "asOf": "unknown (Chartmill snapshot)"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 332032946,
-      "asOf": "unknown (Chartmill snapshot)"
+      "value": 384534486,
+      "source": "Company disclosure as of 2026-08-03, repeated by AAII/Motley Fool"
     },
     "shortInterest": {
-      "value": 5.2,
-      "asOf": "2026-11-04",
-      "source": "equibles.com"
+      "value": 9.41,
+      "asOf": "2026-11-13",
+      "source": "Fintel (% of float)",
+      "note": "Massive.com reports 19.74M shares short with 2.0 days-to-cover as of the same date vs Fintel's 2.56 days-to-cover — conflict."
     },
     "cash": {
-      "value": 124400000,
-      "asOf": "2026-09-30",
-      "source": "Microvast Q3 2026 earnings release (8-K)"
+      "value": null,
+      "asOf": null,
+      "note": "A secondary source cites ~$71.3M usable cash as of 2026-10-31, unverified against company filings."
     },
     "debt": {
       "value": 177000000,
-      "asOf": "2026-10-31",
-      "note": "includes $41.7M convertible bonds maturing 2027-01-31"
+      "asOf": "2026-09-30",
+      "note": "Total debt incl. $41.7M convertible bonds issued by subsidiary Microvast Power Systems (MPS)."
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
+      "note": "Negative earnings (Q3 2026 net loss $76.8M).",
       "asOf": "2026-11-09"
     },
     "eps": [
       {
         "period": "Q3 2026",
-        "value": -0.2,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.2,
-        "basis": "non-GAAP"
+        "value": null,
+        "basis": "GAAP",
+        "note": "Net loss of $76.8M reported (vs $1.5M net loss in Q3 2025, mostly non-cash warrant/convertible-loan fair-value swings). Per-share EPS not disclosed in sources found this pass."
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -62.8
+      "pct": -63
     },
     "nextEarnings": {
-      "date": "2027-03-10",
+      "date": null,
       "confirmed": false
     },
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 45800000,
-        "yoy": -62.8
+        "value": 46000000,
+        "yoy": -63
       }
     ]
   },
   "price": {
-    "last": 0.22,
-    "changePct": -6.6,
-    "rvol": null,
-    "asOf": "2026-11-14"
+    "last": 0.434,
+    "changePct": -1.36,
+    "asOf": "2026-12-04",
+    "source": "financialcontent.com (NQ:MVST delayed quote)"
   },
   "catalysts": [
+    {
+      "date": "2027-01-31",
+      "type": "other",
+      "headline": "$41.7M convertible bonds issued by subsidiary Microvast Power Systems (MPS) mature; secured by a 12.39% equity pledge in MPS, with a 12% default penalty rate per secondary analysis.",
+      "impact": null,
+      "source": "https://www.panabee.com/news/microvast-earnings-q3-2026"
+    },
     {
       "date": "2027-01-31",
       "type": "debt maturity",
@@ -92,6 +98,13 @@
       "headline": "Upcoming: $41.7M convertible bonds mature; a missed payment would trigger default/acceleration and lender enforcement rights against the company's principal Chinese operating subsidiary (MPS).",
       "impact": "Key near-term solvency catalyst to watch.",
       "source": "Secondary summaries of the Q3 2026 earnings call"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue down 63% YoY to $46M; net loss $76.8M; total debt $177.0M as of 9/30/2026 including $41.7M MPS convertible bonds.",
+      "impact": null,
+      "source": "https://www.financialcontent.com/article/gnwcq-2026-11-9-microvast-reports-third-quarter-2026-financial-results"
     },
     {
       "date": "2026-11-09",
@@ -161,13 +174,48 @@
       "headline": "Microvast received written notice from Nasdaq that its common stock closed below the $1.00 minimum bid price requirement for 30 consecutive trading days",
       "impact": "No immediate impact on the listing of the common stock; standard 180-day cure period applies (a separate secondary source cites a Feb 22, 2027 deadline), with a possible further extension or appeal to a Nasdaq Hearings Panel",
       "source": "Secondary aggregation (quantisnow.com SEC 8-K summary; trading-treff.de); primary 8-K not independently fetched this pass"
+    },
+    {
+      "date": "2026-05-28",
+      "type": "other",
+      "headline": "CEO Yang Wu converted full $25.0M principal of his convertible loan into Microvast common stock.",
+      "impact": null,
+      "source": "https://longbridge.com/news/287981163"
     }
   ],
   "conflicts": [
-    "Current share price could not be established: sources disagree sharply and are inconsistently dated — MEXC shows $0.22 as of 2026-11-14; EarningsWhispers references ~$0.62-0.63 heading into the Nov 2026 Q3 print (52-week low $0.47 in October); Robinhood shows $0.94 as of 2026-07-22 (stale); Kraken shows $1.42 undated. None is a reliable current quote; marketCap left unchanged from file (stale, 2026-07-22 basis) rather than guessing."
+    "Market cap: $110.33M (massive.com) vs $130.42M (financialcontent.com) vs ~$166.9M (derived) — sources undated/mismatched.",
+    "Price: $0.2819 (12/1), $0.377 (12/3), $0.434 (12/4) across different sources within days — high volatility.",
+    "Short-interest days-to-cover: 2.0 (Massive) vs 2.56 (Fintel) for the same reporting date."
   ],
-  "pendingFilings": [],
+  "pendingFilings": [
+    "10-Q for quarter ended 2026-09-30, if not already filed",
+    "Possible liquidity/going-concern disclosures given ~$196M in debt maturing within 12 months per secondary analysis"
+  ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "pm",
@@ -441,12 +489,27 @@
       "from": "daily"
     }
   ],
-  "notes": "PM pass 2026-12-04: no new dated news found beyond what was already on file (the Jan 31, 2027 convertible-bond maturity remains the key open solvency catalyst). Current price/market cap could not be refreshed this pass — genuinely quiet, not padded.",
+  "notes": "Law firms reported soliciting shareholders for a securities fraud class action (undated, not listed as a catalyst). Stock down ~50% over the trailing month per massive.com (undated).",
   "lastPass": {
-    "date": "2026-12-04",
+    "date": "2026-12-10",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

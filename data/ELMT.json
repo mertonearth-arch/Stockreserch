@@ -8,60 +8,70 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T21:25:49.824Z",
+  "lastResearched": "2026-12-10T21:35:42.805Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "two Stockopedia pages gave conflicting, undated market caps ($662.19M and $514.75M) for what appears to be the same company under slightly different name listings ('Elmet' vs 'Elmet Co')"
+      "value": 623640000,
+      "asOf": "2026-11-19",
+      "source": "Massive.com; conflicts with a $521.85M Motley Fool figure (public float only, date unclear) — see conflicts"
     },
     "float": {
       "value": null,
-      "note": "not disclosed in sources reviewed"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 30660942,
-      "asOf": "~2026-11 (pre-offering count in Elmet's Form DRS/S-1 registration materials)",
-      "source": "SEC EDGAR Form S-1/DRS for Elmet Group Co. (CIK 2101698), via WebSearch indexing of sec.gov",
-      "note": "Same filing shows 38,392,269 shares on a fully-diluted basis assuming full exercise of the Penny Warrants ($0.001 strike) and Strike Price Warrants ($15.92 strike) covered by the November resale registration."
+      "value": 30660000,
+      "asOf": "2026-11-19",
+      "source": "Massive.com; conflicts sharply with a 584.55M-share figure from stockanalysis.com (date unclear) — likely a data error on one source, see conflicts"
     },
     "shortInterest": {
       "value": null,
-      "note": "not retrieved this pass"
+      "asOf": "2026-10-30",
+      "source": "Conflicting: 1.58M shares short / 3.9 days to cover (Massive.com) vs 5.4% of float (Equibles) vs 17.36% of float (StockMarketWatch) — not reconciled, see conflicts"
     },
     "cash": {
       "value": null,
-      "note": "not retrieved this pass"
+      "asOf": null
     },
     "debt": {
       "value": null,
-      "note": "not retrieved this pass"
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "company only IPO'd 2026-04-23; no earnings/EPS data located"
+      "note": "Insufficient trailing-twelve-month EPS history available this pass; Q3 2026 GAAP EPS was $0.24 ($0.35 adjusted)",
+      "asOf": "2026-11-09"
     },
     "eps": [
       {
+        "period": "FY2024",
+        "value": null,
+        "basis": "not established this pass"
+      },
+      {
+        "period": "FY2025",
+        "value": null,
+        "basis": "not established this pass"
+      },
+      {
         "period": "Q3 2026",
-        "value": 0.35,
-        "basis": "adjusted (non-GAAP)",
-        "note": "beat $0.14 estimate by a wide margin, per a single secondary source (247wallst.com); company's own press release not independently confirmed"
+        "value": 0.24,
+        "basis": "GAAP (adjusted EPS $0.35, non-GAAP, vs $0.23 adjusted in Q3 2025)"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 79600000,
-        "yoy": 55.6,
-        "note": "Corrects prior pass's null YoY: company's own Q3 2026 release states revenue of $79.6M, +55.6% YoY vs $51.1M in Q3 2025."
+        "yoy": 55.6
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 55.6,
-      "note": "Corrected this pass from null — see revenue note. Source: https://finviz.com/news/419434/the-elmet-group-co-reports-third-quarter-2026-results"
+      "pct": 55.6
     },
     "nextEarnings": {
       "date": null,
@@ -69,10 +79,10 @@
     }
   },
   "price": {
-    "last": 17.02,
-    "changePct": null,
-    "asOf": "2026-11-25",
-    "source": "The Motley Fool quote page"
+    "last": 20.48,
+    "changePct": 5.57,
+    "asOf": "2026-11-19",
+    "source": "Massive.com (via WebSearch aggregator)"
   },
   "catalysts": [
     {
@@ -106,6 +116,13 @@
       "type": "earnings",
       "headline": "Q3 2026 earnings call held today (8:00am ET) for fiscal quarter ended 2026-10-02; figures not yet indexed by search at research time",
       "source": "https://pluang.com/en/news-feed/the-elmet-group-jadwalkan-panggilan-laba-q3-2026"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $79.6M (+55.6% YoY from $51.1M; management attributes ~70% of the growth to higher tungsten/molybdenum raw-material prices, up from ~45% in Q2); GAAP net income $8.3M ($0.24/sh diluted) vs $0.08/sh YoY; adjusted EPS $0.35 vs consensus ~$0.14-0.15 (large beat); gross margin 31.3%; adjusted EBITDA ~$17.0M (21.3% margin); record order backlog of $347.4M, +164% QoQ; references a $450M Department of War investment and a DLA framework with a $2B ceiling; also disclosed a $125M investment in Masan High-Tech Materials and ~$150M committed to a Blue Moon Metal JV in Nevada",
+      "impact": null,
+      "source": "SEC 8-K exhibit (elmt-2026102xexx991) / finviz / 247wallst.com"
     },
     {
       "date": "2026-11-09",
@@ -229,13 +246,38 @@
     }
   ],
   "conflicts": [
-    "Market cap remains unresolved: Stockopedia $662.19M vs $514.75M (both undated, 'Elmet' vs 'Elmet Co' listings).",
-    "Price: $17.02 (Motley Fool, 2026-11-25) vs $20.48 (Massive, 2026-11-19, mkt cap $623.64M) vs $21.81 (Tickertape, 2026-10-27, mkt cap $662.18M) vs $16.83 (Google Finance, undated, mkt cap $514.75M) — no single live-as-of-today quote established.",
-    "Shares outstanding: 30,660,942 (SEC S-1/DRS pre-offering count) vs 29.8M (prior file, aggregator-sourced) vs 28.85M (stockanalysis.com, appears stale)."
+    "Shares outstanding: 30.66M (Nov 19, 2026 snapshot) vs 584.55M (stockanalysis.com, date unclear) — nearly 20x discrepancy, likely a data error on one source; recorded both, not reconciled",
+    "Market cap: $623.64M (Nov 19, 2026) vs $521.85M (Motley Fool, public-float-only basis, date unclear)",
+    "Short interest: 1.58M shares short / 3.9 days to cover (Oct 30, 2026, Massive.com) vs 5.4% of float (Equibles) vs 17.36% of float (StockMarketWatch) — float-definition and date differences not reconciled",
+    "Separately, a ~$450M Pentagon/Department of War investment and a ~$124.75M MSR equity-stake acquisition were reported in earlier (Sept 2026) coverage without a confirmable exact calendar date in available snippets, so they were not added to the dated catalysts list per the 'every catalyst needs a date' rule — noted here instead"
   ],
-  "pendingFilings": [],
-  "notes": "The Elmet Group Co. (Portland, Maine) IPO'd on Nasdaq Capital Market 2026-04-23; runs two segments: Critical Materials Components (tungsten/refractory metals, including a Euclid, Ohio facility) and Engineered Microwave Products. Press coverage referenced a ~$450M Pentagon-related tungsten deal and a planned 4.99% stake (~$124.75M) in Masan High-Tech Materials, but neither could be pinned to a specific date, so both are omitted from catalysts. Fundamentals materially incomplete this pass relative to other tickers; recheck in a follow-up pass.",
+  "pendingFilings": [
+    "None specifically identified as still pending this pass beyond the disclosed Masan/Blue Moon Metal commitments already announced"
+  ],
+  "notes": "Big Q3 beat driven substantially by tungsten/molybdenum commodity price tailwinds rather than pure volume growth (management's own attribution: ~70% price-driven). Next earnings date not found/confirmed. An earlier Pentagon investment and an MSR stake acquisition (both ~Sept 2026) could not be pinned to exact dates this pass.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "pm",
@@ -602,14 +644,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
+    "date": "2026-12-10",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
       "revenue updated",
       "growth updated",
+      "marketCap updated",
+      "float updated",
       "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
       "conflicts updated"
     ],
     "tradingDay": true

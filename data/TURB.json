@@ -8,79 +8,66 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.939Z",
+  "lastResearched": "2026-12-10T21:35:42.818Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
       "asOf": null,
-      "note": "widely conflicting: Yahoo $10.56M (2026-11-12), Public.com $14.22M (2026-05-12), Google Finance $19.30M (undated), earlier Motley Fool $7.7M (2026-02-10)"
+      "source": null,
+      "note": "heavily conflicting figures, see conflicts"
     },
     "float": {
-      "value": 1290000,
+      "value": null,
       "asOf": null,
-      "source": "StockAnalysis"
+      "source": null
     },
     "sharesOutstanding": {
       "value": 12580000,
       "asOf": null,
-      "source": "Fidelity / Google Finance",
-      "note": "conflicts with StockAnalysis 12.02M and a 2024-year-end figure of 11.02M"
+      "source": "Google Finance",
+      "note": "conflicts with 11.02M and 12.02M figures from other snapshots"
     },
     "shortInterest": {
-      "value": 78072,
+      "value": null,
       "asOf": null,
-      "source": "StockAnalysis — 4.37% of float"
+      "source": null
     },
-    "cash": null,
-    "debt": null,
+    "cash": {
+      "value": 2640000,
+      "asOf": null,
+      "note": "conflicts with other snapshots, see conflicts"
+    },
+    "debt": {
+      "value": 7430000,
+      "asOf": null,
+      "note": "conflicts with other snapshots, see conflicts"
+    },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "company only recently swung to a small GAAP profit (~€65,647 net income in H1 2026); not meaningfully reported",
-      "asOf": "2026-09-29"
+      "note": "profitability/EPS data not found this pass",
+      "asOf": null
     },
-    "eps": [
-      {
-        "period": "H1 2025",
-        "value": -0.03,
-        "basis": "GAAP (EUR)"
-      },
-      {
-        "period": "H1 2026",
-        "value": 0,
-        "basis": "GAAP (EUR)",
-        "note": "reported as breakeven"
-      }
-    ],
-    "revenue": [
-      {
-        "period": "H1 2025",
-        "value": 5510000,
-        "note": "EUR"
-      },
-      {
-        "period": "H1 2026",
-        "value": 15030000,
-        "yoy": 173,
-        "note": "EUR, ~$17.2M; company-stated growth figure in some releases cited as 180% (preliminary) vs 173% (final)"
-      }
-    ],
+    "eps": [],
+    "revenue": [],
     "growth": {
-      "metric": "revenue YoY (H1)",
-      "period": "H1 2026",
-      "pct": 173
+      "metric": null,
+      "period": null,
+      "pct": null,
+      "note": "not established — no income-statement data surfaced"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "files as a foreign private issuer via Form 6-K (semiannual pattern); no confirmed next filing date found"
+      "note": "latest located filing covers period ended 2026-06-30, filed 2026-09-29; no Q3 2026 report located"
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": null,
-    "note": "conflicting/stale quotes: Tickertape $0.87 (2026-11-05), Stockevents ~$0.81 (undated), a Benzinga snapshot of $0.86 labeled 'Dec 18' with no year and a 52-week high of $20.45 appears to be from Dec 2025, not Dec 2026"
+    "last": 0.93,
+    "changePct": -2.41,
+    "asOf": "2026-10-13",
+    "source": "sofi.com",
+    "note": "no more recent dated price found; 52-week range ~$0.57-$6.50 per SoFi"
   },
   "catalysts": [
     {
@@ -198,13 +185,35 @@
     }
   ],
   "conflicts": [
-    "Market cap, shares outstanding, and price all carry wide unreconciled ranges across 2026 (see fundamentals/price notes)",
-    "H1 2026 profit figures: preliminary release (2026-07-27) cited net income of ~$10,606 vs final release (2026-09-29) implying ~$75,000 (€65,647); company says figures 'in line' but exact numbers differ",
-    "Current price unresolved; a Benzinga snapshot ($0.86, 'Dec 18') is likely mislabeled as Dec 2025 given its 52-week-high of $20.45 — flagging as a likely stale/mismatched source rather than a confirmed reverse split"
+    "Market cap: ~$39.22M vs ~$13.34M vs ~$10.21M — none clearly dated, treated as unreliable snapshots",
+    "Shares outstanding: 11.02M vs 12.02M vs 12.58M across sources",
+    "Cash: $2.64M vs $2.66M vs $1.58M (different date) across sources",
+    "Debt: $7.43M vs $4.05M across sources"
   ],
   "pendingFilings": [],
-  "notes": "Spanish (Valencia-based) energy storage/backup power equipment maker, ADS listed on Nasdaq, reports as foreign private issuer via 6-K. Extremely thin float and high volatility (one source cites ~21% average weekly price swings).",
+  "notes": "Spanish maker of solar/energy-storage equipment; highly volatile penny stock. Nasdaq flagged non-compliance in Jan 2026 (no exact date confirmed); compliance regained June 5, 2026 after a capital raise. Other undated items (Hithium AI-optimization collaboration, $100M mixed securities shelf) lack confirmed dates so are not listed as catalysts. No new dated catalyst found since 2026-12-04.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -531,10 +540,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

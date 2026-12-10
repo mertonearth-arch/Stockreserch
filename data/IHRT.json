@@ -8,54 +8,58 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~29% premarket after a weaker Q3 2026 report",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.932Z",
+  "lastResearched": "2026-12-10T21:35:42.808Z",
   "fundamentals": {
     "marketCap": {
-      "value": 327600000,
-      "asOf": "2026-11-09",
-      "source": "StockStory (around earnings date)"
+      "value": 55090000,
+      "asOf": null,
+      "source": "StockAnalysis.com (158.53M shares outstanding); exact as-of date not shown"
     },
     "float": {
-      "value": 119910000,
-      "asOf": "2026-11-06",
-      "source": "Fox Business"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 150640000,
-      "asOf": "2025-12-31",
-      "source": "Barchart quarterly balance sheet"
+      "value": 158530000,
+      "source": "StockAnalysis.com; conflicts with Motley Fool's 154.79M and a much older Google Finance figure of 130.06M (June 2026) — see conflicts"
     },
     "shortInterest": {
-      "value": 6400000,
-      "asOf": "2026-10-05 settlement",
-      "source": "Equibles",
-      "note": "~4.1% of float; 13.4 days to cover; predates the Nov crash, no fresher settlement data located"
+      "value": null,
+      "asOf": null,
+      "source": "Not found; a planned follow-up search for this was blocked by the session's web-search budget limit"
     },
     "cash": {
-      "value": 139700000,
-      "asOf": "2026-Q3",
-      "source": "Motley Fool (period label ambiguous)"
+      "value": 135050000,
+      "asOf": "Q1 2026",
+      "source": "Motley Fool; likely stale — Q3 2026 cash position not independently retrieved this pass"
     },
     "debt": {
-      "value": 5750000000,
-      "asOf": "2026-Q3",
-      "source": "Motley Fool"
+      "value": 5770000000,
+      "asOf": "Q1 2026",
+      "source": "Motley Fool; likely stale, included for context given the company's heavy leverage"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings — Q3 2026 net loss attributable to the company of $8.8M ($0.06/share basic and diluted)",
+      "asOf": "2026-11-09"
     },
     "eps": [
       {
+        "period": "FY2024",
+        "value": null,
+        "basis": null
+      },
+      {
         "period": "FY2025",
-        "value": -1.46,
-        "basis": "GAAP"
+        "value": null,
+        "basis": null
       },
       {
         "period": "Q3 2026",
         "value": -0.06,
-        "basis": "GAAP"
+        "basis": "GAAP basic/diluted"
       }
     ],
     "growth": {
@@ -76,11 +80,10 @@
     ]
   },
   "price": {
-    "last": 0.45,
+    "last": 0.33,
     "changePct": null,
-    "asOf": "2026-11-21",
-    "note": "figures across sources for this stock range from $0.45 to $4.19 within weeks of each other, see conflicts; no reverse split confirmed",
-    "source": "Investing.com"
+    "asOf": "2026-12-03",
+    "source": "Motley Fool"
   },
   "catalysts": [
     {
@@ -156,6 +159,20 @@
     {
       "date": "2026-11-09",
       "type": "earnings",
+      "headline": "Q3 2026: revenue $1,030M (+3.3% YoY, +0.9% ex-political) vs $1.052B consensus (missed); net loss $8.2M (narrowed from $65.8M loss YoY); GAAP operating income $73.0M vs operating loss $116.3M YoY; Adjusted EBITDA $170.5M, down from $204.8M YoY; Digital Audio revenue $388.7M (+13.8%, podcast revenue +24.4%); Multiplatform/radio revenue -4.9% (-6.6% ex-political)",
+      "impact": "stock reportedly fell sharply post-release; magnitude disputed across sources (see conflicts)",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001400891/000162828026072146/ihmediaearningsrelease2026.htm"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "guidance",
+      "headline": "Guidance cut: Q4 2026 revenue growth expected mid-single-digit YoY; Q4 adjusted EBITDA guided to $135M-$185M (including ~$100M net negative non-cash marketing impact); FY2026 adjusted EBITDA guidance $550M-$600M; FY2026 free cash flow guided to ~$50M",
+      "impact": null,
+      "source": "https://finviz.com/news/419661/iheartmedia-slashes-2026-outlook-as-radio-erosion-overwhelms-podcast-strength"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
       "headline": "iHeartMedia Q3 2026: revenue rose 3.3% YoY to $1.03B; GAAP EPS -$0.06 (vs -$0.03 est.); consolidated Adjusted EBITDA fell to $170M from $205M a year earlier; full-year Adjusted EBITDA guidance cut to $550-600M from roughly $800M; CEO warned major advertisers are delaying spending amid economic uncertainty",
       "impact": "shares reportedly fell sharply post-print (36.9% to 62.7% depending on source)",
       "source": "https://www.morningstar.com/news/business-wire/20261109740280/iheartmedia-inc-reports-results-for-2026-third-quarter"
@@ -197,14 +214,30 @@
     }
   ],
   "conflicts": [
-    "Price: one source says shares fell 36.9% to $1.12 right after the Nov 9 report; another says shares were down 62.71% at $0.66; Investing.com shows $0.45 (2026-11-21); Robinhood shows $1.77 (undated); Google Finance shows ~$4.19 (undated)",
-    "Market cap: StockStory $327.6M (near 2026-11-09) vs Robinhood $321.01M quoted alongside a $1.77 share price — inconsistent implied share counts",
-    "Cash: Motley Fool $139.70M (labeled Q3 2026, date unclear) vs Barchart $270.9M (2025-12-31)"
+    "Magnitude of the post-earnings stock decline: one source (StockStory) reports shares fell 36.9% to $1.12 immediately after the Nov 9 release; another (via Benzinga coverage) describes a decline of \"more than 60%\" — both describe the same event but give very different percentages and the Dec-era price ($0.33-$0.37) suggests the larger decline figure is closer to the cumulative move",
+    "Shares outstanding: StockAnalysis 158.53M vs Motley Fool 154.79M vs a much older (~June 2026) Google Finance figure of 130.06M"
   ],
-  "pendingFilings": [
-    "10-Q for Q3 2026, filed around 2026-11-09"
-  ],
+  "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -433,12 +466,23 @@
       "from": "daily"
     }
   ],
-  "notes": "This name shows the widest and least reconcilable price data across the names researched this pass; treat all price/market-cap figures as low-confidence until checked against a live quote.",
+  "notes": "Cash/debt figures above are from a Q1 2026 snapshot and are explicitly flagged as likely stale; the Q3 2026 10-Q balance-sheet figures were not independently retrieved this pass. A planned search on short interest / possible Nasdaq-listing status was not completed because the session's web-search budget was exhausted; worth a follow-up. No catalyst found dated after Nov 9, 2026 — nothing new since the 2026-12-04 check beyond continued price weakness.",
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

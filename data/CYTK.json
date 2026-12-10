@@ -8,49 +8,54 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.927Z",
+  "lastResearched": "2026-12-10T21:35:42.803Z",
   "fundamentals": {
     "marketCap": {
-      "value": 9130000000,
-      "asOf": "2026-09-29",
-      "source": "Google Finance"
+      "value": null,
+      "asOf": null,
+      "source": "Conflicting snapshots found ($7.07B vs $11.01B, undated/mismatched) — not reliable enough to report as a single figure; see conflicts"
     },
     "float": {
       "value": null,
-      "note": "not disclosed in sources reviewed"
+      "asOf": null,
+      "source": null
     },
     "sharesOutstanding": {
-      "value": 139300000,
-      "asOf": "2026-09-30 (Q3 2026 10-Q)"
+      "value": 119430000,
+      "asOf": "stale (~2025 figure)",
+      "source": "TipRanks — flagged as likely outdated, not a current count"
     },
     "shortInterest": {
-      "value": 12.9,
-      "asOf": "2026-11"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "cash": {
       "value": 1600000000,
-      "asOf": "2026-09-30"
+      "asOf": "2026-09-30",
+      "source": "Company Q3 2026 release (down from $1.7B at 2026-06-30)"
     },
     "debt": {
-      "value": 1300000000,
-      "asOf": "2026-09-30 (third-party estimate, unconfirmed against 10-Q; company discloses three convertible note tranches: 4% due 2026, 3.50% due 2027, 1.75% due 2031/$750M issued Sep 2025)"
+      "value": 1270000000,
+      "asOf": "undated (recent, approx.)",
+      "source": "Motley Fool quarterly table"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11"
+      "note": "Negative earnings (net loss) — no meaningful P/E",
+      "asOf": "2026-09-30"
     },
     "eps": [
       {
         "period": "FY2024",
-        "value": -5.26,
-        "basis": "GAAP"
+        "value": null,
+        "basis": "not established this pass"
       },
       {
         "period": "FY2025",
-        "value": -6.54,
-        "basis": "GAAP"
+        "value": null,
+        "basis": "not established this pass"
       },
       {
         "period": "Q3 2026",
@@ -62,24 +67,24 @@
       {
         "period": "Q3 2026",
         "value": 47600000,
-        "yoy": 2405
+        "yoy": null
       }
     ],
     "growth": {
-      "metric": "total revenue YoY",
-      "period": "Q3 2026",
-      "pct": 2405
+      "metric": "MYQORZO (aficamten) net product revenue, quarter-over-quarter",
+      "period": "Q3 2026 vs Q2 2026",
+      "pct": 76
     },
     "nextEarnings": {
-      "date": "2027-02-22",
+      "date": null,
       "confirmed": false
     }
   },
   "price": {
-    "last": 62.99,
-    "changePct": -0.51,
-    "rvol": null,
-    "asOf": "2026-10-30"
+    "last": 56.13,
+    "changePct": null,
+    "asOf": "2026-11-13",
+    "source": "Company inducement-grant filing (options priced at closing price that day)"
   },
   "catalysts": [
     {
@@ -94,6 +99,13 @@
       "headline": "FDA updated the Myqorzo (aficamten) label to add MAPLE-HCM head-to-head comparative data vs. metoprolol monotherapy in symptomatic obstructive HCM (aficamten improved peak oxygen uptake by a mean 1.1 mL/kg/min at 24 weeks vs. a 1.2 mL/kg/min decline on metoprolol); the FDA action does NOT change the approved indication — it adds comparative data to the existing label rather than granting a new first-line indication",
       "impact": "Resolves the pending 2026-11-14 PDUFA date for the MAPLE-HCM sNDA: outcome was a label data addition, not an indication expansion to first-line therapy as some pre-decision coverage speculated",
       "source": "https://www.hcplive.com/view/fda-updates-aficamten-label-with-maple-hcm-data-in-obstructive-hcm"
+    },
+    {
+      "date": "2026-11-14",
+      "type": "regulatory",
+      "headline": "PDUFA date for MAPLE-HCM supplemental NDA (aficamten in obstructive HCM)",
+      "impact": null,
+      "source": "WebSearch synthesis of company disclosures"
     },
     {
       "date": "2026-11-14",
@@ -121,6 +133,20 @@
       "headline": "FDA PDUFA target action date for aficamten (MYQORZO) supplemental NDA covering MAPLE-HCM data, which would expand the oHCM label",
       "impact": "Pending regulatory decision",
       "source": "Company 8-K / shareholder letter (SEC EDGAR)"
+    },
+    {
+      "date": "2026-11-13",
+      "type": "other",
+      "headline": "Inducement grants under Nasdaq Listing Rule 5635(c)(4) to 18 new employees, options priced at $56.13/share (closing price that day)",
+      "impact": null,
+      "source": "Finviz (company press release)"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $47.6M (incl. $44.5M MYQORZO product revenue, +76% QoQ, and $3.1M collaboration revenue); net loss narrowed to $190.1M (-$1.37/sh) from $306.2M (-$2.55/sh) in Q3 2025; cash $1.6B vs $1.7B at Q2; R&D $99.3M vs $97.3M YoY; SG&A $113.1M vs $69.5M YoY",
+      "impact": null,
+      "source": "biospace.com (company press release)"
     },
     {
       "date": "2026-11-04",
@@ -231,14 +257,37 @@
     }
   ],
   "conflicts": [
-    "Market cap: Yahoo ~$8.57B (undated) vs Google Finance $9.13B (2026-09-29) vs Motley Fool $11.01B (2026-08-26).",
-    "Shares outstanding: Q3 2026 10-Q ~139.3M vs YCharts 124.24M (2026-03-31) vs Massive.com 124.43M (undated).",
-    "Price: stockanalysis.com $62.99 (2026-10-30) vs investing.com (AU) $80.74 (undated) vs Google Finance $78.85 (~2026-08-05) - no quote newer than 2026-10-30 found.",
-    "Short interest: equibles.com 12.9% of shares (~Nov 2026) vs massive.com 19.33M shares short/8.4 days to cover (2026-09-30) - different metric basis."
+    "Market cap: $7.07B vs $11.01B across two Motley Fool snapshots that could not be reconciled to specific dates",
+    "Share price: one snapshot showed $76.44, another (dated November 2026) showed $52.24 — not reconciled; the $56.13 inducement-grant price (Nov 13, 2026) is the most reliably dated figure and was used as price.last"
   ],
-  "pendingFilings": [],
-  "notes": "Weekly routine check. MYQORZO (aficamten) commercial launch (approved Dec 2025) driving the revenue ramp; no negative catalysts found in window beyond normal label-update news.",
+  "pendingFilings": [
+    "sNDA for aficamten in non-obstructive HCM (nHCM) on track for submission in Q4 2026; EU application for nHCM expected early 2027"
+  ],
+  "notes": "MYQORZO commercial launch is scaling quickly (+76% QoQ net product revenue) alongside continued heavy losses. Shares outstanding figure used is stale; current count not established this pass.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -706,10 +755,25 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

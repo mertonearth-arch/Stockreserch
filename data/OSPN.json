@@ -8,7 +8,7 @@
   "addedOn": "2026-10-30",
   "addedReason": "Q3 2026 earnings beat drove a ~23% premarket move on 2026-10-30 (day after the print); regular-session confirmation not independently verified this pass.",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.935Z",
+  "lastResearched": "2026-12-10T21:35:42.813Z",
   "fundamentals": {
     "revenue": [
       {
@@ -19,65 +19,72 @@
     ],
     "eps": [
       {
+        "period": "Q3 2025 (year-ago)",
+        "value": 0.17,
+        "basis": "GAAP diluted"
+      },
+      {
         "period": "Q3 2026",
         "value": 0.2,
-        "basis": "GAAP"
+        "basis": "GAAP diluted"
       },
       {
         "period": "Q3 2026",
         "value": 0.35,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP diluted"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 12
+      "pct": 12,
+      "note": "Cybersecurity-segment revenue was $44.9M, +11% YoY"
     },
     "sharesOutstanding": {
-      "value": 36850000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business / Fidelity"
+      "value": null,
+      "source": null,
+      "note": "Implied ~39.7M from mkt cap/price, not independently sourced"
     },
     "shortInterest": {
       "value": null,
       "asOf": null,
-      "note": "Multiple conflicting dated readings found — see conflicts"
+      "source": null
     },
     "cash": {
-      "value": 51400000,
-      "asOf": "2026-09-30",
-      "note": "Down from $70.5M at 2025-12-31"
+      "value": null,
+      "asOf": null
     },
     "debt": {
-      "value": null
+      "value": null,
+      "asOf": null
     },
     "pe": {
-      "trailing": 10.59,
+      "trailing": null,
       "forward": null,
-      "note": "Fidelity's same-period snapshot showed 11.66 instead",
-      "asOf": "2026-10-23"
+      "note": "GAAP EPS was positive in Q3 2026 ($0.20), but trailing-4-quarter EPS not computed from data retrieved",
+      "asOf": "2026-10-29"
     },
     "nextEarnings": {
-      "date": "2027-02-25",
+      "date": null,
       "confirmed": false,
-      "note": "estimated by analogy to prior year"
+      "note": "likely ~Feb 2027 based on typical cadence"
     },
     "marketCap": {
-      "value": 695400000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business",
-      "note": "predates the November price move to ~$22"
+      "value": 799190000,
+      "asOf": "2026-10-29",
+      "source": "Fox Business"
     },
     "float": {
-      "value": null
+      "value": null,
+      "asOf": null,
+      "source": null
     }
   },
   "price": {
-    "last": 22.05,
-    "changePct": -2.99,
-    "asOf": "2026-11-17",
-    "note": "two AAII snapshots for the same day gave $22.000 and $22.050"
+    "last": 20.15,
+    "changePct": null,
+    "asOf": "2026-10-29",
+    "source": "Fox Business / financialcontent.com quote snapshot"
   },
   "catalysts": [
     {
@@ -96,6 +103,13 @@
       "type": "analyst action",
       "headline": "B. Riley raised its price target on OneSpan to $32 from $22, kept Buy rating",
       "source": "MarketBeat headline (via WebSearch)"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $63.9M (+12% YoY); cybersecurity revenue $44.9M (+11% YoY); GAAP diluted EPS $0.20 (vs $0.17 PY); non-GAAP diluted EPS $0.35 (vs $0.33 PY, beat $0.22 consensus by 34.6%); Adjusted EBITDA $19.3M (30.1% margin); raised FY2026 guidance — revenue to $254-258M (from $248-252M), Adjusted EBITDA to $72-76M (from $67-71M); hardware guidance held at $46-48M",
+      "impact": null,
+      "source": "https://www.sec.gov/Archives/edgar/data/0001044777/000104477726000051/ospnex-991q32026.htm"
     },
     {
       "date": "2026-10-29",
@@ -134,14 +148,52 @@
       "type": "product",
       "headline": "OneSpan announced TSUBASA Alliance participating banks selected its FIDO authentication technology; also outlined a DigipassONE Authenticate free trial planned for November 2026",
       "source": "Webull / company announcement (via WebSearch)"
+    },
+    {
+      "date": "2026-05-07",
+      "type": "other",
+      "headline": "Board authorized a share buyback plan",
+      "impact": null,
+      "source": "https://uk.marketscreener.com/news/onespan-inc-authorizes-a-buyback-plan-ce7f5bd9d18df624"
+    },
+    {
+      "date": "2026-03-02",
+      "type": "contract",
+      "headline": "Completed acquisition of Build38",
+      "impact": null,
+      "source": "not captured in retrieved snippets"
     }
   ],
   "conflicts": [
-    "Trailing P/E: Fox Business 10.59 vs Fidelity 11.66 for similar-period snapshots",
-    "Market cap/price: early-2026 Yahoo snapshots showed mkt cap ~$407.6M-$420.6M vs late-Oct 2026 Fox/Fidelity ~$695.4M, reflecting a large share-price run-up (52-week range ~$10-$20.7 per one source, but AAII's November data shows highs near $25.88)"
+    "Q3 2026 ARR growth cited differently: 8.5% to $195.5M (one source) vs 9% (company press-release language) — not reconciled.",
+    "Original FY2026 Adjusted EBITDA guidance cited as $64-68M by Earnings Whispers vs $67-71M in the company press release — not reconciled."
   ],
-  "pendingFilings": [],
+  "pendingFilings": [
+    "Q4 2026 / FY2026 results expected ~Feb 2027 (not confirmed)"
+  ],
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -426,12 +478,26 @@
       "from": "daily"
     }
   ],
-  "notes": "TTM EPS of $1.81 cited by Fox Business could not be confirmed as GAAP or non-GAAP basis. FY2024/FY2025 EPS and float/short-interest data not found this pass.",
+  "notes": "Float, shares outstanding, short interest, cash and debt not independently confirmed this session.",
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "new filing(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

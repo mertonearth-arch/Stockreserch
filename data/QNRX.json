@@ -8,71 +8,72 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.936Z",
+  "lastResearched": "2026-12-10T21:35:42.814Z",
   "fundamentals": {
     "marketCap": {
       "value": 17030000,
       "asOf": "2026-11-23",
-      "source": "Yahoo Finance",
-      "note": "most recent dated figure found; see conflicts for materially different earlier-2026 figures"
+      "source": "Yahoo Finance snapshot via WebSearch"
     },
-    "float": null,
+    "float": {
+      "value": null,
+      "asOf": null,
+      "source": "not established"
+    },
     "sharesOutstanding": {
       "value": null,
-      "note": "irreconcilable across sources: 588,166 (StockAnalysis, likely stale) vs 2.01M (Google Finance) vs 2.49M (CompaniesMarketCap, end-2025) vs 2.83M (CompaniesMarketCap, Aug 2026) vs 5.05M (Simply Wall St)"
+      "asOf": null,
+      "source": "wide conflict across sources, see conflicts - not established with confidence"
     },
-    "shortInterest": null,
+    "shortInterest": {
+      "value": null,
+      "asOf": null,
+      "source": "not found"
+    },
     "cash": {
-      "value": 14040000,
-      "asOf": "~2026-06-30 (most recent quarter per source)",
-      "source": "Yahoo Finance (Total Cash, mrq)",
-      "note": "predates the Nov 5, 2026 announced private placement of up to $50.0M"
+      "value": null,
+      "asOf": null,
+      "note": "conflicting figures, see conflicts"
     },
     "debt": {
       "value": 2620000,
-      "asOf": "unclear, possibly 2025",
-      "source": "StockAnalysis",
-      "note": "likely stale"
+      "asOf": null,
+      "source": "stockanalysis.com (dated ~Aug 2025, likely stale)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "pre-revenue clinical-stage, negative earnings",
+      "asOf": null
     },
-    "eps": [
-      {
-        "period": "Q3 2025",
-        "value": null,
-        "basis": "GAAP",
-        "note": "Net loss ~$3.9M; per-share figure not located"
-      },
-      {
-        "period": "Q3 2026",
-        "value": null,
-        "basis": "GAAP",
-        "note": "Net loss ~$4.9M; per-share figure not located"
-      }
-    ],
+    "eps": [],
     "revenue": [],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
+      "period": null,
       "pct": null,
-      "note": "pre-revenue clinical-stage biotech"
+      "note": "pre-revenue"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "a third-party estimate of Nov 13, 2026 appears stale/incorrect since Q3 2026 results were already reported Nov 5, 2026"
+      "note": "Q3 2026 results/corporate update occurred Nov 5, 2026; next quarterly report date not announced"
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": "2026-12-01",
-    "note": "sources gave irreconcilable prices across the year ($0.73 to $7.94) and share-count figures used to infer price from market cap also disagree heavily; not reporting a specific last price rather than guessing"
+    "last": 4.22,
+    "changePct": 19.04,
+    "asOf": "2026-11-27",
+    "source": "Yahoo Finance snapshot via WebSearch"
   },
   "catalysts": [
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Quoin announced corporate update and Q3 2026 financial results",
+      "impact": null,
+      "source": "https://finviz.com/news/411527/quoin-pharmaceuticals-to-announce-corporate-update-and-third-quarter-2026-financial-results-on-thursday-november-5-2026"
+    },
     {
       "date": "2026-11-05",
       "type": "earnings/clinical",
@@ -208,12 +209,35 @@
     }
   ],
   "conflicts": [
-    "Company underwent a 1:35 reverse stock split effective 2025-04-09; combined with further share issuance/dilution through 2026, aggregator snapshots disagree sharply on both share count (588K to 5.05M) and price ($0.73 to $7.94) across the year, not reconcilable from available sources",
-    "Market cap: Yahoo $17.03M (2026-11-23, most recent) vs Benzinga $12.56M (2026-09-27) vs Yahoo $8.435M (June 2026) — directionally rising, consistent with the Nov 5 financing news, but underlying share counts inconsistent"
+    "Shares outstanding: estimates range from ~588,166 (stockanalysis.com) to 2,830,970 (companiesmarketcap.com, Aug 2026) to 5.05M (Simply Wall St) to 4,804,161 (Fidelity) - this magnitude of disagreement, combined with large recent price swings, suggests a reverse split occurred at some point; ratio not confirmed, flagging per standing rule rather than guessing",
+    "Market cap: $3.0M (Simply Wall St) vs $10.44M (Benzinga, Aug 17 2026) vs $17.03M (Yahoo, Nov 23 2026)",
+    "Cash: stockanalysis.com $7.79M (dated ~Aug 2025, likely very stale) vs Yahoo Total Cash (mrq) $14.04M"
   ],
   "pendingFilings": [],
-  "notes": "After quarter-end (per the Nov 5 update): FDA cleared the first IND for Peeling Skin Syndrome (PSS) and granted Rare Pediatric Disease and Fast Track designations to QRX003 for PSS, EMA granted orphan drug designation for PSS — none had a specific date in sources, so not listed as dated catalysts. All QNRX monetary figures should be treated as indicative only pending a direct SEC filing check.",
+  "notes": "Securities purchase agreement for up to ~$50M with institutional investors reported by stockanalysis.com but exact announcement date not confirmed this pass. Search budget exhausted before a targeted QRX003/Peeling Skin Syndrome regulatory-update search could run this pass - recommend a follow-up search.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 19.04%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -654,10 +678,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move 19.04%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

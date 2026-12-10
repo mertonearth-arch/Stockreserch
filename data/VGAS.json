@@ -8,18 +8,18 @@
   "addedOn": "2026-12-03",
   "addedReason": "premarket gap up (~150-219% reported across sources) on a one-time special cash dividend",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.940Z",
+  "lastResearched": "2026-12-10T21:35:42.819Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": "2026-12-03",
-      "note": "Wide, undated/conflicting snapshots found: Yahoo $28.00M (Sept 18), $43.66M (Oct 16); Google $47.67M (Jul 10); Fool $29.66M (undated, publicly-traded shares basis). No current figure established — see conflicts."
+      "value": 44500000,
+      "asOf": "2026-12-01",
+      "note": "derived: 44.5M shares (2026-09-30) x $1.00 price (2026-12-01); not directly sourced"
     },
     "sharesOutstanding": {
       "value": 44500000,
       "asOf": "2026-09-30",
-      "source": "company Q3 2026 results (Class A 22,049,621 + Class C 22,500,000, unchanged since Q1 2026)",
-      "note": "Only Class A (~22.05M shares) trades publicly under ticker VGAS; Class C is not separately listed. Simply Wall St shows an unreconciled 41.32M figure — see conflicts."
+      "source": "SEC 8-K, Q3 2026 exhibit 99.1",
+      "note": "combined Class A and Class C common stock"
     },
     "cash": {
       "value": 52600000,
@@ -27,31 +27,62 @@
     },
     "debt": {
       "value": 0,
-      "asOf": "2026-09-30"
+      "asOf": "2026-09-30",
+      "note": "company explicitly stated it has no debt"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings; pre-commercial-scale STG+ licensing company, nine-month 2026 net loss $6.3M"
+      "note": "negative earnings; early-stage/development company",
+      "asOf": "2026-09-30"
     },
     "growth": {
-      "metric": "nine-month net loss YoY",
-      "period": "9M 2026",
-      "pct": -17.1,
-      "note": "Net loss improved to $6.3M from $7.6M in the prior-year nine-month period; company is pre-revenue on its core STG+ technology, so no revenue YoY figure applies"
+      "metric": "net loss YoY (narrowing)",
+      "period": "Q3 2026 vs Q3 2025",
+      "pct": -13,
+      "note": "net loss narrowed from $2.3M to $2.0M; company is pre-revenue (STG+ fuels technology in development)"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "No Q4/FY2026 report date found"
-    }
+      "note": "FY2026 results likely ~March 2027 based on typical 10-K timing; not confirmed"
+    },
+    "float": {
+      "value": null,
+      "asOf": null,
+      "source": null,
+      "note": "dual-class structure (Class A/Class C) complicates a simple float figure; not separately disclosed"
+    },
+    "shortInterest": {
+      "value": null,
+      "asOf": null,
+      "source": null
+    },
+    "eps": [
+      {
+        "period": "Q3 2025",
+        "value": -0.06,
+        "basis": "GAAP, per diluted Class A share"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.04,
+        "basis": "GAAP, per diluted Class A share"
+      },
+      {
+        "period": "9M 2026",
+        "value": null,
+        "basis": "GAAP",
+        "note": "nine-month net loss of $6.3M disclosed; a per-share figure for this period was not found"
+      }
+    ],
+    "revenue": []
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "rvol": null,
-    "asOf": "2026-12-03",
-    "note": "Premarket move reported inconsistently across sources (~152% per stockanalysis.com snapshot vs ~219% per stockmarketwatch.com snapshot); no confirmed last price located this pass."
+    "last": 1,
+    "changePct": 0,
+    "asOf": "2026-12-01",
+    "source": "marketchameleon.com"
   },
   "catalysts": [
     {
@@ -63,11 +94,30 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: company's own Q1-Q3 2026 filings show 44.5M total (22.05M Class A + 22.5M Class C) vs Simply Wall St's 41.32M — not reconciled",
-    "Market cap: no two sourced snapshots from the same date agree; figures range $28M-$47.67M across Jul-Oct 2026 dates, likely reflecting real price movement over that span rather than a single error"
+    "Price: marketchameleon.com $1.00 flat (2026-12-01) vs Robinhood $1.51 (undated) vs Investing.com $1.10 (undated) vs Kraken $2.96 (undated, likely unreliable)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -104,12 +154,24 @@
       "from": "daily"
     }
   ],
-  "notes": "This is a SPAC-derived early-stage fuels-technology company, not yet generating meaningful revenue from its core STG+ gasoline-from-syngas process.",
+  "notes": "Q3 2026 results (period ended 2026-09-30, exact release date not confirmed so not listed as a dated catalyst): net loss $2.0M/-$0.04 per diluted Class A share vs $2.3M/-$0.06 a year earlier; nine-month net loss $6.3M vs $7.6M in 9M 2025; cost-savings initiatives credited, partly offset by higher share-based compensation. Cash $52.6M, no debt, as of 2026-09-30. CEO George Burdette reiterated the company is focused on preserving shareholder capital and continuing to evaluate strategic alternatives for its STG+ technology. No new dated catalyst beyond the Q3 print found since 2026-12-04.",
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

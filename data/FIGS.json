@@ -8,60 +8,74 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.930Z",
+  "lastResearched": "2026-12-10T21:35:42.806Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3880000000,
-      "asOf": "2026-11-13",
-      "source": "Fox Business (price $22.67)"
+      "value": 3770000000,
+      "asOf": "2026-11-30",
+      "source": "Motley Fool (fool.com); conflicts with other dated snapshots, see conflicts"
     },
     "float": {
       "value": 150330000,
-      "asOf": "2026-11-13",
-      "source": "Fox Business"
+      "asOf": null,
+      "source": "Fox Business quote page (undated)"
     },
     "sharesOutstanding": {
       "value": 165770000,
-      "asOf": "2026-11-13",
-      "source": "Fox Business"
+      "source": "Motley Fool, Nov 30 2026 snapshot"
     },
     "shortInterest": {
-      "value": 19300000,
+      "value": 11.7,
       "asOf": "2026-11-13",
-      "source": "Equibles (11.7% of shares out, 5.7 days to cover)"
+      "source": "Equibles.com (% of shares outstanding)"
     },
     "cash": {
       "value": null,
-      "note": "Not found"
+      "asOf": null
     },
     "debt": {
       "value": null,
-      "note": "Not found"
+      "asOf": null
     },
     "pe": {
-      "trailing": 62.45,
-      "forward": 50,
-      "note": "trailing per Fox Business; forward ~50x per TIKR consensus estimate",
-      "asOf": "2026-11-13"
+      "trailing": null,
+      "forward": null,
+      "note": "TTM EPS not independently reconstructable from sources found this pass (only Q4'25 and Q3'26 quarterly EPS confirmed); no trailing/forward P/E figure found that is clearly current",
+      "asOf": null
     },
     "eps": [
       {
+        "period": "FY2024",
+        "value": 0.02,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2025",
+        "value": 0.19,
+        "basis": "GAAP diluted"
+      },
+      {
         "period": "Q3 2026",
         "value": 0.1,
-        "basis": "GAAP"
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
       {
+        "period": "FY2025",
+        "value": 631100000,
+        "yoy": 13.6
+      },
+      {
         "period": "Q3 2026",
         "value": 190700000,
-        "yoy": 25.7
+        "yoy": 26
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 25.7
+      "pct": 26
     },
     "nextEarnings": {
       "date": null,
@@ -69,10 +83,10 @@
     }
   },
   "price": {
-    "last": 21.95,
+    "last": 22.23,
     "changePct": null,
-    "asOf": "2026-11-13",
-    "note": "Benzinga 7:47pm EST; no reliable same-day quote sourced for Dec 1"
+    "asOf": "2026-12-04",
+    "source": "Benzinga quote page"
   },
   "catalysts": [
     {
@@ -86,6 +100,27 @@
       "type": "analyst coverage",
       "headline": "Barclays and KeyBanc both maintained Overweight ratings on FIGS following the Q3 2026 beat-and-raise print.",
       "source": "https://www.nasdaq.com/articles/figs-consensus-price-target-increased-1572-2346"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Q3 2026: revenue $190.7M (+26% YoY, 4th straight quarter above 25% growth) vs ~$182.8M consensus; diluted EPS $0.10 vs $0.07 consensus; net income $19.3M vs $8.7M YoY; adj. EBITDA margin 16.5% vs 12.4% YoY",
+      "impact": "shares slipped initially, rebounded following Monday per reports",
+      "source": "https://www.panabee.com/news/figs-earnings-q3-2026"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "guidance",
+      "headline": "FY2026 revenue growth guidance raised to ~23.5% from ~20%; Q4 guided to ~15% revenue growth; FY26 adj. EBITDA margin outlook raised to ~15.8%",
+      "impact": null,
+      "source": "https://stockstory.org/us/stocks/nyse/figs/news/earnings/figss-nysefigs-q3-2026-strong-sales-provides-optimistic-revenue-guidance-for-next-quarter"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "other",
+      "headline": "Management disclosed a U.S. Withhold Release Order (WRO) affecting a Jordanian manufacturing partner, disrupting Q3 inventory/revenue; impact expected to continue through end of 2026",
+      "impact": null,
+      "source": "https://finviz.com/news/418105/figs-beats-and-raises-for-a-fourth-straight-call-but-a-jordan-supply-squeeze-caps-near-term-upside"
     },
     {
       "date": "2026-11-05",
@@ -177,13 +212,33 @@
     }
   ],
   "conflicts": [
-    "Market cap: Fox Business $3.88B (2026-11-13) vs StockStory ~$3.65B vs Massive $3.36B (2026-10-26)",
-    "Shares outstanding: Fox Business 165.77M (2026-11-13) vs Chartmill 167.05M (undated) vs Massive 157.86M (2026-10-26) vs Macrotrends 196M (2026-03-31, inconsistent)",
-    "Short interest: Equibles 19.3M/11.7% of float (2026-11-13) vs ChartExchange FINRA official 14.09M/9.36% (2026-04-30) vs Massive 16.53M (2026-09-30)"
+    "Market cap/shares outstanding: Motley Fool (Nov 30, 2026) shows $3.77B cap / 165.77M shares vs Massive.com (Nov 23, 2026) $3.33B cap / 157.49M shares vs Equibles (Nov 13) $3.66B cap",
+    "Short interest: Equibles (Nov 13, 2026) ~11.7% of shares outstanding vs StockAnalysis (undated, appears stale/older) ~13.16% of shares outstanding / 16.59% of float"
   ],
   "pendingFilings": [],
-  "notes": "Supply constraint flagged on the Q3 call: a Jordan import restriction caused late-quarter stock-outs; management says impact peaks in Q4 2026 and lingers into H1 2027. FY2024/FY2025 annual EPS not found this pass.",
+  "notes": "No catalyst found dated after 2026-11-05; nothing new since the 2026-12-04 check beyond routine price drift. Price comes from a Dec 4 Benzinga snapshot; no more recent (Dec 5-10) quote was found given search-budget limits.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -543,10 +598,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

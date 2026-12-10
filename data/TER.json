@@ -8,79 +8,97 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.938Z",
+  "lastResearched": "2026-12-10T21:35:42.817Z",
   "fundamentals": {
     "marketCap": {
-      "value": 62340000000,
-      "asOf": "2026-10-08",
-      "source": "Google Finance"
+      "value": 34636000000,
+      "asOf": "2026-12-07",
+      "source": "derived: price $221.81 x 156.13M shares (Fox Business, 2026-11-09); not directly sourced"
     },
-    "float": null,
+    "float": {
+      "value": 154980000,
+      "asOf": "2026-11-09",
+      "source": "foxbusiness.com"
+    },
     "sharesOutstanding": {
-      "value": 158000000,
-      "asOf": "2026-03-31",
-      "source": "Macrotrends",
-      "note": "stale Q1 2026 figure"
+      "value": 156130000,
+      "source": "foxbusiness.com (2026-11-09)"
     },
     "shortInterest": {
-      "value": 8630000,
-      "asOf": "2026-09-30",
-      "source": "AltIndex (~5.52% of shares outstanding)"
+      "value": null,
+      "asOf": null,
+      "source": null
     },
     "cash": {
-      "value": 460740000,
-      "asOf": "2026-09-27",
-      "source": "CSIMarket aggregator reading of Q3 2026 10-Q",
-      "note": "unverified against primary filing"
+      "value": null,
+      "asOf": null
     },
     "debt": {
-      "value": 10000000,
-      "asOf": "2026-09-27",
-      "source": "CSIMarket aggregator",
-      "note": "short-term debt only; unverified"
+      "value": null,
+      "asOf": null
     },
     "pe": {
-      "trailing": 54.7,
+      "trailing": 30.4,
       "forward": null,
-      "asOf": "2026-10-08"
+      "note": "computed from EPS(ttm) $7.29 (Fool, undated) and $221.81 price; Fox Business separately showed an inconsistent P/E 24.42/EPS $8.78 that does not match quarterly diluted EPS figures (~$2.17-2.47) — treat that EPS as unreliable",
+      "asOf": "2026-12-07"
     },
     "eps": [
       {
-        "period": "Q3 2026 (non-GAAP)",
-        "value": 2.29,
-        "basis": "non-GAAP"
+        "period": "FY2025",
+        "value": null,
+        "basis": null
       },
       {
-        "period": "FY2026 guidance midpoint (non-GAAP)",
-        "value": 9.41,
-        "basis": "non-GAAP"
+        "period": "Q2 2026",
+        "value": 2.47,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 2.17,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1305900000,
+        "value": null,
         "yoy": 70
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
+      "period": "Q3 2026 vs Q3 2025",
       "pct": 70
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-02-01",
+      "confirmed": false,
+      "note": "per Benzinga earnings calendar; not independently confirmed"
     }
   },
   "price": {
-    "last": 398.72,
-    "changePct": -3.17,
-    "asOf": "2026-10-08",
-    "note": "roughly 7-8 weeks stale relative to 2026-12-01; richly re-rated through 2026 on AI-driven demand ($332.85-$437.92 range found across sources)",
-    "source": "Google Finance"
+    "last": 221.81,
+    "changePct": -5.85,
+    "asOf": "2026-12-07",
+    "source": "aaii.com"
   },
   "catalysts": [
+    {
+      "date": "2026-12-07",
+      "type": "other",
+      "headline": "Single-session decline of 5.85% to $221.81 close; no specific news driver identified in search results this pass",
+      "impact": "-5.85% one-day move",
+      "source": "aaii.com"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "other",
+      "headline": "Analyst activity: 1 downgrade and 0 upgrades on TER over the trailing month as of this date",
+      "impact": null,
+      "source": "aaii.com"
+    },
     {
       "date": "2026-11-09",
       "type": "product",
@@ -92,6 +110,13 @@
       "type": "dividend",
       "headline": "Declared a quarterly cash dividend of $0.13/share, payable 2026-12-16 to shareholders of record 2026-11-23",
       "source": "https://www.marketbeat.com/instant-alerts/price-teradyne-nasdaq-ter-shares-climb-127-still-a-buy-2026-11-09/"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue up 70% YoY and EPS up over 150% YoY, exceeding high end of Q3 guidance; net income $342.4M ($2.17 diluted EPS); Q4 2026 guidance revenue $1,250-1,350M",
+      "impact": "stock up sharply in following sessions per multiple follow-up articles",
+      "source": "https://www.financialcontent.com/article/bizwire-2026-10-27-teradyne-reports-third-quarter-2026-results"
     },
     {
       "date": "2026-10-27",
@@ -145,12 +170,34 @@
     }
   ],
   "conflicts": [
-    "Short interest: AltIndex 8.63M shares/5.52% of shares outstanding (2026-09-30) vs MarketBeat (undated, older) 3.43% of float — differ because one is based on total shares outstanding, the other on float",
-    "Short interest, separately: Benzinga (undated) 5.61M shares/3.89% of 'publicly available shares' vs ChartExchange 5.40M shares/3.46% (2026-04-30)"
+    "One article headline says 'Stock Is Up 7.50%' while the companion body text reports a 5.85% decline to $221.81 on 2026-12-07 — the price/percentage figures are treated as more reliable than the conflicting headline",
+    "Fox Business (2026-11-09) shows P/E 24.42/EPS $8.78, inconsistent with quarterly diluted EPS figures of ~$2.17-2.47; that EPS figure treated as unreliable"
   ],
   "pendingFilings": [],
-  "notes": "No specific-day catalyst with a confirmed ISO date was found this pass (Q3 2026 earnings commentary found but exact release date not confirmed), so catalysts left empty rather than guessed. Cash and debt not established; FY2025 EPS comparison not established.",
+  "notes": "No new dated catalyst beyond the already-known Oct 27, 2026 Q3 earnings print and routine Dec 4/Dec 7 market-data items found since the 2026-12-04 pass.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -535,10 +582,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

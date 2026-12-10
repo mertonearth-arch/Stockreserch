@@ -8,53 +8,45 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover on a reported Q3 2026 turnaround to profitability",
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.939Z",
+  "lastResearched": "2026-12-10T21:35:42.817Z",
   "fundamentals": {
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "likely ~Feb-Mar 2027 (FY ends Dec 31); not confirmed"
     },
     "marketCap": {
-      "value": 18600000,
-      "asOf": "2026-11-12",
-      "source": "Motley Fool"
+      "value": 18100000,
+      "asOf": "2026-12-01",
+      "source": "massive.com"
     },
     "sharesOutstanding": {
-      "value": 8067502,
-      "asOf": "~2026-02",
-      "source": "ChartExchange"
+      "value": 8143569,
+      "source": "tipranks.com"
     },
     "shortInterest": {
-      "value": null,
-      "note": "Not established in sources reviewed"
+      "value": 0.04,
+      "asOf": "2026-11-13",
+      "source": "massive.com",
+      "note": "3,430 shares short, 1.0 days to cover; Fox Business lists short interest as N/A"
     },
     "cash": {
       "value": 5700000,
       "asOf": "2026-09-30",
-      "source": "Panabee, citing Q3 FY2026 release",
-      "note": "down ~65% YTD"
+      "note": "Q3 2026 release (~2026-11-10); decline attributed to $6.0M Q1 2026 dividends, higher inventory purchases, a new POS system, and new stores in Waco TX and Charleston SC"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative trailing EPS (TTM -$0.20) despite a profitable Q3",
-      "asOf": "2026-11-12"
+      "note": "EPS figures conflict by roughly an order of magnitude across sources, likely complicated by a one-time asset-sale gain — not computing P/E until a primary-source EPS is confirmed",
+      "asOf": null
     },
     "eps": [
       {
         "period": "Q3 2026",
-        "value": 0.06,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2025",
-        "value": -0.17,
-        "basis": "GAAP"
-      },
-      {
-        "period": "TTM (as of 2026-11-12)",
-        "value": -0.2,
-        "basis": "GAAP"
+        "value": null,
+        "basis": "GAAP",
+        "note": "company reported net income of $0.5M vs a net loss of $1.4M in Q3 2025; a confirmed per-share figure was not found"
       }
     ],
     "revenue": [
@@ -62,10 +54,6 @@
         "period": "Q3 2026",
         "value": 18500000,
         "yoy": 7.3
-      },
-      {
-        "period": "Q3 2025",
-        "value": 17300000
       }
     ],
     "growth": {
@@ -74,21 +62,29 @@
       "pct": 7.3
     },
     "float": {
-      "value": null,
-      "note": "Not established"
+      "value": 8060000,
+      "asOf": "2026-11-09",
+      "source": "foxbusiness.com"
     },
     "debt": {
       "value": null,
-      "note": "Not established"
+      "asOf": null
     }
   },
   "price": {
-    "last": 2.27,
+    "last": 2.2,
     "changePct": null,
-    "asOf": "2026-11-12",
-    "source": "Motley Fool"
+    "asOf": "2026-12-01",
+    "source": "massive.com"
   },
   "catalysts": [
+    {
+      "date": "2026-12-08",
+      "type": "other",
+      "headline": "Trade-press coverage reported conflicting Q3 figures: revenue roughly flat at $18M (+1.5% YoY) and operating income up 733% to $500,000",
+      "impact": null,
+      "source": "https://leatherbiz.com/News/175944"
+    },
     {
       "date": "2026-11-12",
       "type": "move",
@@ -102,6 +98,13 @@
       "headline": "Tandy Leather reported a sharp turnaround in third-quarter (2026) profitability, per aggregator coverage; specific figures not independently located this session (Q3 2025 a year earlier had shown a $1.4M net loss)",
       "impact": "+10.7% premarket",
       "source": "https://investing.com/news/stock-market-news/premarket-movers-coreweave-nvidia-rally-fossil-tandy-leather-jump-5018694"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $18.5M (+7.3% YoY), operating income $0.6M (+181.9% YoY per company release), net income $0.5M vs net loss $1.4M in Q3 2025; cash fell to $5.7M due to $6.0M Q1 dividend payout, inventory build, a new POS system, and new stores in Waco TX and Charleston SC; 101 total retail stores per the FY2025 10-K",
+      "impact": null,
+      "source": "https://finviz.com/news/420589/tandy-leather-factory-reports-third-quarter-2026-results"
     },
     {
       "date": "2026-11-10",
@@ -139,12 +142,34 @@
     }
   ],
   "conflicts": [
-    "Market cap: Motley Fool $18.60M (2026-11-12) vs Yahoo Finance (SG) $17.78M (2026-10-30) vs Investing.com $20.93M at price $2.555 (~early Oct 2026)",
-    "Q3 FY2026 revenue growth: most sources report $18.5M/+7.3% YoY, but LeatherBiz reports revenue roughly flat at ~$18M/+1.5% YoY for the same quarter",
-    "52-week range: Yahoo Finance (US) lists $2.56-$5.48, above the most recently reported price of $2.27 — likely a stale/uncalculated range rather than a reverse split, since the move is a continued decline to new lows"
+    "Q3 2026 revenue: company release states $18.5M (+7.3% YoY) vs trade press reporting ~$18M, roughly flat (+1.5% YoY) — company figure treated as more reliable",
+    "EPS: Fool $0.02 (TTM) vs TipRanks $1.11 vs Yahoo AU $1.10 vs Google Finance -$0.28 vs Fox Business -$0.20 — recorded verbatim, not averaged or resolved",
+    "Market cap: massive.com $18.1M (2026-12-01) vs Motley Fool $17.86M (undated)",
+    "Shares outstanding: TipRanks 8,143,569 vs Fox Business 8.19M"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -339,12 +364,25 @@
       "from": "daily"
     }
   ],
-  "notes": "Part of the YoY improvement attributed by the company and Zacks to a one-time prior-year distribution-center closure and nonrecurring tariff refunds in the current quarter; growth rate may not be a clean run-rate comparison. Shares outstanding, float, debt, short interest not found as directly-reported figures.",
+  "notes": "Routine quiet re-check; genuine Q3 2026 earnings print is the only substantive update since 2026-12-04, with no major new catalyst.",
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

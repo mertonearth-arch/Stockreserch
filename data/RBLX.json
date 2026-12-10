@@ -8,77 +8,83 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-04T05:32:04.937Z",
+  "lastResearched": "2026-12-10T21:35:42.815Z",
   "fundamentals": {
     "marketCap": {
-      "value": 33440000000,
-      "asOf": "2026-11-20",
-      "source": "Motley Fool"
+      "value": 42400000000,
+      "asOf": "2026-12-07",
+      "note": "computed: 671.33M shares outstanding (Nov 23, 2026 figure) x $63.17 close - not an officially reported market cap"
     },
     "float": {
-      "value": 634930000,
-      "asOf": "~2026-11",
-      "source": "foxbusiness.com"
+      "value": null,
+      "asOf": null,
+      "source": "not established"
     },
     "sharesOutstanding": {
-      "value": 715710000,
-      "asOf": "~2026-11",
-      "source": "foxbusiness.com"
+      "value": 671330000,
+      "asOf": "2026-11-23",
+      "source": "massive.com aggregator"
     },
     "shortInterest": {
-      "value": 24100000,
-      "asOf": "2026-08-31",
-      "note": "Equibles summary: ~24.1M shares short, ~3.4% of float, 1.8 days to cover. A separate, earlier FINRA settlement (2026-04-30) showed ~20.7M shares short, ~2.2 days to cover — treated as the prior data point, not a live conflict, since it's simply an earlier settlement date."
+      "value": null,
+      "asOf": null,
+      "source": "not found"
     },
     "cash": {
-      "value": 6100000000,
-      "asOf": "2026-06-30",
-      "source": "Q2 2026 earnings coverage",
-      "note": "Q3 2026 balance-sheet cash figure not located this pass"
+      "value": null,
+      "asOf": null,
+      "note": "not directly established; Q3 2026 operating cash flow $395M, FCF $364M per earnings summary"
     },
     "debt": {
-      "value": 1009000000,
-      "asOf": "2026-06-30",
-      "note": "long-term debt as of Q2 2026"
+      "value": null,
+      "asOf": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (TTM EPS -$1.37)",
-      "asOf": "2026-11-20"
+      "note": "negative GAAP earnings (net loss)",
+      "asOf": null
     },
-    "eps": [
-      {
-        "period": "TTM (as of 2026-11-20)",
-        "value": -1.37,
-        "basis": "GAAP"
-      }
-    ],
+    "eps": [],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1572000000,
+        "value": 1570000000,
         "yoy": 16
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 16
+      "pct": 16,
+      "note": "bookings (company's preferred engagement metric) fell 12% YoY to $1.697B in the same quarter - revenue and bookings diverged"
     },
     "nextEarnings": {
-      "date": "2027-02-04",
-      "confirmed": false,
-      "note": "third-party estimate, not company-confirmed"
+      "date": null,
+      "confirmed": false
     }
   },
   "price": {
-    "last": 46.72,
-    "changePct": null,
-    "asOf": "2026-11-20",
-    "source": "Motley Fool"
+    "last": 63.17,
+    "changePct": 7.97,
+    "asOf": "2026-12-07",
+    "source": "AAII (price) / GuruFocus & TradingView (changePct); see conflicts - AAII separately reported +5.50%"
   },
   "catalysts": [
+    {
+      "date": "2026-12-07",
+      "type": "other",
+      "headline": "Bank of America issued a double-upgrade on AI growth prospects; stock jumped sharply intraday",
+      "impact": "+7.97% per TradingView/GuruFocus, +5.50% per AAII (conflicting)",
+      "source": "https://proactiveinvestors.com/companies/news/1103081"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "other",
+      "headline": "Roblox preparing to roll out 'Roblox Build' AI creation suite broadly to creators after 70,000+ community test experiences in early preview (approximate date)",
+      "impact": null,
+      "source": "https://www.tikr.com/blog/roblox-soars-7-as-ai-game-builder-hits-the-us-creation-should-live-in-the-3d-world"
+    },
     {
       "date": "2026-11-16",
       "type": "move",
@@ -132,6 +138,13 @@
       "type": "guidance/price reaction",
       "headline": "Shares gapped down from $52.46 (Oct 28 close) to as low as $43.31 premarket (-17.4%) after Roblox guided Q4 2026 bookings to decline 10-15% YoY and gave cautious initial 2026-cycle commentary",
       "source": "https://www.marketbeat.com/instant-alerts/price-roblox-nyse-rblx-shares-gap-down-time-to-sell-2026-10-30/"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $1.57B (+16% YoY), bookings -12% YoY to $1.697B, net loss ~$230M (one source says $227M), adjusted EBITDA $138M; DAUs 138M (-9% YoY), hours ~34B (-15% YoY), average monthly unique payers 30M (-16% YoY); Q4 2026 guidance: revenue $1.47-1.58B, bookings $1.89-2.00B",
+      "impact": "stock initially fell in after-hours trading on the report",
+      "source": "https://gamesbeat.com/roblox-grows-revenues-in-q3-by-16-but-stock-falls-in-after-hours-trading/"
     },
     {
       "date": "2026-10-29",
@@ -196,11 +209,36 @@
     }
   ],
   "conflicts": [
-    "Market cap: MarketScreener FY2026 estimate ~$35.44B at reference price $49.50 vs Motley Fool actual $33.44B as of 2026-11-20 (price $46.72)"
+    "Dec 7 change: +7.97% (TradingView/GuruFocus) vs +5.50% (AAII)",
+    "Q3 2026 net loss: $230M (one earnings summary) vs $227M (MediaPost)",
+    "Q3 2026 hours engaged: ~34B (one summary) vs 29B (Quartr)",
+    "Q3 2026 cost of revenue: $294M vs $318M across sources; developer exchange fees $363M vs $403M"
   ],
   "pendingFilings": [],
-  "notes": "Multiple child-safety-related lawsuits (LA County, Nebraska, Louisiana, Texas, an Indiana federal suit) ongoing, but confirmed dates found fall outside the ~6-month catalyst window, excluded. Float, shares outstanding, short interest, cash, debt not established this pass.",
+  "notes": "Cathie Wood's ARK Invest reportedly trimmed its RBLX position (11,110 shares, ~$716,595) but the trade's date was not confirmed, so it is omitted from catalysts per the no-undated-catalyst rule. Winter school holidays flagged by one analyst piece as a seasonal DAU/engagement tailwind, undated/qualitative, included only as context.",
   "history": [
+    {
+      "date": "2026-12-10",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-04",
       "run": "am",
@@ -558,10 +596,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-04",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-10",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
