@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T05:30:01.315Z",
+  "lastResearched": "2026-12-11T21:24:39.211Z",
   "fundamentals": {
     "marketCap": {
       "value": 3900000,
@@ -95,6 +95,13 @@
       "headline": "Amendment to Articles of Incorporation increasing authorized shares from 20,000,000 to 200,000,000 (approved at the 10/1 annual meeting) became effective — consistent with preparing capacity for the North Immunology merger/PIPE share issuance.",
       "impact": null,
       "source": "SEC 8-K"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "corporate/governance",
+      "headline": "Amended 8-K (8-K/A) disclosed that a proposal to authorize 20 million shares of blank-check preferred stock — originally reported as having passed at the Oct 1, 2026 annual meeting — actually did NOT receive shareholder approval (204,122 votes in favor, short of the majority-of-outstanding-shares threshold by 151,447 votes)",
+      "impact": "Reduces near-term financing flexibility via a preferred-stock vehicle",
+      "source": "https://www.autobound.ai/events/aethlon-medical-sec-8-k-fails-to-secure-shareholder-approval-for-preferred-stock-1e6282c9"
     },
     {
       "date": "2026-10-01",
@@ -220,15 +227,23 @@
     }
   ],
   "conflicts": [
-    "Announcement-day stock surge for the same 9/17/2026 merger news: >385% per one report vs >470% per a second report.",
-    "52-week range: $0.51-$9.50 (as of 11/10/2026) vs $0.51-$9.16 (as of 10/8/2026).",
-    "Price snapshots this period are inconsistent/undated across sources and don't cleanly reconcile with the 12/3 $5.12 close used above."
+    "Filing date for the corrective 8-K/A on the failed preferred-stock proposal: one source dates it 2026-10-05, another dates the same event 2026-12-07 — not reconciled, original SEC filing not independently fetched.",
+    "Market cap: $9.02M (2026-12-02) vs $3.9M already on file (2026-11-10) — implied share counts differ substantially, consistent with ongoing dilution via warrant exercises but not reconciled to one current figure."
   ],
-  "pendingFilings": [
-    "Merger proxy / S-4-type registration statement expected ahead of shareholder vote (not yet located this pass)"
-  ],
-  "notes": "This is the routine re-check flagged in the task context (quiet name, 6 days since last look). No new dated news found beyond the pending North Immunology merger (announced 9/17/2026, status unchanged — no December update located) and routine price movement; genuinely nothing new changed operationally this pass.",
+  "pendingFilings": [],
+  "notes": "Today's -8.7% due-reason traces to the Dec 3 close already on file, not a distinct Dec 11 move. New item this pass is the corrective 8-K/A on the failed preferred-stock vote (filing date disputed). No update on the North Immunology merger beyond the Sept 17 announcement; still targeting a Q1 2027 close.",
   "history": [
+    {
+      "date": "2026-12-11",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "am",
@@ -706,9 +721,12 @@
   },
   "lastPass": {
     "date": "2026-12-11",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

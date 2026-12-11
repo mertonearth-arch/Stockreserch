@@ -1,14 +1,14 @@
 {
   "ticker": "MVST",
   "name": "Microvast Holdings, Inc.",
-  "sector": "Industrials (battery manufacturing / energy storage)",
+  "sector": "Industrials",
   "theme": "EV Battery & Energy Storage",
   "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T05:30:01.319Z",
+  "lastResearched": "2026-12-11T21:24:39.229Z",
   "fundamentals": {
     "marketCap": {
       "value": 166900000,
@@ -44,7 +44,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Negative earnings (Q3 2026 net loss $76.8M).",
+      "note": "Negative earnings (Q3 2026 net loss $76.8M)",
       "asOf": "2026-11-09"
     },
     "eps": [
@@ -62,7 +62,8 @@
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Not announced; Q4/FY2026 report would be expected ~Feb-Mar 2027 based on past cadence"
     },
     "revenue": [
       {
@@ -79,6 +80,13 @@
     "source": "financialcontent.com (NQ:MVST delayed quote)"
   },
   "catalysts": [
+    {
+      "date": "2027-01-31",
+      "type": "debt maturity",
+      "headline": "$41.7M convertible bonds issued by subsidiary Microvast Power Systems (MPS) mature on this date — a true maturity, not an earnings/filing date. Secured by a 12.39% equity pledge in MPS; a 12% default-penalty interest rate applies. A missed payment would be a default/acceleration event with lender enforcement rights against MPS, the company's principal Chinese operating subsidiary.",
+      "impact": "Key near-term solvency catalyst; company disclosed going-concern doubt with its Q3 2026 earnings release (2026-11-09) and said its plans to address that doubt 'cannot be deemed probable'",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001760689/000162828026072310/mvst2026q3ex991earningspre.htm"
+    },
     {
       "date": "2027-01-31",
       "type": "other",
@@ -184,15 +192,23 @@
     }
   ],
   "conflicts": [
-    "Market cap: $110.33M (massive.com) vs $130.42M (financialcontent.com) vs ~$166.9M (derived) — sources undated/mismatched.",
-    "Price: $0.2819 (12/1), $0.377 (12/3), $0.434 (12/4) across different sources within days — high volatility.",
-    "Short-interest days-to-cover: 2.0 (Massive) vs 2.56 (Fintel) for the same reporting date."
+    "No Dec 8-11, 2026 quote located to confirm whether price stabilized after a reported Dec 7 drop to $0.3277 (-24.5%, single-source, unconfirmed by a second source)."
   ],
-  "pendingFilings": [
-    "10-Q for quarter ended 2026-09-30, if not already filed",
-    "Possible liquidity/going-concern disclosures given ~$196M in debt maturing within 12 months per secondary analysis"
-  ],
+  "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-11",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "nextEarnings updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "am",
@@ -497,12 +513,17 @@
       "from": "daily"
     }
   ],
-  "notes": "Law firms reported soliciting shareholders for a securities fraud class action (undated, not listed as a catalyst). Stock down ~50% over the trailing month per massive.com (undated).",
+  "notes": "Convertible-bond maturity date verified as a true maturity/deadline (2027-01-31), consistent with the file.",
   "lastPass": {
     "date": "2026-12-11",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "nextEarnings updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

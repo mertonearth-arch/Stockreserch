@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T05:30:01.301Z",
+  "lastResearched": "2026-12-11T21:24:39.203Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -69,6 +69,20 @@
       "headline": "Next quarterly earnings report expected (date unconfirmed)",
       "impact": "Will be the next scheduled read on cloud/AI infrastructure demand and capex/debt trajectory following the stock's sharp 2026 decline",
       "source": "Aggregator search result (unconfirmed); verify via Oracle investor relations"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "guidance/IR",
+      "headline": "Oracle formally announced (IR \"Sets the Date\" release) that fiscal Q2 FY2027 results will be released Monday 2026-12-14 after market close, with a conference call/webcast at 4:00pm ET",
+      "impact": "Confirms next-earnings date",
+      "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "sector/customer-concentration",
+      "headline": "ORCL fell ~9.4-9.5% to $97.52 (new 52-week low ~$96.66 intraday) after a WSJ report that OpenAI ended November at ~$50B annualized revenue, ~20% below its internal Q4 target; Oracle is under a reported ~$300B/5-year OpenAI compute contract funded substantially with debt. Oracle told CNBC no projects tied to OpenAI commitments have been delayed. Stock now down roughly half from its 2025 peak, on pace for its worst year since 2001.",
+      "impact": "-9.4% to -9.5% on the session; lowest close since May 2023",
+      "source": "https://www.morningstar.com/news/dow-jones/202612046015/oracle-down-over-9-on-pace-for-lowest-close-since-may-2023-data-talk"
     },
     {
       "date": "2026-12-01",
@@ -335,11 +349,24 @@
     }
   ],
   "conflicts": [
-    "This pass's work-list context assumed Oracle reports earnings 2026-12-10 (today); Oracle's own IR page instead confirms the actual next-earnings date is 2026-12-14 — correcting here for the cadence engine rather than fabricating a 'today' earnings catalyst"
+    "Forward P/E: 12.38 (2026-12-06) vs ~17.64 (undated) vs ~17.8x (undated) — not reconciled, likely different as-of dates/EPS bases.",
+    "Market cap: snapshots show both ~$340.5B and ~$419.8B, undated — not reconciled.",
+    "No independently confirmed closing price for 2026-12-09 through 2026-12-11 found this pass; $97.52/-9.44% (2026-12-04) is the most recent reconciled data point."
   ],
   "pendingFilings": [],
-  "notes": "No ORCL-specific catalyst confirmed this pass. Live price and fundamentals not established — WebFetch blocked for all finance hosts, WebSearch budget exhausted before a current quote could be retrieved. Next earnings date corrected to 2026-12-14 (confirmed via Oracle IR), not today as the due-list context assumed.",
+  "notes": "Newly captured: the 2026-12-04 OpenAI-revenue-shortfall-driven selloff (-9.4%), previously missing from the catalyst list. Next earnings date 2026-12-14 independently confirmed via Oracle's own IR announcement.",
   "history": [
+    {
+      "date": "2026-12-11",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "am",
@@ -797,9 +824,12 @@
   },
   "lastPass": {
     "date": "2026-12-11",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

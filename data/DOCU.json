@@ -8,7 +8,7 @@
   "addedOn": "2026-12-04",
   "addedReason": "Reported Q3 FY2027 results after close 2026-12-03; one of the day's top gainers in StockTitan's 2026-12-04 live recap (+16.15% intraday).",
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T05:30:01.306Z",
+  "lastResearched": "2026-12-11T21:24:39.212Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -44,17 +44,28 @@
       "note": "not established this pass",
       "asOf": null
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "Q3 FY2027",
+        "value": 0.57,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "Q3 FY2027",
+        "value": 1.25,
+        "basis": "non-GAAP adjusted (beat $1.18 consensus)"
+      }
+    ],
     "revenue": [],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
-      "pct": null,
-      "note": "beat-and-raise reported but exact figures not confirmed this pass"
+      "pct": 9.6
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Q4 FY2027 (quarter ending 2027-01-31) report date not yet announced"
     }
   },
   "price": {
@@ -64,6 +75,19 @@
     "source": "WebSearch synthesis; context's +16.15% figure approximately corroborated (~+15%)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-04",
+      "type": "price reaction",
+      "headline": "Shares surged in the first full session after the Q3 FY2027 beat-and-raise, closing at $88.28 vs a $76.72 prior close",
+      "impact": "+15.07% to $88.28",
+      "source": "StockTwits/aggregator via WebSearch"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "earnings",
+      "headline": "DocuSign reported Q3 FY2027 results (quarter ended 2026-10-31) after close: revenue $896.9M (+9.6% YoY, beat ~$889M consensus); non-GAAP EPS $1.25 (beat $1.18 est.); GAAP diluted EPS $0.57, GAAP net income $110.6M; non-GAAP operating margin 33.4%; free cash flow $330.7M (37% margin); customers with >$300K ACV grew 15% YoY to 1,336; raised FY2027 revenue guidance to $3.513-3.515B (from $3.499-3.507B); issued Q4 FY2027 revenue guidance of $910-912M",
+      "source": "Aggregated via WebSearch (finviz, 247wallst, rttnews coverage of the release)"
+    },
     {
       "date": "2026-12-03",
       "type": "earnings",
@@ -78,9 +102,26 @@
       "source": "https://www.docusign.com/company/news-center/docusign-to-announce-third-quarter-fiscal-2027-financial-results-on-december-3-2026"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap: ~$16.5B (2026-12-04) vs ~$16.30B (undated) — not reconciled.",
+    "Shares outstanding: 186.9M (2026-12-04) vs 190.94M (stale) vs 185.27M (stale) — not reconciled."
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-11",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "am",
@@ -125,10 +166,16 @@
   ],
   "lastPass": {
     "date": "2026-12-11",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   },
-  "notes": "Q3 FY2027 earnings beat-and-raise (reported 2026-12-03 after close) is the confirmed driver of the move. Exact EPS/revenue figures, market cap, and share count not established this pass — WebFetch blocked for all finance hosts, WebSearch budget exhausted."
+  "notes": "Confirms the +15% due-reason is the Dec 3 after-close Q3 FY2027 beat-and-raise, with the price reaction landing in the Dec 4 session — already on file conceptually, now filled in with full financial detail. No new Dec-11-specific catalyst found."
 }
