@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Greatness atlas</title>
+<meta name="claude:search" content="An interactive network map of exceptional people since 1900 across science, mathematics, investing, business, the arts, sport and statecraft, showing who trained, influenced or worked with whom. Click a person to read their method, psychology, shadow side and connections, or click a principle to see it recur across fields. Looks like a newspaper graphics page with a coloured dot network. Also: knowledge graph, influence map, lineage tree, mentor network.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffe3dc,#1c1512);--ink:light-dark(#1a1817,#f3ece9);--mute:light-dark(#5d5250,#b3a7a3);
+--surf:light-dark(#ffffff,#191919);--line:light-dark(rgba(26,24,23,.14),rgba(255,255,255,.12));
+--teal:light-dark(#0d7680,#3fb6bf);--claret:light-dark(#990f3d,#ff6f93);
+--c0:light-dark(#257de0,#338ced);--c1:light-dark(#f47230,#e76624);--c2:light-dark(#00b894,#00a888);--c3:light-dark(#f2a600,#d28e05);
+--c4:light-dark(#ee7fac,#e24d8b);--c5:light-dark(#008a17,#0aac23);--c6:light-dark(#6a4ce2,#9887ef);--c7:light-dark(#ec4647,#eb6263);
+--sc:light-dark(#4a4240,#cfc6c3);--edge:light-dark(rgba(26,24,23,.22),rgba(240,230,226,.2))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,44px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(30px,4vw,46px);line-height:1.05;margin:0 0 10px;max-width:24ch;letter-spacing:-.01em}
+h2{font-weight:800;font-size:clamp(24px,3vw,34px);line-height:1.1;margin:0 0 14px}
+.dek{max-width:68ch;margin:0;color:var(--mute);font-size:17px}
+.top{padding-bottom:14px}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),max-content));gap:10px 34px;margin-top:14px}
+.figs div{display:flex;flex-direction:column}
+.figs b{font-weight:800;font-size:clamp(24px,2.6vw,32px);line-height:1}
+.figs span{font-size:13px;color:var(--mute);max-width:22ch}
+.ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+input,button{font:inherit;color:inherit}
+#q{font-size:16px;min-height:44px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surf);flex:1 1 220px;max-width:360px}
+button{min-height:44px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surf);cursor:pointer}
+button:focus-visible,input:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+button[aria-pressed=false]{opacity:.45;text-decoration:line-through}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:14px}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;display:inline-block}
+.dia{width:10px;height:10px;transform:rotate(45deg);flex:none;display:inline-block;background:var(--sc)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr);gap:14px}
+@media(min-width:900px){.stage{grid-template-columns:minmax(0,2.1fr) minmax(0,1fr)}}
+.graph{position:relative;background:var(--surf);border-radius:12px;border:1px solid var(--line);overflow:hidden}
+svg#g{display:block;width:100%;height:clamp(380px,64vh,740px);touch-action:none;cursor:grab;user-select:none}
+svg#g.drag{cursor:grabbing}
+.e{stroke:var(--edge);stroke-width:1;vector-effect:non-scaling-stroke}
+.t-member{stroke-dasharray:2 3}
+.t-rival,.t-counter{stroke:var(--claret);stroke-dasharray:6 3;opacity:.55}
+.t-parallel{stroke-dasharray:1 4}
+.n{stroke:var(--surf);stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:pointer}
+.sc{fill:var(--sc)}
+.g0{fill:var(--c0)}.g1{fill:var(--c1)}.g2{fill:var(--c2)}.g3{fill:var(--c3)}.g4{fill:var(--c4)}.g5{fill:var(--c5)}.g6{fill:var(--c6)}.g7{fill:var(--c7)}
+.l{fill:var(--ink);text-anchor:middle;paint-order:stroke;stroke:var(--surf);stroke-width:3px;stroke-linejoin:round;pointer-events:none;display:none;font-weight:600}
+.l.v{display:inline}
+.dim .n:not(.on),.dim .e:not(.on){opacity:.12}
+.dim .l:not(.on){display:none}
+.dim .l.on{display:inline}
+.e.on{stroke:var(--teal);opacity:1;stroke-width:2}
+.e.on.t-rival,.e.on.t-counter{stroke:var(--claret)}
+.n.sel{stroke:var(--teal);stroke-width:3.5}
+.h{display:none!important}
+.zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:44px;padding:0;border-radius:10px;font-weight:800;font-size:20px}
+#tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--surf);padding:4px 9px;border-radius:6px;font-size:13px;display:none;white-space:nowrap}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);padding:8px 12px;border-top:1px solid var(--line)}
+.legend i{display:inline-block;width:26px;height:0;border-top:2px solid var(--mute);vertical-align:middle;margin-right:6px}
+aside{background:var(--surf);border-radius:12px;border:1px solid var(--line);padding:16px 18px;max-height:clamp(380px,72vh,800px);overflow:auto}
+aside h3{font-size:24px;font-weight:800;line-height:1.1;margin:0 0 4px}
+aside .meta{color:var(--mute);font-size:14px;margin-bottom:10px}
+aside dl{margin:0}aside dt{font-weight:800;font-size:14px;margin-top:10px}aside dd{margin:2px 0 0}
+aside ul{list-style:none;padding:0;margin:6px 0 0}
+aside li{margin:4px 0}
+.lk{all:unset;cursor:pointer;color:var(--teal);font-weight:600;min-height:28px;display:inline}
+.lk:focus-visible{outline:3px solid var(--teal)}
+.rel{color:var(--mute);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.tags button{min-height:34px;font-size:13px;padding:3px 10px}
+.surp{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:10px}
+.surp button{border-radius:10px;text-align:left;padding:12px 14px;line-height:1.35;min-height:64px}
+.surp button b{display:block;font-weight:800}
+.surp button span{font-size:14px;color:var(--mute)}
+.bars{display:grid;gap:6px;max-width:900px}
+.bar{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr) 2.5em;gap:10px;align-items:center;font-size:15px}
+.bar .tr{height:14px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar .fl{height:100%;border-radius:4px;background:var(--teal)}
+.bar .fl.p{background:var(--sc)}
+.bar em{font-style:normal;font-weight:800;text-align:right}
+.eq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}
+.eq div{background:var(--surf);border-radius:10px;padding:14px;border:1px solid var(--line)}
+.eq b{font-size:30px;font-weight:800;color:var(--teal);line-height:1}
+.eq h4{margin:6px 0 4px;font-size:16px}.eq p{margin:0;font-size:14px;color:var(--mute)}
+.formula{font-size:clamp(20px,2.6vw,28px);font-weight:800;margin:0 0 14px}
+table{border-collapse:collapse;width:100%;font-size:14px;background:var(--surf)}
+th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.scroll{overflow-x:auto}
+summary{cursor:pointer;font-weight:800;min-height:44px;display:flex;align-items:center}
+footer{color:var(--mute);font-size:14px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}.bar{grid-template-columns:minmax(0,9em) minmax(0,1fr) 2.2em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+<h1>Greatness travels through hubs, not lone geniuses</h1>
+<p class="dek">A map of who trained, funded, influenced and fought whom among exceptional people since 1900. Half of the ten best-connected nodes are scenes and institutions, not individuals, and the typical person here has just two documented links. Click anyone to see their method, psychology, shadow side and connections.</p>
+<div class="figs">
+<div><b>__NPEOPLE__</b><span>people</span></div>
+<div><b>__NEDGES__</b><span>documented connections</span></div>
+<div><b>__NSCENES__</b><span>scenes and institutions</span></div>
+<div><b>48 of 92</b><span>US Nobel laureates who had worked under older laureates (Zuckerman, 1977)</span></div>
+</div>
+</div></header>
+
+<main class="band" style="padding-top:8px"><div class="wrap">
+<div class="ctl">
+<label for="q" style="position:absolute;left:-9999px">Find a person or scene</label>
+<input id="q" list="names" placeholder="Find a person or scene" autocomplete="off">
+<datalist id="names"></datalist>
+<button id="reset" type="button">Clear selection</button>
+</div>
+<div class="chips" id="groups" aria-label="Domains (tap to show or hide)"></div>
+<div class="stage">
+<div class="graph">
+<svg id="g" viewBox="0 0 1000 720" preserveAspectRatio="xMidYMid meet" aria-label="Network of people and institutions; colour shows domain, diamonds are scenes and institutions"></svg>
+<div class="zoom"><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button><button type="button" id="zr" aria-label="Reset view" style="font-size:14px">fit</button></div>
+<div id="tip"></div>
+<div class="legend"><span><i></i>trained or influenced</span><span><i style="border-top-style:dotted"></i>member of a scene</span><span><i style="border-top:2px dashed var(--claret)"></i>rival or counterexample</span><span><span class="dia" style="margin-right:6px;vertical-align:middle"></span>scene or institution</span><span>Drag to pan, scroll or use + to zoom</span></div>
+</div>
+<aside id="panel" aria-live="polite"></aside>
+</div>
+<h2 style="font-size:20px;margin:18px 0 4px">Principles: the same idea under different names</h2>
+<p class="dek" style="font-size:15px">Click one to light up everyone who used it. The ones that recur across many unrelated fields are the strongest candidates for general laws.</p>
+<div class="chips" id="principles"></div>
+</div></main>
+
+<section class="band"><div class="wrap">
+<h2>Ten connections most people miss</h2>
+<div class="surp" id="surp"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>Half the biggest hubs are scenes, not people</h2>
+<p class="dek" style="margin-bottom:14px">Direct connections in this atlas: scenes and institutions in grey, individuals in teal. These counts reflect what was curated, so read them as a pattern, not a measurement.</p>
+<div class="bars" id="hubs"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>The model behind the map</h2>
+<p class="formula">Impact ≈ G × R × E × A × T × S × luck</p>
+<div class="eq">
+<div><b>G</b><h4>Gifts and fit</h4><p>Ability, energy, temperament, era. Pick the game where your profile is the scarce factor.</p></div>
+<div><b>R</b><h4>Rate of learning</h4><p>Deliberate practice with valid feedback and a lineage. Experience without feedback doesn't compound.</p></div>
+<div><b>E</b><h4>Edge and aim</h4><p>Important × tractable now × your advantage × non-consensus. A zero anywhere kills it.</p></div>
+<div><b>A</b><h4>Attempts</h4><p>Hits scale with feedback-bearing tries. Explore, then exploit: the pattern before hot streaks.</p></div>
+<div><b>T</b><h4>Torque</h4><p>Partners, institutions, scenes, capital, code, media. The hubs in the map above.</p></div>
+<div><b>S</b><h4>Survival</h4><p>Your best work arrives at a random time. Avoid ruin and stay in the game.</p></div>
+<div><b>ε</b><h4>Luck</h4><p>Large, and amplified by networks. Raise exposure to the kinds you can earn: motion, preparation, a unique mix.</p></div>
+</div>
+<p class="dek" style="margin-top:14px">Multiplicative because the evidence says so: Shockley (1957), Lykken (1992), Simonton (1999), with Inamori and Munger reaching the same structure separately. The full ten-chapter atlas with sources, counterexamples and protocols lives in the repository's <code>greatness/</code> folder.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<details><summary>Table view: every person and scene</summary>
+<div class="scroll"><table class="stack" id="tbl"><thead><tr><th>Name</th><th>Years</th><th>Domain</th><th>Type</th><th>Links</th></tr></thead><tbody></tbody></table></div>
+</details>
+</div></section>
+
+<footer class="band"><div class="wrap">
+Connections are curated from biographies and published studies. A missing line means the link wasn't documented here, not that there was no influence. The roster over-represents the famous and the recognized: survivorship is built in, so read the shadow and counterexample notes as carefully as the methods.
+</div></footer>
+
+<script>
+{
+const D = /*__DATA__*/null;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const byId = new Map(D.nodes.map(n => [n.id, n]));
+const nbr = new Map(D.nodes.map(n => [n.id, []]));
+D.edges.forEach(e => { nbr.get(e.s).push({id: e.t, e, out: true}); nbr.get(e.t).push({id: e.s, e, out: false}); });
+const VERB = {mentor:['trained','trained by'], influence:['influenced','influenced by'], collab:['worked with','worked with'], member:['member of','includes'], rival:['rival of','rival of'], studied:['studied','studied by'], counter:['counterexample to','counterexample from'], family:['parent of','child of'], parallel:['parallel to','parallel to']};
+const rad = n => n.kind === 'scene' ? 6.5 : 2.6 + Math.sqrt(n.deg) * 1.5;
+const svg = document.getElementById('g');
+const panel = document.getElementById('panel');
+const tip = document.getElementById('tip');
+
+const shortOf = n => {
+  if (n.kind === 'scene' || n.name.includes('&') || !n.name.includes(' ')) return n.name;
+  const parts = n.name.replace(/,? Jr\.?$/, '').replace(/ \(.*\)$/, '').split(' ');
+  return parts[parts.length - 1];
+};
+const sc = new Map();
+D.nodes.forEach(n => { const s = shortOf(n); sc.set(s, (sc.get(s) || 0) + 1); });
+const label = n => { const s = shortOf(n); return sc.get(s) > 1 ? n.name : s; };
+
+const eS = D.edges.map((e, i) => { const a = byId.get(e.s), b = byId.get(e.t); return `<line class="e t-${e.type}" data-i="${i}" x1="${a.x}" y1="${a.y}" x2="${b.x}" y2="${b.y}"/>`; }).join('');
+const nS = D.nodes.map(n => { const r = rad(n); return n.kind === 'scene'
+  ? `<rect class="n sc" data-id="${esc(n.id)}" x="${n.x - r}" y="${n.y - r}" width="${2 * r}" height="${2 * r}" rx="1.5" transform="rotate(45 ${n.x} ${n.y})"/>`
+  : `<circle class="n g${n.group}" data-id="${esc(n.id)}" cx="${n.x}" cy="${n.y}" r="${r}"/>`; }).join('');
+const lS = D.nodes.map(n => `<text class="l" data-id="${esc(n.id)}" x="${n.x}" y="${n.y - rad(n) - 3}">${esc(label(n))}</text>`).join('');
+svg.innerHTML = `<g id="vp"><g>${eS}</g><g>${nS}</g><g>${lS}</g></g>`;
+const vp = svg.querySelector('#vp');
+const nodeEl = new Map([...svg.querySelectorAll('.n')].map(el => [el.dataset.id, el]));
+const labEl = new Map([...svg.querySelectorAll('.l')].map(el => [el.dataset.id, el]));
+const edgeEl = [...svg.querySelectorAll('.e')];
+
+let view = {x: 0, y: 0, k: 1};
+const hidden = new Set();
+let focus = null;
+
+const thr = k => k < 1.3 ? 6 : k < 2 ? 4 : k < 3.2 ? 2 : 0;
+function applyView() {
+  vp.setAttribute('transform', `translate(${view.x} ${view.y}) scale(${view.k})`);
+  const t = thr(view.k), fs = 12 / Math.sqrt(view.k);
+  labEl.forEach((el, id) => {
+    const n = byId.get(id);
+    el.style.fontSize = fs + 'px';
+    el.setAttribute('y', n.y - rad(n) - 3 / view.k);
+    el.classList.toggle('v', n.deg >= t && !hidden.has(groupKey(n)));
+  });
+}
+const groupKey = n => n.kind === 'scene' ? 'scene' : 'g' + n.group;
+function applyHidden() {
+  nodeEl.forEach((el, id) => el.classList.toggle('h', hidden.has(groupKey(byId.get(id)))));
+  labEl.forEach((el, id) => el.classList.toggle('h', hidden.has(groupKey(byId.get(id)))));
+  edgeEl.forEach(el => { const e = D.edges[+el.dataset.i]; el.classList.toggle('h', hidden.has(groupKey(byId.get(e.s))) || hidden.has(groupKey(byId.get(e.t)))); });
+  applyView();
+}
+function setFocus(ids, edgesOn, selId) {
+  focus = ids;
+  svg.classList.toggle('dim', !!ids);
+  nodeEl.forEach((el, id) => { el.classList.toggle('on', !!ids && ids.has(id)); el.classList.toggle('sel', id === selId); });
+  labEl.forEach((el, id) => el.classList.toggle('on', !!ids && ids.has(id)));
+  edgeEl.forEach((el, i) => el.classList.toggle('on', !!edgesOn && edgesOn.has(i)));
+}
+const dotFor = n => n.kind === 'scene' ? '<span class="dia"></span>' : `<span class="dot" style="background:var(--c${n.group})"></span>`;
+const link = id => `<button class="lk" type="button" data-go="${esc(id)}">${esc(byId.get(id).name)}</button>`;
+
+function select(id, center) {
+  const n = byId.get(id); if (!n) return;
+  const ids = new Set([id]); const es = new Set();
+  nbr.get(id).forEach(o => { ids.add(o.id); es.add(D.edges.indexOf(o.e)); });
+  setFocus(ids, es, id);
+  const arch = n.arch ? n.arch.split('/').map(a => D.archetypes[a] || a).join(' / ') : '';
+  const rels = nbr.get(id).slice().sort((a, b) => byId.get(a.id).name.localeCompare(byId.get(b.id).name))
+    .map(o => `<li>${dotFor(byId.get(o.id))} <span class="rel">${esc(VERB[o.e.type][o.out ? 0 : 1])}</span> ${link(o.id)}${o.e.label ? ` <span class="rel">· ${esc(o.e.label)}</span>` : ''}</li>`).join('');
+  const tags = (n.tags || []).map(t => `<button type="button" data-pr="${esc(t)}">${esc(D.principles[t])}</button>`).join('');
+  panel.innerHTML = `<h3>${esc(n.name)}</h3><div class="meta">${dotFor(n)} ${esc(n.kind === 'scene' ? 'Scene or institution' : n.domain)} · ${esc(n.years)}${arch ? ' · ' + esc(arch) : ''}</div>
+  <dl>${n.method ? `<dt>${n.kind === 'scene' ? 'What happened there' : 'Method'}</dt><dd>${esc(n.method)}</dd>` : ''}
+  ${n.psyche && n.psyche !== '—' ? `<dt>Psychology</dt><dd>${esc(n.psyche)}</dd>` : ''}
+  ${n.shadow && n.shadow !== '—' ? `<dt>Shadow or counterexample</dt><dd>${esc(n.shadow)}</dd>` : ''}
+  ${tags ? `<dt>Principles</dt><dd class="tags">${tags}</dd>` : ''}
+  <dt>Connections (${nbr.get(id).length})</dt><dd><ul>${rels || '<li class="rel">None documented yet</li>'}</ul></dd></dl>`;
+  if (center) centerOn([n], 2.2);
+}
+function selectPrinciple(t) {
+  const ppl = D.nodes.filter(n => (n.tags || []).includes(t));
+  const ids = new Set(ppl.map(n => n.id));
+  const es = new Set(); D.edges.forEach((e, i) => { if (ids.has(e.s) && ids.has(e.t)) es.add(i); });
+  setFocus(ids, es, null);
+  const counts = D.groups.map((g, i) => [g, i, ppl.filter(n => n.group === i).length]);
+  const mx = Math.max(1, ...counts.map(c => c[2]));
+  const nG = counts.filter(c => c[2] > 0).length;
+  panel.innerHTML = `<h3>${esc(D.principles[t])}</h3><div class="meta">${ppl.length} people in ${nG} of 8 domains</div>
+  <div class="bars" style="gap:4px">${counts.map(c => `<div class="bar" style="grid-template-columns:minmax(0,10em) minmax(0,1fr) 2em;font-size:14px"><span>${esc(c[0])}</span><div class="tr"><div class="fl" style="width:${c[2] / mx * 100}%;background:var(--c${c[1]})"></div></div><em>${c[2]}</em></div>`).join('')}</div>
+  <dl><dt>Who</dt><dd><ul>${ppl.sort((a, b) => a.group - b.group || a.name.localeCompare(b.name)).map(n => `<li>${dotFor(n)} ${link(n.id)} <span class="rel">· ${esc(n.domain)}</span></li>`).join('')}</ul></dd></dl>`;
+  centerOn(ppl, 1);
+}
+function selectSet(title, list) {
+  const ids = new Set(list); const es = new Set();
+  D.edges.forEach((e, i) => { if (ids.has(e.s) && ids.has(e.t)) es.add(i); });
+  setFocus(ids, es, null);
+  const rows = [...es].map(i => D.edges[i]).map(e => `<li>${link(e.s)} <span class="rel">${esc(VERB[e.type][0])}</span> ${link(e.t)}${e.label ? ` <span class="rel">· ${esc(e.label)}</span>` : ''}</li>`).join('');
+  panel.innerHTML = `<h3>${esc(title)}</h3><div class="meta">${list.length} nodes · ${es.size} links</div><dl><dt>The chain</dt><dd><ul>${rows}</ul></dd></dl>`;
+  centerOn(list.map(i => byId.get(i)), 1.6);
+  document.querySelector('.graph').scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+}
+function centerOn(ns, kWant) {
+  if (!ns.length) return;
+  const xs = ns.map(n => n.x), ys = ns.map(n => n.y);
+  const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+  const k = Math.max(1, Math.min(kWant, 900 / Math.max(80, x1 - x0), 640 / Math.max(80, y1 - y0)));
+  view.k = k; view.x = 500 - k * (x0 + x1) / 2; view.y = 360 - k * (y0 + y1) / 2;
+  applyView();
+}
+function clearAll() { setFocus(null, null, null); view = {x: 0, y: 0, k: 1}; applyView(); intro(); }
+function intro() {
+  panel.innerHTML = `<h3>Start anywhere</h3><div class="meta">Click a dot, search a name, or pick a principle below.</div>
+  <dl><dt>Try</dt><dd><ul>${['shannon','s_budapest','buffett','gandhi','hinton','picasso','s_bell','botvinnik'].map(id => `<li>${dotFor(byId.get(id))} ${link(id)}</li>`).join('')}</ul></dd></dl>`;
+}
+
+// chips
+const gWrap = document.getElementById('groups');
+gWrap.innerHTML = D.groups.map((g, i) => `<button type="button" class="chip" aria-pressed="true" data-g="g${i}"><span class="dot" style="background:var(--c${i})"></span>${esc(g)}</button>`).join('') +
+  `<button type="button" class="chip" aria-pressed="true" data-g="scene"><span class="dia"></span>Scenes and institutions</button>`;
+gWrap.addEventListener('click', ev => { const b = ev.target.closest('button'); if (!b) return; const k = b.dataset.g;
+  if (hidden.has(k)) hidden.delete(k); else hidden.add(k); b.setAttribute('aria-pressed', hidden.has(k) ? 'false' : 'true'); applyHidden(); });
+document.getElementById('principles').innerHTML = Object.entries(D.principles).map(([k, v]) => {
+  const c = D.nodes.filter(n => (n.tags || []).includes(k)).length; return `<button type="button" data-pr="${esc(k)}">${esc(v)} · ${c}</button>`; }).join('');
+document.getElementById('surp').innerHTML = D.surprises.map((s, i) => `<button type="button" data-s="${i}"><b>${esc(s.title)}</b><span>${s.ids.map(id => esc(label(byId.get(id)))).join(' → ')}</span></button>`).join('');
+const hubMax = Math.max(...D.hubs.map(h => h.deg));
+document.getElementById('hubs').innerHTML = D.hubs.slice(0, 14).map(h => { const n = byId.get(h.id);
+  return `<div class="bar"><button class="lk" type="button" data-go="${esc(h.id)}" style="text-align:left">${esc(n.name)}</button><div class="tr"><div class="fl${n.kind === 'scene' ? ' p' : ''}" style="width:${h.deg / hubMax * 100}%"></div></div><em>${h.deg}</em></div>`; }).join('');
+document.getElementById('names').innerHTML = D.nodes.map(n => `<option value="${esc(n.name)}">`).join('');
+document.querySelector('#tbl tbody').innerHTML = D.nodes.slice().sort((a, b) => a.name.localeCompare(b.name)).map(n =>
+  `<tr><td><button class="lk" type="button" data-go="${esc(n.id)}">${esc(n.name)}</button></td><td>${esc(n.years)}</td><td>${esc(n.kind === 'scene' ? 'Scene or institution' : n.domain)}</td><td>${esc(n.arch ? n.arch.split('/').map(a => D.archetypes[a] || a).join(' / ') : '')}</td><td>${n.deg}</td></tr>`).join('');
+
+// delegated clicks
+document.addEventListener('click', ev => {
+  const go = ev.target.closest('[data-go]'); if (go) { select(go.dataset.go, true); if (!go.closest('aside')) document.querySelector('.graph').scrollIntoView({block: 'nearest'}); return; }
+  const pr = ev.target.closest('[data-pr]'); if (pr) { selectPrinciple(pr.dataset.pr); return; }
+  const s = ev.target.closest('[data-s]'); if (s) { const x = D.surprises[+s.dataset.s]; selectSet(x.title, x.ids); }
+});
+document.getElementById('reset').addEventListener('click', clearAll);
+const q = document.getElementById('q');
+const find = () => { const v = q.value.trim().toLowerCase(); if (!v) return;
+  const n = D.nodes.find(n => n.name.toLowerCase() === v) || D.nodes.find(n => n.name.toLowerCase().includes(v)); if (n) select(n.id, true); };
+q.addEventListener('change', find);
+q.addEventListener('keydown', ev => { if (ev.key === 'Enter') find(); });
+
+// pan / zoom
+const scaleNow = () => Math.min(svg.clientWidth / 1000, svg.clientHeight / 720) || 1;
+const toVB = (cx, cy) => { const r = svg.getBoundingClientRect(), s = scaleNow();
+  return [(cx - r.left - (r.width - 1000 * s) / 2) / s, (cy - r.top - (r.height - 720 * s) / 2) / s]; };
+function zoomAt(px, py, f) { const k2 = Math.max(0.8, Math.min(9, view.k * f)); view.x = px - (px - view.x) * k2 / view.k; view.y = py - (py - view.y) * k2 / view.k; view.k = k2; applyView(); }
+svg.addEventListener('wheel', ev => { ev.preventDefault(); const [px, py] = toVB(ev.clientX, ev.clientY); zoomAt(px, py, Math.exp(-ev.deltaY * 0.0015)); }, {passive: false});
+document.getElementById('zi').addEventListener('click', () => zoomAt(500, 360, 1.5));
+document.getElementById('zo').addEventListener('click', () => zoomAt(500, 360, 1 / 1.5));
+document.getElementById('zr').addEventListener('click', () => { view = {x: 0, y: 0, k: 1}; applyView(); });
+const ptrs = new Map(); let moved = 0, pinch0 = null;
+svg.addEventListener('pointerdown', ev => { ptrs.set(ev.pointerId, [ev.clientX, ev.clientY]); moved = 0; svg.setPointerCapture(ev.pointerId); svg.classList.add('drag');
+  if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch0 = Math.hypot(a[0] - b[0], a[1] - b[1]); } });
+svg.addEventListener('pointermove', ev => {
+  if (!ptrs.has(ev.pointerId)) { const el = ev.target.closest('.n');
+    if (el) { const n = byId.get(el.dataset.id); const r = svg.parentNode.getBoundingClientRect(); tip.textContent = `${n.name} · ${n.kind === 'scene' ? 'scene' : n.domain}`; tip.style.display = 'block';
+      tip.style.left = Math.min(ev.clientX - r.left + 12, r.width - tip.offsetWidth - 6) + 'px'; tip.style.top = (ev.clientY - r.top + 14) + 'px'; } else tip.style.display = 'none'; return; }
+  const prev = ptrs.get(ev.pointerId); ptrs.set(ev.pointerId, [ev.clientX, ev.clientY]);
+  if (ptrs.size === 2 && pinch0) { const [a, b] = [...ptrs.values()]; const d = Math.hypot(a[0] - b[0], a[1] - b[1]);
+    const [px, py] = toVB((a[0] + b[0]) / 2, (a[1] + b[1]) / 2); zoomAt(px, py, d / pinch0); pinch0 = d; moved += 10; return; }
+  const s = scaleNow(); const dx = ev.clientX - prev[0], dy = ev.clientY - prev[1]; moved += Math.abs(dx) + Math.abs(dy);
+  view.x += dx / s; view.y += dy / s; applyView(); });
+const up = ev => { ptrs.delete(ev.pointerId); if (ptrs.size < 2) pinch0 = null; if (!ptrs.size) svg.classList.remove('drag');
+  if (ev.type === 'pointerup' && moved < 6) { const el = document.elementFromPoint(ev.clientX, ev.clientY)?.closest?.('.n'); if (el) select(el.dataset.id, false); } };
+svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+svg.addEventListener('pointerleave', () => { tip.style.display = 'none'; });
+
+applyView();
+intro();
+}
+</script>
+</body>
+</html>
