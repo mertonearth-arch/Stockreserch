@@ -28,6 +28,8 @@ Score each multiplier from 0 to 10, **with evidence**. Write down *one fact* tha
 - **Geometric mean** = (G×R×E×A×T×S)^(1/6). This is your "GREATS index." Track the trend, not the level.
 - **Binding constraint** = your lowest score. **For the next 90 days, put most of your improvement effort here.** (Liebig and Goldratt: the minimum governs.)
 - **Zero check:** is anything ≤ 2? That's an emergency. Multiplication means it is suppressing everything else.
+- **Ψ is not in the mean. It's a sign check.** If the honest answer is that your methods or values are going negative (cutting ethical corners, fudging the decision journal, lying to yourself about results), fix that first. No score on the other six compensates (Inamori's point).
+- **This index is self-reported and unvalidated.** Nobody has shown that it predicts anything. Its only use is to make you name your weakest factor with evidence, and to compare you with yourself over time.
 
 ### Worked example (hypothetical)
 *A 34-year-old analyst:* G 7, R 4, E 5, A 6, T 3, S 8.
@@ -129,7 +131,7 @@ Importance (1-10): If it works, does it matter a lot? Why?
 Tractability-now (1-10): What new tool/data/angle/timing makes this attackable NOW?
 Unfair advantage (1-10): What combination do I have that few others do?
 Non-consensus (1-10): What do most smart people believe that I think is wrong? Why?
-Edge = I × T × U × N  (max 10,000)
+Edge = I × Tr × U × N  (max 10,000)
 Any factor ≤ 2? → Kill or re-aim.
 Kill criteria (written now, before I'm invested):
   1.
@@ -223,7 +225,7 @@ Then repeat, deliberately alternating explore and exploit years or quarters.
 2. **Don't copy cruelty as if it were a cause.** Jobs, Shockley, Ford: their cruelty was a tax on their results, not a source of them.
 3. **Don't copy all-in bets without the survivorship correction.** For every Musk in 2008, many founders went to zero quietly.
 4. **Don't copy early specialization in a wicked domain.** Woods is a golf strategy, not a life strategy.
-5. **Don't copy extreme hours past the point where depth turns into exhaustion.** About 4 hours a day of real deep work is the evidence-based ceiling for most people.
+5. **Don't copy extreme hours past the point where depth turns into exhaustion.** About 4 hours a day is the ceiling Ericsson observed for intense deliberate practice among elite violinists. It's a sensible default, not a measured law for every kind of work.
 6. **Don't copy their routines' specifics.** Copy the *principle*: a protected, consistent, triggered block.
 7. **Don't copy contrarianism as an identity.** Being non-consensus is necessary for outsized wins and is also the most common route to being wrong.
 8. **Don't copy self-reported methods uncritically.** Memoirs are PR. (Jordan's invented slights; Watson's account of Franklin.)

@@ -1,6 +1,6 @@
 # The Greatness Atlas: methods and psychology of exceptional people since 1900, with the dots connected
 
-A framework built from about 240 people (scientists, investors, founders, artists, athletes, statesmen and the researchers who studied them), 30 scenes and institutions, and 309 documented connections between them. Every claim carries an evidence grade, and every rule comes with counterexamples.
+A framework built from 241 people (scientists, investors, founders, artists, athletes, statesmen and the researchers who studied them) and 30 scenes and institutions. They are joined by 202 documented links, plus 97 scene memberships and 28 analogies that are kept separate because they are my constructions, not history. Every claim carries an evidence grade, and every rule comes with counterexamples.
 
 **Start here:** [`atlas.html`](atlas.html), the interactive map: search anyone, filter by domain, click a principle to light up everyone who used it, follow "ten connections most people miss". Download and open it locally; GitHub shows HTML as source.
 
@@ -10,7 +10,7 @@ A framework built from about 240 people (scientists, investors, founders, artist
 
 1. **Most of what is sold as "the secrets of great people" is survivorship plus PR.** For every Jobs who ignored the critics there are thousands who ignored them and were simply wrong. We never meet them. The famous "laws" (10,000 hours, grit, growth mindset, the marshmallow test, ego depletion, learning styles, birth order) are either much weaker than advertised or failed to replicate. See [Chapter 1](01-premise-and-evidence.md).
 2. **What survives is structural, not inspirational:** output is multiplicative and heavy-tailed; ability matters even at the top; practice matters mostly in "kind" domains with fast, honest feedback; the number of real attempts predicts the number of hits; the timing of your best work is close to random, so *staying in the game* is a skill; luck is large and networks amplify it.
-3. **Greatness travels through hubs, not lone geniuses.** In the network, **five of the ten best-connected nodes are scenes or institutions** (Budapest's gymnasia, Solvay, Paris, Bell Labs, Los Alamos), not individuals. The median person has only 2 documented links. "Scenes and teams" is the only principle found in all 8 domain groups. See [Chapter 5](05-connecting-the-dots.md).
+3. **Scenes and lineages matter, but this map can't prove it.** The outside evidence is real (Zuckerman's 48 of 92 laureates; the Budapest, Copenhagen and Bell Labs histories). The map itself is a sketch: the median person has 1 documented link and 28 have none yet. An earlier version claimed the network showed "hubs are scenes, not lone geniuses", but that was an artifact of how I modelled scene memberships (see the corrections log below and [Chapter 5.5](05-connecting-the-dots.md)). Chaining true links can also tell false stories, so read connections one link at a time.
 4. **You cannot copy the outlier.** Denrell & Liu (2012): in noisy domains the #1 performer is often the one who took the most risk and got lucky. Copy the robust middle-of-the-top, not the extreme.
 5. **The same trait that makes someone great usually destroys them later**: conviction becomes dogma, focus becomes blindness, the Nobel winner endorses nonsense. See [Chapter 6](06-counterexamples-and-shadows.md).
 
@@ -73,9 +73,20 @@ python3 greatness/tools/build_atlas.py
 
 That validates ids, tags and edge types, runs the force-directed layout (needs `numpy`), computes hubs, bridges and the principle × domain table, and regenerates `network.json`, `09-roster.md` and `atlas.html` from `tools/atlas_template.html`. Never edit those three generated files by hand.
 
+## Corrections log
+
+**Self-review, 2026-12-13.** I re-read every chapter, re-checked the data and the page, and verified a subset of claims online. What was wrong:
+
+- **The map's headline was an artifact.** "Half the biggest hubs are scenes" came from pooling scene memberships (my assignments) with documented links. Scenes get links *only* from memberships, so they ranked high by construction. Now the three kinds of line are counted separately everywhere, and the headline no longer makes the claim.
+- **"309 documented connections" overstated it.** Of those, 97 were memberships and 28 were analogies. Analogy lines were also labelled "never met", which is false for some pairs (Morrison and Angelou were close friends).
+- **The "ten connections" panel drew → arrows between people with no link.** For example, "Hinton → Fei-Fei Li → Jensen Huang" implied an influence that never happened. These are now shown as sets, and the build checks that each set is connected by real lines.
+- **Factual errors:** Fitzgerald was 28 at *Gatsby*, not 29. Hitchcock was 58 at *Vertigo* and 60 at *Psycho*, not 59 and 61. Shockley's 1957 data came from Los Alamos and Brookhaven, not Bell Labs. James Watson died in 2025. Circuit City filed for bankruptcy in 2008. JAL was back in profit within a year. The Wright brothers' finding concerned the Smeaton coefficient, not just Lilienthal's data. Munger and Kahneman don't belong in a list of stable family lives. I had attributed a scoreboard line to Buffett that isn't his. The Tao/Zhang link pointed the wrong way. The Kubrick–Hitchcock analogy said "few releases" when Hitchcock made more than 50 films. The roster count in Chapter 1 said ~170.
+- **Overclaims softened:** that McClintock was simply "ignored" (Comfort, 2001, disputes it); the strength of several "independent convergences" that are really resemblances I noticed; the GREATS profiles, which are hindsight scores; the archetype "fit"; the 4-hour deep-work "ceiling"; and Chapter 8's implication that the missing `addedOn` dates were careless (they were lost in a 2026-10-21 data recovery).
+- **Added:** 16 documented links for people who previously had none (for example Heisenberg → Teller, Mervin Kelly → Shockley, Pólya → von Neumann, Morrison editing Ali's autobiography).
+
 ## Caveats
 
-- **Curated, not a census.** The sample over-represents the famous, the Western, the male and the recognized. Network statistics depend on what was documented. A missing edge means "not recorded here", not "no influence". Hub rankings would shift with a different sample.
-- **Written from knowledge, not live lookups.** Sources are real and well-known, and facts were checked in a self-review pass, but verify specific numbers before quoting them. Biographical anecdotes are graded [D] for a reason.
+- **Curated, not a census.** The sample over-represents the famous, the Western, the male and the recognized. Network statistics depend on what was documented and on where I chose to look. A missing edge means "not recorded here", not "no influence". Hub rankings would shift with a different sample.
+- **Written from knowledge, then partly checked.** Sources are real and well-known. The self-review checked a subset of claims online and found the errors listed above. More probably remain, so verify specific numbers before quoting them. Biographical anecdotes are graded [D] for a reason.
 - **This is not financial advice.** Chapter 8 critiques a process. It makes no recommendation about any security.
 - Nothing in the Cadence Desk system (`bin/`, `lib/`, `data/`, `runs/`, `dashboard.html`) was changed by this work; the atlas lives entirely in `greatness/`.

@@ -11,7 +11,7 @@
 The dots connect in four ways:
 1. **Lineages**: who trained, funded or inspired whom (§5.1)
 2. **The Rosetta Stone**: the same principle discovered under different names in different fields (§5.2)
-3. **Convergences**: independent discoveries of the same law, which is the strongest evidence a pattern is real (§5.3)
+3. **Convergences**: the same law apparently found independently in different fields (§5.3). Some of these are real convergences and some are resemblances I noticed, which is weaker
 4. **Confluences**: breakthroughs credited to one person that were actually networks (§5.4)
 
 Then §5.5 asks what the network's shape says about greatness itself, and §5.6 covers the hidden connections most people miss.
@@ -22,7 +22,7 @@ Then §5.5 asks what the network's shape says about greatness itself, and §5.6 
 
 ## 5.1 Lineages: the family trees of greatness
 
-The strongest single finding here comes from Harriet Zuckerman (*Scientific Elite*, 1977): **48 of 92 US Nobel laureates had worked under older laureates.** Greatness travels through apprenticeship far more than through books. What it transmits is **taste and standards**: what counts as an important problem and a good-enough answer.
+The strongest single data point here comes from Harriet Zuckerman (*Scientific Elite*, 1977): **48 of 92 US Nobel laureates had worked under older laureates.** That is consistent with greatness travelling through apprenticeship, but Zuckerman herself flagged the confound: elite mentors *select* promising students as well as train them. What the laureates said they gained was **taste and standards**: what counts as an important problem and a good-enough answer.
 
 ### 5.1.1 Physics: the quantum family tree
 
@@ -61,7 +61,7 @@ flowchart LR
 **What it shows:**
 - **Rutherford** (Manchester, Cavendish) and **Sommerfeld** (Munich) were *talent multipliers*. Sommerfeld reportedly supervised more future Nobel laureates than any other physicist, and was nominated many times himself without ever winning. **Some of the greatest "greats" are the people who made other greats.**
 - **Copenhagen** (Bohr's institute) worked as a **scene**: everyone passed through it.
-- **Einstein's dots are mostly peers, not masters.** His Olympia Academy reading group, Besso, Grossmann's mathematics, Planck's sponsorship. Einstein is the exception that proves the lineage rule: even he needed a *scene* and a *sponsor*.
+- **Einstein's dots are mostly peers, not masters.** His Olympia Academy reading group, Besso, Grossmann's mathematics, Planck's sponsorship. Einstein is a genuine **counterexample** to the lineage rule: no master trained him. What he did have was a *scene* and a *sponsor*, which is a weaker claim than "lineage".
 - **Los Alamos** (1943–45) brought several lineages together into one temporary scene, with **Groves** (a systems architect) commanding **Oppenheimer** (a synthesizer). (See confluences, §5.4.)
 
 ### 5.1.2 Bell Labs → Silicon Valley → the quants
@@ -126,7 +126,7 @@ flowchart LR
   Munger --> LiLu["Li Lu"]
   Cialdini -. Influence .-> Munger
   Kahneman["Kahneman & Tversky"] --> Thaler --> BF["Behavioral finance"]
-  Kahneman -.-> Munger
+  Kahneman -. parallel .-> Munger
   Popper["Karl Popper"] --> Soros
   Soros <--> Rogers["Jim Rogers"]
   Soros --> Druckenmiller
@@ -162,7 +162,7 @@ flowchart LR
   Ford -. flow ideas .-> Ohno
   Supermarkets["US supermarkets (pull)"] -.-> Ohno
   JUSE --> Ohno
-  Ohno --> Lean["Womack & Jones, 'Lean' (1990)"]
+  Ohno --> Lean["Womack, Jones & Roos, 'The Machine That Changed the World' (1990)"]
   Lean --> LeanStartup["Eric Ries, Lean Startup (2011)"]
   Drucker -->|MBO| Grove --> OKR["OKRs → Doerr → Google"]
   Walton["Sam Walton"] -. bias for action, frugality .-> Bezos
@@ -184,12 +184,12 @@ flowchart LR
   Gandhi -->|King's 1959 India trip| King
   King --> Lewis["John Lewis"]
   Gandhi -. partial .-> Mandela
-  King -.-> Havel["Václav Havel ('Power of the Powerless', 1978)"]
-  Gandhi -.-> Walesa["Lech Wałęsa / Solidarity"]
+  King -. parallel .-> Havel["Václav Havel ('Power of the Powerless', 1978)"]
+  Gandhi -. parallel .-> Walesa["Lech Wałęsa / Solidarity"]
   Mandela --> Tutu["Tutu (TRC)"]
 ```
 
-**What it shows:** a method (strategic nonviolence) improved through a relay of practitioners, each adapting it to new conditions. **Mandela is the honest footnote.** He adopted armed struggle in 1961 when nonviolence seemed blocked, and later became the face of reconciliation. Methods are tools, not identities.
+**What it shows:** a method (strategic nonviolence) improved through a relay of practitioners, each adapting it to new conditions. The Thoreau → Tolstoy → Gandhi → Thurman → King steps are documented. The lines to Havel and Wałęsa are marked *parallel*: their movements used similar methods, but I haven't found a source showing direct influence. **Mandela is the honest footnote.** He adopted armed struggle in 1961 when nonviolence seemed blocked, and later became the face of reconciliation. Methods are tools, not identities.
 
 ### 5.1.6 The science of greatness itself
 
@@ -344,7 +344,7 @@ When the same principle is discovered independently in physics, investing, manuf
 | **Tight feedback loops** | Popper's conjecture/refutation; Shewhart's PDCA | Soros's fallibilism; Dalio's "Pain + Reflection" | Deming and Toyota *kaizen*; the lean startup | Pixar's Braintrust; Hemingway rewrote the last page of *A Farewell to Arms* 39 times (per his *Paris Review* interview) | Wooden's minute-by-minute practice plans; video review | Gandhi's "experiments with truth"; Deng's Special Economic Zones |
 | **Margin of safety / redundancy** | Engineering safety factors | Graham's margin of safety; Klarman's *Margin of Safety* (1991) | Huang's "30 days from bankruptcy" paranoia; Buffett's cash pile | The day job as a margin: Kafka, Einstein, Morrison, Philip Glass driving a cab and working as a plumber into his 40s | Phelps rehearsing failures | Shackleton's provisioning; Eisenhower's "planning is everything" |
 | **Circle of competence / focus** | Medawar's "art of the soluble"; Hamming | Buffett's "too hard" pile | Jobs's 1997 product cut; Collins's Hedgehog Concept | Hitchcock's lifelong focus on suspense | Bolt focusing on 100m/200m | Gandhi's focus on salt (1930), one symbol to unify a movement |
-| **Compounding** | Hamming: "knowledge and productivity are like compound interest"; the Matthew effect | Buffett (mostly after 60) | The flywheel (Collins, after Amazon); *kaizen* | Murakami's and King's daily quotas | Wooden: "little things make big things happen" | Singapore's decades of steady institution-building |
+| **Compounding** | Hamming: "knowledge and productivity are like compound interest"; the Matthew effect | Buffett (mostly after 60) | The flywheel (Collins, 2001; later adopted by Amazon); *kaizen* | Murakami's and King's daily quotas | Wooden: "little things make big things happen" | Singapore's decades of steady institution-building |
 | **Optionality / barbell** | Bell Labs' basic research; 3M's 15% time (from 1948) | Taleb's barbell; Thorp's fractional Kelly | Google's 70/20/10; Amazon's experiment volume | Fitzgerald sold magazine short stories to fund his novels | Many draft picks, few big contracts | FDR (1932): "Take a method and try it. If it fails, admit it frankly and try another. But above all, try something." |
 | **Recombination** (atypical combinations) | Uzzi 2013; Einstein's "combinatory play"; Koestler's "bisociation" | Munger's latticework; Soros's philosophy plus finance; RenTech's codebreakers | Jobs's calligraphy class → Mac typography | Picasso: Iberian and African sculpture + Cézanne → cubism; Miles Davis's fusion | Bruce Lee's Jeet Kune Do: "absorb what is useful…"; Boyd's thermodynamics + dogfights → energy–maneuverability theory | Lee Kuan Yew borrowed institutions globally |
 | **Contrarian and right** | McClintock, Marshall, Wegener; Azoulay's "funerals" | Marks's 2×2; Templeton; Burry | Huang's CUDA; Thiel's "secret" | Stravinsky's *Rite* (1913) | **Dick Fosbury's back-first high jump** (mocked, then Olympic gold in 1968, then universal) | Churchill on Germany in the 1930s |
@@ -360,14 +360,14 @@ When the same principle is discovered independently in physics, investing, manuf
 
 ## 5.3 Convergences: the same law found independently
 
-A pattern discovered **independently** by people in different fields, using different methods, is the strongest evidence a qualitative synthesis can offer.
+A pattern discovered **independently** by people in different fields, using different methods, is the strongest evidence a qualitative synthesis can offer. **But check what "independent discovery" means in each row.** Many of these people weren't looking for the same law. *I* noticed the resemblance afterwards, and a mind looking for connections will find them (that's apophenia, and the Texas sharpshooter fallacy is its statistical form). So the confidence column counts only the rows backed by data.
 
 | Law | Independent discoverers | Confidence |
 |---|---|---|
-| **Outcomes are multiplicative → heavy tails** | Shockley (physics labs, 1957); Lykken (genetics, 1992); Simonton (historiometry, 1999); Inamori (management); Munger (investing, "lollapalooza") | High |
-| **Explore, then exploit** | Liu et al. (career data, 2021); March (organizations, 1991); Gittins (mathematics, 1979); Bloom (talent phases, 1985); Côté/Epstein (sport sampling); Chandrasekhar (personal practice) | High |
-| **Mastery follows a three-stage arc** (rules → precision → transcendence) | Bloom (education); Dreyfus (philosophy/AI); Tao (mathematics); shu-ha-ri (Japanese martial arts); Galenson's artists | High |
-| **Creativity is recombination** | Poincaré (1908); Einstein ("combinatory play"); Koestler (1964); Boyd (1976); Jobs (1996); Uzzi (2013, data); Munger (latticework) | High |
+| **Outcomes are multiplicative → heavy tails** | Shockley (lab publication data, 1957); Lykken (genetics, 1992); Simonton (historiometry, 1999); Inamori (management slogan) and Munger ("lollapalooza") as analogies | Medium: heavy tails are certain, but cumulative advantage also produces them |
+| **Explore, then exploit** | Liu et al. (career data, 2021); March (organizations, 1991); Gittins (mathematics, 1979); Bloom (talent phases, 1985); Côté/Epstein (sport sampling); Chandrasekhar (personal practice) | Medium–high: one strong dataset (Liu); the rest is theory or resemblance |
+| **Mastery follows a three-stage arc** (rules → precision → transcendence) | Bloom (education); Dreyfus (philosophy/AI); Tao (mathematics); shu-ha-ri (Japanese martial arts); Galenson's artists | Medium: partly true by definition (any skill has beginners and experts) |
+| **Creativity is recombination** | Poincaré (1908); Einstein ("combinatory play"); Koestler (1964); Boyd (1976); Jobs (1996); Uzzi (2013, data); Munger (latticework) | Medium–high: Uzzi is data; the rest is introspection |
 | **Tight feedback beats raw experience** | Shewhart/Deming (manufacturing); Ericsson (expertise); Kahneman & Klein (intuition); Popper (philosophy); Boyd (OODA); Dalio (investing); Tetlock (forecasting) | Very high |
 | **Avoid ruin; maximize the geometric mean** | Kelly (information theory, 1956); Thorp (gambling and markets); Buffett (Rule No. 1); Taleb (barbell); Dalio (uncorrelated streams); evolutionary biology ("survive to reproduce") | Very high |
 | **Credit concentrates on the already famous** | Merton (1968); Stigler (1980); Bol et al. (2018); Mauboussin; Frank | High |
@@ -383,7 +383,7 @@ The pattern repeats across the century. **One person gets the credit (Matthew ef
 | Breakthrough | Credited to | Who also made it happen |
 |---|---|---|
 | **Penicillin** | Fleming (1928) | Howard Florey, Ernst Chain and Norman Heatley at Oxford (1939–41) made it a drug; Andrew Moyer's USDA lab in Peoria scaled production with corn steep liquor; US industry mass-produced it for D-Day |
-| **DNA double helix** (1953) | Watson & Crick | Rosalind Franklin's X-ray data (Photo 51, shown without her knowledge); Maurice Wilkins; Erwin Chargaff's base-pairing ratios; Linus Pauling's flawed triple-helix model, which spurred urgency |
+| **DNA double helix** (1953) | Watson & Crick | Rosalind Franklin's X-ray data (Photo 51, shown to Watson by Wilkins without her knowledge, and her data in an MRC report); Maurice Wilkins; Erwin Chargaff's base-pairing ratios; Linus Pauling's flawed triple-helix model, which spurred urgency. Cobb & Comfort (*Nature*, 2023) argue from the archives that Franklin was closer to an equal contributor than the "stolen photo" story suggests |
 | **The transistor** (1947) | Bardeen, Brattain, Shockley | Mervin Kelly's Bell Labs (funding, mandate, mixed teams); materials scientists who purified germanium and silicon |
 | **The atomic bomb** | Oppenheimer | Groves (organization), Fermi (first reactor, 1942), Szilárd (the chain-reaction idea and the 1939 letter), Bethe, Teller, von Neumann (implosion), Meitner and Frisch (interpreting fission), tens of thousands of workers |
 | **Deep learning** (2012) | Hinton | Fei-Fei Li (ImageNet), Jensen Huang (CUDA), Krizhevsky (implementation), Sutskever, LeCun's CNN lineage |
@@ -396,20 +396,24 @@ The pattern repeats across the century. **One person gets the credit (Matthew ef
 
 ---
 
-## 5.5 The shape of the network: what the graph says about greatness
+## 5.5 The shape of the network: what the graph can and cannot say
 
-The interactive graph ([`atlas.html`](atlas.html); data in [`network.json`](network.json); full tables in [Chapter 9](09-roster.md)) currently holds **241 people, 30 scenes/institutions and 309 documented connections**. The counts below come from `tools/build_atlas.py`, not from eyeballing.
+The interactive graph ([`atlas.html`](atlas.html); data in [`network.json`](network.json); full tables in [Chapter 9](09-roster.md)) holds **241 people and 30 scenes/institutions**, joined by three kinds of line that must never be pooled: **202 documented links** (trained, influenced, worked with, studied, rivalry, counterexample, family), **97 scene memberships** (my assignment of a person to a place they passed through) and **28 analogies** (parallels I drew; they claim no contact or influence). Every count below comes from `tools/build_atlas.py`.
 
-> **Honesty caveat:** a curated graph measures the curator as much as history. I deliberately included the Hungarian cluster and an investing-heavy roster (this repo is about stocks), so the Budapest and Buffett numbers are partly by construction. Read these as patterns that survive *despite* the curation, not as measurements.
+> **Correction.** The first version of this section said that "half of the ten biggest hubs are scenes, not people", and the map's headline said greatness "travels through hubs, not lone geniuses". That was an artifact of my own data model. A scene gets its links *only* from memberships I assigned, so pooling memberships with documented links made scenes rank high by construction. With memberships removed, the top hubs are all individuals. The claim that scenes matter still stands, but it rests on outside evidence (Zuckerman; the Budapest, Copenhagen and Bell Labs histories in §5.1), not on this graph.
 
-1. **Half of the ten biggest hubs are scenes, not people.** In order: Budapest gymnasia & KöMaL (12), Solvay Conferences (9), Warren Buffett (9), Picasso (8), Paris 1900s–1920s (8), then Einstein, Bell Labs, Los Alamos, Gandhi and Bohr (7 each). **If you want to raise your odds, get near a hub.** Hubs are mostly places and institutions, and the individual hubs (Bohr, Buffett, Picasso, Gandhi) are the ones who *built or anchored* a scene.
-2. **The typical great person here has just two documented links** (median degree = 2). Several famous names are close to terminal nodes: Kubrick (1), Shannon (3), Feynman (3). **Fame and generativity are different things.** Bohr built Copenhagen and has more links than Feynman. Feynman taught the world through books and lectures, but trained comparatively few direct successors.
-3. **Cross-domain bridges are rare.** Only one node touches six of the eight domain groups: the Budapest scene (natural sciences, math, investing, business, sport, mind sciences). Next come Howard Gardner (4 groups, because he *studied* creators across fields), then Einstein, Bell Labs, Los Alamos and King (3 each). Bridges like Shannon (information theory ↔ gambling ↔ finance), Popper (philosophy ↔ Soros's trading) and Garfield (citation science ↔ PageRank) are where Austin's **Chance IV** luck happens.
-4. **The most widespread principle is "scenes and teams"** (51 people tagged, present in **all 8** domain groups), followed by **deliberate practice** (46) and **tight feedback loops** (41, in 7 of 8). Deliberate practice clusters in **sport and the arts** (18 and 12 people) and almost vanishes in **statecraft (0) and investing (1)**. That's what the kind-vs-wicked theory predicts (Ch. 2.4). But the tags are my judgments, so this shows *consistency*, not independent proof.
-5. **Lineages fail as well as succeed.** Tiger cub → Archegos. Belichick's tree. Shockley's lab repelling its best people. Terman's study rejecting a future Nobelist. **A lineage transmits a method, but not the judgment needed to use it safely.**
-6. **Scenes cluster in time and place, then dissolve** (Vienna 1900, Paris 1905–30, Göttingen until the 1933 purges, Copenhagen in the 1920s, Bell Labs in the 1940s–70s, the Budapest gymnasia around 1900–1920). The conditions that create them, such as monopoly funding, a migration wave or a political window, decay. **When you find a live scene, the window is finite.**
+1. **The documented network is sparse, and most of the sparseness is my gap, not history's.** The median person has **1** documented link; 144 of 241 have one or none, and 28 have none at all (they appear only through a membership or an analogy). Read a thin node as "not yet researched here".
+2. **The best-connected people are teachers, relay points and much-studied subjects.** By documented links: Picasso and Buffett (7), then Einstein, Gardner, von Neumann, King, Gandhi and Heisenberg (6), then Kahneman and Bohr (5). Two of Picasso's seven and one of Einstein's are *studied* links from researchers (Gardner, Galenson), which make a famous subject look more connected without showing any influence.
+3. **The clearest teacher chains are real and short.** Thomson → Rutherford → Bohr → Wheeler → Feynman is four documented steps of training across five people. Botvinnik's school produced three world champions. Sommerfeld trained Heisenberg, Pauli and Bethe.
+4. **Long chains are where connecting the dots goes wrong.** The longest documented chain in the data runs Thoreau → Tolstoy → Gandhi → Thurman → King → Ali → Bruce Lee. The first five steps pass along one idea, nonviolence. The last two don't: King gave Ali political support, and Lee studied Ali's footwork. Every link is true, and the chain as a story is false. **Transitivity is the main way dot-connecting misleads**, including in the "ten surprising connections" below, so read each one link by link.
+5. **Cross-domain bridges are rare.** On documented links only, the widest bridges are Howard Gardner (4 domain groups, because he *studied* creators across fields), then Einstein, King, Poincaré, Ali and Boyd (3 each). People who carried an idea across fields, like Shannon (information theory → betting) and Popper (philosophy → Soros's trading), are where Austin's **Chance IV** luck happens. There are few of them.
+6. **Principle tags agree with the theory, but I wrote both.** "Scenes and teams" is the most widely tagged principle (51 people, all 8 domain groups). Deliberate practice clusters in sport and the arts and almost vanishes in statecraft and investing, which is what the kind-vs-wicked theory predicts (Ch. 2.4). I tagged people while already holding that theory, so this shows consistency, not confirmation. A blind second coder would be the minimum test.
+7. **Lineages fail as well as succeed** (from the histories, not the graph). Tiger cub → Archegos. Belichick's tree. Shockley's lab repelling its best people. Terman's study rejecting a future Nobelist. **A lineage transmits a method, but not the judgment needed to use it safely.**
+8. **Scenes cluster in time and place, then dissolve** (Vienna 1900, Paris 1905–30, Göttingen until the 1933 purges, Copenhagen in the 1920s, Bell Labs in the 1940s–70s, the Budapest gymnasia around 1900–1920). The conditions that create them, such as monopoly funding, a migration wave or a political window, decay. **When you find a live scene, the window is finite.**
 
 ## 5.6 The ten most surprising connections in the atlas
+
+Each item is a set of documented links, not a single chain of cause. Check the individual links in the map (click the item) before retelling any of them as a story.
 
 1. **Shannon taught a card counter to size bets, and the card counter seeded quant finance** (Shannon → Kelly → Thorp → Princeton Newport → the quant industry).
 2. **A philosophy of science became one of the most famous trades in history** (Popper → Soros → Druckenmiller → the 1992 sterling short).

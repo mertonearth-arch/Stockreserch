@@ -23,7 +23,7 @@ This chapter exists because you asked to be challenged. Every rule in Chapters 2
 | **Have a mentor in a great lineage** | Self-made outliers: Ramanujan (until 26), Faraday (precursor), many founders | Tiger cubs who blew up (Hwang); the Belichick tree | **A lineage transmits methods, not judgment** |
 | **Be humble (Level 5)** | Jobs, Musk, Ellison: famously un-humble and spectacularly successful | Humble, kind leaders run over by competitors; the Good-to-Great companies' later decline | **Humility about being right, ambition about the problem.** Narcissism raises variance (Chatterjee & Hambrick) |
 | **Be confident** | Highly doubtful people who still did great work (Darwin's precursor delays; Kafka's self-loathing) | Overconfident founders: most startup failures; Dunning–Kruger-style errors in markets | **Confident in process, calibrated in prediction** |
-| **Work extreme hours** | Darwin's precursor short workdays; Ericsson's 4-hour cap; Kahneman's steady pace | Burnout casualties; investment-banking health studies; the overwork deaths Japan calls *karōshi* | **Deep work caps around 4 hours a day; extra hours buy exposure, not depth** |
+| **Work extreme hours** | Darwin's precursor short workdays; Ericsson's 4-hour cap; Kahneman's steady pace | Burnout casualties; investment-banking health studies; the overwork deaths Japan calls *karōshi* | **Intense practice seems to cap around 4 hours a day (Ericsson's violinists); extra hours buy exposure more than depth** |
 | **Wake early / follow the morning routine** | Night workers: Kafka, Proust (precursor), many programmers | Countless early risers with ordinary results | **The routine's *consistency* matters, not the clock time** |
 | **Read voraciously** | Doers who read little and learned by building (many engineers and athletes) | Endless readers who never act ("tsundoku", the Japanese word for buying books that pile up unread) | **Read to act; tie reading to a live problem (the Feynman dozen)** |
 | **Reason from first principles** | Analogical reasoners who copied smartly: Walton ("I copied"), much of Japanese industry in the 1950s–60s | Musk's repeated "full self-driving next year" predictions since roughly 2016; first-principles cranks reinventing broken wheels | **First principles for questioning, analogy for speed; check base rates** |
@@ -108,7 +108,7 @@ The cultural script of greatness is itself an attack surface. Frauds wear its co
 
 **Opportunity cost.** For every Karikó persisting through demotion, there are researchers who persisted for decades on a dead end and gave up a career they could have had.
 
-**The honest conclusion:** the evidence supports "**extreme outcomes in winner-take-all fields correlate with an extreme narrowing of life**". It does **not** support "you must sacrifice everything." Fermi, Tolkien, Kahneman, Munger, Wooden and many others had durable family lives and great work. The sacrifice is often a **cost of the strategy**, not the **cause of the result.** If you can get the result without the sacrifice, do.
+**The honest conclusion:** the evidence supports "**extreme outcomes in winner-take-all fields correlate with an extreme narrowing of life**". It does **not** support "you must sacrifice everything." Tolkien, Hans Bethe and John Wooden (each married for more than 50 years) and many others combined durable family lives with great work. The sacrifice is often a **cost of the strategy**, not the **cause of the result.** If you can get the result without the sacrifice, do.
 
 ---
 
@@ -141,6 +141,8 @@ This atlas is a **"Good to Great" style synthesis**, and it inherits that genre'
 3. **The GREATS scores are judgment calls.** The profiles in Chapter 2 are my estimates, not measurements.
 4. **Selection of the evidence.** I've favored large-sample, replicated studies, but the qualitative synthesis (the archetypes, the tension pairs) is grade C at best.
 5. **The multiplicative model is a stylized fact, not a law.** It fits the heavy-tailed data, but other models fit too: preferential attachment alone, or pure chance plus cumulative advantage.
+6. **Connecting dots invites apophenia.** A mind looking for links finds them, and chaining true links can produce a false story (see the Thoreau → … → Bruce Lee chain in §5.5). The first version of the network's headline, "hubs are scenes, not lone geniuses", was an artifact of how I modelled scene memberships. I only caught it in a later self-review.
+7. **The facts were written from memory, then checked.** The self-review fixed wrong ages, a study attributed to the wrong laboratories, a living/dead error, a misdirected link and several overstated claims (see the corrections log in the [Index](README.md)). More errors are likely. Verify anything before you quote it.
 
 ### Falsifiable predictions the framework makes
 If the GREATS model is right, then:

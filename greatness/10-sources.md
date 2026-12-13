@@ -4,7 +4,7 @@
 
 Grades: **[A]** large-sample, replicated or natural-experiment · **[B]** solid quantitative, interpretation disputed · **[C]** historiometric or qualitative across many cases · **[D]** memoir, anecdote, attributed quote.
 
-I wrote this from knowledge, not from live lookups made during this session. Every citation below is a real, well-known work, but **check page-level details before quoting any figure in public.** Where my memory of a number is approximate, the text says "about", "roughly" or "reportedly".
+I wrote this from knowledge. A self-review on 2026-12-13 then checked a subset of claims against web sources (Watson's death in 2025, the laboratories behind Shockley's 1957 data, and the historiography of McClintock and Franklin) and corrected them. Every citation below is a real, well-known work, but **check page-level details before quoting any figure in public.** Where my memory of a number is approximate, the text says "about", "roughly" or "reportedly".
 
 ---
 
@@ -12,7 +12,7 @@ I wrote this from knowledge, not from live lookups made during this session. Eve
 
 | Work | Grade | Used for |
 |---|---|---|
-| Shockley, W. (1957). "On the statistics of individual variations of productivity in research laboratories." *Proceedings of the IRE* 45(3) | B | Multiplicative model; log-normal output |
+| Shockley, W. (1957). "On the statistics of individual variations of productivity in research laboratories." *Proceedings of the IRE* 45(3) | B | Multiplicative model; log-normal output (data from Los Alamos, Brookhaven and other labs) |
 | Lotka, A. (1926). "The frequency distribution of scientific productivity." *J. Washington Academy of Sciences* | A | Heavy-tailed productivity |
 | de Solla Price, D. (1963). *Little Science, Big Science* | B | Price's law; science of science |
 | Terman, L. et al. (1925–1959). *Genetic Studies of Genius* (5 vols.) | A (cohort) | Ability vs. eminence; the Shockley/Alvarez counterexample |
@@ -66,6 +66,7 @@ I wrote this from knowledge, not from live lookups made during this session. Eve
 | Choudhry, N., Fletcher, R. & Soumerai, S. (2005). "Systematic review: the relationship between clinical experience and quality of health care." *Annals of Internal Medicine* 142(4) | A | Experience without feedback |
 | Chatterjee, A. & Hambrick, D. (2007). "It's all about me: narcissistic CEOs and their effects on company strategy and performance." *Administrative Science Quarterly* 52(3) | B | Narcissism raises variance |
 | Owen, D. & Davidson, J. (2009). "Hubris syndrome: an acquired personality disorder?" *Brain* 132(5) | C | Hubris |
+| Tracey, T., Wampold, B., Lichtenberg, J. & Goodyear, R. (2014). "Expertise in psychotherapy: an elusive goal?" *American Psychologist* 69(3) | B | Experience without improvement |
 | Denrell, J. (2003). "Vicarious learning, undersampling of failure, and the myths of management." *Organization Science* 14(3) | A (formal) | Survivorship |
 | Denrell, J. & Liu, C. (2012). "Top performers are not the most impressive when extreme performance indicates unreliability." *PNAS* 109(24) | A (formal) | Don't copy the #1 |
 | Rosenzweig, P. (2007). *The Halo Effect* | B | Outcome-inferred traits |
@@ -119,6 +120,6 @@ Hamming, R. (1986). "You and Your Research" (Bellcore talk; transcript widely av
 
 ## 10.6 Biographies used for individual facts ([C]/[D])
 
-Isaacson, W. — *Einstein* (2007), *Steve Jobs* (2011), *The Code Breaker* (2021) · Gleick, J. — *Genius* (Feynman, 1992) · Kanigel, R. — *The Man Who Knew Infinity* (Ramanujan, 1991) · Gertner, J. — *The Idea Factory* (Bell Labs, 2012) · Soni, J. & Goodman, R. — *A Mind at Play* (Shannon, 2017) · Bhattacharya, A. — *The Man from the Future* (von Neumann, 2021) · Bird, K. & Sherwin, M. — *American Prometheus* (Oppenheimer, 2005) · Keller, E. F. — *A Feeling for the Organism* (McClintock, 1983) · Maddox, B. — *Rosalind Franklin: The Dark Lady of DNA* (2002) · Lewis, M. — *The Undoing Project* (Kahneman & Tversky, 2016) · Schroeder, A. — *The Snowball* (Buffett, 2008) · Mallaby, S. — *More Money Than God* (2010) · Carreyrou, J. — *Bad Blood* (Theranos, 2018) · Coram, R. — *Boyd* (2002) · Marton, K. — *The Great Escape: Nine Hungarians Who Fled Hitler and Changed the World* (2006).
+Isaacson, W. — *Einstein* (2007), *Steve Jobs* (2011), *The Code Breaker* (2021) · Gleick, J. — *Genius* (Feynman, 1992) · Kanigel, R. — *The Man Who Knew Infinity* (Ramanujan, 1991) · Gertner, J. — *The Idea Factory* (Bell Labs, 2012) · Soni, J. & Goodman, R. — *A Mind at Play* (Shannon, 2017) · Bhattacharya, A. — *The Man from the Future* (von Neumann, 2021) · Bird, K. & Sherwin, M. — *American Prometheus* (Oppenheimer, 2005) · Keller, E. F. — *A Feeling for the Organism* (McClintock, 1983); read with Comfort, N. — *The Tangled Field* (2001), which challenges the "ignored genius" story · Maddox, B. — *Rosalind Franklin: The Dark Lady of DNA* (2002); Cobb, M. & Comfort, N. — "What Rosalind Franklin truly contributed to the discovery of DNA's structure", *Nature* (2023) · Lewis, M. — *The Undoing Project* (Kahneman & Tversky, 2016) · Schroeder, A. — *The Snowball* (Buffett, 2008) · Mallaby, S. — *More Money Than God* (2010) · Carreyrou, J. — *Bad Blood* (Theranos, 2018) · Coram, R. — *Boyd* (2002) · Marton, K. — *The Great Escape: Nine Hungarians Who Fled Hitler and Changed the World* (2006).
 
 [← Chapter 9](09-roster.md) · [Index](README.md)

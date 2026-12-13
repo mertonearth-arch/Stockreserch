@@ -48,7 +48,10 @@ svg#g.drag{cursor:grabbing}
 .e{stroke:var(--edge);stroke-width:1;vector-effect:non-scaling-stroke}
 .t-member{stroke-dasharray:2 3}
 .t-rival,.t-counter{stroke:var(--claret);stroke-dasharray:6 3;opacity:.55}
-.t-parallel{stroke-dasharray:1 4}
+.t-parallel{stroke-dasharray:1 5;opacity:.6}
+.e.on.t-parallel{stroke:var(--mute);stroke-dasharray:2 5}
+.cols{display:grid;grid-template-columns:minmax(0,1fr);gap:18px 40px}@media(min-width:820px){.cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.cols h3{font-size:16px;margin:0 0 8px}
 .n{stroke:var(--surf);stroke-width:1.5;vector-effect:non-scaling-stroke;cursor:pointer}
 .sc{fill:var(--sc)}
 .g0{fill:var(--c0)}.g1{fill:var(--c1)}.g2{fill:var(--c2)}.g3{fill:var(--c3)}.g4{fill:var(--c4)}.g5{fill:var(--c5)}.g6{fill:var(--c6)}.g7{fill:var(--c7)}
@@ -104,11 +107,11 @@ footer{color:var(--mute);font-size:14px}
 </head>
 <body>
 <header class="band top"><div class="wrap">
-<h1>Greatness travels through hubs, not lone geniuses</h1>
-<p class="dek">A map of who trained, funded, influenced and fought whom among exceptional people since 1900. Half of the ten best-connected nodes are scenes and institutions, not individuals, and the typical person here has just two documented links. Click anyone to see their method, psychology, shadow side and connections.</p>
+<h1>Who learned from whom: __NPEOPLE__ exceptional people since 1900</h1>
+<p class="dek">A curated map of who trained, funded, influenced and fought whom. Treat it as a way to explore, not as proof. Documented links are sparse: the typical person here has just __MEDDOC__, and __NODOC__ have none yet. Scene memberships are my own assignments, and the faint dotted lines are analogies I drew, not historical links. Click anyone to see their method, psychology, shadow side and connections.</p>
 <div class="figs">
 <div><b>__NPEOPLE__</b><span>people</span></div>
-<div><b>__NEDGES__</b><span>documented connections</span></div>
+<div><b>__NDOC__</b><span>documented links (plus __NMEM__ scene memberships and __NANALOGY__ analogies)</span></div>
 <div><b>__NSCENES__</b><span>scenes and institutions</span></div>
 <div><b>48 of 92</b><span>US Nobel laureates who had worked under older laureates (Zuckerman, 1977)</span></div>
 </div>
@@ -127,12 +130,12 @@ footer{color:var(--mute);font-size:14px}
 <svg id="g" viewBox="0 0 1000 720" preserveAspectRatio="xMidYMid meet" aria-label="Network of people and institutions; colour shows domain, diamonds are scenes and institutions"></svg>
 <div class="zoom"><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button><button type="button" id="zr" aria-label="Reset view" style="font-size:14px">fit</button></div>
 <div id="tip"></div>
-<div class="legend"><span><i></i>trained or influenced</span><span><i style="border-top-style:dotted"></i>member of a scene</span><span><i style="border-top:2px dashed var(--claret)"></i>rival or counterexample</span><span><span class="dia" style="margin-right:6px;vertical-align:middle"></span>scene or institution</span><span>Drag to pan, scroll or use + to zoom</span></div>
+<div class="legend"><span><i></i>trained or influenced</span><span><i style="border-top-style:dotted"></i>member of a scene</span><span><i style="border-top:2px dotted var(--mute);opacity:.6"></i>analogy I drew, not a historical link</span><span><i style="border-top:2px dashed var(--claret)"></i>rival or counterexample</span><span><span class="dia" style="margin-right:6px;vertical-align:middle"></span>scene or institution</span><span>Drag to pan, scroll or use + to zoom</span></div>
 </div>
 <aside id="panel" aria-live="polite"></aside>
 </div>
 <h2 style="font-size:20px;margin:18px 0 4px">Principles: the same idea under different names</h2>
-<p class="dek" style="font-size:15px">Click one to light up everyone who used it. The ones that recur across many unrelated fields are the strongest candidates for general laws.</p>
+<p class="dek" style="font-size:15px">Click one to light up everyone I tagged with it. The tags are my judgment, so a principle that recurs across fields is a lead worth testing, not proof of a general law.</p>
 <div class="chips" id="principles"></div>
 </div></main>
 
@@ -142,9 +145,10 @@ footer{color:var(--mute);font-size:14px}
 </div></section>
 
 <section class="band"><div class="wrap">
-<h2>Half the biggest hubs are scenes, not people</h2>
-<p class="dek" style="margin-bottom:14px">Direct connections in this atlas: scenes and institutions in grey, individuals in teal. These counts reflect what was curated, so read them as a pattern, not a measurement.</p>
-<div class="bars" id="hubs"></div>
+<h2>The most-linked people, and the scenes they passed through</h2>
+<p class="dek" style="margin-bottom:14px">The two are counted separately on purpose. A scene's links are memberships I assigned, so ranking scenes against people makes scenes look like the biggest hubs by construction. An earlier version of this page made exactly that mistake. Both lists measure where I looked as much as history.</p>
+<div class="cols"><div><h3>People: documented links</h3><div class="bars" id="hubs"></div></div>
+<div><h3>Scenes and institutions: members recorded</h3><div class="bars" id="scenes"></div></div></div>
 </div></section>
 
 <section class="band"><div class="wrap">
@@ -159,17 +163,17 @@ footer{color:var(--mute);font-size:14px}
 <div><b>S</b><h4>Survival</h4><p>Your best work arrives at a random time. Avoid ruin and stay in the game.</p></div>
 <div><b>ε</b><h4>Luck</h4><p>Large, and amplified by networks. Raise exposure to the kinds you can earn: motion, preparation, a unique mix.</p></div>
 </div>
-<p class="dek" style="margin-top:14px">Multiplicative because the evidence says so: Shockley (1957), Lykken (1992), Simonton (1999), with Inamori and Munger reaching the same structure separately. The full ten-chapter atlas with sources, counterexamples and protocols lives in the repository's <code>greatness/</code> folder.</p>
+<p class="dek" style="margin-top:14px">Multiplying is a modelling choice, not a law. It fits the heavy-tailed output Shockley found at Los Alamos and Brookhaven (1957) and Simonton’s emergenic model (1999), but cumulative advantage alone can produce similar tails. The full ten-chapter atlas with sources, counterexamples and protocols lives in the repository's <code>greatness/</code> folder.</p>
 </div></section>
 
 <section class="band"><div class="wrap">
 <details><summary>Table view: every person and scene</summary>
-<div class="scroll"><table class="stack" id="tbl"><thead><tr><th>Name</th><th>Years</th><th>Domain</th><th>Type</th><th>Links</th></tr></thead><tbody></tbody></table></div>
+<div class="scroll"><table class="stack" id="tbl"><thead><tr><th>Name</th><th>Years</th><th>Domain</th><th>Type</th><th>Documented links</th></tr></thead><tbody></tbody></table></div>
 </details>
 </div></section>
 
 <footer class="band"><div class="wrap">
-Connections are curated from biographies and published studies. A missing line means the link wasn't documented here, not that there was no influence. The roster over-represents the famous and the recognized: survivorship is built in, so read the shadow and counterexample notes as carefully as the methods.
+Connections are curated from biographies and published studies; the faint dotted analogies are mine. A missing line means the link wasn't documented here, not that there was no influence. The roster over-represents the famous and the recognized: survivorship is built in, so read the shadow and counterexample notes as carefully as the methods.
 </div></footer>
 
 <script>
@@ -179,8 +183,8 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>'
 const byId = new Map(D.nodes.map(n => [n.id, n]));
 const nbr = new Map(D.nodes.map(n => [n.id, []]));
 D.edges.forEach(e => { nbr.get(e.s).push({id: e.t, e, out: true}); nbr.get(e.t).push({id: e.s, e, out: false}); });
-const VERB = {mentor:['trained','trained by'], influence:['influenced','influenced by'], collab:['worked with','worked with'], member:['member of','includes'], rival:['rival of','rival of'], studied:['studied','studied by'], counter:['counterexample to','counterexample from'], family:['parent of','child of'], parallel:['parallel to','parallel to']};
-const rad = n => n.kind === 'scene' ? 6.5 : 2.6 + Math.sqrt(n.deg) * 1.5;
+const VERB = {mentor:['trained','trained by'], influence:['influenced','influenced by'], collab:['worked with','worked with'], member:['member of','includes'], rival:['rival of','rival of'], studied:['studied','studied by'], counter:['counterexample to','counterexample from'], family:['parent of','child of'], parallel:['analogy with (not a documented link)','analogy with (not a documented link)']};
+const rad = n => n.kind === 'scene' ? 6.5 : 2.6 + Math.sqrt(n.ddeg) * 1.7;
 const svg = document.getElementById('g');
 const panel = document.getElementById('panel');
 const tip = document.getElementById('tip');
@@ -272,7 +276,7 @@ function selectSet(title, list) {
   D.edges.forEach((e, i) => { if (ids.has(e.s) && ids.has(e.t)) es.add(i); });
   setFocus(ids, es, null);
   const rows = [...es].map(i => D.edges[i]).map(e => `<li>${link(e.s)} <span class="rel">${esc(VERB[e.type][0])}</span> ${link(e.t)}${e.label ? ` <span class="rel">· ${esc(e.label)}</span>` : ''}</li>`).join('');
-  panel.innerHTML = `<h3>${esc(title)}</h3><div class="meta">${list.length} nodes · ${es.size} links</div><dl><dt>The chain</dt><dd><ul>${rows}</ul></dd></dl>`;
+  panel.innerHTML = `<h3>${esc(title)}</h3><div class="meta">${list.length} nodes · ${es.size} links</div><dl><dt>The links</dt><dd><ul>${rows}</ul></dd></dl>`;
   centerOn(list.map(i => byId.get(i)), 1.6);
   document.querySelector('.graph').scrollIntoView({block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
 }
@@ -298,13 +302,14 @@ gWrap.addEventListener('click', ev => { const b = ev.target.closest('button'); i
   if (hidden.has(k)) hidden.delete(k); else hidden.add(k); b.setAttribute('aria-pressed', hidden.has(k) ? 'false' : 'true'); applyHidden(); });
 document.getElementById('principles').innerHTML = Object.entries(D.principles).map(([k, v]) => {
   const c = D.nodes.filter(n => (n.tags || []).includes(k)).length; return `<button type="button" data-pr="${esc(k)}">${esc(v)} · ${c}</button>`; }).join('');
-document.getElementById('surp').innerHTML = D.surprises.map((s, i) => `<button type="button" data-s="${i}"><b>${esc(s.title)}</b><span>${s.ids.map(id => esc(label(byId.get(id)))).join(' → ')}</span></button>`).join('');
-const hubMax = Math.max(...D.hubs.map(h => h.deg));
-document.getElementById('hubs').innerHTML = D.hubs.slice(0, 14).map(h => { const n = byId.get(h.id);
-  return `<div class="bar"><button class="lk" type="button" data-go="${esc(h.id)}" style="text-align:left">${esc(n.name)}</button><div class="tr"><div class="fl${n.kind === 'scene' ? ' p' : ''}" style="width:${h.deg / hubMax * 100}%"></div></div><em>${h.deg}</em></div>`; }).join('');
+document.getElementById('surp').innerHTML = D.surprises.map((s, i) => `<button type="button" data-s="${i}"><b>${esc(s.title)}</b><span>${s.ids.map(id => esc(label(byId.get(id)))).join(' · ')}</span></button>`).join('');
+const bars = (list, val, cls) => { const mx = Math.max(...list.map(val)); return list.map(h => { const n = byId.get(h.id);
+  return `<div class="bar"><button class="lk" type="button" data-go="${esc(h.id)}" style="text-align:left">${esc(n.name)}</button><div class="tr"><div class="fl${cls}" style="width:${val(h) / mx * 100}%"></div></div><em>${val(h)}</em></div>`; }).join(''); };
+document.getElementById('hubs').innerHTML = bars(D.hubs.slice(0, 10), h => h.deg, '');
+document.getElementById('scenes').innerHTML = bars(D.scene_members.slice(0, 10), h => h.n, ' p');
 document.getElementById('names').innerHTML = D.nodes.map(n => `<option value="${esc(n.name)}">`).join('');
 document.querySelector('#tbl tbody').innerHTML = D.nodes.slice().sort((a, b) => a.name.localeCompare(b.name)).map(n =>
-  `<tr><td><button class="lk" type="button" data-go="${esc(n.id)}">${esc(n.name)}</button></td><td>${esc(n.years)}</td><td>${esc(n.kind === 'scene' ? 'Scene or institution' : n.domain)}</td><td>${esc(n.arch ? n.arch.split('/').map(a => D.archetypes[a] || a).join(' / ') : '')}</td><td>${n.deg}</td></tr>`).join('');
+  `<tr><td><button class="lk" type="button" data-go="${esc(n.id)}">${esc(n.name)}</button></td><td>${esc(n.years)}</td><td>${esc(n.kind === 'scene' ? 'Scene or institution' : n.domain)}</td><td>${esc(n.arch ? n.arch.split('/').map(a => D.archetypes[a] || a).join(' / ') : '')}</td><td>${n.ddeg}</td></tr>`).join('');
 
 // delegated clicks
 document.addEventListener('click', ev => {

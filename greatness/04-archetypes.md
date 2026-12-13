@@ -1,6 +1,7 @@
 # Chapter 4 — Eight Archetypes of Greatness
 
-> "There are two kinds of artists… the young geniuses and the old masters." — summarizing David Galenson's thesis, *Old Masters and Young Geniuses* (2006)
+> Innovators come in two kinds: young geniuses who leap early from a concept, and old masters who find their way by decades of experiment.
+> — a summary (not a quotation) of David Galenson's thesis, *Old Masters and Young Geniuses* (2006)
 
 [← Chapter 3](03-psychology.md) · [Index](README.md) · [Next: Connecting the Dots →](05-connecting-the-dots.md)
 
@@ -12,7 +13,7 @@ The GREATS multipliers (Chapter 2) describe *what* must be high. The tension pai
 
 **Use:** find the one or two archetypes that fit your own substrate and domain. Copy methods from your archetype first. Copying across archetypes is how a natural Experimental Grinder burns out trying to be a Conceptual Prodigy, or a Systems Architect tries to be a lone genius.
 
-> **Caveat [C].** Archetypes are a sorting device. Real people straddle them, and the list is my synthesis, built on Galenson (conceptual vs. experimental), Gardner (creator types), Tetlock (foxes/hedgehogs), Dyson (birds/frogs) and the roster in Chapter 9.
+> **Caveat [D: untested].** Archetypes are a sorting device, not a validated typology. Nobody has checked whether independent raters would sort these people the same way, or whether the archetype predicts anything. Real people straddle them, and the list is my synthesis, built on Galenson (conceptual vs. experimental), Gardner (creator types), Tetlock (foxes/hedgehogs), Dyson (birds/frogs) and the roster in Chapter 9.
 
 ---
 
@@ -20,7 +21,7 @@ The GREATS multipliers (Chapter 2) describe *what* must be high. The tension pai
 
 | | |
 |---|---|
-| **Exemplars** | Einstein (1905, age 26), Paul Dirac (the Dirac equation at 25), Claude Shannon (the switching-circuit thesis at 21), Orson Welles (*Citizen Kane* at 25), Picasso (*Les Demoiselles d'Avignon* at 25), F. Scott Fitzgerald (*Gatsby* at 29), T. S. Eliot (*Prufrock* written in his early 20s), Heisenberg (matrix mechanics at 23), Évariste Galois (precursor) |
+| **Exemplars** | Einstein (1905, age 26), Paul Dirac (the Dirac equation at 25), Claude Shannon (the switching-circuit thesis at 21), Orson Welles (*Citizen Kane* at 25), Picasso (*Les Demoiselles d'Avignon* at 25), F. Scott Fitzgerald (*Gatsby* at 28), T. S. Eliot (*Prufrock* written in his early 20s), Heisenberg (matrix mechanics at 23), Évariste Galois (precursor) |
 | **GREATS shape** | G and E very high; A moderate; S often weak, because the early peak is followed by rigidity or burnout |
 | **Method** | Deductive leaps from a clear conceptual insight. Spot a contradiction or new formalism, then execute decisively. Precise, planned work |
 | **Psyche** | Certainty, play, low deference to authority, impatience |
@@ -35,7 +36,7 @@ The GREATS multipliers (Chapter 2) describe *what* must be high. The tension pai
 
 | | |
 |---|---|
-| **Exemplars** | Cézanne (most valued work painted in his 60s, 1900–06), Alfred Hitchcock (*Vertigo* at 59, *Psycho* at 61), Robert Frost, Mark Twain (*Huck Finn* at 49), Barbara McClintock, Daniel Kahneman (*Noise* at 87), Charles Darwin (precursor; *Origin* at 50), Julia Child, Warren Buffett (compounding is experimental by nature), Andrew Wiles (seven years) |
+| **Exemplars** | Cézanne (most valued work painted in his 60s, 1900–06), Alfred Hitchcock (*Vertigo* at 58, *Psycho* at 60), Robert Frost, Mark Twain (*Huck Finn* at 49), Barbara McClintock, Daniel Kahneman (*Noise* at 87), Charles Darwin (precursor; *Origin* at 50), Julia Child, Warren Buffett (compounding is experimental by nature), Andrew Wiles (seven years) |
 | **GREATS shape** | R and S very high. A very high *internally* (endless trials, few releases). E discovered gradually rather than seen at once |
 | **Method** | Inductive and iterative. Uncertain goals, refined by feedback, often reworking the same subject (Cézanne's Mont Sainte-Victoire, more than 80 versions counting oils and watercolors) |
 | **Psyche** | Patience, self-doubt combined with persistence, perfectionism, low need for early validation |
@@ -145,7 +146,7 @@ The GREATS multipliers (Chapter 2) describe *what* must be high. The tension pai
 | 7 Moral Mobilizer | Mid–late | Mission | T, S | Martyrdom, hagiography | 3 (organization) |
 | 8 Lone Deep Diver | Variable | Curiosity/mastery | R, E | Isolation pathology | One trusted critic |
 
-**Famous pairings fit this table:** Buffett (2/5) + Munger (4); Jobs (1/3) + Wozniak (2); Kahneman (2) + Tversky (1); Ramanujan (8) + Hardy (2/4); Oppenheimer (1/4) + Groves (3); Watson (1/5) + Crick (1/4) + Franklin's data (2); Hinton (5/2) + Huang (3/5).
+**Famous pairings, read through this table:** Buffett (2/5) + Munger (4); Jobs (1/3) + Wozniak (2); Kahneman (2) + Tversky (1); Ramanujan (8) + Hardy (2/4); Oppenheimer (1/4) + Groves (3); Watson (1/5) + Crick (1/4) + Franklin's data (2). This isn't confirmation: I assigned the archetypes knowing who partnered with whom, so of course the pairs "fit".
 
 ---
 

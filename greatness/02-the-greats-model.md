@@ -1,7 +1,7 @@
 # Chapter 2 — The GREATS Model: Six Multipliers and a Wildcard
 
-> "The productivity of a research worker is a product of several factors… a man who exceeds another by 50% in each of eight factors will be 25 times more productive."
-> — paraphrasing William Shockley's 1957 argument (1.5⁸ ≈ 25.6)
+> Research productivity is a *product* of several factors, so someone 50% better than a colleague on each of eight factors is about 25 times as productive.
+> — a paraphrase (not a quotation) of William Shockley's 1957 argument (1.5⁸ ≈ 25.6)
 
 > "The result of life and work = Way of thinking × Passion × Ability."
 > — Kazuo Inamori (founder of Kyocera and KDDI). "Way of thinking" runs from −100 to +100.
@@ -12,7 +12,7 @@
 
 ## 2.1 Why multiplication, not addition
 
-Shockley studied the publication records of scientists at Bell Labs and Los Alamos. The best were not 2× more productive than the median. They were often **10–50× more productive**. No additive model produces that. His explanation was that producing an important paper requires a *chain* of abilities: thinking of a good problem, working on it, recognizing a worthwhile result, deciding when to stop and write, writing it up well, profiting from criticism, persisting through submission, and so on. If each is a factor and output is the **product**, then modest differences in each factor compound into enormous differences in output. The resulting distribution is log-normal, which matches the data.
+Shockley, then at Bell Labs, studied the publication records of research staff at Los Alamos, Brookhaven and other laboratories. Output was wildly unequal: a small fraction of people produced a large share of the papers, and the logarithm of output was roughly normally distributed. A simple additive model of independent abilities doesn't produce that shape. His explanation was that producing an important paper requires a *chain* of abilities: thinking of a good problem, working on it, recognizing a worthwhile result, deciding when to stop and write, writing it up well, profiting from criticism, persisting through submission, and so on. If each is a factor and output is the **product**, then modest differences in each factor compound into enormous differences in output. The resulting distribution is log-normal, which matches the data.
 
 Three other people, working independently, reached the same structure:
 
@@ -20,7 +20,7 @@ Three other people, working independently, reached the same structure:
 - **Charlie Munger** (investing, 1995) described **"lollapalooza effects"**: several forces acting in the same direction combine non-linearly.
 - **David Lykken** (behavior genetics, 1992) argued that genius is **emergenic**, meaning it comes from a rare *configuration* of traits. It is multiplicative, which is why it doesn't reliably run in families. **Dean Keith Simonton** (1999) built a formal emergenic model of talent on the same idea.
 
-When a physicist-turned-manager, a Japanese industrialist, an investor and a behavior geneticist arrive at the same structure separately, that convergence counts as evidence. It isn't proof, but it is a strong prior.
+Be careful how much weight this carries. Shockley's data and Lykken's twin studies are evidence. Inamori's formula is a management slogan and Munger's lollapalooza is about biases stacking, so they are *analogies*, not independent confirmations. And a log-normal distribution doesn't prove multiplication: cumulative advantage (the rich get richer) produces similar heavy tails. Treat "multiplicative" as the most useful working model, not a law.
 
 ### Four consequences of multiplication (memorize these)
 
@@ -96,7 +96,7 @@ What follows takes each multiplier in turn: what it is, who embodies it and how,
 | **Middle years**: precision, discipline, a demanding master teacher | Competent → proficient | **Rigorous**: formal proofs, technical precision | **Ha**: break from the form and experiment | The blue and rose periods: mastering the canon, then bending it |
 | **Later years**: personal style, a master mentor, own vision | Expert (intuitive, holistic) | **Post-rigorous**: intuition rebuilt on rigor | **Ri**: transcend and create new forms | Cubism (with Braque): rewriting the rules |
 
-**Convergence across four independent traditions is the strongest kind of evidence a qualitative pattern can have.** The practical implication is that **you need different things at different stages.** Beginners need delight and a kind teacher. Intermediates need precision and a demanding one. Advanced practitioners need to break rules they fully understand.
+**Don't over-read this convergence.** Almost any description of learning will have a beginner, an intermediate and an advanced stage, so four traditions agreeing is partly a tautology. What is less trivial, and more useful, is the claim that each stage needs a *different kind of teacher*. The practical implication is that **you need different things at different stages.** Beginners need delight and a kind teacher. Intermediates need precision and a demanding one. Advanced practitioners need to break rules they fully understand.
 
 6. **Range before depth: the sampling period (Epstein 2019; Côté's developmental model of sport) [B].** Elite athletes in most sports sampled several sports before specializing. **Roger Federer** played badminton, basketball, football, skiing, wrestling, swimming and skateboarding before committing to tennis. **Tiger Woods**, the famous counterexample, was swinging clubs before age 2. Golf is a "kind" domain. Root-Bernstein et al. (2008) found Nobel laureates were **far more likely than average scientists to have serious artistic avocations.** The ratio rose with how involved the art form was, peaking at roughly 22× for amateur performers (acting, dance, magic). This is correlational. Openness, energy and class could drive both.
 7. **Learn by building and teaching.** "What I cannot create, I do not understand" was on Feynman's blackboard at his death in 1988. Chandrasekhar wrote a definitive monograph to **close** each decade-long field before moving on. (The packaged "Feynman technique" you see online is a modern internet invention loosely based on his habits; flag it as such.)
@@ -154,7 +154,7 @@ Pull together Hamming (importance), Medawar (solubility), Marks (non-consensus),
 
 - **Hilbert (1900).** He framed the next century's problems at the Paris International Congress. Great problem *selection* can itself be greatness.
 - **Einstein (1905).** He saw a *contradiction* (Maxwell's electromagnetism against Newtonian mechanics) that most physicists filed under "details". **Contradictions in a field's consensus are the richest edge.**
-- **Barbara McClintock.** She worked on genetic transposition from the 1940s onward, was widely ignored for decades, and won an unshared Nobel in 1983.
+- **Barbara McClintock.** She worked on genetic transposition from the late 1940s, saw the field take decades to absorb it, and won an unshared Nobel in 1983. *Correction to the popular story:* historian Nathaniel Comfort (*The Tangled Field*, 2001) argues she wasn't simply ignored. Peers respected her, but her papers were hard to follow, and she helped build the "misunderstood genius" legend herself.
 - **Barry Marshall.** He drank a culture of *H. pylori* in 1984 to prove bacteria cause ulcers, against medical consensus, and shared the 2005 Nobel with Robin Warren.
 - **Katalin Karikó.** She was demoted from her faculty track at Penn in 1995. With Drew Weissman she published modified-nucleoside mRNA in 2005, which enabled the 2020 COVID vaccines and won the 2023 Nobel.
 - **Geoffrey Hinton.** He kept working on neural networks through two AI winters (backpropagation paper 1986, AlexNet 2012), then won the 2018 Turing Award and the 2024 Nobel in Physics.
@@ -162,7 +162,7 @@ Pull together Hamming (importance), Medawar (solubility), Marks (non-consensus),
 - **Andy Grove (1985).** He asked Gordon Moore: "If we got kicked out and the board brought in a new CEO, what do you think he would do?" Answer: get out of memories. They did, and Intel became the microprocessor company. **Re-aiming at a strategic inflection point.**
 - **Steve Jobs (1997).** He cut Apple's sprawling product line to a 2×2 grid (consumer/pro × desktop/portable). "Focus is about saying no."
 - **John Templeton (1939).** He borrowed $10,000 to buy 100 shares of every NYSE-listed stock trading at $1 or less, about 104 companies, many already in bankruptcy. Reportedly only four became worthless, and the basket roughly quadrupled within a few years. This was "maximum pessimism" as an edge.
-- **Galenson's two routes to edge.** **Conceptual** innovators (Picasso, Orson Welles' *Citizen Kane* at 25, Fitzgerald's *Gatsby* at 29, T. S. Eliot's *Prufrock*) find a radical idea and execute it boldly, early. **Experimental** innovators (Cézanne, Hitchcock's *Vertigo* at 59 and *Psycho* at 61, Mark Twain's *Huckleberry Finn* at 49, Robert Frost) find their edge through decades of iterative search. **Know which you are.** They need different strategies.
+- **Galenson's two routes to edge.** **Conceptual** innovators (Picasso, Orson Welles' *Citizen Kane* at 25, Fitzgerald's *Gatsby* at 28, T. S. Eliot's *Prufrock*) find a radical idea and execute it boldly, early. **Experimental** innovators (Cézanne, Hitchcock's *Vertigo* at 58 and *Psycho* at 60, Mark Twain's *Huckleberry Finn* at 49, Robert Frost) find their edge through decades of iterative search. **Know which you are.** They need different strategies.
 
 ### Counterexamples to E (the contrarian graveyard)
 
@@ -206,7 +206,7 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 | **Pablo Picasso** | ~50,000 works (paintings, drawings, prints, ceramics, sculptures) | Also a conceptual innovator. Volume and boldness are compatible |
 | **Paul Erdős** | ~1,500 papers, ~500 co-authors | Collaboration as volume |
 | **James Dyson** | 5,127 prototypes over ~5 years for the cyclone vacuum | Iteration with physical feedback |
-| **The Wright brothers** | ~700–1,000 glides in 1902; a homemade wind tunnel (1901) testing ~200 wing shapes | They found that the published Lilienthal lift data was wrong. Volume plus feedback plus first principles |
+| **The Wright brothers** | ~700–1,000 glides in 1902; a homemade wind tunnel (1901) testing ~200 wing shapes | Their 1901 glider lifted far less than the accepted figures predicted. The tunnel showed the long-used Smeaton coefficient was too high and that Lilienthal's table didn't fit their wing shapes. Volume plus feedback plus first principles |
 | **Pixar (Ed Catmull)** | "Early on, all of our movies suck." The Braintrust iterates each film through many versions | Attempts *inside* one project |
 | **Amazon (Bezos)** | "If you double the number of experiments you do per year, you're going to double your inventiveness" (attributed, widely quoted) | Fire Phone failed; AWS succeeded |
 | **SpaceX** | Hardware-rich testing: blow up prototypes to learn fast | Works because rockets are uncrewed during tests, so the downside is capped |
@@ -215,7 +215,7 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 ### Counterexamples (and the refinement they force)
 
 - **Low-volume giants.** Stanley Kubrick made 13 features. Andrew Wiles is known mainly for one result (Fermat, 1994). Grigori Perelman posted three papers on arXiv (2002–03) that solved Poincaré. Claude Shannon's reputation rests largely on two works (his 1937 master's thesis and his 1948 paper). J. D. Salinger published one novel.
-- **Refinement: count attempts at the level of ideas tested, not products shipped.** Wiles tried and discarded hundreds of approaches over seven years. Kubrick shot huge numbers of takes. Their volume was **internal**. The equal-odds rule still holds, but the unit is the experiment, not the release.
+- **Refinement: count attempts at the level of ideas tested, not products shipped.** Wiles spent seven years trying and discarding approaches. Kubrick shot huge numbers of takes. Their volume was **internal**. The equal-odds rule still holds, but the unit is the experiment, not the release.
 - **Volume in irreversible domains kills.** Surgeons, pilots and leveraged traders cannot "ship and iterate" on live risk. Barber & Odean: **more trades meant lower returns.** Bezos's resolution (2015 letter): **Type 1 decisions** (irreversible, one-way doors) need slow care. **Type 2** (reversible, two-way doors) should be fast and numerous. *Raise volume only where attempts are cheap and reversible.*
 
 ### Raise A
@@ -246,7 +246,7 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 - **Taiichi Ohno** (Toyota Production System): the **5 Whys**, **genchi genbutsu** ("go and see"), the andon cord (any worker stops the line), and pull systems inspired partly by American supermarkets. He built **a machine for learning**, not just for producing.
 - **W. Edwards Deming** carried Walter Shewhart's Plan-Do-Check-Act cycle (developed at Western Electric/Bell Labs) to Japan in 1950. Japan named its top quality prize after him (1951).
 - **Mervin Kelly** (Bell Labs): hire the best, mix disciplines, give long horizons, and make people bump into each other.
-- **Kazuo Inamori**: "amoeba management", in which small units run their own P&L. In 2010, at 77–78, he took over bankrupt JAL **without salary** and returned it to profit within about two years.
+- **Kazuo Inamori**: "amoeba management", in which small units run their own P&L. In 2010, at 78, he took over bankrupt JAL **without salary**. It was back in profit within a year and relisted in 2012.
 - **Jeff Bezos**: six-page narrative memos instead of PowerPoint (2004), "working backwards" from a mock press release, "disagree and commit", two-pizza teams.
 
 ### Counterexamples: leverage cuts both ways
@@ -333,6 +333,8 @@ Denrell & Liu (2012): in noisy domains the **most extreme** performer is often l
 
 Approximate, my judgment, scored 1–10. The point is the **shape**, not the numbers.
 
+> **Warning: these scores are hindsight.** I gave them knowing how each life turned out, which is exactly the halo effect from [Chapter 1.2](01-premise-and-evidence.md). The "pattern" below is therefore an illustration of the model, not evidence for it. A real test would score people *before* their outcomes were known.
+
 | Person | G | R | E | A | T | S | Binding constraint / note |
 |---|---|---|---|---|---|---|---|
 | **Einstein** | 10 | 9 | 10 | 6 | 6 | 7 | Later in life, **E** failed: 30 years on a unified field theory with no attack |
@@ -342,6 +344,6 @@ Approximate, my judgment, scored 1–10. The point is the **shape**, not the num
 | **Shockley** | 10 | 9 | 9 | 7 | **−** (drove off his own people) | 4 (reputation self-destroyed) | Psyche and Torque. Inamori's negative "way of thinking" |
 | **Karikó** | 8 | 8 | 10 | 8 | **2** (demoted, underfunded for decades) | **10** (refused to leave) | Torque, until the Weissman partnership and BioNTech |
 
-**Pattern:** greatness that history recognizes usually has **no zero** and at least two 10s. Tragedy is usually one near-zero (Ramanujan's S, Shockley's T and Ψ). Late greatness often comes from fixing the binding constraint (Karikó's T via Weissman and BioNTech; Grove's E in 1985).
+**Pattern (illustrative, see the warning above):** greatness that history recognizes usually has **no zero** and at least two 10s. Tragedy is usually one near-zero (Ramanujan's S, Shockley's T and Ψ). Late greatness often comes from fixing the binding constraint (Karikó's T via Weissman and BioNTech; Grove's E in 1985).
 
 [← Chapter 1](01-premise-and-evidence.md) · [Index](README.md) · [Next: Psychology →](03-psychology.md)
