@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.237Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:46.006Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -62,15 +62,27 @@
     "changePct": null,
     "asOf": null,
     "source": null,
-    "note": "Sources conflict with no reliable date: $5.55 (RTTNews, undated) vs $2.975 (Fidelity, undated); 52-week range cited as $3.00-$12.99 across quote pages."
+    "note": "Live price still unresolved; same RTTNews $5.55 vs Fidelity $2.975 conflict on file remains unreconciled."
   },
   "catalysts": [
+    {
+      "date": "2026-12-10",
+      "type": "insider buying",
+      "headline": "CEO Amir Heshmatpour purchased an additional 52,000 common shares",
+      "source": "same compensated source as above"
+    },
     {
       "date": "2026-12-04",
       "type": "other",
       "headline": "CEO shareholder letter: a pre-IPO shareholder sold most of a ~600,000-share position for year-end tax-loss harvesting on an already-weak trading day, contributing significantly to the recent stock-price decline; letter also reaffirmed NEO212 Phase 1 dose-escalation completion and advance toward Phase 2 development",
       "impact": "Attributed as the primary driver of a recent price decline; magnitude not quantified",
       "source": "https://stocktwits.com/news-articles/business/others/ne-onc-technologies-holdings-inc-nasdaq-nthi-issues-letter-to-shareholders/cN5Wl3mR9M0"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "regulatory",
+      "headline": "NeOnc announced Israeli Ministry of Health approval to begin studies of intranasal NEO100 in high-grade meningioma and oral NEO212 in CNS cancers",
+      "source": "https://www.biopharmawatch.com/news/NTHI/neonc-clinical-milestones-nthi-focus (biopharmawatch discloses it is compensated by NTHI for coverage — lower confidence)"
     },
     {
       "date": "2026-11-23",
@@ -263,8 +275,18 @@
     "Short interest (~877,000 shares as of 2026-10-15) appears only in a company-compensated promotional source — flagged as unreliable."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass: no NTHI news confirmed dated 2026-12-11 (most recent dated item remains the Dec 4, 2026 CEO shareholder letter already on file). Live price remains unestablished (existing RTTNews $5.55 vs Fidelity $2.975 conflict unresolved).",
+  "notes": "No independently-verifiable (non-paid-source) catalyst found dated 2026-12-12 through 2026-12-14. The two items above are sourced only to a company-compensated outlet; flagged for lower confidence. A FINRA off-exchange short-sale-percentage stat (~58.8%, Dec 7-9) from the same source was not recorded, consistent with prior-pass caution on unreliable short-interest figures from this outlet.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -690,10 +712,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)"
+    ],
     "tradingDay": true
   }
 }

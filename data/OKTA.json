@@ -8,13 +8,13 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T21:24:39.234Z",
+  "lastResearched": "2026-12-14T21:25:45.983Z",
   "fundamentals": {
     "marketCap": {
-      "value": 40200000000,
-      "asOf": "2026-12-08",
-      "source": "Derived: ~174.8M total shares (Okta 10-Q cover page, 2026-08-24) x $230 (12/8 price)",
-      "note": "Approximate; not an officially reported figure."
+      "value": 34170000000,
+      "asOf": "2026-12-11",
+      "source": "derived: 174,820,900 shares (10-Q cover page, 2026-08-24) x $195.50",
+      "note": "approximate/derived, not officially reported"
     },
     "float": {
       "value": null,
@@ -27,9 +27,10 @@
       "source": "Okta Q2 FY2027 10-Q cover page: Class A 167,139,757 + Class B 7,681,171"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 7270000,
+      "asOf": "2026-11-30",
+      "source": "massive.com, ~2.1 days to cover",
+      "note": "reported as an absolute share count, not a %"
     },
     "cash": {
       "value": 536000000,
@@ -37,13 +38,14 @@
       "source": "Okta Q3 FY2027 10-Q"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 0,
+      "asOf": "2026-08-27",
+      "source": "settled remaining $350M principal of 2026 Convertible Notes in cash; no convertible debt outstanding"
     },
     "pe": {
       "trailing": null,
       "forward": 53,
-      "note": "Forward figure is an approximate calculation from search commentary (price $210.34 on 12/2 / FY27 non-GAAP EPS guidance midpoint $3.99) — not an officially reported multiple.",
+      "note": "forward figure is an approximate calculation from search commentary, not an officially reported multiple",
       "asOf": "2026-12-02"
     },
     "eps": [
@@ -56,25 +58,20 @@
         "period": "Q3 FY2027 (ended 2026-10-31)",
         "value": 0.67,
         "basis": "GAAP diluted"
-      },
-      {
-        "period": "Q3 FY2026 (ended 2025-10-31)",
-        "value": 0.82,
-        "basis": "non-GAAP diluted"
       }
     ],
     "revenue": [
       {
         "period": "Q3 FY2027",
         "value": 834000000,
-        "yoy": null,
-        "note": "Beat $816M consensus; total-revenue YoY% not explicitly stated. Subscription revenue was $819M, +13% YoY."
+        "yoy": 12,
+        "note": "beat $816M consensus; subscription revenue $819M, +13% YoY"
       }
     ],
     "growth": {
-      "metric": "subscription revenue YoY",
+      "metric": "revenue YoY",
       "period": "Q3 FY2027",
-      "pct": 13
+      "pct": 12
     },
     "nextEarnings": {
       "date": "2027-03-03",
@@ -82,19 +79,31 @@
     }
   },
   "price": {
-    "last": 230,
-    "changePct": 10.2,
-    "asOf": "2026-12-08",
-    "source": "Unusual Whales",
-    "note": "Context flagged a +11.3% move; closest confirmed figure found is +10.2% to ~$230 on 12/8, attributed to a sector-wide cybersecurity rally (NSA post-quantum encryption advisory), not directly to Okta news."
+    "last": 195.5,
+    "changePct": -0.4,
+    "asOf": "2026-12-11",
+    "source": "MarketBeat (close 4:00pm ET); vs Dec 10 close of $196.28. Dec 12-14 price not found this pass."
   },
   "catalysts": [
+    {
+      "date": "2026-12-08",
+      "type": "sector move",
+      "headline": "Shares rose +10.2% to ~$230 amid a broader cybersecurity-sector rally tied to an NSA post-quantum-encryption advisory (sector-wide, not Okta-specific)",
+      "source": "https://unusualwhales.com/news/okta-stock-rises-biggest-gain-since-earnings-week-2026-12-08"
+    },
     {
       "date": "2026-12-08",
       "type": "other",
       "headline": "Shares rose amid a broader cybersecurity-sector rally tied to an NSA post-quantum-encryption advisory.",
       "impact": "+10.2% to ~$230",
       "source": "https://unusualwhales.com/news/okta-stock-rises-biggest-gain-since-earnings-week-2026-12-08"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results: revenue $834M (+12% YoY) vs $816M est.; non-GAAP EPS $1.04 (+27% YoY) vs $0.93 est.; GAAP EPS $0.67; total RPO topped $5B for the first time (+17% YoY to $5.019B), cRPO +15% YoY to $2.671B; raised FY2027 revenue guidance to $3.241-3.245B and non-GAAP EPS guidance to $3.98-$4.00; guided Q4 FY2027 non-GAAP EPS to $0.97-$0.99 (below the $1.04 just reported)",
+      "impact": "Shares fell ~8% in after-hours trading on the softer-than-expected Q4 guidance despite the beat-and-raise",
+      "source": "https://www.businesswire.com/news/home/20261201745011/en/Okta-Announces-Third-Quarter-Fiscal-Year-2027-Financial-Results"
     },
     {
       "date": "2026-12-01",
@@ -166,6 +175,12 @@
       "type": "price move",
       "headline": "Total return -21.5% over the Oct 12 - Nov 10, 2026 window vs S&P 500 -3.6% over the same window; shares fell 6.14% from a prior close of $221.86 to $208.24 in one session in this stretch",
       "source": "Trefis (via WebSearch)"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "index",
+      "headline": "Okta's addition to the S&P 500 became effective before market open, replacing Kenvue Inc.",
+      "source": "https://press.spglobal.com/2026-10-30-Okta-Set-to-Join-S-P-500-Others-to-Join-S-P-MidCap-400-and-S-P-SmallCap-600"
     },
     {
       "date": "2026-11-04",
@@ -337,11 +352,29 @@
     }
   ],
   "conflicts": [
-    "Market cap/P-E snapshots found this pass, none dated after 2026-12-02, not reconciled with the file's 12-08 derived figure: $36.77B/P-E 101.02 (asOf 2026-12-02); $31.04B/P-E 107.27 (undated); $20.15B/P-E 84.21 (undated)."
+    "Market cap/P-E snapshots found, none newer than early Dec: $36.77B/P-E 101.02 (asOf 2026-12-02); $31.04B/P-E 107.27 (undated); $20.15B/P-E 84.21 (undated) — not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "Re-investigated the +10.2% due-reason move: no Okta-specific driver found; best explanation remains a broad cybersecurity-sector rally on 2026-12-08 (Okta, SentinelOne, CrowdStrike, Qualys, Palo Alto all up together, tied to an NSA post-quantum-encryption advisory), already on file. No newer confirmed closing price located.",
+  "notes": "Re-confirmed the Dec 8 +10.2% move as a sector-wide cybersecurity rally (NSA post-quantum-encryption advisory) rather than an Okta-specific catalyst. No new Okta-specific news found for Dec 9-14.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "marketCap updated",
+        "shortInterest updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -869,10 +902,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "marketCap updated",
+      "shortInterest updated",
+      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

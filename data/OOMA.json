@@ -7,14 +7,13 @@
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "up ~13.0% on better-than-expected quarterly results and raised FY27 guidance",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.239Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:46.007Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "Current shares outstanding not confirmed this pass."
+      "value": 578070000,
+      "asOf": "2026-12-09",
+      "source": "MarketBeat"
     },
     "sharesOutstanding": {
       "value": null,
@@ -23,10 +22,10 @@
       "note": "Last figure found (~28.0M diluted, FY2026 Q3) was explicitly flagged as stale by the search summary itself."
     },
     "pe": {
-      "trailing": null,
+      "trailing": 45.2,
       "forward": null,
-      "note": "Current shares outstanding not reconciled; cannot compute a reliable P/E.",
-      "asOf": null
+      "note": "basis (trailing vs forward) not specified by source; positive earnings so a trailing figure is plausible but unconfirmed which",
+      "asOf": "2026-12-09"
     },
     "eps": [
       {
@@ -75,13 +74,33 @@
     }
   },
   "price": {
-    "last": 20.91,
-    "changePct": 6.3,
-    "asOf": "2026-12-07",
-    "source": "Motley Fool",
-    "note": "Context flagged a +13% move; the figure found this pass is +6.3% (one snippet) — a second snippet for the same date shows $20.54, +4.42%. Neither confirms a 13% single-day gain."
+    "last": 21.27,
+    "changePct": -6.3,
+    "asOf": "2026-12-09",
+    "source": "MarketBeat",
+    "note": "Same-date figure from a second source instead shows $20.71, -8.8% — see conflicts."
   },
   "catalysts": [
+    {
+      "date": "2026-12-10",
+      "type": "event",
+      "headline": "Ooma management held in-person one-on-one investor meetings at the StoneX 15th Annual Discovery Conference",
+      "source": "https://finviz.com/news/425566/ooma-to-host-investor-meetings-at-the-stonex-15th-annual-discovery-conference"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "price move",
+      "headline": "OOMA shares pulled back the day after the Dec 8 run-up",
+      "impact": "-8.8% to $20.71 (one source) vs -6.3% to $21.27 (MarketBeat) — see conflicts",
+      "source": "https://www.marketbeat.com/instant-alerts/price-ooma-nyse-ooma-stock-falls-63-heres-why-2026-12-09/"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "price move",
+      "headline": "OOMA shares rose to $22.71",
+      "impact": "+8.6%",
+      "source": "aggregator price table via WebSearch"
+    },
     {
       "date": "2026-12-02",
       "type": "earnings",
@@ -103,11 +122,23 @@
     }
   ],
   "conflicts": [
-    "Post-earnings stock move: context flagged +13%; sources found show +6.3% to $20.91 (12/7) vs +4.42% to $20.54 (same date, different snippet) vs an unrelated prior -32.5% slide noted elsewhere. No source this pass confirms a 13% single-day gain.",
-    "Diluted share count: only figure found (~28.0M, FY2026 Q3) is explicitly stale."
+    "Dec 9, 2026 post-earnings pullback: -8.8% to $20.71 (one source) vs -6.3% to $21.27 (MarketBeat, which also gives market cap $578.07M and P/E 45.20) — not reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -197,12 +228,17 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass: no independent verification run this session (search budget was spent on QNRX/QURE). No new catalyst found; fundamentals and price left unchanged on file pending a future check.",
+  "notes": "These Dec 8-10 items predate the file's lastResearched timestamp but were not previously captured (prior pass explicitly noted no independent verification was run). No catalyst confirmed dated 2026-12-12 through 2026-12-14. Analyst price-target changes (Lake Street, StoneX) intentionally omitted as out-of-scope.",
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "marketCap updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

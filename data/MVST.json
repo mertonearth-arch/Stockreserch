@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T21:24:39.229Z",
+  "lastResearched": "2026-12-14T21:25:45.982Z",
   "fundamentals": {
     "marketCap": {
       "value": 166900000,
@@ -23,13 +23,14 @@
     },
     "sharesOutstanding": {
       "value": 384534486,
-      "source": "Company disclosure as of 2026-08-03, repeated by AAII/Motley Fool"
+      "asOf": "2026-08-03",
+      "source": "Company disclosure, repeated by AAII/Motley Fool"
     },
     "shortInterest": {
       "value": 9.41,
       "asOf": "2026-11-13",
       "source": "Fintel (% of float)",
-      "note": "Massive.com reports 19.74M shares short with 2.0 days-to-cover as of the same date vs Fintel's 2.56 days-to-cover — conflict."
+      "note": "Massive.com reports 19.74M shares short with 2.0 days-to-cover as of the same date vs Fintel's 2.56 days-to-cover — unreconciled"
     },
     "cash": {
       "value": null,
@@ -39,12 +40,12 @@
     "debt": {
       "value": 177000000,
       "asOf": "2026-09-30",
-      "note": "Total debt incl. $41.7M convertible bonds issued by subsidiary Microvast Power Systems (MPS)."
+      "note": "total debt incl. $41.7M convertible bonds issued by subsidiary Microvast Power Systems (MPS)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Negative earnings (Q3 2026 net loss $76.8M)",
+      "note": "negative earnings (Q3 2026 net loss $76.8M)",
       "asOf": "2026-11-09"
     },
     "eps": [
@@ -52,7 +53,7 @@
         "period": "Q3 2026",
         "value": null,
         "basis": "GAAP",
-        "note": "Net loss of $76.8M reported (vs $1.5M net loss in Q3 2025, mostly non-cash warrant/convertible-loan fair-value swings). Per-share EPS not disclosed in sources found this pass."
+        "note": "net loss of $76.8M reported; per-share EPS not disclosed in sources found"
       }
     ],
     "growth": {
@@ -63,7 +64,7 @@
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Not announced; Q4/FY2026 report would be expected ~Feb-Mar 2027 based on past cadence"
+      "note": "expected ~Feb-Mar 2027 based on past cadence"
     },
     "revenue": [
       {
@@ -74,12 +75,19 @@
     ]
   },
   "price": {
-    "last": 0.434,
-    "changePct": -1.36,
-    "asOf": "2026-12-04",
-    "source": "financialcontent.com (NQ:MVST delayed quote)"
+    "last": 0.2244,
+    "changePct": -10.88,
+    "asOf": "2026-12-14",
+    "source": "Tickeron, intraday Monday session vs Friday's (2026-12-11) official close of $0.2518"
   },
   "catalysts": [
+    {
+      "date": "2027-01-31",
+      "type": "debt maturity",
+      "headline": "$41.7M convertible bonds issued by subsidiary Microvast Power Systems (MPS) mature; secured by a 12.39% equity pledge in MPS, 12% default-penalty interest rate; company disclosed going-concern doubt with its Q3 2026 release",
+      "impact": "Key near-term solvency catalyst",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001760689/000162828026072310/mvst2026q3ex991earningspre.htm"
+    },
     {
       "date": "2027-01-31",
       "type": "debt maturity",
@@ -106,6 +114,27 @@
       "headline": "Upcoming: $41.7M convertible bonds mature; a missed payment would trigger default/acceleration and lender enforcement rights against the company's principal Chinese operating subsidiary (MPS).",
       "impact": "Key near-term solvency catalyst to watch.",
       "source": "Secondary summaries of the Q3 2026 earnings call"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "price move",
+      "headline": "MVST shares fell ~10.88% to $0.2244 in Monday's session against Friday's close of $0.2518; no verified news or fundamental catalyst identified for the move",
+      "impact": "-10.88%, no identified driver",
+      "source": "https://tickeron.com/blogs/why-is-microvast-holdings-mvst-stock-down-10-88-today-63886/"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "price move",
+      "headline": "MVST closed at $0.2518, down 17.98% on the session, with after-hours trading at $0.2629; largely unwound a December rally from the Nov 24 52-week low of $0.2001 to an intraday high of $0.5151 on Dec 3",
+      "impact": "-17.98%",
+      "source": "Yahoo Finance via WebSearch"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $45.8M, down 62.8% YoY from $123.3M, missing ~$74.2M consensus; gross margin collapsed to 5.2% from 37.6% (incl. a $9.3M inventory write-down); GAAP net loss $76.8M (vs -$1.5M a year earlier) incl. a $35.7M impairment; cash/equivalents/restricted cash $124.4M vs $196M of debt due within 12 months; disclosed substantial doubt about its ability to continue as a going concern; stopped reporting order backlog",
+      "impact": "Stock fell sharply the following session(s), reported premarket move of ~-48.5% on 2026-11-11",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001760689/000162828026072310/mvst2026q3ex991earningspre.htm"
     },
     {
       "date": "2026-11-09",
@@ -192,10 +221,28 @@
     }
   ],
   "conflicts": [
-    "No Dec 8-11, 2026 quote located to confirm whether price stabilized after a reported Dec 7 drop to $0.3277 (-24.5%, single-source, unconfirmed by a second source)."
+    "Price action leading to Dec 14 is volatile and not fully reconciled across sources: $0.4340 close (Dec 4) → intraday high $0.5151 (Dec 3) → $0.2518 close (Dec 11, -17.98%) → $0.2244 intraday (Dec 14, -10.88%)."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "debt updated",
+        "move -10.88%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -513,15 +560,20 @@
       "from": "daily"
     }
   ],
-  "notes": "Convertible-bond maturity date verified as a true maturity/deadline (2027-01-31), consistent with the file.",
+  "notes": "The 2027-01-31 convertible-bond maturity remains the key dated solvency catalyst (re-confirmed). Today's ~11% drop has no identified company-specific driver per the one source found.",
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "4 new catalyst(s)",
       "pe updated",
+      "eps updated",
       "nextEarnings updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "debt updated",
+      "move -10.88%",
       "conflicts updated"
     ],
     "tradingDay": true

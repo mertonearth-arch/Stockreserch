@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.214Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:45.991Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -59,8 +59,8 @@
   "price": {
     "last": null,
     "changePct": null,
-    "asOf": null,
-    "source": "no current price found; company is liquidating — trading status (active/halted/delisted) not confirmed this pass"
+    "asOf": "2026-12-14",
+    "source": "No current OTC price confirmed; conflicting undated/stale snapshots (StockAnalysis $0.0075 as BTAIQ on 2026-11-06 vs TipRanks $0.74 undated)"
   },
   "catalysts": [
     {
@@ -268,11 +268,21 @@
     }
   ],
   "conflicts": [
-    "Teva asset-sale price: one source reports $57.5M upfront plus milestone payments; another headline cites a $125M total sale; a third cites a deal potentially worth up to $145M — recorded as-is, not averaged or picked"
+    "BTAIQ price: StockAnalysis snapshot (2026-11-06) shows $0.0075/share; TipRanks snapshot (undated) shows $0.74/share — over a 100x discrepancy, flagged per the 'impossible price vs history' rule rather than guessed."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass: no new dated news found since the 2026-12-10 pass. Company remains a liquidating shell following the Teva asset sale (closed 2026-10-26) and the November 2026 FDA approval of IGALMI for at-home use, both already on file.",
+  "notes": "Quiet pass for new dated catalysts — nothing found after 2026-12-11. Confirmed (not previously on file) that the company was delisted from Nasdaq and moved to OTC Pink under ticker BTAIQ effective 2026-09-08, consistent with its Chapter 11 filing (case No. 26-11360, Delaware, filed 2026-08-27) already on file.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -726,10 +736,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

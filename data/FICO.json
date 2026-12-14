@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.224Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:45.998Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -85,10 +85,10 @@
     }
   },
   "price": {
-    "last": null,
+    "last": 624.59,
     "changePct": null,
-    "asOf": null,
-    "source": "Not established this pass — sources gave only conflicting/undated 52-week-range style figures (e.g., $870-$1,998 vs $586-$1,881 ranges) with no reliable single current quote; search budget exhausted before this could be resolved"
+    "asOf": "2026-12-11",
+    "source": "Trefis"
   },
   "catalysts": [
     {
@@ -245,13 +245,21 @@
     }
   ],
   "conflicts": [
-    "EPS reporting basis: GAAP EPS $8.12 vs non-GAAP EPS $11.10 for the same Q4 FY2026 quarter — both are legitimate but measure different things; recorded both rather than picking one",
-    "52-week price range cited inconsistently across sources ($870.01-$1,998.01 vs $586.05-$1,881.21) — not reconciled",
-    "Price target cuts (RBC to $1,525 from $2,400) and a Wolfe Research downgrade to Peer Perform were found without confirmable exact dates, so they were kept out of the dated catalysts list per the 'every catalyst needs a date' rule"
+    "Current price sources disagree materially: Trefis $624.59 as of 2026-12-11; Massive.com $643.50 (-1.49%) as of 2026-12-08; GuruFocus $699.81 (no timestamp); financialcontent $723.35 as of 2026-11-24. Kept verbatim, not averaged or resolved."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass: not independently re-verified this session (WebSearch budget was spent on FRHC/GTLB). No new catalyst found; fundamentals and price left unchanged on file.",
+  "notes": "Quiet pass for new catalysts — no dated news found after 2026-12-11. Price continues the decline already documented on file (FHFA/VantageScore fallout, RBC/Wolfe downgrades); no new single dated catalyst identified to explain the further move into the $624-$644 range.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -668,10 +676,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

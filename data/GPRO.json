@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.228Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:46.001Z",
   "fundamentals": {
     "marketCap": {
       "value": 226000000,
@@ -26,9 +26,10 @@
       "source": "Conflicting third-party estimates only (see conflicts); no primary-filing figure confirmed"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "not found"
+      "value": 28460000,
+      "daysToCover": 3.7,
+      "asOf": "2026-11-30",
+      "source": "massive.com GPRO quote page"
     },
     "cash": {
       "value": 33500000,
@@ -65,10 +66,10 @@
     }
   },
   "price": {
-    "last": 1.04,
-    "changePct": null,
-    "asOf": "2026-10-27",
-    "source": "Robinhood quote snapshot"
+    "last": 0.4852,
+    "changePct": -2.8,
+    "asOf": "2026-12-10",
+    "source": "massive.com/quote/gpro.md (also Wedbush investor quote page)"
   },
   "catalysts": [
     {
@@ -289,13 +290,23 @@
     }
   ],
   "conflicts": [
-    "Debt: company/merger-agreement figure of ~$92M (as of Sept 1, 2026 announcement) vs a third-party estimate of ~$85.1M short-term debt as of Sept 30, 2026 10-Q — close but not identical, likely timing/scope difference, not reconciled here",
-    "Shares outstanding/diluted count: one third-party estimate cites ~193.7M diluted shares (citing debt conversions) while market-cap-implied share count from Robinhood's $226M cap / $1.04 price is ~217M — not reconciled",
-    "Price history is inconsistent across sources/dates in search results (e.g., $0.69-$1.65 range quoted without clear dates, and a $2.19 52-week high vs other sources); used the most clearly-dated figure (Robinhood, Oct 27, 2026)"
+    "Current market cap sources disagree sharply at the now much-lower share price: massive.com ~$110.22M vs. Wedbush ~$39.51M (as of ~Dec 10, 2026). Not reconciled.",
+    "A separate source reports a further -2.41% move on 2026-12-11, implying a price in the ~$0.47-0.48 range, but no independently-sourced dollar figure for that day was found, so the Dec 10 $0.4852 close is used rather than a derived number."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass: no new catalyst found. The pending Starman Optical merger (targeted close by March 31, 2027) remains the dominant story; going-concern language and lender-waiver history unchanged.",
+  "notes": "Quiet pass for catalysts — all merger-amendment, going-concern, lender-waiver and Q3 items found this pass already predate the 2026-12-11 lastResearched date. Price has continued its slide from the $1.04 Oct 27 baseline to roughly $0.485 by Dec 10-11, consistent with already-documented distress (going-concern doubt, declining revenue, pending Starman Optical merger).",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -797,10 +808,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "shortInterest updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

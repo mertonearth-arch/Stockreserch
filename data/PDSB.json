@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T21:24:39.235Z",
+  "lastResearched": "2026-12-14T21:25:46.008Z",
   "fundamentals": {
     "marketCap": {
       "value": 95390000,
@@ -57,10 +57,11 @@
     }
   },
   "price": {
-    "last": 1.71,
+    "last": 0.62,
     "changePct": null,
-    "asOf": "2026-10-13",
-    "source": "aggregator snapshot (timothysykes/stockstotrade), no confirmed Dec 2026 quote found; WebFetch blocked for live quote sites"
+    "asOf": "2026-11-23",
+    "source": "Robinhood",
+    "note": "Several undated/conflicting figures also appeared — see conflicts. No Dec 2026 quote confirmed."
   },
   "catalysts": [
     {
@@ -69,6 +70,13 @@
       "headline": "NantWorks exercised warrants for ~17.7M shares at $0.22/share, ~$3.9M gross proceeds (warrants from Sept 2026 private placement)",
       "impact": null,
       "source": "https://finviz.com/news/420006/pds-biotech-announces-exercise-of-warrants-by-nantworks-for-approximately-39-million-in-gross-proceeds"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "regulatory/financing",
+      "headline": "PDS Biotech announced submission of its registrational Phase 3 protocol for PDS0301 (IL-12 immunocytokine) in metastatic colorectal cancer with liver metastases to the FDA; the submission triggers eligibility for up to $11.0M from the second tranche of its NantCapital-led PIPE financing",
+      "impact": "Milestone tied to the Nov 13, 2026 PIPE terms already on file",
+      "source": "https://finviz.com/news/431723/pds-biotech-announces-submission-of-registrational-phase-3-protocol-for-pds0301-in-metastatic-colorectal-cancer-with-liver-metastases-to-fda"
     },
     {
       "date": "2026-11-13",
@@ -269,12 +277,22 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: 105.01M vs ~55.82M vs 72,474,208 vs 47,025,500 across sources — spread plausibly reflects dilution from the Sept 2026 PIPE and the Nov 10, 2026 NantWorks warrant exercise, not reconciled.",
-    "Short interest: 3.52M shares/1.0 days-to-cover 'as of Oct 30, 2026' vs 2.77M (late Sept) in addition to the file's existing unreconciled figures (1.85M/3.39% of float; 6.4M/11.4% of float; an older 11.23% of float figure)."
+    "Price quotes conflict with unclear dating: $0.62 (Robinhood, 'as of 2026-11-23') vs $0.8239 vs $0.82 vs $0.93 — not reconciled. No Dec 2026 price located."
   ],
   "pendingFilings": [],
-  "notes": "Resolved the file's own flagged date ambiguity on today's due-reason catalyst: the NantWorks warrant-exercise event (17,699,115 shares at $0.22/share, ~$3.9M gross proceeds) is confirmed via SEC Form 8-K (CIK 0001472091, signed 2026-11-09) and GlobeNewswire press release dated 2026-11-10 — NOT December 10 as the due-list implied. No distinct December 2026 warrant exercise or 8-K exists; the 'fresh catalyst 2026-12-10' due reason is a mis-dated duplicate of the already-filed Nov 10 event. Full detail: warrants originated from the Sept 2026 Nant Capital private placement (initial close 2026-09-14, ~$11.3M gross); subject to a 19.9% beneficial-ownership cap, the portion exceeding the cap was issued as pre-funded warrants (strike $0.00033, no expiration); proceeds designated for PDS0301 Phase 3 advancement in metastatic colorectal cancer, the PDS0101 partnership strategy, and general corporate purposes.",
+  "notes": "The Dec 9 FDA submission catalyst is new and was not previously on file (most recent PDSB catalyst on file was the Nov 10/Dec 10 NantWorks warrant exercise). No further catalyst confirmed dated 2026-12-10 through 2026-12-14.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -735,10 +753,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "1 new catalyst(s)",
       "conflicts updated"
     ],
     "tradingDay": true

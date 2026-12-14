@@ -8,12 +8,12 @@
   "addedOn": "2026-12-04",
   "addedReason": "Reported Q3 FY2027 results after close 2026-12-03; one of the day's top gainers in StockTitan's 2026-12-04 live recap (+16.15% intraday).",
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T21:24:39.212Z",
+  "lastResearched": "2026-12-14T21:25:45.978Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": "not established this pass"
+      "value": 16500000000,
+      "asOf": "2026-12-04",
+      "source": "Massive.com / Motley Fool"
     },
     "float": {
       "value": null,
@@ -21,18 +21,20 @@
       "source": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": 186900000,
+      "asOf": "2026-12-04",
+      "source": "Massive.com / Motley Fool"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": 11510000,
+      "asOf": "2026-11-13",
+      "source": "Massive.com; ~5.2 days to cover"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 971800000,
+      "asOf": "2026-10-31",
+      "source": "DocuSign Q3 FY2027 earnings release",
+      "note": "cash, cash equivalents and investments combined"
     },
     "debt": {
       "value": null,
@@ -41,22 +43,28 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "not established this pass",
+      "note": "not established; TTM GAAP EPS not cleanly reconciled across sources",
       "asOf": null
     },
     "eps": [
       {
-        "period": "Q3 FY2027",
+        "period": "Q3 FY2027 (ended 2026-10-31)",
         "value": 0.57,
         "basis": "GAAP diluted"
       },
       {
-        "period": "Q3 FY2027",
+        "period": "Q3 FY2027 (ended 2026-10-31)",
         "value": 1.25,
-        "basis": "non-GAAP adjusted (beat $1.18 consensus)"
+        "basis": "non-GAAP (beat $1.18 consensus)"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q3 FY2027",
+        "value": 896900000,
+        "yoy": 9.6
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
@@ -65,14 +73,14 @@
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4 FY2027 (quarter ending 2027-01-31) report date not yet announced"
+      "note": "Q4 FY2027 report date not yet announced; last year's Q4 call was 2026-03-17"
     }
   },
   "price": {
-    "last": null,
-    "changePct": 15,
-    "asOf": "2026-12-03",
-    "source": "WebSearch synthesis; context's +16.15% figure approximately corroborated (~+15%)"
+    "last": 88.28,
+    "changePct": 15.07,
+    "asOf": "2026-12-04",
+    "source": "Massive/Motley Fool; no independently confirmed 2026-12-14 price found this pass"
   },
   "catalysts": [
     {
@@ -81,6 +89,12 @@
       "headline": "Shares surged in the first full session after the Q3 FY2027 beat-and-raise, closing at $88.28 vs a $76.72 prior close",
       "impact": "+15.07% to $88.28",
       "source": "StockTwits/aggregator via WebSearch"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "earnings",
+      "headline": "Q3 FY2027 (ended 2026-10-31): revenue $896.9M (+9.6% YoY, beat ~$889M consensus); non-GAAP EPS $1.25 (beat $1.18); GAAP diluted EPS $0.57; non-GAAP operating margin 33.4%; free cash flow $330.7M (37% margin); cash/equivalents/investments $971.8M; repurchased $274.7M of stock in the quarter; customers >$300K ACV grew 15% YoY to 1,336; raised FY2027 revenue guidance to $3.513-3.515B; issued Q4 FY2027 revenue guidance of $910-912M",
+      "source": "aggregated via WebSearch (finviz, 247wallst, sec-api.io coverage of the release)"
     },
     {
       "date": "2026-12-03",
@@ -103,11 +117,31 @@
     }
   ],
   "conflicts": [
-    "Market cap: ~$16.5B (2026-12-04) vs ~$16.30B (undated) — not reconciled.",
-    "Shares outstanding: 186.9M (2026-12-04) vs 190.94M (stale) vs 185.27M (stale) — not reconciled."
+    "Market cap: ~$16.5B (2026-12-04) vs ~$9.27B (stockanalysis, undated, appears stale) vs ~$16.30B (undated, already on file) — not reconciled.",
+    "Shares outstanding: 186.9M (2026-12-04) vs 194.29M (stockanalysis, undated, appears stale) vs 190.94M/185.27M (stale, already on file) — not reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "move 15.07%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -165,17 +199,23 @@
     }
   ],
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "1 new catalyst(s)",
+      "pe updated",
       "eps updated",
-      "growth updated",
+      "revenue updated",
       "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "move 15.07%",
       "conflicts updated"
     ],
     "tradingDay": true
   },
-  "notes": "Confirms the +15% due-reason is the Dec 3 after-close Q3 FY2027 beat-and-raise, with the price reaction landing in the Dec 4 session — already on file conceptually, now filled in with full financial detail. No new Dec-11-specific catalyst found."
+  "notes": "New this pass: Q3 FY2027 cash/investments figure and short-interest figure. Debt figure and a reconciled market cap/share count remain outstanding."
 }

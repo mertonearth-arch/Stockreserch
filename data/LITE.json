@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.234Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:46.003Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -88,11 +88,10 @@
     }
   },
   "price": {
-    "last": 596.62,
-    "changePct": null,
-    "asOf": "2026-11-13",
-    "source": "financialcontent.com (Nasdaq close, 11/13/26)",
-    "note": "47.8% below 52-week high per the same source"
+    "last": 571.13,
+    "changePct": 3.41,
+    "asOf": "2026-12-08",
+    "source": "massive.com premarket quote, ~6:39am ET"
   },
   "catalysts": [
     {
@@ -213,11 +212,21 @@
     }
   ],
   "conflicts": [
-    "Price/market-cap snapshots conflict sharply: ~$945/~$85B cap (~2026-09-21) vs $834.82 (undated) vs $596.62 (2026-11-13) — implies a roughly 35%+ decline if all dates are accurate; not reconciled."
+    "A same-week quote showed LITE at $354.40 (+3.46%) at 11:07am ET on 2026-12-09 — roughly 38% below the Dec 8 premarket reading. No stock split, deal-termination news, or other catalyst explaining a ~38% single-day move was found, so the two readings are kept rather than reconciled: $571.13 (+3.41%), premarket, 2026-12-08; $354.40 (+3.46%), 2026-12-09."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass: no new dated news found since the 2026-12-10 check (last catalyst on file: Nov 5, 2026 FQ1 FY2027 earnings).",
+  "notes": "Quiet pass — no new catalysts found dated after 2026-12-11; the Marvell all-stock acquisition of Lumentum (announced 2026-11-02, fixed exchange ratio of 4.500 Marvell shares per LITE share) and the Nov 5 Q1 FY2027 earnings beat are already on file. Price could not be reliably refreshed to a single current figure — see conflicts; no Dec 10-14 reading found.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -632,10 +641,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

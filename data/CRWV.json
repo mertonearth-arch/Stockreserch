@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover after Q3 2026 results reported to have topped estimates",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.217Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:45.994Z",
   "fundamentals": {
     "nextEarnings": {
       "date": "2027-02-25",
@@ -79,12 +79,33 @@
     }
   },
   "price": {
-    "last": 44.1,
-    "changePct": null,
-    "asOf": "2026-11-11 (approx, post-earnings snapshot)",
-    "source": "Motley Fool quote snapshot (via WebSearch synthesis)"
+    "last": 46.94,
+    "changePct": -5.03,
+    "asOf": "2026-12-10",
+    "source": "Fox Business quote page"
   },
   "catalysts": [
+    {
+      "date": "2026-12-07",
+      "type": "financing/price move",
+      "headline": "CRWV shares fell ~5% following a reported $3 billion equity offering",
+      "impact": "Dilution concern; stock down ~5% same day",
+      "source": "https://www.rttnews.com/companies/47042/coreweave-inc-crwv"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "customer-demand concern/price move",
+      "headline": "CRWV fell roughly 12-14% on reports that major customer OpenAI was trailing its internal sales targets, raising doubts about future compute demand",
+      "impact": "Large single-day decline on demand-durability concern",
+      "source": "https://stockstotrade.com/news/coreweave-inc-crwv-news-2026-12-04/"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "financing/price move",
+      "headline": "Shares rose ~6.4% to $51.03 amid a reported $4.3B Meta-backed GPU financing loan (Morgan Stanley/MUFG underwriting), with lenders reportedly placing over $8B in orders",
+      "impact": "Positive financing-driven rally",
+      "source": "https://www.trefis.com/stock/crwv/articles/630113/what-sent-coreweave-stock-higher/2026-12-01"
+    },
     {
       "date": "2026-11-30",
       "type": "other",
@@ -208,11 +229,21 @@
     }
   ],
   "conflicts": [
-    "Q3 2026 EPS consensus cited as -$1.17 by one provider and -$1.55 by another — both describing the same quarter's 'miss' against -$1.27 actual",
-    "Market cap/shares outstanding snapshots range from $24.55B/556.13M shares (latest-looking) to $50.6B-$68.3B/447-521M shares (earlier, pre-Q3-earnings dated snapshots) — large dispersion likely reflects the stock's post-earnings price move plus differing share-count definitions (public float vs. total)"
+    "Price: Fox Business shows a Dec 10 close of $46.94 (-5.03%); a separate aggregator snippet showed an intraday figure of $44.58 for a nearby date. Not reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -499,12 +530,15 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass: no CRWV-specific news found dated after the 2026-11-30 catalyst already on file (Meta-backed GPU financing / Nasdaq-100 index inclusion).",
+  "notes": "These three catalysts (Dec 1, 4, 7) were absent from the file even though dated before the 2026-12-11 lastResearched timestamp — added to close an apparent gap. Fundamentals not reverified this pass.",
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

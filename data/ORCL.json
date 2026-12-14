@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-14T05:30:02.491Z",
+  "lastResearched": "2026-12-14T21:25:45.974Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
       "asOf": null,
-      "source": "not established this pass"
+      "source": "Sources disagree too widely (~$340B to ~$629B across undated snapshots) to establish a single current figure"
     },
     "float": {
       "value": null,
@@ -21,9 +21,10 @@
       "source": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": 2808833000,
+      "asOf": "2025-06-13",
+      "source": "Oracle FY2025 10-K",
+      "note": "Likely understated for Dec 2026 given the $10B equity offering (86.2M new shares, closed 2026-11-04)"
     },
     "shortInterest": {
       "value": null,
@@ -39,30 +40,72 @@
       "asOf": null
     },
     "pe": {
-      "trailing": null,
-      "forward": null,
-      "note": "not established this pass",
-      "asOf": null
+      "trailing": 22.36,
+      "forward": 11,
+      "note": "Wide disagreement across sources (trailing 19x-36x, forward 11x-26x depending on snapshot/EPS basis)",
+      "asOf": "pre-2026-12-14"
     },
-    "eps": [],
-    "revenue": [],
+    "eps": [
+      {
+        "period": "Q1 FY2027 (ended 2026-08-31)",
+        "value": 1.56,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q1 FY2027 (ended 2026-08-31)",
+        "value": 1.92,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "Q2 FY2027 (ended 2026-11-30)",
+        "value": 1.58,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q2 FY2027 (ended 2026-11-30)",
+        "value": 2.04,
+        "basis": "non-GAAP, beat $1.93 consensus"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "Q1 FY2027",
+        "value": 19300000000,
+        "yoy": 30
+      },
+      {
+        "period": "Q2 FY2027",
+        "value": 22100000000,
+        "yoy": 38
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
-      "period": null,
-      "pct": null
+      "period": "Q2 FY2027",
+      "pct": 38,
+      "note": "Cloud revenue +80% to $14.3B; Cloud Infrastructure (IaaS) +146% to $10.0B"
     },
     "nextEarnings": {
-      "date": "2026-12-14",
-      "confirmed": true
+      "date": null,
+      "confirmed": false,
+      "note": "Q3 FY2027 expected ~March 2027, not yet company-confirmed"
     }
   },
   "price": {
-    "last": null,
+    "last": 97.52,
     "changePct": null,
-    "asOf": null,
-    "source": "not established this pass; search budget exhausted"
+    "asOf": "2026-12-04",
+    "source": "Morningstar (already on file)",
+    "note": "No independently confirmed close for 2026-12-05 through 2026-12-14, and no after-hours reaction to today's post-close Q2 FY2027 earnings found yet (too recent for indexed coverage)."
   },
   "catalysts": [
+    {
+      "date": "2026-12-14",
+      "type": "earnings",
+      "headline": "Oracle reported Q2 FY2027 (ended 2026-11-30): revenue ~$22.1B (+38% YoY, beat ~$21.75B consensus); non-GAAP EPS $2.04 (beat $1.93 est.); GAAP EPS $1.58; cloud revenue $14.3B (+80%), IaaS $10.0B (+146%), SaaS $4.3B (+10%); free cash flow -$24.4B on accelerated capex; RPO $638B (+$115B YoY); reaffirmed FY2027 guidance of revenue >$90B and non-GAAP EPS >$8.10",
+      "impact": "Stock reaction not yet available (too recent for indexed coverage)",
+      "source": "aggregated via WebSearch; not independently verified against Oracle's own press release"
+    },
     {
       "date": "2026-12-14",
       "type": "earnings",
@@ -82,6 +125,13 @@
       "headline": "Oracle formally announced (IR \"Sets the Date\" release) that fiscal Q2 FY2027 results will be released Monday 2026-12-14 after market close, with a conference call/webcast at 4:00pm ET",
       "impact": "Confirms next-earnings date",
       "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "sector/customer-concentration",
+      "headline": "ORCL fell ~9.4% to $97.52 (multi-year low) after a WSJ report that OpenAI's revenue run-rate was ~20% below internal target, raising concern over Oracle's ~$300B/5-year OpenAI compute contract",
+      "impact": "-9.4%",
+      "source": "https://www.morningstar.com/news/dow-jones/202612046015/oracle-down-over-9-on-pace-for-lowest-close-since-may-2023-data-talk"
     },
     {
       "date": "2026-12-04",
@@ -195,6 +245,12 @@
     },
     {
       "date": "2026-11-04",
+      "type": "offering/dilution",
+      "headline": "Closed a combined ~$20B stock-and-senior-notes offering: $10B common stock (86.2M new shares at $116.00) plus $10B senior notes across five tranches (7.000%-8.650%, 2029-2046)",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001341439/000119312526447507/d131790d8k.htm"
+    },
+    {
+      "date": "2026-11-04",
       "type": "offering",
       "headline": "Oracle raises additional capital via $10B stock sale plus $10B in notes, following an earlier $20B at-the-market common stock sale completed during Q1 FY2027, to fund AI/cloud infrastructure buildout",
       "source": "https://fourweekmba.com/oracle-stock/"
@@ -260,6 +316,13 @@
       "type": "price move",
       "headline": "Oracle shares close at $130.67, down 6.37% on the day",
       "source": "https://markets.financialcontent.com/worldnow/quote/ny:orcl"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "investor day",
+      "headline": "Investor Day at AI World: FY2030 revenue target $225B+, positive FCF target 2H FY2028, capped new capital-markets funding at $20B",
+      "impact": "+10.73% on the session",
+      "source": "https://www.heygotrade.com/en/news/oracle-orcl-stock-news-october-29-2026/"
     },
     {
       "date": "2026-10-28",
@@ -355,13 +418,31 @@
     }
   ],
   "conflicts": [
-    "Forward P/E: 12.38 (2026-12-06) vs ~17.64 (undated) vs ~17.8x (undated) — not reconciled, likely different as-of dates/EPS bases.",
-    "Market cap: snapshots show both ~$340.5B and ~$419.8B, undated — not reconciled.",
-    "No independently confirmed closing price for 2026-12-09 through 2026-12-11 found this pass; $97.52/-9.44% (2026-12-04) is the most recent reconciled data point."
+    "A WebSearch snapshot showed ORCL at $220.54 (labeled 'Dec 9'); inconsistent with the confirmed $97.52 close on 2026-12-04 — likely stale/cached data, not used.",
+    "Market cap: ~$340.5B vs ~$419.8B vs ~$410B vs ~$629B across undated snapshots — not reconciled.",
+    "RPO: $638B reported today (Q2 FY2027) vs $664B cited in pre-earnings preview coverage for the same period — not reconciled; $638B used as the more detailed actuals figure."
   ],
   "pendingFilings": [],
-  "notes": "Newly captured: the 2026-12-04 OpenAI-revenue-shortfall-driven selloff (-9.4%), previously missing from the catalyst list. Next earnings date 2026-12-14 independently confirmed via Oracle's own IR announcement.",
+  "notes": "Primary new finding: today's Q2 FY2027 earnings actuals via WebSearch aggregation (investor.oracle.com unreachable). No post-earnings price/after-hours reaction found yet — check again next pass.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-14",
       "run": "am",
@@ -840,10 +921,18 @@
   },
   "lastPass": {
     "date": "2026-12-14",
-    "run": "am",
+    "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

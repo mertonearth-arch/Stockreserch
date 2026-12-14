@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.246Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:46.014Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -66,8 +66,7 @@
     "last": 0.93,
     "changePct": -2.41,
     "asOf": "2026-10-13",
-    "source": "sofi.com",
-    "note": "no more recent dated price found; 52-week range ~$0.57-$6.50 per SoFi"
+    "source": "reused from file; no fresher confirmed price located"
   },
   "catalysts": [
     {
@@ -185,14 +184,21 @@
     }
   ],
   "conflicts": [
-    "Market cap: ~$39.22M vs ~$13.34M vs ~$10.21M — none clearly dated, treated as unreliable snapshots",
-    "Shares outstanding: 11.02M vs 12.02M vs 12.58M across sources",
-    "Cash: $2.64M vs $2.66M vs $1.58M (different date) across sources",
-    "Debt: $7.43M vs $4.05M across sources"
+    "A search surfaced an SEC 6-K reference describing 'vote results on six proposals' at Turbo Energy's Extraordinary General Meeting, but the meeting itself is scheduled for today, 2026-12-14 (with a fallback to 12-15 if quorum isn't reached). The filing could not be fetched directly to confirm its date or whether it reports a completed vote or is a pre-meeting procedural document. Not treated as a confirmed outcome."
   ],
   "pendingFilings": [],
-  "notes": "Acquisition of IM2 Energia Solar/Greentech Solutions from Umbrella Global Energy remains PENDING. Shareholder vote is at Turbo Energy's Extraordinary General Meeting scheduled 2026-12-14 (already on file, reconfirmed) — no vote-result news exists yet since the meeting hasn't happened. No current price confirmed.",
+  "notes": "Confirms (does not newly discover) that the IM2/Greentech acquisition vote at Turbo Energy's EGM is scheduled for today, 2026-12-14, exactly as already on file. No confirmed vote outcome located this pass.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -548,10 +554,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

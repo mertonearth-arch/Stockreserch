@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.246Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:46.013Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -81,9 +81,15 @@
     "last": 0.271,
     "changePct": -2.87,
     "asOf": "2026-11-25",
-    "source": "Yahoo Finance snapshot"
+    "source": "Yahoo Finance snapshot (reused from file)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-01",
+      "type": "clinical data",
+      "headline": "Tempest Therapeutics reported positive initial Phase 1 results for TPST-4903 (CD7-targeted dual-targeting in vivo CAR-T) in relapsed/refractory multiple myeloma: 7 of 12 evaluable patients responded",
+      "source": "https://finviz.com/news/428467/tempest-therapeutics-reports-positive-initial-phase-1-results-for-tpst-4903-dual-targeting-in-vivo-car-t-in-relapsed-or-refractory-multiple-myeloma"
+    },
     {
       "date": "2026-11-13",
       "type": "earnings",
@@ -162,8 +168,18 @@
     "Price data is highly stale/conflicting across sources: $1.86 (2026-05-21), ~$0.93/$0.88 (undated), $0.271 -2.87% (~2026-11-25) — the latter used as most recently dated, none confirmed current to 2026-12-10"
   ],
   "pendingFilings": [],
-  "notes": "No new material news found. Nothing beyond what's already on file (Q3 2026 going-concern disclosure, $50M equity line, Senlang CD7 CAR-T license). No current price confirmed.",
+  "notes": "Found one dated catalyst missing from the file (TPST-4903 Phase 1 data, ~2026-12-01) via a secondary summary; exact press-release date approximate. It predates lastResearched (2026-12-11) but was absent from the catalyst list, so included. No other new catalysts found after 2026-12-11; no fresher price confirmed.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -589,10 +605,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)"
+    ],
     "tradingDay": true
   }
 }

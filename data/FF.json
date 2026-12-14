@@ -8,12 +8,12 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~30% premarket after Q3 2026 results",
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T21:24:39.216Z",
+  "lastResearched": "2026-12-14T21:25:45.978Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": "not established this pass"
+      "value": 119310000,
+      "asOf": "2026-12-10",
+      "source": "Motley Fool, using 43.86M shares"
     },
     "float": {
       "value": null,
@@ -21,9 +21,9 @@
       "source": "not established"
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": 43860000,
+      "asOf": "2026-12-10",
+      "source": "Motley Fool / Fox Business"
     },
     "shortInterest": {
       "value": null,
@@ -41,28 +41,55 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "not established this pass",
+      "note": "GAAP net loss in Q3 2026; trailing annual EPS/PE not confirmed",
       "asOf": null
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "Q3 2026",
+        "value": -0.19,
+        "basis": "GAAP diluted"
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
-      "period": null,
-      "pct": null
+      "period": "Q3 2026",
+      "pct": 361.3,
+      "note": "Biofuels-segment-driven ($87.8M of the $104.7M total); accompanied by an $8.4M net loss, not a profitability improvement"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-02-08",
+      "confirmed": false,
+      "note": "Earnings Whispers estimate, not company-confirmed"
     },
-    "revenue": []
+    "revenue": [
+      {
+        "period": "Q3 2025",
+        "value": 22700000,
+        "yoy": null
+      },
+      {
+        "period": "Q3 2026",
+        "value": 104700000,
+        "yoy": 361.3
+      }
+    ]
   },
   "price": {
-    "last": null,
+    "last": 2.72,
     "changePct": null,
-    "asOf": null,
-    "source": "Not confirmed this pass; WebSearch budget exhausted before a current quote could be found"
+    "asOf": "2026-12-10",
+    "source": "Motley Fool",
+    "note": "No 2026-12-14 price confirmed; drift from $2.80 (Dec 4) to $2.79 (Dec 7) to $2.645 (Dec 8) to $2.72 (Dec 10)."
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "dividend",
+      "headline": "Q4 2026 cash dividend of $0.01/share, record date 2026-12-04, payable 2026-12-18 (declared via 8-K on 2026-08-31)",
+      "impact": "Routine; unchanged from the reduced $0.01/share rate in place since Q2 2026 (cut from $0.06/share in March 2026)",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001337298/000143774926029321/ff20260831_8k.htm"
+    },
     {
       "date": "2026-12-18",
       "type": "dividend",
@@ -172,6 +199,13 @@
     {
       "date": "2026-11-09",
       "type": "earnings",
+      "headline": "Q3 2026: revenue $104.7M (+361.3% YoY from $22.7M); GAAP net loss $8.4M (-$0.19/share) vs $9.2M loss a year earlier; Biofuels revenue $87.8M (from $7.1M) but $9.8M gross loss on elevated feedstock costs plus $8.7M derivative losses; Chemicals revenue $16.9M (from $15.6M) despite a 27% volume decline from customer turnarounds; booked orders for >90% of Q4 2026 biodiesel production capacity; guided to positive adjusted EBITDA in Q4 2026 and full-year 2026; outlined plan to rebuild cash to $50M over the next year",
+      "impact": "Stock fell sharply the following session; magnitude reported inconsistently 38%-44% across sources",
+      "source": "https://www.stocktitan.net/news/FF/future-fuel-announces-third-quarter-2026-d8j1np7v5xnb.html"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
       "headline": "FutureFuel reported Q3 2026 results: revenue $104.7M (+361.3% YoY from $22.7M), GAAP net loss $8.4M (-$0.19/share) vs a $9.2M loss a year earlier; Biofuels revenue rose to $87.8M from $7.1M but posted a $9.8M gross loss on record-high soybean-oil/fat feedstock costs plus $8.7M of net derivative losses; Chemicals revenue rose to $16.9M from $15.6M despite a 27% volume decline from customer turnarounds; booked orders for over 90% of Q4 2026 biodiesel production capacity; guided to positive adjusted EBITDA in Q4 2026 and for full-year 2026; management outlined a plan to rebuild cash to $50M over the next year",
       "impact": "Large revenue beat/jump alongside a continued net loss; stock fell sharply after the print",
       "source": "https://www.stocktitan.net/news/FF/future-fuel-announces-third-quarter-2026-d8j1np7v5xnb.html"
@@ -219,9 +253,30 @@
       "source": "search aggregation citing company disclosure (exact primary URL not retrieved)"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "Market cap: $119.31M (2026-12-10) vs $243.88M (2026-10-23, clearly stale given the Nov 10 ~40% price drop) vs $139.73M (undated) — not reconciled.",
+    "Nov 10, 2026 session decline magnitude: -43.98% (Kalkine) vs -38.46% (other aggregators, already on file) — not reconciled."
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -543,13 +598,21 @@
       "from": "daily"
     }
   ],
-  "notes": "The 2026-12-18 due-reason catalyst confirmed as the routine Q4 dividend payment date, matching the file. No new catalyst since lastResearched.",
+  "notes": "New this pass: next-earnings estimate (2027-02-08, unconfirmed) and confirmation of a gradual Dec 4-10 price drift. No fresh Dec-14-specific catalyst found beyond the already-on-file Dec 18 dividend.",
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

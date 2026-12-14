@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T21:24:39.205Z",
+  "lastResearched": "2026-12-14T21:25:45.975Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -31,8 +31,10 @@
       "source": "not established"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 134700000,
+      "asOf": "2026-09-30",
+      "source": "SELLAS Q3 2026 earnings release",
+      "note": "Predates the $172.5M gross Nov 20 offering close"
     },
     "debt": {
       "value": null,
@@ -41,29 +43,49 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (clinical-stage)",
+      "note": "negative earnings (clinical-stage, pre-revenue)",
       "asOf": null
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "Q2 2026",
+        "value": -0.05,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.05,
+        "basis": "GAAP"
+      }
+    ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
+      "metric": "cash position",
+      "period": "Q3 2026",
       "pct": null,
-      "note": "pre-revenue clinical-stage"
+      "note": "Pre-revenue clinical-stage company. Cash was $134.7M as of 2026-09-30, since supplemented by $172.5M gross from the Nov 20 offering close."
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Q4 2026 not yet scheduled; company has historically reported mid-Feb/mid-Aug"
     }
   },
   "price": {
-    "last": null,
-    "changePct": -8.11,
-    "asOf": "2026-12-10 (context)",
-    "source": "due-list context; independent confirmation not found this pass"
+    "last": 17.27,
+    "changePct": null,
+    "asOf": "2026-12-07",
+    "source": "already on file; no independently confirmed 2026-12-14 price found this pass",
+    "note": "The flagged -8.11% move for 2026-12-14 could not be corroborated this pass either."
   },
   "catalysts": [
+    {
+      "date": "2026-12-14",
+      "type": "conference/data",
+      "headline": "SELLAS presenting Phase 2 tambiciclib (SLS009) relapsed/refractory AML data as a poster at ASH 2026 (68th Annual Meeting, New Orleans), Abstract 5155, Session 616",
+      "impact": "Prior company release (Nov 4/8) reported 34% ORR across all doses (n=59), with 54% ORR/5.8mo median OS in monocytic AML and 57% ORR/8.8mo median OS in TP53-mutated AML subgroups",
+      "source": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-to-Present-Positive-Phase-2-Data-Demonstrating-Encouraging-Response-and-Survival-Outcomes-with-SLS009-Combination-in-High-Risk-AML-at-ASH-2026/default.aspx"
+    },
     {
       "date": "2026-12-14",
       "type": "regulatory",
@@ -114,6 +136,12 @@
     {
       "date": "2026-11-20",
       "type": "offering",
+      "headline": "Offering closed with underwriters' option fully exercised: 13,269,231 shares at $13.00, gross proceeds $172.5M",
+      "source": "https://www.quiverquant.com/news/SELLAS+Life+Sciences+Group+Closes+%24172.5+Million+Public+Offering+of+Common+Stock"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "offering",
       "headline": "SELLAS closes offering with underwriters' option fully exercised; final deal 13,269,231 shares at $13.00, total gross proceeds $172.5M",
       "impact": null,
       "source": "https://www.quiverquant.com/news/SELLAS+Life+Sciences+Group+Closes+%24172.5+Million+Public+Offering+of+Common+Stock"
@@ -158,6 +186,13 @@
       "headline": "Priced the public offering: 11,538,462 shares at $13.00/share (gross ~$150.0M), plus underwriters' 30-day option for up to 1,730,769 additional shares; J.P. Morgan and TD Cowen lead, Mizuho as additional bookrunner; closing expected 2026-11-20",
       "impact": null,
       "source": "SEC 8-K Exhibit 99.1 (sec.gov/Archives/edgar/data/0001390478/000110465926130331/)"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "regulatory/clinical",
+      "headline": "Positive pivotal Phase 3 REGAL trial data: galinpepimut-S (GPS) met primary OS endpoint in AML (HR 0.59, p=0.035; median OS 24.0 vs 14.7 months); plans FDA discussion on accelerated filing, BLA submission targeted H1 2027",
+      "impact": "Shares surged ~156%-166% intraday depending on source",
+      "source": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Positive-Pivotal-Phase-3-REGAL-Trial-Data-Showing-Immunotherapeutic-Cancer-Vaccine-Galinpepimut-S-GPS-Demonstrated-a-Statistically-Significant-and-Clinically-Meaningful-Improvement-in-Overall-Survival-in-Patients-with-A/default.aspx"
     },
     {
       "date": "2026-11-17",
@@ -347,11 +382,27 @@
     }
   ],
   "conflicts": [
-    "Due-list's -8.11% session move could not be independently corroborated against any single confirmed day's figure. Closest confirmed points: $17.66 (+5.94%, 2026-12-03), $18.08 (+2%, 2026-12-04), $17.27 (-4%+, 2026-12-07)."
+    "Due-list's -8.11% session move for 2026-12-14 could not be independently corroborated; closest confirmed points remain $17.66 (+5.94%, 12/3), $18.08 (+2%, 12/4), $17.27 (-4%+, 12/7)."
   ],
   "pendingFilings": [],
-  "notes": "ASH 2026 poster presentation (SLS009/tambiciclib AML data, Dec 14, Abstract 5155) confirmed still scheduled, unchanged from file.",
+  "notes": "ASH poster presentation confirmed still on today's schedule; no price confirmation for today's session.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -812,11 +863,16 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "cash updated",
       "conflicts updated"
     ],
     "tradingDay": true

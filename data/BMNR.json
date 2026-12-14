@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.213Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:45.990Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -31,9 +31,9 @@
       "source": "not established"
     },
     "cash": {
-      "value": null,
-      "asOf": null,
-      "note": "company reports combined crypto+cash treasury rather than traditional cash; see notes"
+      "value": 359000000,
+      "asOf": "2026-12-06",
+      "source": "Company press release; 'cash and marketable securities' basis"
     },
     "debt": {
       "value": null,
@@ -60,10 +60,17 @@
   "price": {
     "last": null,
     "changePct": null,
-    "asOf": null,
-    "source": "undated/conflicting snapshots only — see conflicts"
+    "asOf": "2026-12-14",
+    "source": "No reconcilable current price — conflicting snapshots across providers/dates, none confirmable as current"
   },
   "catalysts": [
+    {
+      "date": "2026-12-06",
+      "type": "treasury update",
+      "headline": "BitMine disclosed ETH holdings reached 6,101,827 tokens (~4.99% of ETH supply, 99% of the way to its stated 'Alchemy of 5%' target) as of 2026-12-06 4:00pm ET, having added 8,623 ETH over the prior week; 5,227,037 ETH staked; cash and marketable securities $359M; total crypto + cash/securities holdings of approximately $9.5 billion (ETH priced at ~$1,451/token)",
+      "impact": "Total dollar value of holdings fell to ~$9.5B from the $11.8B figure on file as of 2026-11-15, despite more ETH tokens held, reflecting a continued decline in the ETH price",
+      "source": "https://www.placera.se/pressmeddelanden/bitmine-immersion-technologies-pref-a-bitmine-immersion-technologies-bmnr-announces-eth-holdings-reach-6-10-million-tokens-and-total-crypto-and-total-cash-marketable-securities-holdings-of-9-5-billion-20261207"
+    },
     {
       "date": "2026-11-15",
       "type": "treasury update",
@@ -207,13 +214,23 @@
     }
   ],
   "conflicts": [
-    "Market cap: CoinGecko $10.6B (mNAV 0.92x) vs TheBlock's treasury page $6.34B (mNAV 0.47x) vs TheBlock's stock page $8.5B — all undated relative to each other, not reconciled",
-    "Preferred stock offering size: one source describes a $274M upsized offering of 9.50% Series A Perpetual Preferred Stock; another describes 3,500,000 shares at $80.00 (= $280M) of the same security — figures don't reconcile and the exact closing date (approximately June 2026) is not confirmed",
-    "Separately reported: company moved its listing from NYSE American to NYSE at an unconfirmed 2026 date"
+    "This Dec 6 treasury update predates lastResearched (2026-12-11) but was never captured on file, whose most recent treasury figure remained the 2026-11-15 ($11.8B) snapshot — recorded here as a catch-up correction."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass: no new dated catalyst found since the 2026-12-10 pass. Most recent ETH treasury update on file remains 2026-11-15 (6.08M ETH tokens, ~$11.8B total crypto/cash/securities holdings).",
+  "notes": "ETH treasury value update found — not a fully quiet pass. No reliable current share price found. No update found dated after Dec 6.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -621,10 +638,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

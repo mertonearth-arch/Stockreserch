@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "up ~122.9% premarket on positive mid-stage DMD trial data",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-11T21:24:39.240Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-14T21:25:46.009Z",
   "fundamentals": {
     "marketCap": {
       "value": 301300000,
@@ -65,10 +65,10 @@
     "revenue": []
   },
   "price": {
-    "last": 4.35,
-    "changePct": -1.36,
-    "asOf": "2026-12-01",
-    "source": "massive.com aggregator"
+    "last": 4.37,
+    "changePct": null,
+    "asOf": "2026-12-10",
+    "source": "Tickeron — reports Dec 10 session opened $4.43, intraday high $4.76, closed $4.37"
   },
   "catalysts": [
     {
@@ -155,12 +155,20 @@
     }
   ],
   "conflicts": [
-    "changePct/direction: AAII headline (Dec 2, 2026) says stock down 12.53%, but article body says stock up 0.45% month-to-date - internally inconsistent source",
-    "Market cap: Fox Business $188.39M (Oct 23) vs Yahoo Finance $350.46M (Nov 12) vs another Yahoo snapshot $292.01M - wide divergence across dates",
-    "EPS: Fox Business showed -$1.31 vs TipRanks -$2.12 - unclear which period each reflects"
+    "AAII (Dec 2, 2026) headline says stock down 12.53% but article body says up 0.45% month-to-date - already flagged on file, still unresolved."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -399,12 +407,14 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass: no independent verification run this session (search budget was spent on QNRX/QURE). No new catalyst found; fundamentals and price left unchanged on file pending a future check.",
+  "notes": "Quiet pass — no new catalysts or fundamentals changes found since 2026-12-11. Q3 net loss, cash balance, and the $125M offering already on file remain the latest items. Price nudged to the most recent dated data point found (Dec 10 close $4.37, vs file's Dec 1 $4.35).",
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

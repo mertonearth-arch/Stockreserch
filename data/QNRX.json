@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T21:24:39.238Z",
+  "lastResearched": "2026-12-14T21:25:45.983Z",
   "fundamentals": {
     "marketCap": {
-      "value": 17030000,
-      "asOf": "2026-11-23",
-      "source": "Yahoo Finance snapshot via WebSearch"
+      "value": 21760000,
+      "asOf": "2026-12-10",
+      "source": "same Dec 10 snapshot as price"
     },
     "float": {
       "value": null,
@@ -27,13 +27,14 @@
     },
     "shortInterest": {
       "value": null,
-      "asOf": null,
-      "source": "not found"
+      "asOf": "2026-11-30",
+      "note": "raw count found: ~30,550 shares short, 1.0 days to cover (massive.com); percent-of-float could not be computed given shares-outstanding conflict"
     },
     "cash": {
-      "value": null,
-      "asOf": null,
-      "note": "conflicting figures, see conflicts"
+      "value": 33200000,
+      "asOf": "2026-09-30",
+      "source": "Q3 2026 earnings release",
+      "note": "combined cash+marketable securities ($10.1M cash + $23.1M investments); company says this funds operations into 2028"
     },
     "debt": {
       "value": 2620000,
@@ -46,27 +47,39 @@
       "note": "pre-revenue clinical-stage, negative earnings",
       "asOf": null
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "Q2 2026",
+        "value": -1.9,
+        "basis": "non-GAAP"
+      }
+    ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
-      "pct": null,
-      "note": "pre-revenue"
+      "metric": "net loss YoY (9-month 2026, pre-revenue company)",
+      "period": "9M 2026",
+      "pct": 32.2,
+      "note": "9M 2026 net loss ~$15.2M vs ~$11.5M in 9M 2025; company is pre-revenue so revenue YoY is not applicable"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03-25",
       "confirmed": false,
-      "note": "Q3 2026 results/corporate update occurred Nov 5, 2026; next quarterly report date not announced"
+      "note": "Benzinga earnings-calendar estimate (EPS est. -$1.26); company has not itself announced a Q4/FY2026 report date"
     }
   },
   "price": {
-    "last": 4.22,
-    "changePct": 19.04,
-    "asOf": "2026-11-27",
-    "source": "Yahoo Finance snapshot via WebSearch"
+    "last": 4.42,
+    "changePct": -2.43,
+    "asOf": "2026-12-10",
+    "source": "aggregator snapshot timestamped 4:10:04 PM EST 2026-12-10"
   },
   "catalysts": [
+    {
+      "date": "2026-11-05",
+      "type": "earnings/clinical",
+      "headline": "Q3 2026 corporate update: positive interim Phase 2/3 data for QRX003 in Netherton Syndrome (primary and key secondary endpoints met pre-specified significance); announced private placement financing of up to $50.0M; net loss ~$4.9M (vs ~$3.9M Q3 2025); cash+investments ~$33.2M at quarter-end; FDA IND clearance for Peeling Skin Syndrome disclosed same release",
+      "source": "https://www.globenewswire.com/news-release/2026/11/05/3396437/0/en/quoin-pharmaceuticals-provides-corporate-update-and-reports-third-quarter-2026-financial-results.html"
+    },
     {
       "date": "2026-11-05",
       "type": "earnings",
@@ -120,6 +133,12 @@
       "headline": "Quoin Pharmaceuticals announced it will provide a corporate update and report Q3 2026 financial results (quarter ended September 30, 2026) before market open on Thursday, November 5, 2026.",
       "impact": null,
       "source": "https://finviz.com/news/411527/quoin-pharmaceuticals-to-announce-corporate-update-and-third-quarter-2026-financial-results-on-thursday-november-5-2026"
+    },
+    {
+      "date": "2026-08-31",
+      "type": "offering",
+      "headline": "Private placement closed: ~$30.8M gross (~$29.0M net); warrants (strike $6.10/ADS) could bring total to ~$50.0M if exercised; company says proceeds (with full warrant exercise) fund operations into H2 2029",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001671502/000110465926111012/tm2625587d3_424b3.htm"
     },
     {
       "date": "2026-08-31",
@@ -209,12 +228,29 @@
     }
   ],
   "conflicts": [
-    "Live QNRX price snapshots pulled 2026-12-11 disagree and are mostly undated: investing.com ~$5.65, eToro ~$3.65, Google Finance ~$4.45, Kraken ~$5.82/$4.20 depending on region, Trade-ideas ~$4.15 — none carried a timestamp that could be matched to today's close, so none is reported as the authoritative price.",
-    "Pre-existing file conflicts (shares outstanding 588K-5.05M across sources; 1-for-35 reverse split on 2025-04-09) remain unresolved and continue to warrant caution on any single-source price read."
+    "Dec 10, 2026 close: $4.42 (-2.43%, market cap ~$21.76M) vs $4.50 (-1.56%, Fox Business, market cap ~$21.86M) - same day, two different closes.",
+    "Shares outstanding for Dec 2026: 4.80M (Fox Business) vs 3.12M vs 2.83M vs 1.80-2.01M — not resolved."
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found for Dec 10-11, 2026. The +19.04% move flagged by the due-list was logged during the Dec 10 PM pass itself, not a new Dec 11 event. Most recent confirmed catalyst remains the Nov 5, 2026 Q3 corporate update already on file. Price could not be refreshed reliably this pass (see conflicts) and is left unchanged on file.",
+  "notes": "No new dated catalyst found for Dec 12-14, 2026. Shares outstanding remains unresolved given the wide spread across sources, likely reflecting the lingering effects of the April 2025 1-for-35 reverse split and subsequent dilutive financings.",
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -695,10 +731,17 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "2 new catalyst(s)",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "shortInterest updated",
+      "cash updated",
       "conflicts updated"
     ],
     "tradingDay": true

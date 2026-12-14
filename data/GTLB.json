@@ -8,10 +8,37 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~15.6% on a Q3 FY2026 earnings beat and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-11T21:24:39.221Z",
+  "lastResearched": "2026-12-14T21:25:45.981Z",
   "fundamentals": {
-    "eps": [],
-    "revenue": [],
+    "eps": [
+      {
+        "period": "FY2026 (ended 2026-01-31)",
+        "value": -0.34,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2026 (ended 2026-01-31)",
+        "value": 0.96,
+        "basis": "non-GAAP diluted"
+      },
+      {
+        "period": "Q3 FY2027 (ended 2026-10-31)",
+        "value": 0.24,
+        "basis": "non-GAAP diluted"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "FY2026",
+        "value": 955200000,
+        "yoy": 26
+      },
+      {
+        "period": "Q3 FY2027",
+        "value": 293600000,
+        "yoy": 20.2
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
@@ -24,22 +51,24 @@
     },
     "sharesOutstanding": {
       "value": 166600000,
-      "source": "WebSearch synthesis, broadly consistent across sources at 166.6-166.7M"
+      "asOf": null,
+      "source": "stockanalysis.com-style aggregators, consistent 166.6-166.7M across multiple sources"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "not established this pass",
-      "asOf": null
+      "note": "GAAP trailing earnings are a net loss (FY2026 GAAP EPS -$0.34); no reliable forward multiple given unresolved price/market-cap conflict",
+      "asOf": "2026-12-14"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-03-02",
+      "confirmed": false,
+      "note": "estimate, consistent with past ~March 3 Q4 report cadence"
     },
     "float": {
-      "value": null,
+      "value": 161910000,
       "asOf": null,
-      "source": null
+      "source": "aggregator (undated), single source"
     },
     "shortInterest": {
       "value": null,
@@ -47,8 +76,9 @@
       "source": "not established"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 1184400000,
+      "asOf": "2026-10-31",
+      "source": "Q3 FY2027 10-Q, cash + cash equivalents + short-term investments ($251.0M cash + $933.4M short-term investments); down from $1,259.9M as of 2026-01-31"
     },
     "debt": {
       "value": null,
@@ -67,6 +97,12 @@
       "type": "analyst coverage",
       "headline": "Wall Street Zen upgraded GitLab to Buy from Hold",
       "source": "https://www.marketbeat.com/instant-alerts/analyst-gitlab-nasdaq-gtlb-raised-to-buy-at-wall-street-zen-2026-12-05/"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "analyst coverage",
+      "headline": "Wave of sell-side price-target increases following the Q3 FY2027 beat: JPMorgan to $59, Cantor Fitzgerald to $65, BTIG to $73, Barclays to $58, Needham to $75, Morgan Stanley to $65, Rosenblatt to $65, Canaccord to $75",
+      "source": "https://www.marketbeat.com/instant-alerts/analyst-gitlab-nasdaq-gtlb-price-target-raised-to-5900-2026-12-02/"
     },
     {
       "date": "2026-12-02",
@@ -98,14 +134,40 @@
       "type": "earnings",
       "headline": "GitLab shares jump after Q3 FY2026 beat (EPS $0.24 vs $0.20 est.; revenue $294M vs $282M est.) and raised full-year guidance",
       "source": "https://www.benzinga.com/trading-ideas/movers/26/12/63794090/donaldson-gitlab-asana-ooma-and-other-big-stocks-moving-higher-on-wednesday"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results: revenue $293.6M (+20.2% YoY, 4.1% above guidance midpoint) vs ~$282M est.; non-GAAP EPS $0.24 vs $0.20 est.; non-GAAP operating margin 14.8%; operating cash flow $63.5M; net ARR growth reached 56%; 1,800+ customers now committed >$135M",
+      "impact": "Shares rose as much as +15.6% to +22.7% depending on measurement point",
+      "source": "https://grafa.com/en/news/united-states/gitlab-q3-fiscal-2027-revenue-rises-20-percent"
     }
   ],
   "conflicts": [
-    "Market cap: ~$9.47B (recent snapshot) vs $7.59B (Motley Fool) vs $7.88B (Fox Business) — the lower two appear to be stale pre-earnings snapshots, not reconciled to a confirmed date.",
-    "Forward P/E: 65.06 (recent snapshot) vs 26.53 (Yahoo Finance Australia) — the latter appears to be a stale pre-earnings snapshot, not reconciled."
+    "Price: $40.45 vs $45.57 (dated 2026-11-27) vs ~$48.6 (undated) vs $53.89 (undated) — spread too wide (>30%) to reconcile, likely a mix of stale cached snapshots.",
+    "Market cap: $7.41B vs $7.53B vs $8.37B vs $8.96B — not reconciled.",
+    "Short interest: 5.108M sh / 3.87% of float vs 13.61M sh / 9.81% of float vs 14.21M sh — not reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-14",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-11",
       "run": "pm",
@@ -211,15 +273,20 @@
       "from": "daily"
     }
   ],
-  "notes": "No catalyst dated 2026-12-11 specifically found. Best evidence is continuation of the Dec 2 Q3 FY2027 earnings beat, amplified by the Dec 2 analyst price-target wave and the Dec 5 Wall Street Zen upgrade, rather than a new separate event. Next-earnings date and a confirmed current price/market cap could not be established this pass.",
+  "notes": "No new company-specific catalyst dated after Dec 5 found; the Dec 2 earnings beat and resulting analyst price-target wave and Dec 5 upgrade remain the active drivers. Current price, market cap, and short interest could not be reconciled — all omitted from the record rather than guessed.",
   "lastPass": {
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "run": "pm",
     "quiet": false,
     "changes": [
       "2 new catalyst(s)",
-      "growth updated",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "float updated",
       "sharesOutstanding updated",
+      "cash updated",
       "conflicts updated"
     ],
     "tradingDay": true
