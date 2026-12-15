@@ -100,7 +100,7 @@ What follows takes each multiplier in turn: what it is, who embodies it and how,
 
 6. **Range before depth: the sampling period (Epstein 2019; Côté's developmental model of sport) [B].** Elite athletes in most sports sampled several sports before specializing. **Roger Federer** played badminton, basketball, football, skiing, wrestling, swimming and skateboarding before committing to tennis. **Tiger Woods**, the famous counterexample, was swinging clubs before age 2. Golf is a "kind" domain. Root-Bernstein et al. (2008) found Nobel laureates were **far more likely than average scientists to have serious artistic avocations.** The ratio rose with how involved the art form was, peaking at roughly 22× for amateur performers (acting, dance, magic). This is correlational. Openness, energy and class could drive both.
 7. **Learn by building and teaching.** "What I cannot create, I do not understand" was on Feynman's blackboard at his death in 1988. Chandrasekhar wrote a definitive monograph to **close** each decade-long field before moving on. (The packaged "Feynman technique" you see online is a modern internet invention loosely based on his habits; flag it as such.)
-8. **Read like a learning machine.** Munger said of Buffett: "Warren is a learning machine." Munger: "In my whole life, I have known no wise people… who didn't read all the time — none, zero." Weinberg's lesson 4: **learn the history of your field.** Tu Youyou found artemisinin's cold-extraction method in a **4th-century text by Ge Hong** after hot extraction failed, and won the 2015 Nobel for it.
+8. **Read like a learning machine.** Munger (USC Law commencement, 2007): "I constantly see people rise in life who are not the smartest, sometimes not even the most diligent, but they are learning machines." Of Buffett he said in the same speech: "Without Warren Buffett being a learning machine, a continuous learning machine, the record would have been absolutely impossible." Also Munger: "In my whole life, I have known no wise people… who didn't read all the time — none, zero." Weinberg's lesson 4: **learn the history of your field.** Tu Youyou found artemisinin's cold-extraction method in a **4th-century text by Ge Hong** after hot extraction failed, and won the 2015 Nobel for it.
 
 ### Exemplars (R in action)
 
@@ -133,7 +133,7 @@ What follows takes each multiplier in turn: what it is, who embodies it and how,
 
 **Definition.** The expected value of the target you're aimed at, given who you are. It is the most underrated multiplier, because effort applied to the wrong problem compounds to zero.
 
-> "What are the important problems of your field? … Why aren't you working on them?" — Richard Hamming, "You and Your Research," Bell Communications Research, 1986
+> "If what you are doing is not important, and if you don't think it is going to lead to something important, why are you at Bell Labs working on it?" — Richard Hamming, "You and Your Research," Bell Communications Research Colloquium, 7 March 1986, recounting what he asked the chemists at lunch after "What are the important problems of your field?"
 
 > "If politics is the art of the possible, research is surely the art of the soluble." — Peter Medawar, 1964/1967
 
@@ -146,7 +146,7 @@ Pull together Hamming (importance), Medawar (solubility), Marks (non-consensus),
 | Factor | Question | Who said it best | Failure if zero |
 |---|---|---|---|
 | **Importance** | If this works, does it matter a lot? | Hamming; Hilbert's 23 problems (Paris, 1900), which set mathematics' agenda for a century | Polished trivia: a career of competent, forgettable work |
-| **Tractability now** | Is there an *attack*, meaning a new tool, data, angle or timing? | Medawar ("art of the soluble"); Hamming ("we didn't work on anti-gravity because we had no attack") | Noble futility: Einstein's 30-year unified field quest; Edison's iron-ore milling venture, which ate his fortune in the 1890s |
+| **Tractability now** | Is there an *attack*, meaning a new tool, data, angle or timing? | Medawar ("art of the soluble"); Hamming (time travel, teleportation and antigravity "are not important problems because we do not have an attack") | Noble futility: Einstein's 30-year unified field quest; Edison's iron-ore milling venture, which ate his fortune in the 1890s |
 | **Your unfair advantage** | Why you? What combination do you have that few others do? | Munger's "circle of competence"; PG's "natural aptitude + deep interest"; Austin's Chance IV (below) | Competing where you're average against people who are great |
 | **Non-consensus** | Do most smart people currently think it's wrong, uninteresting or impossible? | Howard Marks, "Dare to Be Great" (2006): **only non-consensus *and* right** produces outsized results; Thiel's "What important truth do very few people agree with you on?" | Crowded trade: even if you're right, the returns are already competed away |
 
@@ -236,7 +236,7 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 | Form | Mechanism | Exemplars |
 |---|---|---|
 | **Partners** | Complementary skills and error correction | Buffett–Munger; Kahneman–Tversky; Lennon–McCartney; Watson–Crick (with Franklin's data); Picasso–Braque ("roped together like mountaineers"); Jobs–Wozniak; Hewlett–Packard; Page–Brin; the Wright brothers, who argued constantly ("scrapping") |
-| **Institutions** | Designed environments that make ordinary people produce extraordinary output | **Bell Labs** (Mervin Kelly designed long corridors to force collisions): transistor, information theory, Unix, the laser, cellular networks. **Manhattan Project** (Groves + Oppenheimer). **Toyota** (Ohno). **Pixar** (Catmull). **Renaissance Technologies** (Simons hired scientists, not traders, shared all code and pooled pay; the Medallion fund made ~66% a year gross, 1988–2018). **Lockheed Skunk Works** (Kelly Johnson's 14 rules; the XP-80 in 143 days) |
+| **Institutions** | Designed environments that make ordinary people produce extraordinary output | **Bell Labs** (Mervin Kelly designed long corridors to force collisions): transistor, information theory, Unix, the laser, cellular networks. **Manhattan Project** (Groves + Oppenheimer). **Toyota** (Ohno). **Pixar** (Catmull). **Renaissance Technologies** (Simons hired scientists, not traders, shared all code and pooled pay; the Medallion fund reportedly averaged ~66% a year before fees and ~39% after, 1988–2018. These are simple averages of unaudited returns from a private fund, reported by Zuckerman (2019). Compounded figures are lower, and how much lower is disputed). **Lockheed Skunk Works** (Kelly Johnson's 14 rules; the XP-80 in 143 days) |
 | **Scenius** (Brian Eno's term) | Genius emerges from dense scenes with shared standards, rivalry and exchange | **Vienna 1900** (Freud, Mahler, Klimt, Schoenberg, Wittgenstein); **Göttingen and Copenhagen** (quantum mechanics); **Paris 1920s** (Stein, Hemingway, Picasso, Joyce); **Bloomsbury**; the **Harlem Renaissance**; **Budapest's gymnasia** (the "Martians"); **Silicon Valley** (Fairchild's offspring); the **PayPal mafia** |
 | **Capital** | Other people's money | Buffett's insurance **float**: leverage with no margin calls, which is the crucial safety feature |
 | **Code and media** | Zero-marginal-cost replication | Torvalds (Linux); Berners-Lee (gave the Web away free); Feynman's *Lectures*; Sagan's *Cosmos*; Buffett's shareholder letters, which drew capital to him by teaching |
@@ -310,7 +310,7 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 **Luck stories that should humble every reader:**
 - **Kafka** asked Max Brod to burn his manuscripts. Brod refused, and *The Trial* and *The Castle* exist because of that.
 - **Fleming** saw penicillin on a contaminated plate in 1928 and failed to develop it. **Florey, Chain and Heatley** made it a drug in 1940–41, and a USDA lab in Peoria scaled production with corn steep liquor. Fleming got most of the fame. That's the Matthew effect, and **Stigler's law of eponymy** ("no scientific discovery is named after its original discoverer", which Stigler himself attributed to Merton).
-- **Bill Gates** had access to a computer terminal at Lakeside School in 1968, bought through a Mothers' Club fundraiser, which was extraordinarily rare for a teenager then. He has acknowledged this luck. **Buffett** calls his own birth the "ovarian lottery."
+- **Bill Gates** had access to a computer terminal at Lakeside School in 1968, bought through a Mothers' Club fundraiser, which was extraordinarily rare for a teenager then. He has acknowledged this luck. **Buffett** called his own birth the "ovarian lottery."
 - **The Wang, Jones & Wang (2019) near-miss result** shows the same luck shock (missing a grant) can *destroy* or *forge*, depending on whether you stay.
 
 ### James Austin's four kinds of luck (*Chase, Chance, and Creativity*, 1978), mapped to GREATS

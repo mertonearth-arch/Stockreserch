@@ -48,7 +48,8 @@ It is **multiplicative**: Shockley (physics, 1957), Inamori (business), Munger (
 | 7 | [The operating system](07-operating-system.md) | GREATS self-audit (with geometric-mean scoring), game choice, daily-to-annual cadence, templates (decision journal, pre-mortem, kill criteria…), a 12-month plan, an anti-checklist |
 | 8 | [Application: investing and the Cadence Desk](08-investing-application.md) | Base rates that should humble anyone picking stocks; the great investors through GREATS; five kinds of edge; **an honest critique of this repo's own watchlist system**; a pre-decision checklist |
 | 9 | [The roster](09-roster.md) | Every person: method, psychology, shadow, principles, connections; computed hubs, bridges and the principle × domain table (generated) |
-| 10 | [Sources](10-sources.md) | Graded bibliography |
+| 10 | [Sources](10-sources.md) | Graded bibliography, with volume, issue and pages checked against Crossref and OpenAlex |
+| 11 | [Verification log](11-verification-log.md) | How every source and person was checked (2026-12-15), what that check found wrong, and what is still unverified |
 
 **Reading paths.** 30 minutes: this page → Ch 1.4–1.5 → Ch 2.1–2.2 → Ch 6.1. For building a practice: Ch 2 → 3 → 7. For connecting the dots: open `atlas.html`, then Ch 5. Investing: Ch 8 first, then 2.8 (Survival) and 6.
 
@@ -75,6 +76,16 @@ That validates ids, tags and edge types, runs the force-directed layout (needs `
 
 ## Corrections log
 
+**Source check, 2026-12-15.** Every citation, book and person was checked against Crossref, OpenAlex, Wikidata, publisher pages and catalogues. The method and the full list are in the [verification log](11-verification-log.md). The most important findings:
+
+- **Warren Buffett died on 1 December 2026.** The roster still had him alive, and the 2026-12-13 self-review below wrongly said no one in the roster had died in 2026. I had checked that from memory, not against a source.
+- **Wrong numbers:** Buffett's ten-year bet was quoted with the through-2016 score (7.1% vs 2.2%). The final 2008–2017 score is ≈8.5% a year for the index fund against ≈0.3–6.5% for the funds of funds. The Medallion fund's "66% a year" is a simple average of unaudited returns, not a compounded rate. Eisenstadt's sample was 699, not 573.
+- **Overstated findings:** Lotka's exact law fits poorly. Ericsson's 10,000 hours was a group average. The marshmallow-test effect shrank by more than "half". The creativity–madness link held for creative professions as a whole, scientists included, not "weak for scientists".
+- **Quotes:** two Hamming lines and two Munger lines were reworded to the transcripts, or downgraded where no transcript exists.
+- **Smaller fixes:** Sutskever's birth year, the Chase & Simon author order, the Marton subtitle, and 15 works cited in the text but missing from the bibliography.
+
+**Atlas fixes, 2026-12-14.** Steven Weinberg was filed under Mind Sciences. Four others were also misfiled (Medawar, Gould, Rota, Hadamard). The map gained a full-screen mode, and labels no longer overlap.
+
 **Self-review, 2026-12-13.** I re-read every chapter, re-checked the data and the page, and verified a subset of claims online. What was wrong:
 
 - **The map's headline was an artifact.** "Half the biggest hubs are scenes" came from pooling scene memberships (my assignments) with documented links. Scenes get links *only* from memberships, so they ranked high by construction. Now the three kinds of line are counted separately everywhere, and the headline no longer makes the claim.
@@ -87,6 +98,6 @@ That validates ids, tags and edge types, runs the force-directed layout (needs `
 ## Caveats
 
 - **Curated, not a census.** The sample over-represents the famous, the Western, the male and the recognized. Network statistics depend on what was documented and on where I chose to look. A missing edge means "not recorded here", not "no influence". Hub rankings would shift with a different sample.
-- **Written from knowledge, then partly checked.** Sources are real and well-known. The self-review checked a subset of claims online and found the errors listed above. More probably remain, so verify specific numbers before quoting them. Biographical anecdotes are graded [D] for a reason.
+- **Written from knowledge, then checked.** Every citation and person was checked against outside records on 2026-12-15 (see the [verification log](11-verification-log.md)). That shows the sources exist and are cited correctly. It does not show their findings are right. About 120 attributed quotes were checked only against my own knowledge. Biographical anecdotes are graded [D] for a reason.
 - **This is not financial advice.** Chapter 8 critiques a process. It makes no recommendation about any security.
 - Nothing in the Cadence Desk system (`bin/`, `lib/`, `data/`, `runs/`, `dashboard.html`) was changed by this work; the atlas lives entirely in `greatness/`.

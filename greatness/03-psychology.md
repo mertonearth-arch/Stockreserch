@@ -63,7 +63,7 @@ Each pair names two opposed dispositions. Each side has documented exemplars. Th
 
 ### Pair 2: Obsession ↔ Detachment
 - **Obsession.** Wiles worked seven years in secret on Fermat. Kobe trained at 4 a.m. Coltrane. Newton's precursor story of forgetting to eat.
-- **Detachment.** Buffett is indifferent to price swings ("Mr. Market" is there to serve you, not to instruct you, as Graham put it). The Stoic practice Stockdale carried into captivity. Waitzkin's "investment in loss". Mandela's ability to separate the system from the person, which went as far as learning Afrikaans and studying Afrikaner history in prison to understand his jailers.
+- **Detachment.** Buffett was indifferent to price swings ("Mr. Market" is there to serve you, not to instruct you, as Graham put it). The Stoic practice Stockdale carried into captivity. Waitzkin's "investment in loss". Mandela's ability to separate the system from the person, which went as far as learning Afrikaans and studying Afrikaner history in prison to understand his jailers.
 - **Failure on each side.** Obsession without detachment led to Bobby Fischer's paranoia and Gödel starving himself out of fear of poisoning (1978). Detachment without obsession produces nothing.
 - **Switching rule.** ***Obsessed with the work, detached from the outcome.*** Pour everything into the inputs you control. Hold the result loosely, because noise decides it in the short run anyway (Chapter 2, ε). This is the core of the Bhagavad Gita's *karma yoga* and Stoicism's "dichotomy of control". Buffett put it in sports terms in his 2013 letter: "Games are won by players who focus on the playing field — not by those whose eyes are glued to the scoreboard." Bill Walsh's book title says the same: *The Score Takes Care of Itself* (2009).
 
@@ -74,7 +74,7 @@ Each pair names two opposed dispositions. Each side has documented exemplars. Th
 
 ### Pair 4: Exploration ↔ Exploitation
 - **Exploration.** Miles Davis's periods. Chandrasekhar's decade switches. Hassabis's planned detours. Feynman's notebook of "things I don't know about".
-- **Exploitation.** Buffett has done essentially one thing for 70+ years. Wiles. Kahneman and Tversky's decade-plus on heuristics and biases.
+- **Exploitation.** Buffett did essentially one thing for about 70 years. Wiles. Kahneman and Tversky's decade-plus on heuristics and biases.
 - **Evidence.** Liu 2021: the sequence *explore, then exploit* precedes hot streaks. March 1991: organizations over-exploit and die of "competency traps". Multi-armed bandit math gives the formal version. Only Liu is evidence about careers; March is organizational theory and the bandit result is mathematics. They agree, which makes the idea coherent, but **one dataset is not three lines of evidence**.
 - **Switching rule.** ***Explore when your learning curve flattens or the field shifts. Exploit when you've found a thread with unusually fast feedback and growth.*** Re-check every quarter. The Google-style 70/20/10 resource split (core / adjacent / transformational) is one institutional version.
 
@@ -204,7 +204,7 @@ After major success, a striking number of laureates embraced pseudoscience outsi
 - **Brian Josephson:** the paranormal
 - **William Shockley:** eugenics
 
-**Mechanism:** success breeds overconfidence that **doesn't transfer across domains**. Meanwhile the halo silences the critics who would normally correct you. Applied to you: **the better you get, the more deliberately you must seek disconfirmation outside your circle of competence.** Munger: "Know the edge of your own competence."
+**Mechanism:** success breeds overconfidence that **doesn't transfer across domains**. Meanwhile the halo silences the critics who would normally correct you. Applied to you: **the better you get, the more deliberately you must seek disconfirmation outside your circle of competence.** Munger, in an undated interview quoted in several collections [D]: "It's not a competency if you don't know the edge of it."
 
 ---
 

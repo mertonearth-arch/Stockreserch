@@ -19,7 +19,7 @@ Investing is the textbook **wicked domain** (Hogarth; Kahneman & Klein). Feedbac
 | Over 15–20-year windows, roughly **9 in 10** US large-cap active funds underperform the S&P 500 | S&P's SPIVA scorecards (recurring) | The base rate for "beat the market" is bad even for professionals |
 | The most active retail traders earned ~**11.4%/yr** vs. the market's ~**17.9%** (1991–96) | Barber & Odean, "Trading Is Hazardous to Your Wealth" (2000) | More activity, worse results |
 | Individual investors are **net buyers of attention-grabbing stocks** (in the news, unusual volume, extreme one-day moves), and this hurts their returns | Barber & Odean, "All That Glitters" (2008) | **Attention is not an edge, and it is often an anti-edge** |
-| Buffett's 2007 bet: an S&P 500 index fund vs. a hand-picked set of hedge funds of funds, 2008–2017: ≈**7.1%/yr vs. ≈2.2%/yr** | Berkshire 2017 letter | Fees plus the paradox of skill beat brilliance |
+| Buffett's 2007 bet: an S&P 500 index fund vs. a hand-picked set of hedge funds of funds, 2008–2017: index fund ≈**8.5%/yr** (+125.8% total) vs. the five funds of funds at ≈0.3–6.5%/yr (average ≈3%) | Berkshire 2017 letter (Feb. 2018). The often-quoted 7.1% vs. 2.2% is the score through 2016 | Fees plus the paradox of skill beat brilliance |
 | Buffett instructed that his own estate's cash for his wife go **90% to a very low-cost S&P 500 index fund**, 10% to short-term government bonds | Berkshire 2013 letter | The greatest stock picker's advice for non-professionals |
 | In noisy domains, the **#1** performer is often less skilled than #2–3 | Denrell & Liu (2012) | Don't model yourself on the single best record (Livermore, Bill Miller's streak) |
 
