@@ -17,11 +17,11 @@ sys.path.insert(0, HERE)
 import atlas_data as D  # noqa: E402
 
 GROUPS = ["Natural sciences", "Math & computing", "Investing", "Business", "Arts & letters",
-          "Sport & games", "Statecraft & movements", "Mind sciences"]
+          "Sport & games", "Statecraft & movements", "Mind & social sciences"]
 GROUP_OF_DOMAIN = {
     "Physics": 0, "Life & Earth Sciences": 0, "Math & Computing": 1, "Investing": 2,
     "Business & Management": 3, "Arts & Music": 4, "Literature": 4, "Sport & Games": 5,
-    "Statecraft & Movements": 6, "Mind Sciences": 7,
+    "Statecraft & Movements": 6, "Mind & Social Sciences": 7,
 }
 ARCH = {"1": "Conceptual Prodigy", "2": "Experimental Grinder", "3": "Systems Architect", "4": "Synthesizer",
         "5": "Contrarian Bettor", "6": "Performer-Competitor", "7": "Moral Mobilizer", "8": "Lone Deep Diver",

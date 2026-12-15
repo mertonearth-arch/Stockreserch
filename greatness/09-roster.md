@@ -28,15 +28,15 @@
 | 1 | Pablo Picasso | Arts & Music | 7 | 2 |
 | 2 | Warren Buffett | Investing | 7 | 0 |
 | 3 | Albert Einstein | Physics | 6 | 1 |
-| 4 | Howard Gardner | Mind Sciences | 6 | 0 |
+| 4 | Howard Gardner | Mind & Social Sciences | 6 | 0 |
 | 5 | John von Neumann | Math & Computing | 6 | 0 |
 | 6 | Martin Luther King Jr. | Statecraft & Movements | 6 | 0 |
 | 7 | Mohandas Gandhi | Statecraft & Movements | 6 | 1 |
 | 8 | Werner Heisenberg | Physics | 6 | 0 |
-| 9 | Daniel Kahneman | Mind Sciences | 5 | 0 |
+| 9 | Daniel Kahneman | Mind & Social Sciences | 5 | 0 |
 | 10 | Niels Bohr | Physics | 5 | 0 |
 | 11 | Claude Shannon | Math & Computing | 4 | 0 |
-| 12 | David Galenson | Mind Sciences | 4 | 0 |
+| 12 | David Galenson | Mind & Social Sciences | 4 | 0 |
 | 13 | Ernest Hemingway | Literature | 4 | 0 |
 | 14 | Ernest Rutherford | Physics | 4 | 0 |
 | 15 | Garry Kasparov | Sport & Games | 4 | 0 |
@@ -71,32 +71,32 @@ These counts measure where I looked. Budapest is high because I deliberately tra
 | Martin Luther King Jr. | 3 | 6 |
 | Henri Poincaré | 3 | 3 |
 | Muhammad Ali | 3 | 3 |
+| Graham Wallas | 3 | 2 |
+| Jacques Hadamard | 3 | 2 |
 | John Boyd | 3 | 2 |
 | Pablo Picasso | 2 | 7 |
 | Warren Buffett | 2 | 7 |
 | John von Neumann | 2 | 6 |
 | Mohandas Gandhi | 2 | 6 |
-| Werner Heisenberg | 2 | 6 |
-| Claude Shannon | 2 | 4 |
 
 ### Which principles show up in which domains (people tagged)
 
-| Principle | Natural sciences | Math & computing | Investing | Business | Arts & letters | Sport & games | Statecraft & movements | Mind sciences | Total |
+| Principle | Natural sciences | Math & computing | Investing | Business | Arts & letters | Sport & games | Statecraft & movements | Mind & social sciences | Total |
 |---|---|---|---|---|---|---|---|---|---|
 | Inversion | 0 | 1 | 2 | 1 | 1 | 1 | 1 | 1 | 8 |
 | First principles | 7 | 5 | 2 | 4 | 0 | 3 | 1 | 0 | 22 |
 | Tight feedback loops | 4 | 2 | 6 | 15 | 0 | 4 | 5 | 5 | 41 |
 | Margin of safety | 0 | 0 | 4 | 1 | 4 | 1 | 1 | 0 | 11 |
-| Focus / circle of competence | 3 | 5 | 2 | 4 | 3 | 0 | 1 | 2 | 20 |
+| Focus / circle of competence | 5 | 5 | 2 | 4 | 3 | 0 | 1 | 0 | 20 |
 | Compounding | 1 | 2 | 3 | 4 | 1 | 1 | 0 | 3 | 15 |
 | Optionality / barbell | 2 | 1 | 2 | 2 | 2 | 0 | 1 | 0 | 10 |
 | Recombination | 6 | 5 | 1 | 2 | 7 | 3 | 1 | 4 | 29 |
-| Contrarian and right | 10 | 6 | 8 | 3 | 3 | 2 | 1 | 3 | 36 |
+| Contrarian and right | 11 | 6 | 8 | 3 | 3 | 2 | 1 | 2 | 36 |
 | Deliberate practice | 6 | 3 | 1 | 2 | 12 | 18 | 0 | 4 | 46 |
 | Survival first | 1 | 1 | 9 | 2 | 2 | 1 | 6 | 0 | 22 |
 | Scenes and teams | 16 | 7 | 2 | 7 | 8 | 5 | 3 | 3 | 51 |
 | Detachment / inner game | 1 | 2 | 3 | 1 | 1 | 3 | 5 | 2 | 18 |
-| Writing as thinking | 3 | 2 | 5 | 4 | 2 | 0 | 4 | 2 | 22 |
+| Writing as thinking | 4 | 3 | 5 | 4 | 2 | 0 | 4 | 0 | 22 |
 
 **These tags are my judgments, made while I already held the theory they would test.** So the table shows that my reading is internally consistent, not that a principle is a general law. An independent coder tagging the same people blind would be the minimum test.
 
@@ -131,6 +131,7 @@ These counts measure where I looked. Budapest is high because I deliberately tra
 | **Marie Curie** | 1867–1934 | 2 | Years of grinding chemical separation (radium, polonium); two Nobels | Relentless, private | Radiation sickness; faced sexist and xenophobic attacks | Deliberate practice, Focus / circle of competence | Ernest Rutherford, Solvay Conferences (scene) |
 | **Max Planck** | 1858–1947 | 2 | Reluctant quantum hypothesis (1900); champion of young Einstein | Conservative, dutiful | Lost sons to war and Nazi execution | Scenes and teams | Albert Einstein, Solvay Conferences (scene) |
 | **Pyotr Kapitza** | 1894–1984 | 2 | Low-temperature physics at the Cavendish under Rutherford | Independent | Detained in the USSR from 1934 | Scenes and teams | Cavendish / Manchester labs (scene), Ernest Rutherford |
+| **Steven Weinberg** | 1933–2021 | 4 | 'Four golden lessons': go for the messes; learn the history | — | — | Contrarian and right, Focus / circle of competence | Richard Hamming (analogy), Tu Youyou (analogy) |
 | **Subrahmanyan Chandrasekhar** | 1910–1995 | 2/8 | Switched fields roughly each decade, closing each with a definitive monograph | Disciplined, formal | Ridiculed by Eddington (1935); Nobel only in 1983 | Focus / circle of competence, Writing as thinking, Optionality / barbell | Cavendish / Manchester labs (scene), Enrico Fermi |
 | **Alexander Fleming** | 1881–1955 | 2 | Noticed the mould on a contaminated plate (1928): the prepared mind | Observant | Didn't develop it; got most of the credit (Matthew) | Tight feedback loops | Howard Florey |
 | **Alfred Wegener** | 1880–1930 | 5 | Continental drift (1912) from cross-disciplinary evidence | Adventurous | Right but too early; died on the Greenland ice cap | Recombination, Contrarian and right | Barry Marshall (analogy) |
@@ -141,7 +142,9 @@ These counts measure where I looked. Budapest is high because I deliberately tra
 | **Jennifer Doudna** | b. 1964 | 2/3 | CRISPR-Cas9 as an editing tool (2012, with Charpentier) | Competitive, collaborative | Patent wars | Scenes and teams | James Watson |
 | **Kary Mullis** | 1944–2019 | 1/C | PCR (1983) | Iconoclast | Nobel disease: AIDS denialism, astrology | Contrarian and right | Linus Pauling (analogy) |
 | **Lise Meitner** | 1878–1968 | 2 | Interpreted nuclear fission with Otto Frisch (1939) | Principled, persistent | Excluded from the 1944 Nobel awarded to Hahn: gatekeeping | Tight feedback loops | Niels Bohr |
+| **Peter Medawar** | 1915–1987 | 4 | 'The art of the soluble' | Witty | — | Focus / circle of competence | Richard Hamming (analogy) |
 | **Rosalind Franklin** | 1920–1958 | 2 | X-ray crystallography (Photo 51) | Rigorous, data-first | Died before the 1962 Nobel; credit taken | Deliberate practice | James Watson |
+| **Stephen Jay Gould** | 1941–2002 | 4 | Full House (1996): why .400 hitters vanished | Essayist | — | Writing as thinking | Michael Mauboussin |
 | **Tu Youyou** | b. 1930 | 2 | Found artemisinin's cold extraction in a 4th-century text by Ge Hong | Persistent, low-profile | No PhD, no foreign training: anti-credential | Recombination, Deliberate practice | Steven Weinberg (analogy) |
 
 ## 9.3 Math & computing
@@ -161,11 +164,13 @@ These counts measure where I looked. Budapest is high because I deliberately tra
 | **Douglas Engelbart** | 1925–2013 | 1 | 1968 'Mother of All Demos': mouse, hypertext, collaboration | Mission: augment human intellect | Too early; faded from influence | Contrarian and right | Alan Kay, Tim Berners-Lee |
 | **G. H. Hardy** | 1877–1947 | 2/4 | Rigor; recognized Ramanujan's letter (1913); partnership with Littlewood | Aesthetic purist | Disdained applied mathematics | Scenes and teams, Writing as thinking | George Pólya, Srinivasa Ramanujan |
 | **Ilya Sutskever** | b. 1980s | 1 | AlexNet co-author; scaling conviction | Intense conviction | OpenAI governance crisis (2023) | Contrarian and right | AlexNet 2012 confluence (scene), Geoffrey Hinton |
+| **Jacques Hadamard** | 1865–1963 | R | Surveyed mathematicians' invention (1945), incl. Einstein | — | — | — | Albert Einstein, Graham Wallas |
 | **Paul Erdős** | 1913–1996 | 4 | ~1,500 papers, ~500 co-authors; collaboration as a method | Homeless by choice; 'my brain is open' | Amphetamine dependence | Scenes and teams, Compounding | Budapest gymnasia & KöMaL (scene), Terence Tao |
 | **Terence Tao** | b. 1975 | 4 | Pre-rigorous → rigorous → post-rigorous stages; broad collaboration; blogs openly | Humble, stresses hard work over genius | — | Deliberate practice, Writing as thinking, Scenes and teams | Paul Erdős, Yitang Zhang |
 | **Alexander Grothendieck** | 1928–2014 | 8 | 'Rising sea': raise the general theory until problems dissolve | Radical, uncompromising | Abandoned mathematics; reclusion | First principles | Andrew Wiles |
 | **Andrew Wiles** | b. 1953 | 8/2 | Seven secret years on Fermat; 'dark mansion' method; repaired the gap with Taylor | Patient, private | Near-failure in 1993 | Focus / circle of competence, Detachment / inner game | Alexander Grothendieck |
 | **Fei-Fei Li** | b. 1976 | 5/3 | ImageNet (2009): bet on data when models were fashionable | Persistent, immigrant drive | Initially dismissed | Contrarian and right | AlexNet 2012 confluence |
+| **Gian-Carlo Rota** | 1932–1999 | 4 | 'Ten lessons' relaying Feynman's dozen problems | — | — | Writing as thinking | Richard Feynman |
 | **Grace Hopper** | 1906–1992 | 3/5 | Compilers when told computers could only do arithmetic; nanosecond wire as teaching prop | Irreverent, practical | — | Contrarian and right, Tight feedback loops | John von Neumann |
 | **Grigori Perelman** | b. 1966 | 8 | Proved Poincaré with three arXiv preprints (2002–03) | Indifferent to status | Declined the Fields Medal and Millennium Prize; withdrew | Focus / circle of competence | Henri Poincaré |
 | **Kurt Gödel** | 1906–1978 | 8 | Incompleteness theorems (1931): proved the limits of formal systems | Perfectionist, withdrawn | Paranoia; died of starvation fearing poisoning | First principles | John Boyd |
@@ -340,7 +345,7 @@ These counts measure where I looked. Budapest is high because I deliberately tra
 | **Viktor Frankl** | 1905–1997 | 7 | Meaning as survival (logotherapy) | Meaning-centred | — | Detachment / inner game | James Stockdale (analogy) |
 | **Václav Havel** | 1936–2011 | 7 | 'The Power of the Powerless' (1978): living in truth | Ironic, moral | — | Writing as thinking | Mohandas Gandhi (analogy) |
 
-## 9.9 Mind sciences
+## 9.9 Mind & social sciences
 
 | Person | Years | Type | Method | Psychology | Shadow / counter | Principles | Dots |
 |---|---|---|---|---|---|---|---|
@@ -357,11 +362,9 @@ These counts measure where I looked. Budapest is high because I deliberately tra
 | **Catharine Cox** | 1890–1984 | R | 300 geniuses: persistence beats the highest IQ | — | Noisy retrospective IQ | Deliberate practice | Dean Keith Simonton, Lewis Terman |
 | **Eugene Garfield** | 1925–2017 | R | Science Citation Index → inspired PageRank | Information entrepreneur | — | Recombination | Albert-László Barabási, Larry Page & Sergey Brin |
 | **Graham Wallas** | 1858–1932 | R | Four stages of creativity (1926) | — | — | — | Henri Poincaré, Jacques Hadamard |
-| **Jacques Hadamard** | 1865–1963 | R | Surveyed mathematicians' invention (1945), incl. Einstein | — | — | — | Albert Einstein, Graham Wallas |
 | **Karl Popper** | 1902–1994 | 4 | Falsification; fallibilism; open society | Combative rationalist | — | Tight feedback loops | George Soros, Thomas Kuhn |
 | **Malcolm Gladwell** | b. 1963 | 4/C | Popularized the '10,000-hour rule' and outlier stories | Storyteller | Distorted Ericsson's findings | — | K. Anders Ericsson, Lennon & McCartney |
 | **Robert K. Merton** | 1910–2003 | R | Matthew effect (1968); self-fulfilling prophecy | Sociologist of science | — | Compounding | Harriet Zuckerman, Robert C. Merton |
-| **Steven Weinberg** | 1933–2021 | 4 | 'Four golden lessons': go for the messes; learn the history | — | — | Contrarian and right, Focus / circle of competence | Richard Hamming (analogy), Tu Youyou (analogy) |
 | **Abraham Maslow** | 1908–1970 | R | Self-actualization from hand-picked exemplars | Humanist | Weak methodology | — | Martin Seligman |
 | **Adriaan de Groot** | 1914–2006 | R | Chess masters see, not search (1946) | — | — | Deliberate practice | Herbert Simon |
 | **Amos Tversky** | 1937–1996 | 1/R | Prospect theory with Kahneman | Supremely confident | Died before the 2002 Nobel | Scenes and teams | Daniel Kahneman |
@@ -370,15 +373,12 @@ These counts measure where I looked. Budapest is high because I deliberately tra
 | **Dean Keith Simonton** | b. 1948 | R | Historiometry; equal-odds rule; emergenic model | Quantitative | Historiometric limits | Compounding | Catharine Cox |
 | **Francis Galton** | 1822–1911 | R | Hereditary Genius (1869); regression to the mean | Measurer | Founded eugenics | — | Lewis Terman |
 | **Gary Klein** | b. 1944 | R | Recognition-primed decisions; pre-mortem | Field researcher | — | Inversion, Tight feedback loops | Daniel Kahneman |
-| **Gian-Carlo Rota** | 1932–1999 | 4 | 'Ten lessons' relaying Feynman's dozen problems | — | — | Writing as thinking | Richard Feynman |
 | **Harriet Zuckerman** | b. 1937 | R | Scientific Elite (1977): 48 of 92 laureates had laureate mentors | Careful empiricist | — | Scenes and teams | Robert K. Merton |
 | **Lubinski & Benbow (SMPY)** | 1971– | R | 40+ years following the top 1% (and 1 in 10,000) at age 13 | Longitudinal rigor | — | — | Lewis Terman |
 | **Mihaly Csikszentmihalyi** | 1934–2021 | R | Flow; paradoxical traits of 91 creators | Humanist | Interview-based evidence | Detachment / inner game | Martin Seligman |
-| **Peter Medawar** | 1915–1987 | 4 | 'The art of the soluble' | Witty | — | Focus / circle of competence | Richard Hamming (analogy) |
 | **Philip Tetlock** | b. 1954 | R | Expert Political Judgment; superforecasters; foxes vs. hedgehogs | Empirical humility | — | Tight feedback loops | Daniel Kahneman |
 | **Richard Thaler** | b. 1945 | R | Behavioral economics; nudge | Playful contrarian | — | Contrarian and right | Daniel Kahneman |
 | **Robert Cialdini** | b. 1945 | R | Influence (1984): six principles of persuasion | Field experimenter | — | — | Charlie Munger |
-| **Stephen Jay Gould** | 1941–2002 | 4 | Full House (1996): why .400 hitters vanished | Essayist | — | Writing as thinking | Michael Mauboussin |
 | **Thomas Kuhn** | 1922–1996 | 4 | Paradigm shifts (1962) | Historian | Vague 'paradigm' concept | Contrarian and right | Karl Popper |
 
 ## 9.10 Scenes and institutions

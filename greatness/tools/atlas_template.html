@@ -65,6 +65,19 @@ svg#g.drag{cursor:grabbing}
 .n.sel{stroke:var(--teal);stroke-width:3.5}
 .h{display:none!important}
 .zoom{position:absolute;right:10px;top:10px;display:flex;flex-direction:column;gap:6px}
+.zoom svg{display:block;margin:auto}
+.l.x{display:none!important}
+html.fslock{overflow:hidden}
+#mapbox.fs{position:fixed;inset:0;z-index:100;background:var(--bg);display:flex;flex-direction:column;overflow:hidden;padding:10px max(10px,env(safe-area-inset-right,0px)) max(10px,env(safe-area-inset-bottom,0px)) max(10px,env(safe-area-inset-left,0px))}
+#mapbox.fs .ctl{margin-bottom:6px}
+#mapbox.fs .chips{flex-wrap:nowrap;overflow-x:auto;margin:0 0 8px;padding-bottom:2px;scrollbar-width:thin}
+#mapbox.fs .chip{flex:none}
+#mapbox.fs .stage{flex:1;min-height:0;grid-template-rows:minmax(0,1fr)}
+#mapbox.fs .graph{display:flex;flex-direction:column;min-height:0}
+#mapbox.fs svg#g{flex:1;height:auto;min-height:0}
+#mapbox.fs aside{max-height:none;min-height:0}
+@media(min-width:900px){#mapbox.fs .stage{grid-template-columns:minmax(0,1fr) minmax(300px,380px)}}
+@media(max-width:899px){#mapbox.fs .stage{grid-template-rows:minmax(0,1fr) minmax(0,30%);gap:8px}#mapbox.fs .legend{font-size:12px;gap:2px 12px;padding:6px 10px}#mapbox.fs .legend>span:last-child{display:none}}
 .zoom button{width:44px;padding:0;border-radius:10px;font-weight:800;font-size:20px}
 #tip{position:absolute;pointer-events:none;background:var(--ink);color:var(--surf);padding:4px 9px;border-radius:6px;font-size:13px;display:none;white-space:nowrap}
 .legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--mute);padding:8px 12px;border-top:1px solid var(--line)}
@@ -118,6 +131,7 @@ footer{color:var(--mute);font-size:14px}
 </div></header>
 
 <main class="band" style="padding-top:8px"><div class="wrap">
+<div id="mapbox">
 <div class="ctl">
 <label for="q" style="position:absolute;left:-9999px">Find a person or scene</label>
 <input id="q" list="names" placeholder="Find a person or scene" autocomplete="off">
@@ -128,11 +142,12 @@ footer{color:var(--mute);font-size:14px}
 <div class="stage">
 <div class="graph">
 <svg id="g" viewBox="0 0 1000 720" preserveAspectRatio="xMidYMid meet" aria-label="Network of people and institutions; colour shows domain, diamonds are scenes and institutions"></svg>
-<div class="zoom"><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button><button type="button" id="zr" aria-label="Reset view" style="font-size:14px">fit</button></div>
+<div class="zoom"><button type="button" id="fsb" aria-label="Full screen" title="Full screen"></button><button type="button" id="zi" aria-label="Zoom in">+</button><button type="button" id="zo" aria-label="Zoom out">−</button><button type="button" id="zr" aria-label="Reset view" style="font-size:14px">fit</button></div>
 <div id="tip"></div>
-<div class="legend"><span><i></i>trained or influenced</span><span><i style="border-top-style:dotted"></i>member of a scene</span><span><i style="border-top:2px dotted var(--mute);opacity:.6"></i>analogy I drew, not a historical link</span><span><i style="border-top:2px dashed var(--claret)"></i>rival or counterexample</span><span><span class="dia" style="margin-right:6px;vertical-align:middle"></span>scene or institution</span><span>Drag to pan, scroll or use + to zoom</span></div>
+<div class="legend"><span><i></i>trained or influenced</span><span><i style="border-top-style:dotted"></i>member of a scene</span><span><i style="border-top:2px dotted var(--mute);opacity:.6"></i>analogy I drew, not a historical link</span><span><i style="border-top:2px dashed var(--claret)"></i>rival or counterexample</span><span><span class="dia" style="margin-right:6px;vertical-align:middle"></span>scene or institution</span><span>Drag to pan, scroll or use + to zoom, top button for full screen</span></div>
 </div>
 <aside id="panel" aria-live="polite"></aside>
+</div>
 </div>
 <h2 style="font-size:20px;margin:18px 0 4px">Principles: the same idea under different names</h2>
 <p class="dek" style="font-size:15px">Click one to light up everyone I tagged with it. The tags are my judgment, so a principle that recurs across fields is a lead worth testing, not proof of a general law.</p>
@@ -214,22 +229,48 @@ const hidden = new Set();
 let focus = null;
 
 const thr = k => k < 1.3 ? 6 : k < 2 ? 4 : k < 3.2 ? 2 : 0;
+// The data live in a 1000 x 720 box; the view box grows to the shape of the frame so a wide or tall frame (full screen) is filled.
+let vb = {x: 0, y: 0, w: 1000, h: 720};
+function sizeVB() {
+  const r = svg.getBoundingClientRect(); if (!r.width || !r.height) return;
+  const a = r.width / r.height;
+  vb = a > 1000 / 720 ? {w: 720 * a, h: 720} : {w: 1000, h: 1000 / a};
+  vb.x = 500 - vb.w / 2; vb.y = 360 - vb.h / 2;
+  svg.setAttribute('viewBox', `${vb.x} ${vb.y} ${vb.w} ${vb.h}`);
+}
+let labK = null, selNow = null;
 function applyView() {
   vp.setAttribute('transform', `translate(${view.x} ${view.y}) scale(${view.k})`);
-  const t = thr(view.k), fs = 12 / Math.sqrt(view.k);
+  if (view.k !== labK) placeLabels();
+}
+// Show labels by importance, and move or drop any that would overlap one already placed.
+function placeLabels() {
+  const k = view.k, t = thr(k), fs = 12 / Math.sqrt(k), cand = [];
+  labK = k;
   labEl.forEach((el, id) => {
     const n = byId.get(id);
     el.style.fontSize = fs + 'px';
-    el.setAttribute('y', n.y - rad(n) - 3 / view.k);
-    el.classList.toggle('v', n.deg >= t && !hidden.has(groupKey(n)));
+    const vis = !hidden.has(groupKey(n)) && (focus ? focus.has(id) : n.deg >= t);
+    el.classList.toggle('v', vis);
+    if (vis) cand.push(n); else el.classList.remove('x');
   });
+  cand.sort((a, b) => (b.id === selNow) - (a.id === selNow) || b.deg - a.deg);
+  const placed = [], hit = r => placed.some(p => r[0] < p[2] && r[2] > p[0] && r[1] < p[3] && r[3] > p[1]);
+  for (const n of cand) {
+    const el = labEl.get(n.id), w = label(n).length * fs * 0.6 + 2 / k, hh = fs * 0.95, r0 = rad(n);
+    const above = [n.x - w / 2, n.y - r0 - 3 / k - hh, n.x + w / 2, n.y - r0 - 3 / k];
+    const below = [n.x - w / 2, n.y + r0 + 2 / k, n.x + w / 2, n.y + r0 + 2 / k + hh];
+    const r = !hit(above) ? above : !hit(below) ? below : null;
+    el.classList.toggle('x', !r);
+    if (r) { placed.push(r); el.setAttribute('y', r[3] - fs * 0.18); }
+  }
 }
 const groupKey = n => n.kind === 'scene' ? 'scene' : 'g' + n.group;
 function applyHidden() {
   nodeEl.forEach((el, id) => el.classList.toggle('h', hidden.has(groupKey(byId.get(id)))));
   labEl.forEach((el, id) => el.classList.toggle('h', hidden.has(groupKey(byId.get(id)))));
   edgeEl.forEach(el => { const e = D.edges[+el.dataset.i]; el.classList.toggle('h', hidden.has(groupKey(byId.get(e.s))) || hidden.has(groupKey(byId.get(e.t)))); });
-  applyView();
+  placeLabels();
 }
 function setFocus(ids, edgesOn, selId) {
   focus = ids;
@@ -237,6 +278,7 @@ function setFocus(ids, edgesOn, selId) {
   nodeEl.forEach((el, id) => { el.classList.toggle('on', !!ids && ids.has(id)); el.classList.toggle('sel', id === selId); });
   labEl.forEach((el, id) => el.classList.toggle('on', !!ids && ids.has(id)));
   edgeEl.forEach((el, i) => el.classList.toggle('on', !!edgesOn && edgesOn.has(i)));
+  selNow = selId; placeLabels();
 }
 const dotFor = n => n.kind === 'scene' ? '<span class="dia"></span>' : `<span class="dot" style="background:var(--c${n.group})"></span>`;
 const link = id => `<button class="lk" type="button" data-go="${esc(id)}">${esc(byId.get(id).name)}</button>`;
@@ -284,7 +326,7 @@ function centerOn(ns, kWant) {
   if (!ns.length) return;
   const xs = ns.map(n => n.x), ys = ns.map(n => n.y);
   const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
-  const k = Math.max(1, Math.min(kWant, 900 / Math.max(80, x1 - x0), 640 / Math.max(80, y1 - y0)));
+  const k = Math.max(1, Math.min(kWant, (vb.w - 100) / Math.max(80, x1 - x0), (vb.h - 80) / Math.max(80, y1 - y0)));
   view.k = k; view.x = 500 - k * (x0 + x1) / 2; view.y = 360 - k * (y0 + y1) / 2;
   applyView();
 }
@@ -325,9 +367,9 @@ q.addEventListener('change', find);
 q.addEventListener('keydown', ev => { if (ev.key === 'Enter') find(); });
 
 // pan / zoom
-const scaleNow = () => Math.min(svg.clientWidth / 1000, svg.clientHeight / 720) || 1;
-const toVB = (cx, cy) => { const r = svg.getBoundingClientRect(), s = scaleNow();
-  return [(cx - r.left - (r.width - 1000 * s) / 2) / s, (cy - r.top - (r.height - 720 * s) / 2) / s]; };
+const scaleNow = () => svg.getBoundingClientRect().width / vb.w || 1;
+const toVB = (cx, cy) => { const r = svg.getBoundingClientRect(), s = r.width / vb.w || 1;
+  return [vb.x + (cx - r.left) / s, vb.y + (cy - r.top) / s]; };
 function zoomAt(px, py, f) { const k2 = Math.max(0.8, Math.min(9, view.k * f)); view.x = px - (px - view.x) * k2 / view.k; view.y = py - (py - view.y) * k2 / view.k; view.k = k2; applyView(); }
 svg.addEventListener('wheel', ev => { ev.preventDefault(); const [px, py] = toVB(ev.clientX, ev.clientY); zoomAt(px, py, Math.exp(-ev.deltaY * 0.0015)); }, {passive: false});
 document.getElementById('zi').addEventListener('click', () => zoomAt(500, 360, 1.5));
@@ -350,6 +392,33 @@ const up = ev => { ptrs.delete(ev.pointerId); if (ptrs.size < 2) pinch0 = null; 
 svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
 svg.addEventListener('pointerleave', () => { tip.style.display = 'none'; });
 
+// full screen: fill the window (or the frame the page sits in), and ask the browser for real full screen where it allows it
+const box = document.getElementById('mapbox'), fsb = document.getElementById('fsb');
+const ICON = d => `<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${d}"/></svg>`;
+const ICON_IN = ICON('M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5'), ICON_OUT = ICON('M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5');
+let native = false;
+function setFs(on) {
+  if (on === box.classList.contains('fs')) return;
+  box.classList.toggle('fs', on);
+  document.documentElement.classList.toggle('fslock', on);
+  fsb.innerHTML = on ? ICON_OUT : ICON_IN;
+  fsb.setAttribute('aria-label', on ? 'Exit full screen' : 'Full screen');
+  fsb.title = on ? 'Exit full screen (Esc)' : 'Full screen';
+  if (on) {
+    if (document.fullscreenEnabled && box.requestFullscreen) box.requestFullscreen().then(() => { native = true; }).catch(() => {});
+  } else {
+    if (native && document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    native = false;
+    box.scrollIntoView({block: 'nearest'});
+  }
+}
+fsb.innerHTML = ICON_IN;
+fsb.addEventListener('click', () => setFs(!box.classList.contains('fs')));
+document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && native) { native = false; setFs(false); } });
+document.addEventListener('keydown', ev => { if (ev.key === 'Escape' && box.classList.contains('fs') && !native) setFs(false); });
+new ResizeObserver(sizeVB).observe(svg);
+sizeVB();
+placeLabels();
 applyView();
 intro();
 }
