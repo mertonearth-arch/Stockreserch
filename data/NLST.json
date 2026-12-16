@@ -7,14 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 2,
-  "lastResearched": "2026-12-15T21:26:19.709Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.549Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "Shares outstanding not confirmed from reachable sources this pass."
+      "value": 1901000000,
+      "asOf": "2026-12-15",
+      "source": "Yahoo Finance"
     },
     "float": {
       "value": null,
@@ -22,10 +21,9 @@
       "source": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "Not found; company just uplisted from OTCQB to Nasdaq Global Select (2026-12-02), so historical OTC-era share data may not reflect the current count."
+      "value": 388040000,
+      "asOf": "early December 2026 (exact date unclear)",
+      "source": "Google Finance snapshot; low confidence — not independently verified against a primary filing"
     },
     "shortInterest": {
       "value": null,
@@ -73,10 +71,10 @@
     }
   },
   "price": {
-    "last": 4.875,
-    "changePct": -0.1,
-    "asOf": "2026-12-07",
-    "source": "financialcontent.com delayed quote (unchanged from file)"
+    "last": 4.9,
+    "changePct": 1.87,
+    "asOf": "2026-12-15",
+    "note": "Most recent confirmed close found this pass; today's (2026-12-16) session price could not be established before the search budget was exhausted."
   },
   "catalysts": [
     {
@@ -315,8 +313,19 @@
     "Dec 7, 2026 price action: one headline states NLST 'falls 13%' that day, while a delayed quote shows that day essentially flat (-0.10%) — not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — the Nasdaq uplisting (effective 2026-12-02) and subsequent pullback are already reflected in the existing 2026-12-03 catalyst on file; no news dated after that found.",
+  "notes": "Nothing new found this pass beyond the price/fundamentals updates above. A dedicated search for an SK hynix licensing update or other post-Dec-3 litigation news could not be run — search budget was exhausted before reaching NLST. Fundamentals otherwise unchanged (Q3 2026: net sales $105.1M +149% YoY, GAAP diluted EPS $0.22; nextEarnings still unconfirmed, likely Feb 2027).",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "marketCap updated",
+        "sharesOutstanding updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -817,10 +826,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "marketCap updated",
+      "sharesOutstanding updated"
+    ],
     "tradingDay": true
   }
 }

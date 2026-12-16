@@ -8,13 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.703Z",
+  "lastResearched": "2026-12-16T21:28:17.548Z",
   "fundamentals": {
     "marketCap": {
-      "value": 21570000000,
-      "asOf": "2026-09-05",
-      "source": "Investing.com",
-      "note": "Same staleness caveat as price above"
+      "value": 86960000000,
+      "asOf": "2026-12-16",
+      "source": "Kraken"
     },
     "float": {
       "value": null,
@@ -79,19 +78,31 @@
     }
   },
   "price": {
-    "last": 252.67,
-    "changePct": null,
-    "asOf": "2026-12-02",
-    "source": "247wallst.com, citing Moderna's Dec 2, 2026 close of $252.67 vs a 2025 year-end close of $29.49",
-    "note": "A further ~4.7% one-day decline was reported for 2026-12-10, but the resulting dollar price was not independently confirmed."
+    "last": 214.8,
+    "changePct": -1.75,
+    "asOf": "2026-12-16",
+    "note": "Kraken snapshot, ~3:30pm ET. Same-day readings also showed $215.80 (Robinhood) and $218.01 (Vested) — see conflicts. Context: Fri 2026-12-11 close $235.11 (-7.2% on the week); Tue 2026-12-15 close $221.23 (-2.62%)."
   },
   "catalysts": [
+    {
+      "date": "2026-12-13",
+      "type": "other",
+      "headline": "Moderna and Vietnamese vaccine distributor VNVC signed an MOU in Miami establishing a cooperation framework on mRNA medicines/vaccines, aimed at expanding access to Moderna's mRNA products in Vietnam and strengthening local vaccine research/manufacturing",
+      "source": "https://www.ad-hoc-news.de/boerse/news/corporate-news/moderna-stock-signs-vietnam-mrna-cooperation-memorandum/70670914"
+    },
     {
       "date": "2026-12-11",
       "type": "regulatory",
       "headline": "EMA's CHMP adopted a positive opinion recommending marketing authorization of mFLUSIVA, Moderna's mRNA seasonal influenza vaccine; still requires final European Commission authorization",
       "impact": null,
       "source": "https://finviz.com/news/432787/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "analyst",
+      "headline": "Deutsche Bank downgraded Moderna to Sell",
+      "source": "Seeking Alpha (MRNA analyst-ratings listing)",
+      "note": "Separate from, and in addition to, the already-on-file Citigroup Sell downgrade of 2026-09-30."
     },
     {
       "date": "2026-11-12",
@@ -254,11 +265,25 @@
   ],
   "conflicts": [
     "Analyst consensus EPS for Q3 2026 cited differently across sources: Zacks -$1.10, StockStory -$1.25, 247wallst -$1.28 — not reconciled.",
-    "Most recent confirmed price point (2026-09-05, $54.35) predates the Nov 6, 2026 earnings beat; current price/market cap above are very likely understated relative to actual current levels."
+    "Most recent confirmed price point (2026-09-05, $54.35) predates the Nov 6, 2026 earnings beat; current price/market cap above are very likely understated relative to actual current levels.",
+    "Dec 16, 2026 intraday price: $214.80 (-1.75%, Kraken) vs $215.80 (Robinhood) vs $218.01 (Vested) — not reconciled; a CoinGecko figure of $145.26 looked clearly stale/wrong and was disregarded.",
+    "Market cap: ~$86.96B (Kraken) vs ~$88.49B (Robinhood) vs ~$94.42B (Vested), same day — not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "Postdates the existing 2026-11-12 catalyst on file and was not yet captured.",
+  "notes": "Price has pulled back materially from the Dec 2 level on file ($252.67): $235.11 (Fri 12/11) -> $221.23 (Tue 12/15) -> ~$215-218 (today). No single catalyst identified for the decline beyond general post-Analyst-Day/post-melanoma-data risk-off already in the record. Next-earnings date still unconfirmed.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -723,11 +748,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "2 new catalyst(s)",
+      "marketCap updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

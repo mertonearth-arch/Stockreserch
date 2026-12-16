@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.687Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.545Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -40,26 +40,27 @@
       "note": "Company has an outstanding term loan tied to an accelerated share repurchase; buybacks are currently paused to repay it"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 17.2,
       "forward": null,
-      "note": "RBC Capital cut its price target to $1,525 from $2,400; Wolfe Research downgraded to Peer Perform from Outperform — but a current trailing/forward P/E was not established this pass",
-      "asOf": null
+      "note": "Computed from on-file price $624.59 (2026-12-11) divided by newly-confirmed FY2026 GAAP diluted EPS $36.32 (per FICO's own 10-K) — a calculation from two sourced figures, not a third-party-reported multiple. Forward P/E not applicable: company declined to issue FY2027 guidance.",
+      "asOf": "2026-12-11"
     },
     "eps": [
       {
         "period": "FY2025",
-        "value": null,
-        "basis": "not established this pass"
+        "value": 26.54,
+        "basis": "GAAP diluted (per FY2026 10-K prior-year comparison)"
       },
       {
-        "period": "FY2026 (fiscal year ended ~Sept 2026)",
-        "value": 8.12,
-        "basis": "GAAP, Q4 FY2026 quarterly figure (not full-year) — full FY2026 annual EPS not separately confirmed"
+        "period": "FY2026",
+        "value": 36.32,
+        "basis": "GAAP diluted, full fiscal year ended 2026-09-30 (per FICO's own Form 10-K); net income $835.0M, +28% YoY. Non-GAAP full-year EPS reported as ~$42.99 by a secondary aggregator, not independently confirmed this pass.",
+        "note": "Supersedes the prior placeholder entry that mislabeled the Q4-only $8.12 figure as the FY2026 value."
       },
       {
         "period": "Q4 FY2026",
         "value": 8.12,
-        "basis": "GAAP (non-GAAP Q4 EPS was $11.10, beating a $10.89 consensus by 4.6%)"
+        "basis": "GAAP (already on file; non-GAAP $11.10)"
       }
     ],
     "revenue": [
@@ -75,8 +76,9 @@
       "pct": 40
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-01-26",
+      "confirmed": false,
+      "note": "Analyst-estimate only; company has not announced an official fiscal Q1 2027 report date."
     },
     "guidanceFY2026": {
       "epsNonGAAP": 38.17,
@@ -245,11 +247,26 @@
     }
   ],
   "conflicts": [
-    "Current price sources disagree materially: Trefis $624.59 as of 2026-12-11; Massive.com $643.50 (-1.49%) as of 2026-12-08; GuruFocus $699.81 (no timestamp); financialcontent $723.35 as of 2026-11-24. Kept verbatim, not averaged or resolved."
+    "Current price sources disagree materially: Trefis $624.59 as of 2026-12-11; Massive.com $643.50 (-1.49%) as of 2026-12-08; GuruFocus $699.81 (no timestamp); financialcontent $723.35 as of 2026-11-24. Kept verbatim, not averaged or resolved.",
+    "Additional price snapshots found, all older than the Dec 11 $624.59 figure already on file and not used to override it: Fool.com $643.17 / market cap $13.75B as of 2026-12-09; Massive.com previous close $653.25 / market cap $13.97B 'through Dec 6, 2026'.",
+    "Shares outstanding remains unresolved: Google Finance shows 21.60M (undated) vs Macrotrends quarterly series showing ~24M (both 2026-03-31 and 2025-12-31) vs ~21.4M implied by Fool's Dec 9 market-cap/price ratio — not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no new dated catalyst found beyond the existing 2026-11-20 entry; Trefis's Aug31-Dec10 -45.6% price-trend estimate is a derived analytic, not a dated event, so left out.",
+  "notes": "PM pass 2026-12-16: no new dated catalyst found beyond the existing 2026-11-20 \"Preferred Program\" entry. Main addition: confirmed official FY2026/FY2025 full-year GAAP diluted EPS from FICO's own 10-K, which the prior record had left as \"not established\"/mislabeled. Market cap and shares outstanding remain genuinely unresolved across sources — left null rather than guessed.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -684,10 +701,15 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

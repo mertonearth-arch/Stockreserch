@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.722Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.554Z",
   "fundamentals": {
     "marketCap": {
       "value": 42400000000,
@@ -68,10 +68,16 @@
   "price": {
     "last": 71.58,
     "changePct": 2.76,
-    "asOf": "2026-12-13",
-    "source": "secondary aggregator snapshot"
+    "asOf": "2026-12-11",
+    "source": "AAII (explicitly timestamped 'December 11, 2026, 4:02 PM CST'); note this is the same $71.58/+2.76% figure the on-file record dates to 2026-12-13 — likely the same close mis-dated by one source or the other"
   },
   "catalysts": [
+    {
+      "date": "2026-12-14",
+      "type": "analyst",
+      "headline": "JPMorgan and Piper Sandler both upgraded Roblox to Overweight (from Neutral), with price targets of $80 and $86 respectively; shares rose 5.69% in Monday premarket trading to $75.65",
+      "source": "https://journalarta.com/en/2026/12/14/roblox-stock-jumps-jpmorgan-piper-sandler-upgrades/"
+    },
     {
       "date": "2026-12-08",
       "type": "analyst action / continued rally",
@@ -217,11 +223,24 @@
     }
   ],
   "conflicts": [
-    "Price: one source shows $71.58 (+2.76%) as of 2026-12-13; another shows $68.35 last updated 2026-12-10 - kept both, not averaged."
+    "Price: one source shows $71.58 (+2.76%) as of 2026-12-13; another shows $68.35 last updated 2026-12-10 - kept both, not averaged.",
+    "The $71.58 / +2.76% figure is dated 2026-12-11 by AAII (explicit timestamp) but 2026-12-13 by the on-file record's source — same number, two different dates, not resolved.",
+    "Dec 14 figure ($75.65) is a premarket quote, not a confirmed close; no settled Dec 14-16 closing price was found."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — the Dec 7-8 BofA-upgrade rally is already on file; no news dated after that found. (AI 'Build' tool US rollout and a Morgan Stanley target raise mentioned in search results but could not pin exact dates beyond the existing window.)",
+  "notes": "New catalyst found: Dec 14, 2026 JPMorgan + Piper Sandler double-upgrade (separate from the already-on-file Dec 7 BofA upgrade). No Q4 2026 earnings date confirmation found this pass; nextEarnings stays as on file (~Feb 2027, unconfirmed).",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -629,10 +648,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

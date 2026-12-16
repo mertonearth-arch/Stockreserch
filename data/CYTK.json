@@ -7,13 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.675Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.541Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": "Conflicting snapshots found ($7.07B vs $11.01B, undated/mismatched) — not reliable enough to report as a single figure; see conflicts"
+      "value": 7280000000,
+      "asOf": "undated, described as current by source",
+      "source": "Fox Business quote page snapshot, paired with 139.30M shares outstanding; Fidelity shows a matching 139,303,351 share count"
     },
     "float": {
       "value": null,
@@ -21,9 +21,9 @@
       "source": null
     },
     "sharesOutstanding": {
-      "value": 119430000,
-      "asOf": "stale (~2025 figure)",
-      "source": "TipRanks — flagged as likely outdated, not a current count"
+      "value": 139300000,
+      "asOf": "undated, described as current by source",
+      "source": "Fox Business / Fidelity quote pages — supersedes the file's flagged-stale ~119.43M (TipRanks, ~2025) figure"
     },
     "shortInterest": {
       "value": null,
@@ -81,10 +81,10 @@
     }
   },
   "price": {
-    "last": 53.25,
+    "last": 52.32,
     "changePct": -1.75,
     "asOf": "2026-12-10",
-    "source": "Fox Business quote page"
+    "source": "Fox Business / Investing.com quote pages, corroborating the figure already on file"
   },
   "catalysts": [
     {
@@ -264,11 +264,25 @@
     }
   ],
   "conflicts": [
-    "Fox Business page shows two slightly different December 10 figures in the same snippet: a close of $53.25 (-1.75%) and a $52.32 price next to a -0.93 change label. Not reconciled."
+    "Fox Business page shows two slightly different December 10 figures in the same snippet: a close of $53.25 (-1.75%) and a $52.32 price next to a -0.93 change label. Not reconciled.",
+    "A Twelve Data snapshot claimed a Dec 15 price of $62.16 with an internally-inconsistent previous-close/percent-change pairing — unreliable, not used. It also conflicts with Schwab's $49.64 (-5.12%, 2026-12-11) and Motley Fool's $52.24 close (2026-12-08). The best-corroborated figure for the Dec 8-10 window remains ~$52-53, consistent with the price already on file.",
+    "Short interest could not be confirmed current; the only figure found (StockAnalysis, 14.03M shares / 11.89%) is tied to a stale November 2024 earnings-date context."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-08 catalyst found.",
+  "notes": "PM pass 2026-12-16: no catalyst dated after the existing 2026-12-08 Medison Pharma collaboration was found.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -786,10 +800,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

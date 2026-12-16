@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.627Z",
+  "lastResearched": "2026-12-16T21:28:17.536Z",
   "fundamentals": {
     "marketCap": {
-      "value": 92112000,
-      "asOf": "2026-11-12",
-      "note": "derived: $3.03 price x ~30.4M shares outstanding — approximate, directional only"
+      "value": null,
+      "asOf": null,
+      "note": "Not recomputed this pass given the unconfirmed $0.84 price; the on-file $92.1M (as of 2026-11-12, at $3.03/share) is now stale and should not be treated as current."
     },
     "float": {
       "value": null,
@@ -44,8 +44,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "GAAP diluted loss per share of -$0.67 in Q3 2026 — negative earnings, no multiple",
-      "asOf": "2026-09-30"
+      "note": "unchanged: GAAP diluted loss -$0.67/share Q3 2026 — negative earnings, no multiple"
     },
     "eps": [
       {
@@ -81,16 +80,15 @@
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "likely Feb/March 2027; company states it will continue filing 10-K/10-Q/8-K reports even after the delisting"
+      "note": "unchanged — likely Feb/Mar 2027"
     },
     "REVERSE_SPLIT_NOTE": "Upland executed a 1-for-10 reverse stock split, effective 2026-06-17 (charter amendment filed 2026-06-03), to regain Nasdaq minimum-bid-price compliance. Pre-split share count was ~29.4M; post-split ~2.9M. All post-6/17/2026 share counts below are POST-split; pre-split figures seen on some aggregator pages are stale/non-comparable."
   },
   "price": {
-    "last": 3.03,
-    "changePct": null,
-    "asOf": "2026-11-12",
-    "source": "Benzinga (already on file)",
-    "note": "No UPLD price dated later than 2026-11-12 could be found this pass."
+    "last": 0.84,
+    "changePct": -3.29,
+    "asOf": "2026-12-10",
+    "note": "After-hours $0.8401, 4:27pm EST 2026-12-10, per an aggregator (massive.com) surfaced via WebSearch — NOT independently fetched/confirmed from a primary source. No price dated 2026-12-16 or later was found."
   },
   "catalysts": [
     {
@@ -342,11 +340,26 @@
     }
   ],
   "conflicts": [
-    "Current price unconfirmed for December 2026; most recent two dated points are $3.92 (2026-10-27) and $3.03 (2026-11-12) — a real decline between dates, neither is current as of Dec 14."
+    "Current price unconfirmed for December 2026; most recent two dated points are $3.92 (2026-10-27) and $3.03 (2026-11-12) — a real decline between dates, neither is current as of Dec 14.",
+    "Price conflict: on-file $3.03 (asOf 2026-11-12) vs. $0.84 after-hours (asOf 2026-12-10, per massive.com aggregator) — a ~72% decline over ~4 weeks. Plausibly explained by the already-on-file 2026-12-08 voluntary-delisting announcement (Form 25 expected ~2026-12-18, last Nasdaq day ~2026-12-24) rather than a reverse split, but the $0.84 figure comes from a secondary aggregator only and was not corroborated by a primary source — treat as unconfirmed.",
+    "Shares outstanding conflict: a 2026-12-10 search snippet referenced ~29.36M shares outstanding, matching the PRE-split (pre-2026-06-17) count rather than the post-split figures already flagged on file as the correct basis — do not treat 29.36M as current."
   ],
   "pendingFilings": [],
-  "notes": "Confirms/details the delisting timeline already flagged as due; no change to the underlying facts, just firmer dates.",
+  "notes": "PM pass 2026-12-16: no catalyst dated after the existing 2026-12-08 delisting-board-approval item was found. The 2026-12-18 Form 25 filing, ~12-24 last Nasdaq day, and ~12-28 delisting-effective dates already on file were re-corroborated (same 8-K) but are not new.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -866,11 +879,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "pe updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

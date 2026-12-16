@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.716Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.552Z",
   "fundamentals": {
     "marketCap": {
       "value": 95390000,
@@ -40,28 +40,43 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "pre-revenue clinical-stage biotech, negative earnings",
-      "asOf": null
+      "note": "pre-revenue clinical-stage biotech, negative earnings — unchanged"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "FY2025 (full year)",
+        "value": -0.74,
+        "basis": "GAAP basic/diluted"
+      },
+      {
+        "period": "FY2024 (full year)",
+        "value": -1.03,
+        "basis": "GAAP basic/diluted"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.11,
+        "basis": "GAAP basic/diluted"
+      }
+    ],
     "revenue": [],
     "growth": {
       "metric": "revenue YoY",
       "period": null,
       "pct": null,
-      "note": "pre-revenue; no commercial product"
+      "note": "pre-revenue; no commercial product — unchanged"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "FY2025 annual results were released 2026-03-30; a similar late-March-2027 timing is a plausible inference but unconfirmed."
     }
   },
   "price": {
     "last": 0.62,
     "changePct": null,
-    "asOf": "2026-11-23",
-    "source": "Robinhood",
-    "note": "Several undated/conflicting figures also appeared — see conflicts. No Dec 2026 quote confirmed."
+    "asOf": "2026-12-14",
+    "source": "Benzinga ($0.620499, last updated 2026-12-14 1:11pm EST) — consistent with the $0.62 already on file (previously asOf 2026-11-23), now with a fresher asOf date"
   },
   "catalysts": [
     {
@@ -280,8 +295,21 @@
     "Price quotes conflict with unclear dating: $0.62 (Robinhood, 'as of 2026-11-23') vs $0.8239 vs $0.82 vs $0.93 — not reconciled. No Dec 2026 price located."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-10 NantWorks warrant-exercise catalyst found.",
+  "notes": "No PDSB-specific news dated after the existing 2026-12-10 NantWorks warrant-exercise catalyst was found (searched specifically for 12-16 news; none surfaced) — consistent with the prior \"quiet\" classification. Backfilled FY2025/FY2024 annual net-loss-per-share (context only). Cash/shares/float/short-interest/debt remain unresolved gaps; no new sourced figures found.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -761,10 +789,15 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated"
+    ],
     "tradingDay": true
   }
 }

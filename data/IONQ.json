@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.698Z",
+  "lastResearched": "2026-12-16T21:28:17.547Z",
   "fundamentals": {
     "marketCap": {
       "value": 12680000000,
@@ -42,10 +42,21 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (not yet profitable)",
-      "asOf": null
+      "note": "negative earnings on an operating basis; the one GAAP-profitable quarter (Q3 2026) was driven by a non-cash warrant mark-to-market gain"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "Q3 2026",
+        "value": 1.42,
+        "basis": "GAAP diluted",
+        "note": "driven primarily by a non-cash warrant-liability mark-to-market gain; net income attributable to IonQ $564.0M"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.29,
+        "basis": "non-GAAP diluted"
+      }
+    ],
     "revenue": [
       {
         "period": "Q3 2026",
@@ -64,10 +75,10 @@
     }
   },
   "price": {
-    "last": 30.02,
-    "changePct": -6.7,
-    "asOf": "2026-12-10",
-    "source": "aggregated financial-news coverage citing a Dec 10, 2026 session decline amid a broader quantum-stock selloff"
+    "last": 29.17,
+    "changePct": -2,
+    "asOf": "2026-12-16",
+    "note": "Intraday quote ~1:01pm ET (Motley Fool), not a confirmed close. Dec 15 close was ~$29.76 (+4.79%, Finviz/MarketBeat) off a prior close of $28.40."
   },
   "catalysts": [
     {
@@ -76,6 +87,12 @@
       "headline": "IonQ fell 6.68% to $30.02 as quantum-computing peers sold off broadly (no IonQ-specific news)",
       "impact": "-6.68% to $30.02",
       "source": "https://www.heygotrade.com/en/news/ionq-ionq-stock-news-december-11-2026/"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "contract",
+      "headline": "IonQ and Honeywell Aerospace expanded their partnership to advance next-generation quantum navigation technology for national security / GPS-denied environments; target of 2027 aircraft flight tests per secondary coverage",
+      "source": "https://investors.ionq.com/news/news-details/2026/IonQ-and-Honeywell-Aerospace-expand-partnership-to-advance-next-generation-quantum-navigation-for-national-security/default.aspx"
     },
     {
       "date": "2026-12-09",
@@ -118,6 +135,12 @@
       "headline": "IonQ won a Phase 1 contract under the UK's ProQure national quantum computing program worth £12.9M (~$16.7M) over 24 months to build a 256-qubit system in Oxford",
       "impact": null,
       "source": "https://finviz.com/news/430397/ionq-selected-for-uks-proqure-national-quantum-computing-program-becomes-only-company-with-validation-from-multiple-uk-and-us-national-quantum-programs"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "contract",
+      "headline": "IonQ and India's C-DAC (Centre for Development of Advanced Computing) signed an MOU to advance quantum technologies in India",
+      "source": "https://www.ionq.com/news"
     },
     {
       "date": "2026-12-03",
@@ -411,11 +434,25 @@
   ],
   "conflicts": [
     "Shares outstanding/market cap are inconsistent across sources and dates given rapid dilution in Oct-Nov 2026 (equity offering + Elisity acquisition shares); the $12.68B market-cap figure (Nov 5) predates both the Elisity share issuance and the subsequent ~35% price decline into December, so it should be treated as stale",
-    "YTD price-decline percentage disputed: sources variously describe the 2026 decline as 31% to 35%"
+    "YTD price-decline percentage disputed: sources variously describe the 2026 decline as 31% to 35%",
+    "Dec 15, 2026 session: Finviz/MarketBeat show +4.79-4.8% to $29.76 (implying a $28.40 prior close); a separate Yahoo Finance snapshot also showed $28.40 (-2.07%) but tagged its close date as Dec 14 — not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "All four catalysts postdate the existing 2026-12-08 entry on file (which covered the Dec 8 selloff) and were not yet captured.",
+  "notes": "Market cap, float, shares outstanding, short interest, cash and debt not independently refreshed this pass (WebFetch blocked on every host tried); the on-file market cap ($12.68B, asOf 2026-11-05) should still be treated as stale per the prior pass's own flag. Populated the previously-empty eps array with Q3 2026 figures.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -992,11 +1029,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)"
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

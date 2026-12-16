@@ -7,13 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.721Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.554Z",
   "fundamentals": {
     "marketCap": {
-      "value": 1860000000,
-      "asOf": null,
-      "source": "stockanalysis.com (more recent-looking than a Sept 27 Benzinga snapshot of $1.43B, see conflicts)"
+      "value": 1930000000,
+      "asOf": "2026-12-11",
+      "source": "Morningstar (XNAS:RARE quote page)"
     },
     "float": {
       "value": null,
@@ -80,10 +80,10 @@
     }
   },
   "price": {
-    "last": 29.28,
-    "changePct": null,
-    "asOf": "2026-12-08",
-    "source": "Google Finance snapshot (unchanged from file; see conflicts)"
+    "last": 18.79,
+    "changePct": -1.11,
+    "asOf": "2026-12-16",
+    "source": "Ultragenyx IR 'Stock Information' page (ir.ultragenyx.com/stock-information), intraday 11:44 AM EST 2026-12-16, vs previous close $19.00"
   },
   "catalysts": [
     {
@@ -346,12 +346,21 @@
       "sourceName": "ir.ultragenyx.com"
     }
   ],
-  "conflicts": [
-    "Price: Fox Business reports RARE closed at $19.63 on 2026-12-10, down 3.26% that day — far below the file's existing $29.28 (2026-12-08) and $26.96 readings. Discrepancy is large enough to look like a data/ticker error or possibly a reverse split, but nothing confirms a split - flagging only, not resolving or guessing a ratio."
-  ],
+  "conflicts": [],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — the Emil Kakkis CEO-retirement catalyst (effective 2026-12-04) is already on file dated 2026-12-07; no news dated after that found.",
+  "notes": "PRICE CONFLICT RESOLVED: the prior record's price.last of $29.28 (asOf 2026-12-08, sourced to a \"Google Finance snapshot\") appears to have been a stale/erroneous read. Multiple independent sources this pass converge tightly around $18.6-$19.6: Fox Business $19.63 (Dec 10 close, -3.26%), massive.com $18.99 (Dec 10 close, -3.26%), FinancialContent $18.62 (Dec 8 last trade), Ultragenyx IR page $18.79 (Dec 16 intraday) / $19.00 prior close, Morningstar $18.85 (Dec 16). No stock-split news found anywhere, and the move is a decline, not a multiple-fold jump, so this does NOT look like a reverse split — the earlier $29.28/$26.96 figures were simply wrong or badly stale. Treat the new ~$18.6-19.0 cluster as the reliable figure going forward. No new catalysts found dated after the existing 2026-12-07 CEO-retirement entry.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "marketCap updated",
+        "conflict resolved"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -833,10 +842,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "marketCap updated",
+      "conflict resolved"
+    ],
     "tradingDay": true
   }
 }

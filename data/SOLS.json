@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:30:25.710Z",
+  "lastResearched": "2026-12-16T21:28:17.558Z",
   "fundamentals": {
     "marketCap": {
       "value": 10330000000,
@@ -75,10 +75,10 @@
     }
   },
   "price": {
-    "last": 62.73,
+    "last": 67.43,
     "changePct": null,
-    "asOf": "2026-11-25",
-    "source": "unchanged from file"
+    "asOf": "2026-12-10",
+    "source": "WebSearch aggregator snippet, 'current price 67.43, as of last trade Dec 10, 2026, 4:00 PM ET' — supersedes the stale $62.73 (2026-11-25) figure on file"
   },
   "catalysts": [
     {
@@ -319,10 +319,22 @@
       "source": "SEC 10-Q (via search aggregation)"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    "A second source states 'As of 15/12/2026, Solstice Advanced Materials (SOLS) is trading at a share price of 67.95 USD, previous close 67.95 USD' — but the same page self-reports 'Last Updated: 04/11/2026', an internally inconsistent timestamp. Reporting both the $67.43 (Dec 10, dated and internally consistent) and $67.95 (labeled Dec 15 but contradicted by its own 'last updated' field) readings; treat the $67.95/Dec 15 figure with caution."
+  ],
   "pendingFilings": [],
-  "notes": "Supplemental PM-pass addition: previously-unrecorded dated buyback-authorization catalyst for Solstice Advanced Materials Inc. (the record's own name field confirms it is a distinct company from Solidion Technology/STI, which an earlier pass today had flagged as an unresolved identity question) — clearing that spurious conflict and adding the catalyst.",
+  "notes": "No new dated catalysts found beyond what is already on file (Dec 3 buyback increase to $1.5B, Dec 10 routine $0.075 dividend payment). Price update ($67.43 as of Dec 10) is the one meaningful change this pass versus the stale $62.73/Nov 25 figure previously on file.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -927,12 +939,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
-      "conflict resolved"
+      "conflicts updated"
     ],
     "tradingDay": true
   }

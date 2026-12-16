@@ -8,13 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.701Z",
+  "lastResearched": "2026-12-16T21:28:17.548Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "A Sept 21, 2026 snapshot showed ~$84.8-85.6B at ~$945, grossly inconsistent with the Nov 13 price of $596.62"
+      "value": 55240000000,
+      "asOf": "2026-12-14",
+      "source": "StockAnalysis.com (price $609.16, shares out 90.68M)"
     },
     "float": {
       "value": null,
@@ -22,9 +21,9 @@
       "source": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "source": null,
-      "note": "Implied ~90.6M from the Sept 21 snapshot, not independently confirmed"
+      "value": 90680000,
+      "asOf": "2026-12-14",
+      "source": "StockAnalysis.com"
     },
     "shortInterest": {
       "value": null,
@@ -88,12 +87,18 @@
     }
   },
   "price": {
-    "last": 571.13,
-    "changePct": 3.41,
-    "asOf": "2026-12-08",
-    "source": "massive.com premarket quote, ~6:39am ET"
+    "last": 611.06,
+    "changePct": 4,
+    "asOf": "2026-12-16",
+    "note": "A separate same-day Tickeron snapshot showed $604.42 (+3.27%) vs a Tue (Dec 15) close of $585.28 — see conflicts. LITE continues to trade roughly in line with 4.5x MRVL per the pending stock-for-stock merger."
   },
   "catalysts": [
+    {
+      "date": "2026-12-01",
+      "type": "regulatory",
+      "headline": "Marvell filed a Form S-4 registration statement with the SEC covering the securities to be issued in the pending Marvell-Lumentum stock-for-stock combination",
+      "source": "https://www.sec.gov/Archives/edgar/data/1835632/000110465926133358/tm2630233-1_s4.htm"
+    },
     {
       "date": "2026-11-05",
       "type": "earnings",
@@ -219,11 +224,26 @@
     }
   ],
   "conflicts": [
-    "A same-week quote showed LITE at $354.40 (+3.46%) at 11:07am ET on 2026-12-09 — roughly 38% below the Dec 8 premarket reading. No stock split, deal-termination news, or other catalyst explaining a ~38% single-day move was found, so the two readings are kept rather than reconciled: $571.13 (+3.41%), premarket, 2026-12-08; $354.40 (+3.46%), 2026-12-09."
+    "A same-week quote showed LITE at $354.40 (+3.46%) at 11:07am ET on 2026-12-09 — roughly 38% below the Dec 8 premarket reading. No stock split, deal-termination news, or other catalyst explaining a ~38% single-day move was found, so the two readings are kept rather than reconciled: $571.13 (+3.41%), premarket, 2026-12-08; $354.40 (+3.46%), 2026-12-09.",
+    "Dec 16, 2026 session move reported as +3.27% to $604.42 (Tickeron, vs a $585.28 Tue close) vs +4% to $611.06 (247wallst) — not reconciled.",
+    "Market cap: $55.24B (StockAnalysis, Dec 14, ~90.68M shares) vs an $84.59B Yahoo Finance figure tied to a stale ~$934 price shown on that same cached page — the $84.59B figure should be treated as stale."
   ],
   "pendingFilings": [],
-  "notes": "Exact announcement date approximate (search snippets place it 'in November 2026'); this is a major catalyst not yet on file (existing last entry was the 2026-11-05 Q1 FY2027 earnings). Recommend confirming exact date and deal terms (exchange ratio, approvals needed) on next pass. Also noted: Dec 3 +6% (chip-sector rally), Dec 9 -6% (tied to OpenAI revenue-target miss weighing on AI-infra names) — too minor/sector-wide to record individually.",
+  "notes": "Shareholder-vote/record-date for the Marvell merger are still blank placeholders in the draft S-4. Next-earnings date remains unconfirmed (likely early Feb 2027 by past cadence).",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -658,11 +678,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "1 new catalyst(s)",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

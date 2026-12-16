@@ -8,7 +8,7 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~15.6% on a Q3 FY2026 earnings beat and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.634Z",
+  "lastResearched": "2026-12-16T21:28:17.532Z",
   "fundamentals": {
     "eps": [
       {
@@ -146,10 +146,22 @@
   "conflicts": [
     "Price: $40.45 vs $45.57 (dated 2026-11-27) vs ~$48.6 (undated) vs $53.89 (undated) — spread too wide (>30%) to reconcile, likely a mix of stale cached snapshots.",
     "Market cap: $7.41B vs $7.53B vs $8.37B vs $8.96B — not reconciled.",
-    "Short interest: 5.108M sh / 3.87% of float vs 13.61M sh / 9.81% of float vs 14.21M sh — not reconciled."
+    "Short interest: 5.108M sh / 3.87% of float vs 13.61M sh / 9.81% of float vs 14.21M sh — not reconciled.",
+    "Additional undated, mutually inconsistent price snapshots beyond the four already on file: Google Finance $31.20 (market cap $5.53B), Stocktwits $33.45 (market cap $5.75B), and an Investing.com snapshot describing a post-earnings after-hours surge 'to $60.90' with an ambiguous/possibly-misparsed date tag ('12/01/2026'). None confirmable as current; existing null price.last left unchanged.",
+    "Shares outstanding: new undated figures 167.80M and 170.10M (Google Finance variants) vs. 166.6-166.7M already on file — not reconciled; aggregator data appears to be cycling through stale cached values."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -281,12 +293,14 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-05 upgrade catalyst found; GitLab 19.4 release mentioned in search results but undated, left out.",
+  "notes": "PM pass 2026-12-16: no catalysts found dated after the existing 2026-12-05 Wall Street Zen upgrade-to-Buy. Market cap remains unestablished (already flagged as 'not established'). Every aggregator snapshot checked across two passes now disagrees with every other one on price, market cap and shares outstanding for this name — a future pass should try GitLab's own IR page or a single primary source instead of aggregators.",
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

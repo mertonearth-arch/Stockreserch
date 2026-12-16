@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.706Z",
+  "lastResearched": "2026-12-16T21:28:17.549Z",
   "fundamentals": {
     "marketCap": {
-      "value": 136600000000,
-      "asOf": "2026-12-06",
-      "source": "Trefis"
+      "value": 141200000000,
+      "asOf": "2026-12-14",
+      "source": "Secondary news aggregator (journalarta.com/Alphastreet), tied to a $156.99 close"
     },
     "float": {
       "value": null,
@@ -38,16 +38,20 @@
       "asOf": null
     },
     "pe": {
-      "trailing": 95.4,
-      "forward": null,
-      "note": "Trailing multiple varies sharply by source/date (79.28x per an August 2026 Motley Fool snapshot using TTM EPS $3.04, vs 95.4x per Trefis' Dec 5 2026 snapshot) — see conflicts.",
-      "asOf": "2026-12-05"
+      "trailing": null,
+      "forward": 20.43,
+      "note": "Trailing multiple still disputed across sources (CNBC TTM ~96.16x vs TipRanks ~91.9x vs older ~79x and ~51x figures) — treated as unresolved rather than picked. Forward (NTM) P/E ~20.43x per CNBC."
     },
     "eps": [
       {
-        "period": "Q2 FY2027",
-        "value": 0.94,
-        "basis": "non-GAAP"
+        "period": "Q3 FY2027",
+        "value": 0.75,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "Q3 FY2027",
+        "value": 1.11,
+        "basis": "non-GAAP diluted"
       }
     ],
     "revenue": [
@@ -61,8 +65,8 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
-      "pct": null,
-      "note": "Actual Q3 FY2027 revenue and YoY% not confirmed in reachable sources. Company raised its FY2028 revenue outlook to over $22B and guided Q4 FY2027 revenue to $3.9B."
+      "pct": 52,
+      "note": "Revenue $3.155B; data center revenue $2.65B (+75% YoY). Corrects the prior pass's growth.pct, which was left null."
     },
     "nextEarnings": {
       "date": "2027-03-04",
@@ -70,13 +74,31 @@
     }
   },
   "price": {
-    "last": 150.51,
-    "changePct": -2.19,
-    "asOf": "2026-12-10",
-    "source": "Benzinga (premarket quote)",
-    "note": "Premarket figure, not a confirmed close; most recent regular-session close found elsewhere was $153.67 (Dec 1/2)."
+    "last": 154.77,
+    "changePct": 3.76,
+    "asOf": "2026-12-16",
+    "note": "Tied to reports of Trump-Xi chip-export talks lifting the broader semiconductor/optics complex. A same-day GuruFocus figure instead showed +6% to $158.03 — see conflicts."
   },
   "catalysts": [
+    {
+      "date": "2026-12-16",
+      "type": "other",
+      "headline": "Shares rose amid broader semiconductor-sector strength tied to reports of US-China chip-export policy talks (Trump-Xi)",
+      "impact": "+3.76% to $154.77 (one source) vs +6% to $158.03 (another) — see conflicts",
+      "source": "https://www.gurufocus.com/news/9260130/marvell-technology-mrvl-stock-jumps-6-as-chip-rally-lifts-semiconductor-peers"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "analyst",
+      "headline": "Shares rose 5.5% to $156.99, tied to a bullish analyst call (specific analyst/firm not identified in sources found); lifted market cap to ~$141.2B",
+      "source": "https://news.alphastreet.com/marvell-technology-mrvl-jumps-5-5-to-156-99/"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "other",
+      "headline": "Form 8-K filed disclosing declaration of a regular quarterly dividend of $0.06/share, payable 2027-01-28 to holders of record as of 2027-01-08",
+      "source": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001628280-26-078397/mrvl-20261210.htm"
+    },
     {
       "date": "2026-12-08",
       "type": "product",
@@ -379,11 +401,29 @@
   "conflicts": [
     "Market cap: $136.6B (Trefis, 12/6/2026, ~899M shares) vs $143.8B (24/7 Wall St, undated) vs ~$199-220B (Yahoo pages dated earlier in 2026) — likely different as-of dates.",
     "Trailing P/E: 95.4x (Trefis, 12/5/2026) vs 79.28x (Motley Fool, ~Aug 2026 snapshot, TTM EPS $3.04).",
-    "Post-Q3-earnings price move: -10.05% (prior record) vs -12.28% (24/7 Wall St, undated, price $140.18)."
+    "Post-Q3-earnings price move: -10.05% (prior record) vs -12.28% (24/7 Wall St, undated, price $140.18).",
+    "Dec 16, 2026 session move: +3.76% to $154.77 vs +6% to $158.03 (GuruFocus) — not reconciled.",
+    "Market cap: $141.2B (Dec 14 estimate) vs $136.6B (Trefis, Dec 6, on file) vs $143.8B (24/7 Wall St, undated, on file) — different as-of dates, not reconciled.",
+    "AEC (active electrical cable) product-line announcement dated Dec 8 on file vs Dec 11 per a Simply Wall St summary found this pass — not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "This earnings print predates but was not yet captured on file (existing last entry was the 2026-12-08 AEC product announcement, which is a later date but the Dec 1 earnings record had been missed). Also: Marvell's pending ~$115B all-stock acquisition of Lumentum (see LITE) is directly relevant context for this name too.",
+  "notes": "Next earnings 2027-03-04 still unconfirmed. Lumentum deal (see LITE) remains pending with no shareholder-vote date set yet.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -938,11 +978,16 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "marketCap updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

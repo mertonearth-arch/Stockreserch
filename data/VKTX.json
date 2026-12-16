@@ -7,13 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 2,
-  "lastResearched": "2026-12-15T21:26:19.602Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.560Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3233000000,
-      "asOf": "2026-10-28",
-      "note": "estimate derived from 127.5M shares x ~$25.36; not a directly sourced figure"
+      "value": 5100000000,
+      "asOf": "2026-12-15",
+      "note": "per same source; roughly consistent with 127.5M shares x $40.63 ≈ $5.18B"
     },
     "float": {
       "value": null,
@@ -23,22 +23,23 @@
     "sharesOutstanding": {
       "value": 127500000,
       "asOf": "2026-09-30",
-      "note": "up 9.3% in the quarter per one source"
+      "note": "unchanged; a separate aggregator shows 127.52M, consistent"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 25538849,
+      "asOf": "~2026-11-05",
+      "source": "stockanalysis.com aggregator",
+      "note": "22.46% of shares outstanding, 4.38 days to cover; a mid-October snapshot shows a near-identical figure, suggesting little change through early November"
     },
     "cash": {
       "value": 960000000,
       "asOf": "2026-09-30",
-      "note": "cash, equivalents and short-term investments; boosted by ~$550M net proceeds from September 2026 common stock and convertible note offerings"
+      "note": "unchanged"
     },
     "debt": {
       "value": 250700000,
       "asOf": "2026-09-30",
-      "note": "convertible notes"
+      "note": "unchanged; convertible notes"
     },
     "pe": {
       "trailing": null,
@@ -63,19 +64,19 @@
       "metric": "cash position growth (financing-driven, no product revenue)",
       "period": "Q3 2026",
       "pct": null,
-      "note": "cash rose to $960M mainly via ~$550M in September 2026 equity/convertible-note financings rather than operating revenue"
+      "note": "unchanged; cash rose to $960M mainly via ~$550M Sept 2026 equity/convertible-note financings, not operating revenue"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q3 2026 results were reported 2026-10-28; FY2026/Q4 results would typically follow ~Feb 2027 (FY2025 results reported 2026-02-11), not confirmed"
+      "note": "Q4/FY2026 results likely early-to-mid February 2027 based on FY2025 having been reported 2026-02-11; not yet company-confirmed"
     }
   },
   "price": {
-    "last": 25.36,
-    "changePct": 1.89,
-    "asOf": "2026-10-28 (approximate)",
-    "source": "reused from file (intraday, not a confirmed close)"
+    "last": 40.63,
+    "changePct": 2.37,
+    "asOf": "2026-12-15",
+    "source": "news.jkn.co.kr market-news aggregator, citing ~9:42am ET intraday quote (prior close $39.69)"
   },
   "catalysts": [
     {
@@ -263,8 +264,24 @@
     "VKTX share price: one source cites $25.36 (+1.89%) for 'Wednesday's close' (likely ~2026-10-28) while another, undated, source shows $31.38 — both treated as unverified/stale relative to 2026-12-10"
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no dated news found after the 2026-12-11 catalyst already on file. Web search returned only stale/undated price quotes ($28.60-$34.80 across sources, none dated to today); not reliable enough to record as today's price, so price field left unchanged rather than guessing. No new catalysts, filings, or fundamentals changes found.",
+  "notes": "Price updated materially higher ($40.63 on 2026-12-15 vs. $25.36 stale figure from 2026-10-28 on file), reflecting the ongoing buyout-speculation/clinical-data rally already documented in catalysts on file. Treated as a genuine rally, NOT a reverse-split anomaly — the magnitude/direction don't fit that pattern and no split news was found. No new dated catalysts found beyond the existing 2026-12-07 Eli Lilly-competitor-data item.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -727,10 +744,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated"
+    ],
     "tradingDay": true
   }
 }

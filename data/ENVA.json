@@ -7,13 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.684Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.543Z",
   "fundamentals": {
     "marketCap": {
-      "value": 5180000000,
-      "asOf": "2026-12-09",
-      "source": "financialcontent.com, rounded $5.18B figure"
+      "value": 5060000000,
+      "asOf": "2026-12-14",
+      "source": "financialcontent.com ENVA quote page (via WebSearch synthesis); supersedes prior $5.18B (Dec 9) figure on file"
     },
     "float": {
       "value": null,
@@ -21,9 +21,9 @@
       "source": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "Not established this pass"
+      "value": 24460078,
+      "asOf": "2026-11-27",
+      "source": "ValueResearchOnline.com; close to Fox Business 24.90M (Oct 23) and stockanalysis.com 24.72M (early 2026) — minor variance"
     },
     "shortInterest": {
       "value": null,
@@ -41,24 +41,23 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Not established this pass — search budget exhausted before a sourced P/E could be confirmed; company is profitable (GAAP EPS positive), so a trailing P/E should exist and can be filled next pass",
-      "asOf": null
+      "note": "Sources disagree: ValueResearchOnline trailing P/E 11.5 (2026-11-27) vs Fox Business trailing P/E 13.35 (2026-10-23) — not reconciled, see conflicts"
     },
     "eps": [
       {
         "period": "FY2024",
-        "value": null,
-        "basis": "not established this pass"
+        "value": 7.43,
+        "basis": "GAAP diluted"
       },
       {
         "period": "FY2025",
-        "value": null,
-        "basis": "not established this pass"
+        "value": 11.52,
+        "basis": "GAAP diluted (non-GAAP/adjusted EPS $12.96 vs $9.15 FY2024)"
       },
       {
         "period": "Q3 2026",
         "value": 4.06,
-        "basis": "GAAP diluted (adjusted/non-GAAP EPS was $4.48)"
+        "basis": "GAAP diluted (already on file; adjusted EPS $4.48)"
       }
     ],
     "revenue": [
@@ -74,15 +73,16 @@
       "pct": 26
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-01-21",
+      "confirmed": false,
+      "note": "Analyst-estimate only (Earnings Whispers); company has not yet announced the official Q4/FY2026 call date."
     }
   },
   "price": {
-    "last": 166.04,
+    "last": 162.09,
     "changePct": null,
-    "asOf": "2026-12-09",
-    "source": "financialcontent.com ENVA quote page"
+    "asOf": "2026-12-14",
+    "source": "financialcontent.com ENVA quote page (via WebSearch synthesis)"
   },
   "catalysts": [
     {
@@ -185,11 +185,28 @@
   ],
   "conflicts": [
     "Revenue vs. whisper number: company beat the Zacks consensus but reportedly missed a higher 'whisper' EPS estimate of $4.60 by ~2.6% per Earnings Whispers — flagged as a different benchmark than the official consensus beat",
-    "An older AAII article (dated August 2026, referencing a 7/23/2026 report) cites a conflicting Q3 EPS of $4.31 that does not match the actual October 22, 2026 release — treated as stale/unreliable"
+    "An older AAII article (dated August 2026, referencing a 7/23/2026 report) cites a conflicting Q3 EPS of $4.31 that does not match the actual October 22, 2026 release — treated as stale/unreliable",
+    "Trailing P/E: 11.5 (ValueResearchOnline, 2026-11-27) vs 13.35 (Fox Business, 2026-10-23) — not reconciled.",
+    "Shares outstanding: 24.46M (Nov 27) vs 24.90M (Oct 23) vs 24.72M (stockanalysis.com, early 2026) — minor variance across sources."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-10 catalyst found.",
+  "notes": "PM pass 2026-12-16: no new dated catalysts found beyond the existing 2026-11-10 buyback-authorization entry. Filled in FY2024/FY2025 full-year GAAP and adjusted EPS from the company's own Jan 27, 2026 release (previously marked \"not established\"). Updated price/market cap to a newer Dec 14 reading.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -567,10 +584,17 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

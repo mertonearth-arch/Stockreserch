@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.671Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.540Z",
   "fundamentals": {
     "marketCap": {
       "value": 48270000,
@@ -81,7 +81,7 @@
     "last": 0.53,
     "changePct": null,
     "asOf": "2026-12-10",
-    "source": "Fool.com quote page"
+    "source": "Fool.com quote page (last close)"
   },
   "catalysts": [
     {
@@ -167,11 +167,23 @@
     }
   ],
   "conflicts": [
-    "Fool.com shows a 2026-12-10 close of $0.53 alongside a same-day intraday range of $0.44-$0.56 and a separately quoted $0.44 figure whose timestamp is unclear. Prior value on file was $0.60 as of 2026-11-20."
+    "Fool.com shows a 2026-12-10 close of $0.53 alongside a same-day intraday range of $0.44-$0.56 and a separately quoted $0.44 figure whose timestamp is unclear. Prior value on file was $0.60 as of 2026-11-20.",
+    "Fool.com's same quote page also shows a current/intraday price of $0.44, down 16.81% on the day, with no clear date attached — may be a more recent session than the $0.53 Dec 10 close, or a scraping artifact. Both readings noted; not used to overwrite the dated $0.53 figure.",
+    "A separate Yahoo Finance snapshot (undated) shows 'Previous close 1.52', inconsistent with every other reading in the $0.44-$1.24 range over the last two months — almost certainly stale/mis-cached, noted but not used."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-06 catalyst found.",
+  "notes": "PM pass 2026-12-16: no catalyst dated after the existing 2026-11-06 COPD data announcement was found. Fundamentals, EPS and nextEarnings unchanged/still unestablished.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -568,10 +580,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

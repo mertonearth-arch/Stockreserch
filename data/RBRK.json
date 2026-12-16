@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.723Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.555Z",
   "fundamentals": {
     "marketCap": {
       "value": 18770000000,
@@ -42,7 +42,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "company not yet GAAP profitable; only non-GAAP EPS guidance available",
+      "note": "company not yet GAAP profitable; only non-GAAP EPS guidance available (unchanged)",
       "asOf": null
     },
     "eps": [
@@ -61,22 +61,29 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027 (fiscal quarter reported 2026-12-01)",
-      "pct": 32
+      "period": "Q3 FY2027 (reported 2026-12-01)",
+      "pct": 32,
+      "note": "unchanged; no newer print this pass"
     },
     "nextEarnings": {
       "date": "2027-03-11",
       "confirmed": false,
-      "note": "estimate; company has not officially announced the date"
+      "note": "unchanged estimate; company has not officially announced the date"
     }
   },
   "price": {
-    "last": 104.25,
-    "changePct": -0.87,
-    "asOf": "2026-12-11",
-    "source": "MarketScreener (2026-12-11 NYSE close)"
+    "last": 79.89,
+    "changePct": -2.01,
+    "asOf": "2026-12-15",
+    "source": "Benzinga quote snapshot (via WebSearch snippet); Twelve Data corroborates same $79.89 close, prior close $81.53, range $79.80-$83.25"
   },
   "catalysts": [
+    {
+      "date": "2026-12-15",
+      "type": "other",
+      "headline": "Shares closed at $79.89, down 2.01% ($1.64), continuing the multi-week cybersecurity-sector derating that followed the Dec 1 post-earnings selloff",
+      "source": "Benzinga (via WebSearch snippet); corroborated by Twelve Data"
+    },
     {
       "date": "2026-12-11",
       "type": "price action",
@@ -101,6 +108,12 @@
       "headline": "Shares rose 8.1% intraday to $119.42 continuing a volatile post-earnings rebound, moving with cybersecurity-sector peers",
       "impact": "+8.1%",
       "source": "https://unusualwhales.com/news/rubrik-stock-rises-after-volatile-week-following-earnings-2026-12-08"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "other",
+      "headline": "Rubrik fell ~10% (alongside SailPoint -10%) in a broad derating of 'pricey cybersecurity stocks'; no company-specific news cited. RBRK had already fallen ~14% on Dec 1. This appears to be the proximate driver of the continued slide from ~$104 (Dec 11, per prior file) down to $79.89 by Dec 15.",
+      "source": "https://www.tikr.com/blog/rubrik-sinks-10-sailpoint-down-10-as-pricey-cybersecurity-stocks-show-their-own-vulnerabilities"
     },
     {
       "date": "2026-12-07",
@@ -258,11 +271,26 @@
   ],
   "conflicts": [
     "Shares outstanding: 202.28M vs 167.37M vs 160.94M — not reconciled.",
-    "Magnitude of the Dec 1 post-earnings drop: 13.2% vs 15% vs 16%/16.4% across sources."
+    "Magnitude of the Dec 1 post-earnings drop: 13.2% vs 15% vs 16%/16.4% across sources.",
+    "Existing prior pass (2026-12-15 PM, marked quiet/no changes) appears to have missed this continued price decline — the file's last recorded price was $104.25 as of 2026-12-11, roughly 23% above the $79.89 close later that same day. This reads as a genuine multi-day sector-wide cybersecurity-stock derating (consistent with contemporaneous 'Rubrik Slides 25% in 3 Months' coverage), not a data error, but flagging since it was apparently uncaptured in the prior pass."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-11 catalyst found; a Citi price-target raise to $130 (from $96) was mentioned in search results but no date was confirmed, so left out.",
+  "notes": "No new earnings/regulatory catalysts found this pass; price continued falling on sector-wide (not RBRK-specific) cybersecurity valuation concerns through Dec 7-15. Could not obtain a live Dec 16 quote (WebFetch unavailable).",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -790,10 +818,16 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

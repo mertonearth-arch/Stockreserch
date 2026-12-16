@@ -8,7 +8,7 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~13.0% on better-than-expected quarterly results and raised FY27 guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.713Z",
+  "lastResearched": "2026-12-16T21:28:17.550Z",
   "fundamentals": {
     "marketCap": {
       "value": 578070000,
@@ -24,15 +24,35 @@
     "pe": {
       "trailing": 45.2,
       "forward": null,
-      "note": "basis (trailing vs forward) not specified by source; positive earnings so a trailing figure is plausible but unconfirmed which",
+      "note": "unchanged from file, no newer figure found",
       "asOf": "2026-12-09"
     },
     "eps": [
       {
+        "period": "FY2026 (ended 2026-01-31)",
+        "value": 1.04,
+        "basis": "non-GAAP diluted"
+      },
+      {
+        "period": "FY2026 (ended 2026-01-31)",
+        "value": 0.23,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2025 (ended 2025-01-31)",
+        "value": 0.66,
+        "basis": "non-GAAP diluted"
+      },
+      {
+        "period": "FY2025 (ended 2025-01-31)",
+        "value": null,
+        "basis": "GAAP diluted",
+        "note": "GAAP net loss of $6.9M disclosed for FY2025 but per-share figure not located this pass — not inventing a number"
+      },
+      {
         "period": "Q3 FY2027 (quarter ended Oct 2026)",
         "value": 0.36,
-        "basis": "non-GAAP",
-        "note": "Beat $0.34 consensus."
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
@@ -45,12 +65,13 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
-      "pct": 27
+      "pct": 27,
+      "note": "unchanged"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "likely March 2027 based on past cadence"
+      "note": "No confirmed date; inferred early-March-2027 based on last year's pattern, not company-stated."
     },
     "float": {
       "value": null,
@@ -58,14 +79,14 @@
       "source": null
     },
     "cash": {
-      "value": null,
-      "asOf": null,
-      "note": "Inventory rose to $25.2M from $16.2M at FY year-end, and free cash flow fell to $5.1M from $10.8M in Q2 FY2027 (flow items, not a cash balance)."
+      "value": 15800000,
+      "asOf": "2026-10-31",
+      "source": "Panabee (secondary aggregator summarizing Q3 FY2027 10-Q); not independently pulled from the primary filing"
     },
     "debt": {
-      "value": null,
-      "asOf": null,
-      "note": "One summary stated debt was 'lower' with no figure given."
+      "value": 43200000,
+      "asOf": "2026-10-31",
+      "source": "Panabee (secondary aggregator); conflicts somewhat with an older/differently-dated StockAnalysis FY2026 figure of $68.88M debt/$20.14M cash — different period, flagging the discrepancy rather than reconciling"
     },
     "shortInterest": {
       "value": null,
@@ -74,11 +95,10 @@
     }
   },
   "price": {
-    "last": 21.27,
-    "changePct": -6.3,
-    "asOf": "2026-12-09",
-    "source": "MarketBeat",
-    "note": "Same-date figure from a second source instead shows $20.71, -8.8% — see conflicts."
+    "last": 21.95,
+    "changePct": 1.71,
+    "asOf": "2026-12-11",
+    "source": "Yahoo Finance (close, 4:00:03pm EST)"
   },
   "catalysts": [
     {
@@ -129,10 +149,29 @@
     }
   ],
   "conflicts": [
-    "Dec 9, 2026 post-earnings pullback: -8.8% to $20.71 (one source) vs -6.3% to $21.27 (MarketBeat, which also gives market cap $578.07M and P/E 45.20) — not reconciled."
+    "Dec 9, 2026 post-earnings pullback: -8.8% to $20.71 (one source) vs -6.3% to $21.27 (MarketBeat, which also gives market cap $578.07M and P/E 45.20) — not reconciled.",
+    "OOMA shares outstanding: 27.60M (Chartmill) vs 27.50M (Google Finance) vs 27.31M (StockAnalysis) — undated/inconsistently dated, not reconciled.",
+    "OOMA float: 25.80M (Chartmill) vs 22.58M (StockAnalysis, flagged by the source itself as possibly stale) — not reconciled.",
+    "OOMA short interest: ~2.02M shares/7.9 days to cover (asOf 2026-11-30) vs 5.96% of float/3.7-day cover (Equibles, 'early October 2026') vs 5.5%/3.0-day cover (Equibles, September 2026) — not reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -245,13 +284,19 @@
       "from": "daily"
     }
   ],
-  "notes": "This earnings print predates but was not yet captured (existing last entry was the 2026-12-10 investor-conference catalyst).",
+  "notes": "No Ooma-specific news dated after the existing 2026-12-10 investor-conference catalyst was found. Backfilled FY2026/FY2025 annual EPS (context only) and partially filled the cash/debt gap via a secondary aggregator rather than the primary 10-Q.",
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

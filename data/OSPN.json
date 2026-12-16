@@ -8,7 +8,7 @@
   "addedOn": "2026-10-30",
   "addedReason": "Q3 2026 earnings beat drove a ~23% premarket move on 2026-10-30 (day after the print); regular-session confirmation not independently verified this pass.",
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.713Z",
+  "lastResearched": "2026-12-16T21:28:17.551Z",
   "fundamentals": {
     "revenue": [
       {
@@ -19,9 +19,25 @@
     ],
     "eps": [
       {
-        "period": "Q3 2025 (year-ago)",
-        "value": 0.17,
+        "period": "FY2025 (full year, calendar)",
+        "value": 1.88,
         "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2025 (full year, calendar)",
+        "value": 1.49,
+        "basis": "non-GAAP diluted"
+      },
+      {
+        "period": "FY2024 (full year, calendar)",
+        "value": 1.46,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2024 (full year, calendar)",
+        "value": 1.42,
+        "basis": "non-GAAP diluted",
+        "note": "Recast under a 2025-effective non-GAAP methodology change"
       },
       {
         "period": "Q3 2026",
@@ -38,12 +54,12 @@
       "metric": "revenue YoY",
       "period": "Q3 2026",
       "pct": 12,
-      "note": "Cybersecurity-segment revenue was $44.9M, +11% YoY"
+      "note": "unchanged"
     },
     "sharesOutstanding": {
-      "value": null,
-      "source": null,
-      "note": "Implied ~39.7M from mkt cap/price, not independently sourced"
+      "value": 36850000,
+      "asOf": "2026-10-23",
+      "source": "Fox Business — predates the Oct 29 earnings print and Dec rally, likely stale"
     },
     "shortInterest": {
       "value": null,
@@ -59,15 +75,15 @@
       "asOf": null
     },
     "pe": {
-      "trailing": null,
+      "trailing": 10.59,
       "forward": null,
-      "note": "GAAP EPS was positive in Q3 2026 ($0.20), but trailing-4-quarter EPS not computed from data retrieved",
-      "asOf": "2026-10-29"
+      "note": "Fox Business (asOf 2026-10-23, EPS $1.81) — predates the Oct 29 earnings beat and subsequent ~2x price rally, now very stale relative to the current price.",
+      "asOf": "2026-10-23"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "likely ~Feb 2027 based on typical cadence"
+      "note": "Prior-year pattern: date announced 2026-01-13, reported 2026-02-26. A similar early-Jan-2027/late-Feb-2027 pattern is likely but unconfirmed."
     },
     "marketCap": {
       "value": 799190000,
@@ -81,11 +97,10 @@
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": null,
-    "source": null,
-    "note": "No price newer than the $20.15 (2026-10-29) already on file was found."
+    "last": 24.8,
+    "changePct": -1.39,
+    "asOf": "2026-12-11",
+    "source": "AAII (close $24.80, -1.39% that session); YTD +93.15%"
   },
   "catalysts": [
     {
@@ -173,10 +188,27 @@
     }
   ],
   "conflicts": [
-    "FY guidance range reported inconsistently across sources: $254M-$258M (Mitrade, ~Dec 7) vs $244M-$249M (Benzinga, undated, likely an earlier figure) — recording both per the no-averaging rule."
+    "FY guidance range reported inconsistently across sources: $254M-$258M (Mitrade, ~Dec 7) vs $244M-$249M (Benzinga, undated, likely an earlier figure) — recording both per the no-averaging rule.",
+    "OSPN price: $24.80 close on 2026-12-11 (AAII, -1.39%, YTD +93.15%) vs. $12.78 'as of Dec 16' (a Benzinga quote-page snapshot) — differ by roughly 2x. The $12.78 figure looks like a stale/mis-dated cache (a dedicated check found no supporting evidence for a ~$12 OSPN price in December 2026), so $24.80 is believed correct, but both are reported per the no-averaging rule.",
+    "OSPN trailing P/E/shares/market-cap data (Fox Business, asOf 2026-10-23) predates the Oct 29 earnings beat and the subsequent large rally, so stale relative to the current ~$24.80 price."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -510,13 +542,17 @@
       "from": "daily"
     }
   ],
-  "notes": "Postdates the existing 2026-11-13 dividend-record-date catalyst on file.",
+  "notes": "No OneSpan-specific news dated after the existing 2026-12-07 guidance-raise catalyst was found. Backfilled FY2025/FY2024 annual EPS (context only).",
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "sharesOutstanding updated",
       "conflicts updated"
     ],
     "tradingDay": true

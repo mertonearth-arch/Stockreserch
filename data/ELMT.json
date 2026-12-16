@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.680Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.543Z",
   "fundamentals": {
     "marketCap": {
       "value": 623640000,
@@ -246,11 +246,23 @@
     }
   ],
   "conflicts": [
-    "Other dated snapshots found: $17.02 close on 2026-11-25 and $20.98 on 2026-11-12 — consistent with a declining trend, not a contradiction, but none independently corroborated against a primary exchange feed."
+    "Other dated snapshots found: $17.02 close on 2026-11-25 and $20.98 on 2026-11-12 — consistent with a declining trend, not a contradiction, but none independently corroborated against a primary exchange feed.",
+    "Shares outstanding noise continues: AAII cites ~31.64M (as of 2026-12-10 article) vs Fidelity 30,459,498 (undated) vs TipRanks 29,979,862 (undated) vs existing on-file figure 30.66M (Massive.com, 2026-11-19) — all in the same ~30-31.6M neighborhood, not sharply conflicting but not reconciled to one figure.",
+    "No new short-interest reading found beyond the existing Oct 30, 2026 figures already on file (still conflicting across sources per prior pass)."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-01 catalyst found; Needham PT raise to $28 (undated in results) and Masan stake deal (dated September) not added as they don't postdate the file.",
+  "notes": "PM pass 2026-12-16: nothing materially new. No catalyst found dated after the existing 2026-12-01 entry. Price ($18.00, -0.33%, 2026-12-10) unchanged from what is on file. No confirmed next-earnings date found.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -665,10 +677,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

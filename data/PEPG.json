@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "up ~122.9% premarket on positive mid-stage DMD trial data",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.717Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.552Z",
   "fundamentals": {
     "marketCap": {
       "value": 301300000,
@@ -30,9 +30,10 @@
       "source": "TipRanks: 3.93M shares short, 1.0 days to cover (percent of float not given)"
     },
     "cash": {
-      "value": 148460000,
-      "asOf": null,
-      "note": "Yahoo Finance 'Total Cash (mrq)', date within quote not specified"
+      "value": 104800000,
+      "asOf": "2026-11-10",
+      "source": "Finviz headline referencing PepGen Q3 2026 results: 'PepGen Reports Phase 2 Myotonic Dystrophy Trial Results and $104.8 Million Cash Position' (https://finviz.com/news/420311/pepgen-reports-phase-2-myotonic-dystrophy-trial-results-and-1048-million-cash-position)",
+      "note": "Conflicts with on-file $148.46M (Yahoo Finance \"Total Cash mrq\", undated) — different bases/dates, not averaged"
     },
     "debt": {
       "value": null,
@@ -65,10 +66,10 @@
     "revenue": []
   },
   "price": {
-    "last": 4.37,
+    "last": 4.32,
     "changePct": null,
     "asOf": "2026-12-10",
-    "source": "Tickeron — reports Dec 10 session opened $4.43, intraday high $4.76, closed $4.37"
+    "source": "Kalkine.com.au article (Dec 10, 2026) — conflicts with on-file $4.37 for same date/source Tickeron"
   },
   "catalysts": [
     {
@@ -115,6 +116,12 @@
     {
       "date": "2026-11-10",
       "type": "earnings",
+      "headline": "PepGen reported Q3 2026 financial results alongside new Phase 2 clinical trial data for PGN-EDODM1 (myotonic dystrophy type 1); cash position reported at $104.8 million. Exact EPS/revenue figures not found this pass.",
+      "source": "https://finviz.com/news/420311/pepgen-reports-phase-2-myotonic-dystrophy-trial-results-and-1048-million-cash-position"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
       "headline": "Q3 2026 results and new Phase 2 data for PGN-EDODM1 (myotonic dystrophy type 1); cash $104.8M as of Sept 30, 2026, guided to fund operations into 2028",
       "source": "https://finviz.com/news/420311/pepgen-reports-phase-2-myotonic-dystrophy-trial-results-and-1048-million-cash-position"
     },
@@ -155,10 +162,24 @@
     }
   ],
   "conflicts": [
-    "AAII (Dec 2, 2026) headline says stock down 12.53% but article body says up 0.45% month-to-date - already flagged on file, still unresolved."
+    "AAII (Dec 2, 2026) headline says stock down 12.53% but article body says up 0.45% month-to-date - already flagged on file, still unresolved.",
+    "Price Dec 10, 2026: $4.32 (Kalkine) vs $4.37 (Tickeron, already on file) — same date, two different closes, not resolved.",
+    "Cash: $104.8M (Q3 2026 earnings release, ~Nov 10 2026) vs $148.46M (Yahoo Finance, undated 'mrq') — different figures, bases unclear; not averaged."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -415,12 +436,16 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass 2026-12-15 — a -12.53% move on 2026-12-02 was reported but no cause was given in any source found, so not recorded as a dated catalyst per the 'every catalyst needs a cause/date, not just a price move' spirit of the rules; existing 2026-11-13 catalyst on file otherwise unchanged.",
+  "notes": "Found a Q3 2026 earnings/Phase 2 data catalyst (2026-11-10) that was missing from the on-file catalyst list. No catalysts found after Nov 13. Could not obtain a Dec 16 price from any reachable source (WebFetch unavailable).",
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~30% premarket after Q3 2026 results",
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.633Z",
+  "lastResearched": "2026-12-16T21:28:17.530Z",
   "fundamentals": {
     "marketCap": {
       "value": 119310000,
@@ -255,10 +255,22 @@
   ],
   "conflicts": [
     "Market cap: $119.31M (2026-12-10) vs $243.88M (2026-10-23, clearly stale given the Nov 10 ~40% price drop) vs $139.73M (undated) — not reconciled.",
-    "Nov 10, 2026 session decline magnitude: -43.98% (Kalkine) vs -38.46% (other aggregators, already on file) — not reconciled."
+    "Nov 10, 2026 session decline magnitude: -43.98% (Kalkine) vs -38.46% (other aggregators, already on file) — not reconciled.",
+    "Short interest (both undated, from WebSearch, neither confirmed against an NYSE settlement date): StockAnalysis reports 672,167 shares short (1.53% of shares outstanding); Fintel reports 1,211,016 shares short (7.33 days to cover). Neither carries a usable date; existing shortInterest left null rather than guessing.",
+    "Cash: a Motley Fool snapshot described as 'Q1 2026 quarterly data' cites $22.37M cash and $0 total debt — roughly two quarters stale relative to the Q3 2026 period, and inconsistent with FF's own Q3 2026 earnings context (rebuilding cash to $50M over the next year). Too stale to use; existing cash/debt (null) left unchanged."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -606,12 +618,14 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass 2026-12-15 — Q4 2026 dividend ($0.01/share, record 2026-12-04, payable 2026-12-18) already on file and confirmed again via search; no new dated news.",
+  "notes": "PM pass 2026-12-16: no new dated catalysts found. The Q4 2026 dividend ($0.01/share, payable 2026-12-18, record date 2026-12-04) remains upcoming/unconfirmed-cancelled.",
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

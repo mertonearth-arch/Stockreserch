@@ -7,13 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 2,
-  "lastResearched": "2026-12-15T21:26:19.736Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.559Z",
   "fundamentals": {
     "marketCap": {
-      "value": 13970000,
-      "asOf": "2026-11-05",
-      "source": "fool.com, based on publicly traded shares only"
+      "value": 13300000,
+      "asOf": "2026-12-13",
+      "source": "quantisnow.com (4.1M shares x $3.26)"
     },
     "float": {
       "value": null,
@@ -21,15 +21,16 @@
       "source": null
     },
     "sharesOutstanding": {
-      "value": 3110000,
-      "asOf": "2026-11-05",
-      "source": "fool.com",
-      "note": "post-split count estimate; an older StockAnalysis snapshot of 50.41M shares is pre-split and not a real conflict"
+      "value": 4071515,
+      "asOf": "2026-11-10",
+      "source": "SEC Form 10-Q cover page (filed 2026-11-12)",
+      "note": "confirms/supersedes the prior 3.11M fool.com estimate with a primary-filing figure; also 253,329 shares of Series A Convertible Preferred outstanding"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 195800,
+      "asOf": "~2026-12-13",
+      "source": "quantisnow.com",
+      "note": "+6.0% vs prior reading; 1.3 days to cover — conflicts with a Benzinga figure, see conflicts"
     },
     "cash": {
       "value": null,
@@ -37,22 +38,23 @@
       "note": "not found this pass"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 0,
+      "asOf": "2026-09-30",
+      "note": "revolving credit line balance was $0 at 2026-09-30 per the Q3 10-Q (down from $14.0M at 2025-12-31)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "profitability/EPS data not found; likely unprofitable micro-cap",
-      "asOf": null
+      "note": "negative earnings",
+      "asOf": "2026-09-30"
     },
     "eps": [],
     "revenue": [],
     "growth": {
-      "metric": null,
-      "period": null,
-      "pct": null,
-      "note": "not established this pass"
+      "metric": "revenue YoY",
+      "period": "9M 2026 vs 9M 2025",
+      "pct": 84.8,
+      "note": "per Q3 2026 10-Q ($428,773 vs $232,094); however the Q3-only quarter fell -50.2% YoY ($72,135 vs $144,926) — flagging the divergence between the 9-month and single-quarter trend"
     },
     "nextEarnings": {
       "date": null,
@@ -61,10 +63,10 @@
     }
   },
   "price": {
-    "last": 4.49,
+    "last": 3.26,
     "changePct": null,
-    "asOf": "2026-11-05",
-    "source": "fool.com (reused from file)"
+    "asOf": "2026-12-13",
+    "source": "quantisnow.com aggregator (close)"
   },
   "catalysts": [
     {
@@ -277,11 +279,29 @@
     }
   ],
   "conflicts": [
-    "VEEA price: wide unresolved spread across undated/ambiguous-date sources this pass ($5.96, $4.50, $1.70, $5.20, $0.21), in addition to the already-flagged Fool $4.49 (2026-11-05) vs Yahoo $5.20 (undated) conflict; a 1-for-20 reverse split effective 2026-08-28 is a likely contributor to cross-source confusion."
+    "VEEA price: wide unresolved spread across undated/ambiguous-date sources this pass ($5.96, $4.50, $1.70, $5.20, $0.21), in addition to the already-flagged Fool $4.49 (2026-11-05) vs Yahoo $5.20 (undated) conflict; a 1-for-20 reverse split effective 2026-08-28 is a likely contributor to cross-source confusion.",
+    "Price: multiple inconsistent December 2026 readings — $2.91 (Upstox, 2026-12-11), $3.16 (AngelOne, 2026-12-12), $3.26 (Quantisnow, 2026-12-13 close) vs. a Benzinga snapshot showing $0.5868 tagged '2026-12-15' that appears mislabeled/stale (underlying historical data runs only through 2025) — not used.",
+    "Short interest: Quantisnow shows ~195,800 shares short around 2026-12-13 vs. Benzinga's 130,630 shares (0.68%) tagged 2026-12-15 — the latter is paired with the suspect $0.5868 price above, so not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — the Dec 7 NovaGen Longevity share-exchange agreement (~$1.08B implied value) is already on file; no news dated after that found.",
+  "notes": "Shares outstanding now confirmed via primary Q3 2026 10-Q cover page (4,071,515 as of 2026-11-10). No new catalysts found beyond the 2026-12-07 NovaGen Longevity definitive share-exchange agreement already on file.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "growth updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -716,10 +736,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "growth updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

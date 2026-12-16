@@ -8,13 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.734Z",
+  "lastResearched": "2026-12-16T21:28:17.558Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "shares outstanding have likely increased since the May 2026 10-Q via Lincoln Park equity-line sales and a September 2026 private placement; current count not confirmed, so market cap not computed"
+      "value": 6010000,
+      "asOf": "2026-12-08",
+      "source": "6ix.com (20.00M shares x $0.301)"
     },
     "float": {
       "value": null,
@@ -22,10 +21,10 @@
       "source": null
     },
     "sharesOutstanding": {
-      "value": 14806997,
-      "asOf": "2026-05-08",
-      "source": "Q1 2026 10-Q",
-      "note": "stale — likely increased materially since this filing"
+      "value": 19995358,
+      "asOf": "2026-11-13",
+      "source": "6ix.com cap table",
+      "note": "supersedes stale 14,806,997 (Q1 2026 10-Q, 2026-05-08) figure previously on file; dilution consistent with Lincoln Park equity-line draws, but NOT independently confirmed against a primary SEC filing this pass"
     },
     "shortInterest": {
       "value": null,
@@ -35,7 +34,7 @@
     "cash": {
       "value": 900000,
       "asOf": "2026-09-30",
-      "note": "down from $7.7M at 2025-12-31; company disclosed substantial doubt about its ability to continue as a going concern"
+      "note": "unchanged; no newer 10-Q found"
     },
     "debt": {
       "value": null,
@@ -49,18 +48,18 @@
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -0.79,
+        "period": "FY2024",
+        "value": -19.5,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -6.33,
         "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": -0.21,
-        "basis": "GAAP"
-      },
-      {
-        "period": "9M 2026",
-        "value": -2.54,
         "basis": "GAAP"
       }
     ],
@@ -69,19 +68,19 @@
       "metric": "cash position decline (clinical-stage, no product revenue)",
       "period": "Q3 2026 vs FY2025 year-end",
       "pct": -88.3,
-      "note": "derived from disclosed cash figures ($7.7M at 2025-12-31 to $0.9M at 2026-09-30)"
+      "note": "unchanged; derived from $7.7M (2025-12-31) to $0.9M (2026-09-30)"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "clinical-stage company; no confirmed next report date found"
+      "note": "FY2026 results likely ~March 2027 based on FY2025 having been reported 2026-03-30; not company-confirmed"
     }
   },
   "price": {
-    "last": 0.271,
-    "changePct": -2.87,
-    "asOf": "2026-11-25",
-    "source": "Yahoo Finance snapshot (reused from file)"
+    "last": 0.301,
+    "changePct": null,
+    "asOf": "2026-12-08",
+    "source": "6ix.com aggregator snapshot"
   },
   "catalysts": [
     {
@@ -172,11 +171,29 @@
     }
   ],
   "conflicts": [
-    "Price data is highly stale/conflicting across sources: $1.86 (2026-05-21), ~$0.93/$0.88 (undated), $0.271 -2.87% (~2026-11-25) — the latter used as most recently dated, none confirmed current to 2026-12-10"
+    "Price data is highly stale/conflicting across sources: $1.86 (2026-05-21), ~$0.93/$0.88 (undated), $0.271 -2.87% (~2026-11-25) — the latter used as most recently dated, none confirmed current to 2026-12-10",
+    "Price remains highly inconsistent across aggregators this pass: $0.301 (6ix.com, 2026-12-08), $0.36 (Investing.com, 2026-12-04), $0.38 (Pitchbook, 2026-11-12), $0.2641 (Coinglass, undated) — used the most recently-dated figure but confidence is low given extreme illiquidity.",
+    "Shares outstanding: 6ix.com shows 19,995,358 as of 2026-11-13, well above the only primary-filing figure on file (14,806,997, 2026-05-08 10-Q) — plausible given disclosed dilution financings but not confirmed against a newer 10-Q/10-K this pass."
   ],
   "pendingFilings": [],
-  "notes": "Postdates the existing 2026-12-01 Phase 1 TPST-4903 catalyst on file. Company's Dec 1 release also disclosed cash of $0.9M (vs $7.7M at 2025-12-31) and a Lincoln Park Capital equity line up to $25M (expandable to $50M) — flagging thin cash position for next pass's fundamentals update, not adding as a catalyst itself since it's balance-sheet detail already implied by the existing cash figure.",
+  "notes": "Nothing new found this pass beyond a price/share-count refresh from secondary aggregators; no catalysts dated after the existing 2026-12-12 licensing-option item were located.",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -622,11 +639,17 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

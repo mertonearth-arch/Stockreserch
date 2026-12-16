@@ -7,14 +7,14 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-15T21:26:19.734Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-16T21:28:17.558Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "heavily conflicting figures, see conflicts"
+      "value": 10750000,
+      "asOf": "2026-11-13",
+      "source": "fool.com (publicly traded shares only)",
+      "note": "Kraken shows $10.94M same date on 12.58M shares — close, not a material conflict"
     },
     "float": {
       "value": null,
@@ -23,9 +23,8 @@
     },
     "sharesOutstanding": {
       "value": 12580000,
-      "asOf": null,
-      "source": "Google Finance",
-      "note": "conflicts with 11.02M and 12.02M figures from other snapshots"
+      "asOf": "2026-11-13",
+      "source": "Kraken.com"
     },
     "shortInterest": {
       "value": null,
@@ -51,10 +50,10 @@
     "eps": [],
     "revenue": [],
     "growth": {
-      "metric": null,
-      "period": null,
-      "pct": null,
-      "note": "not established — no income-statement data surfaced"
+      "metric": "revenue YoY",
+      "period": "H1 2026 (final, reported 2026-09-29)",
+      "pct": 173,
+      "note": "revenue €15.03M vs H1 2025; already on file as a catalyst. A preliminary 2026-07-27 release had cited +180% YoY before the final figure was revised to +173%."
     },
     "nextEarnings": {
       "date": null,
@@ -63,12 +62,19 @@
     }
   },
   "price": {
-    "last": 0.93,
-    "changePct": -2.41,
-    "asOf": "2026-10-13",
-    "source": "reused from file; no fresher confirmed price located"
+    "last": 0.855,
+    "changePct": null,
+    "asOf": "2026-11-13",
+    "source": "fool.com / kraken.com snapshot"
   },
   "catalysts": [
+    {
+      "date": "2026-12-15",
+      "type": "other",
+      "headline": "Turbo Energy shareholders approved the acquisition of IM2 Energía Solar and Greentech Solutions from majority shareholder Umbrella Global Energy at the Extraordinary General Meeting held 2026-12-14 (results published 2026-12-15, with Umbrella's own shareholders approving the deal the same day at their separate EGM). Umbrella will receive 39,501,491 newly issued Turbo Energy ordinary shares (~€9.271M aggregate issue amount), lifting its stake to ~76.5% from ~62.5%. Completion is not yet final — still subject to formal contribution of IM2/Greentech and share issuance/subscription — expected January 2027.",
+      "impact": "Converts the 2026-11-17 proposed related-party transaction on file into a shareholder-approved deal; dilutive to non-Umbrella holders once completed",
+      "source": "https://www.streetinsider.com/Corporate+News/Turbo+Energy+shareholders+approve+acquisition+of+IM2+and+Greentech/27476077.html ; https://www.manilatimes.net/2026/12/15/tmt-newswire/globenewswire/turbo-energy-shareholders-approve-acquisition-to-expand-its-integrated-solar-storage-and-energy-management-platform/2490578"
+    },
     {
       "date": "2026-11-17",
       "type": "other",
@@ -184,11 +190,27 @@
     }
   ],
   "conflicts": [
-    "A search surfaced an SEC 6-K reference describing 'vote results on six proposals' at Turbo Energy's Extraordinary General Meeting, but the meeting itself is scheduled for today, 2026-12-14 (with a fallback to 12-15 if quorum isn't reached). The filing could not be fetched directly to confirm its date or whether it reports a completed vote or is a pre-meeting procedural document. Not treated as a confirmed outcome."
+    "A search surfaced an SEC 6-K reference describing 'vote results on six proposals' at Turbo Energy's Extraordinary General Meeting, but the meeting itself is scheduled for today, 2026-12-14 (with a fallback to 12-15 if quorum isn't reached). The filing could not be fetched directly to confirm its date or whether it reports a completed vote or is a pre-meeting procedural document. Not treated as a confirmed outcome.",
+    "No TURB price newer than 2026-11-13 ($0.855/$0.86) was found despite searching specifically for a post-EGM (Dec 14-15) price reaction.",
+    "Short interest figures disagree sharply and by date: FINRA/Equibles ~220,406 shares (~1.8%) as of the 2026-08-31 settlement date, vs. a Yahoo snapshot dated 2026-05-29 showing 812,060 shares short, vs. StockTitan's claim of a 629.5% increase since November 2025 — not reconciled; reporting none as authoritative."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-17 catalyst found.",
+  "notes": "Material update: the related-party IM2/Greentech acquisition proposed 2026-11-17 was approved by shareholders 2026-12-14/15; completion still pending (expected Jan 2027).",
   "history": [
+    {
+      "date": "2026-12-16",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "growth updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -562,10 +584,16 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "growth updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
