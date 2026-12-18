@@ -8,7 +8,7 @@
   "addedOn": "2026-12-16",
   "addedReason": "Closing-movers search flagged ALKS as a leading biotech advancer today (+22.77% to $65.55 per Business Upturn's midday movers roundup). Added as a new stub; specific company-dated news driving today's move could not be independently confirmed this pass.",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.891Z",
+  "lastResearched": "2026-12-18T21:24:19.719Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -43,8 +43,9 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "No current (Dec 2026) P/E found. GAAP P/E was extremely volatile through 2026 (reported variously as 16.6x in Feb, 46x in May, 106x in Jul, 112.9x in Oct) as one-time items moved trailing EPS — see conflicts. Do not treat any single historical reading as current."
+      "forward": 44,
+      "note": "Trailing: negative GAAP earnings confirmed by multiple current sources (Investing.com shows nonsensical TTM multiples of -9,526x and -3,280x across snapshots, both symptomatic of a near-zero/negative TTM EPS base -- treated as negative earnings, no multiple printed). Forward: ~44x at the 2026-12-15 close, rising to ~50x after the Dec 16 jump, per TIKR (dated 2026-12-16) -- both forward readings given; using the pre-move 44x as the more stable figure, see notes for the ~50x post-move reading.",
+      "asOf": "2026-12-16"
     },
     "eps": [
       {
@@ -91,6 +92,13 @@
   },
   "catalysts": [
     {
+      "date": "2026-12-16",
+      "type": "clinical trial",
+      "headline": "Positive Phase 2 Vibrance-3 topline results for alixorexton (an orexin-2 receptor agonist) in idiopathic hypersomnia: met primary endpoint (Epworth Sleepiness Scale) and secondary endpoint (Idiopathic Hypersomnia Severity Scale) in a 141-patient study; generally well tolerated. Company plans to start a Phase 3 IH study in 2027. This is the confirmed driver of the +22.77%/+19.6%/+27% (sources disagree, see conflicts) move already on file for this date -- supersedes the prior pass's inability to identify a driver (the Dec 7 CDO appointment and Nov 3 earnings were NOT the cause).",
+      "impact": "Drove the Dec 16, 2026 session's large gain (magnitude disputed across sources, see conflicts)",
+      "source": "https://investor.alkermes.com/news-releases/news-release-details/alkermes-announces-positive-topline-results-vibrance-3-phase-2 ; corroborated by https://www.fiercebiotech.com/biotech/alkermes-scores-mid-stage-sleep-disorder-win-idiopathic-hypersomnia and https://www.psychiatrictimes.com/view/positive-topline-results-from-phase-2-study-of-alixorexton-in-patients-with-idiopathic-hypersomnia"
+    },
+    {
       "date": "2026-12-07",
       "type": "other",
       "headline": "Alkermes appointed Michelle L. Kramer, M.D., M.P.H. as Chief Development Officer",
@@ -110,12 +118,25 @@
     }
   ],
   "conflicts": [
-    "Market cap: no reliable Dec-17-2026 figure; 2026 snapshots range from $5.1B (Feb) to $7.55B (Nov), reflecting both price and share-count drift, unreconciled.",
-    "Trailing P/E: reported at four materially different levels across 2026 (16.6x Feb, 46x May, 106x Jul, 112.9x Oct) as GAAP earnings swung on one-time items; no current reading confirmed.",
-    "Short interest as % of shares/float disagrees across sources (~12% unsourced arithmetic vs 14.7% per Benzinga, both undated) though the absolute share count (19.65M as of 2026-10-30) is consistent."
+    "Market cap: no reliable Dec-17-2026 figure; 2026 snapshots range from $5.1B (Feb) to $7.55B (Nov), reflecting both price and share-count drift, unreconciled. A new computed estimate (~$10.7B, using a stale Oct-23 share count of 167.76M x the disputed $63.86 Dec-16 close) is directionally consistent with a post-rally re-rate but not a directly sourced figure.",
+    "Trailing P/E: reported at four materially different levels across 2026 (16.6x Feb, 46x May, 106x Jul, 112.9x Oct) as GAAP earnings swung on one-time items; no current reading confirmed; current sources show negative TTM earnings instead.",
+    "Short interest as % of shares/float disagrees across sources (~12% unsourced arithmetic vs 14.7% per Benzinga, both undated) though the absolute share count (19.65M as of 2026-10-30) is consistent.",
+    "Dec 16, 2026 closing price: three-way disagreement -- $63.86/+19.6% (Unusual Whales) vs. $63.88 (Investing.com, day range $60.50-$64.44) vs. an implied ~$67.80 from Stocktwits's claim of '+27%, best day since Oct 2016' vs. the previously-confirmed $65.55/+22.77% already on file. All four readings reported verbatim; none picked as authoritative."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-18",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -165,12 +186,16 @@
       "from": "daily"
     }
   ],
-  "notes": "Full fundamentals workup for this previously-stub record. Could NOT confirm a specific news item dated 2026-12-16/17 that explains the +22.77% move already on file; nearest catalysts are the Dec 7 CDO appointment and the Nov 3 earnings beat. Flagging rather than guessing a causal link. Balance-sheet cash/debt figures are secondary-sourced (a third-party site's own calculation) and not verified against Alkermes' primary filing -- treat with appropriate caution.",
+  "notes": "PM pass 2026-12-18: the specific driver of the Dec 16 move is now confirmed as positive Phase 2 Vibrance-3 data (alixorexton, idiopathic hypersomnia) -- a genuinely new catalyst, distinct from the CDO appointment and Q3 earnings previously flagged as candidate (unconfirmed) explanations. The closing price itself remains disputed across three sources. Market cap remains unresolved (computed estimate only, stale share count). No news found dated 2026-12-17 or 2026-12-18.",
   "lastPass": {
     "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

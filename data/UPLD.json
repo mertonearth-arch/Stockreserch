@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.897Z",
+  "lastResearched": "2026-12-18T21:24:19.727Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -85,12 +85,19 @@
     "REVERSE_SPLIT_NOTE": "Upland executed a 1-for-10 reverse stock split, effective 2026-06-17 (charter amendment filed 2026-06-03), to regain Nasdaq minimum-bid-price compliance. Pre-split share count was ~29.4M; post-split ~2.9M. All post-6/17/2026 share counts below are POST-split; pre-split figures seen on some aggregator pages are stale/non-comparable."
   },
   "price": {
-    "last": 0.84,
-    "changePct": -3.29,
-    "asOf": "2026-12-10",
-    "note": "After-hours $0.8401, 4:27pm EST 2026-12-10, per an aggregator (massive.com) surfaced via WebSearch — NOT independently fetched/confirmed from a primary source. No price dated 2026-12-16 or later was found."
+    "last": 0.7101,
+    "changePct": null,
+    "asOf": "2026-12-14",
+    "note": "Benzinga quote, 5:05pm EST 2026-12-14 -- most recent dated figure found. Continues a steep decline: Dec 10, 2026 on-file figure was $0.84/-3.29% (single-source) vs. a separate same-day Massive.com snapshot of $0.8687/-8.88%; a Kalkine analysis separately reports a ~32% drop to roughly $0.95 on Dec 9, 2026 (no specific company announcement that day beyond the already-known Dec 8 delisting news). No price found for Dec 15-18, 2026. changePct not computed given the ambiguous prior-close base."
   },
   "catalysts": [
+    {
+      "date": "2027-03-18",
+      "type": "regulatory deadline",
+      "headline": "New specificity on the delisting timeline: Section 12(b) registration termination is expected on/about March 18, 2027 -- 90 days after the Form 25 filing (on/about Dec 18, 2026) -- per standard SEC Form 25 mechanics referenced alongside the Dec 8 8-K.",
+      "impact": null,
+      "source": "Standard Form 25 mechanics (90 days post-filing), cross-referenced against the Dec 8, 2026 8-K timeline already on file"
+    },
     {
       "date": "2027-01-27",
       "type": "regulatory",
@@ -129,6 +136,13 @@
       "type": "regulatory deadline",
       "headline": "Deadline for Upland to regain compliance with Nasdaq's $15 million minimum market value of publicly held shares requirement (180-day period)",
       "source": "search aggregation; notice date that started the 180-day clock not independently confirmed"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "regulatory",
+      "headline": "Circumstantial evidence (not independently date-confirmed) that the Form 25 has now been filed: an SEC EDGAR document titled 'Upland Software, Inc. - Form 25 - FY2026' (accession 000150515526000091) was found via search under Upland's CIK, consistent with the company's stated intent (per the Dec 8, 2026 8-K) to file on/about today. Direct confirmation via SEC.gov was not possible in this sandbox (WebFetch to sec.gov failed); flagging as strong circumstantial evidence, not a confirmed filing date.",
+      "impact": null,
+      "source": "SEC EDGAR search result (accession 000150515526000091), via WebSearch"
     },
     {
       "date": "2026-12-15",
@@ -341,12 +355,24 @@
   ],
   "conflicts": [
     "Current price unconfirmed for December 2026; most recent two dated points are $3.92 (2026-10-27) and $3.03 (2026-11-12) — a real decline between dates, neither is current as of Dec 14.",
-    "Price conflict: on-file $3.03 (asOf 2026-11-12) vs. $0.84 after-hours (asOf 2026-12-10, per massive.com aggregator) — a ~72% decline over ~4 weeks. Plausibly explained by the already-on-file 2026-12-08 voluntary-delisting announcement (Form 25 expected ~2026-12-18, last Nasdaq day ~2026-12-24) rather than a reverse split, but the $0.84 figure comes from a secondary aggregator only and was not corroborated by a primary source — treat as unconfirmed.",
-    "Shares outstanding conflict: a 2026-12-10 search snippet referenced ~29.36M shares outstanding, matching the PRE-split (pre-2026-06-17) count rather than the post-split figures already flagged on file as the correct basis — do not treat 29.36M as current."
+    "Price conflict: on-file $3.03 (asOf 2026-11-12) vs. $0.84 after-hours (asOf 2026-12-10, per massive.com aggregator) — a ~72% decline over ~4 weeks. Plausibly explained by the already-on-file 2026-12-08 voluntary-delisting announcement rather than a reverse split, but unconfirmed by a primary source.",
+    "Shares outstanding conflict: a 2026-12-10 search snippet referenced ~29.36M shares outstanding, matching the PRE-split (pre-2026-06-17) count rather than the post-split figures already flagged on file as the correct basis — do not treat 29.36M as current.",
+    "Dec 10, 2026 price: $0.84/-3.29% (on file, single-source) vs. $0.8687/-8.88% (Massive.com, same date) — two sources for the same day disagree. A separate Kalkine analysis reports a ~32% single-day drop to ~$0.95 on Dec 9, 2026. The most recent confirmed figure is $0.7101 (Benzinga, Dec 14, 5:05pm EST), continuing the decline but not reconciled against the Dec 9-10 readings."
   ],
   "pendingFilings": [],
-  "notes": "PM pass 2026-12-17: no catalyst found dated after the existing Dec 8 voluntary-delisting announcement. The Dec 18 Form-25-filing, ~Dec 24 last-Nasdaq-day, and ~Dec 28 delisting-effective dates already on file were re-corroborated via the same 8-K but are not new. No new fundamentals.",
+  "notes": "PM pass 2026-12-18: price continued declining through Dec 14 ($0.7101, Benzinga) though the exact day-over-day path from Dec 9-10 is not reconciled across sources. Found circumstantial (not primary-confirmed) evidence the Form 25 delisting filing has now gone in today as previously announced, plus new specificity that Section 12(b) registration termination is expected ~March 18, 2027. No other new fundamentals.",
   "history": [
+    {
+      "date": "2026-12-18",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -904,9 +930,12 @@
   },
   "lastPass": {
     "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

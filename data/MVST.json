@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.889Z",
+  "lastResearched": "2026-12-18T21:24:19.718Z",
   "fundamentals": {
     "marketCap": {
       "value": 166900000,
@@ -221,10 +221,21 @@
     }
   ],
   "conflicts": [
-    "Price action leading to Dec 14 is volatile and not fully reconciled across sources: $0.4340 close (Dec 4) → intraday high $0.5151 (Dec 3) → $0.2518 close (Dec 11, -17.98%) → $0.2244 intraday (Dec 14, -10.88%)."
+    "Price action leading to Dec 14 is volatile and not fully reconciled across sources: $0.4340 close (Dec 4) → intraday high $0.5151 (Dec 3) → $0.2518 close (Dec 11, -17.98%) → $0.2244 intraday (Dec 14, -10.88%).",
+    "No price found for Dec 15-18, 2026 despite search; scattered single-source snapshots for days just before Dec 14 ($0.26/mktcap ~$100.05M dated 'Dec 13'; $0.3277/-24.49% dated Dec 7 close per Schwab; $0.4340 dated Dec 4 close) do not reconcile cleanly with the confirmed $0.2244 (-10.88%) on Dec 14 -- treated as unreliable aggregator noise, not a confirmed trend."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-18",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -600,12 +611,14 @@
       "from": "daily"
     }
   ],
-  "notes": "PM pass 2026-12-17: no new developments found beyond what is already on file. The Jan 31, 2027 MPS convertible-bond maturity remains the key near-term solvency catalyst; no refinancing outcome reported yet. Could not confirm a price newer than the existing 2026-12-14 record (WebFetch unavailable this session; WebSearch found no Dec-16/17 news or price print).",
+  "notes": "PM pass 2026-12-18: no confirmed price newer than 2026-12-14. No refinancing outcome yet on the Jan 31, 2027 MPS convertible-bond maturity (still 'negotiating' per Q3 2026 disclosure). New granular detail (not previously on file, same underlying Nov 9 earnings event, not re-logged as a separate catalyst): of the company's cash, $30.4M sits in China and $14.4M in Europe, both currently non-repatriable to the US per management; total debt due within 12 months (~$196M) breaks down as $41.7M MPS convertible bond + ~$84.0M PRC bank loans + other. Confirmed the Aug 26, 2026 Nasdaq minimum-bid-price deficiency notice (180-day cure to ~late Feb 2027) remains open with no regained-compliance news found.",
   "lastPass": {
     "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

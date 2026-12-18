@@ -8,7 +8,7 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~15.6% on a Q3 FY2026 earnings beat and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.894Z",
+  "lastResearched": "2026-12-18T21:24:19.724Z",
   "fundamentals": {
     "eps": [
       {
@@ -47,7 +47,7 @@
     "marketCap": {
       "value": null,
       "asOf": null,
-      "source": "not established this pass"
+      "note": "Still not cleanly established. A derived estimate of ~$8.3-8.4B (using ~169-170M shares, itself only aggregator-sourced and inconsistent with the 166.6M figure already on file, x the newly-resolved $49.36 price) is NOT presented as confirmed -- no single source gave both a current price and current share count together."
     },
     "sharesOutstanding": {
       "value": 166600000,
@@ -86,10 +86,10 @@
     }
   },
   "price": {
-    "last": null,
-    "changePct": 15.6,
-    "asOf": "2026-12-02",
-    "source": "due-list context, corroborated by Motley Fool coverage of the Q3 FY2027 earnings pop"
+    "last": 49.36,
+    "changePct": 0.2,
+    "asOf": "2026-12-16",
+    "source": "Morningstar via WebSearch (prior close $49.25); independently close-corroborated by a 2026-12-17 09:52am ET intraday quote of $49.47 from FinQuota -- both inside the known 52-week range ($18.73-$58.51), superseding the four previously-conflicting stale snapshots ($40.45/$45.57/$48.6/$53.89) on file"
   },
   "catalysts": [
     {
@@ -144,14 +144,23 @@
     }
   ],
   "conflicts": [
-    "Price: $40.45 vs $45.57 (dated 2026-11-27) vs ~$48.6 (undated) vs $53.89 (undated) — spread too wide (>30%) to reconcile, likely a mix of stale cached snapshots.",
-    "Market cap: $7.41B vs $7.53B vs $8.37B vs $8.96B — not reconciled.",
     "Short interest: 5.108M sh / 3.87% of float vs 13.61M sh / 9.81% of float vs 14.21M sh — not reconciled.",
-    "Additional undated, mutually inconsistent price snapshots beyond the four already on file: Google Finance $31.20 (market cap $5.53B), Stocktwits $33.45 (market cap $5.75B), and an Investing.com snapshot describing a post-earnings after-hours surge 'to $60.90' with an ambiguous/possibly-misparsed date tag ('12/01/2026'). None confirmable as current; existing null price.last left unchanged.",
-    "Shares outstanding: new undated figures 167.80M and 170.10M (Google Finance variants) vs. 166.6-166.7M already on file — not reconciled; aggregator data appears to be cycling through stale cached values."
+    "Shares outstanding: 166.6-166.7M (on file, multiple aggregators) vs. new conflicting figures of ~169.95M (DefiLlama, companiesmarketcap.com, Aug 2026) vs ~152.5M (TipRanks, flagged stale/June-dated) — not reconciled; market cap therefore not computed as a confirmed figure (see fundamentals.marketCap note).",
+    "The four previously-logged stale price snapshots ($40.45/$45.57/$48.6/$53.89, market caps $7.41B-$8.96B) are now superseded by a better-corroborated pairing of $49.36 (close, 12-16) and $49.47 (intraday, 12-17) from two independent sources -- kept here for the record rather than deleted."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-18",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -317,12 +326,15 @@
       "from": "daily"
     }
   ],
-  "notes": "PM pass 2026-12-17: no catalyst found dated after the existing Dec 5 Wall Street Zen upgrade-to-Buy. Could not independently confirm a session move specifically dated 2026-12-17 -- the only large, clearly-dated GTLB move in the window is the Dec 1-2 earnings-driven rally already on file. Market cap remains unestablished; no new source resolved the conflicting snapshots already flagged.",
+  "notes": "PM pass 2026-12-18: price is now meaningfully better-resolved ($49.36 close 12-16, $49.47 intraday 12-17, two independent sources agreeing within $0.11) -- a real improvement over the previously unreconciled four-way spread. Market cap remains unresolved because share-count sources still disagree. No new catalysts, filings, or news found dated 2026-12-16 through 2026-12-18.",
   "lastPass": {
     "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "marketCap updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
