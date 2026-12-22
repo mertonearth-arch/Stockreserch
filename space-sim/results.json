@@ -1,0 +1,1248 @@
+{
+ "ascent": {
+  "falcon9": {
+   "payload": 24908,
+   "published": 22800,
+   "seconds": 477,
+   "maxG": 5,
+   "maxQkPa": 42.6,
+   "stagingSpeed": 2855,
+   "controls": {
+    "kick": 0.03763366199612773,
+    "a": 0.5222135272549229,
+    "b": -0.001722868686546906
+   },
+   "end": {
+    "r": 6578137.00001657,
+    "vr": 0.00002090159983347828,
+    "vt": 7784.261797135581,
+    "m": 28808.351535583646,
+    "t": 477.4382483871154
+   }
+  },
+  "falcon9Reused": {
+   "payload": 19822,
+   "published": 17500,
+   "seconds": 467,
+   "maxG": 4.9,
+   "maxQkPa": 42.9,
+   "stagingSpeed": 2426,
+   "controls": {
+    "kick": 0.04036073895236887,
+    "a": 0.653054967610253,
+    "b": -0.0022194314032677963
+   },
+   "end": {
+    "r": 6578137.000001826,
+    "vr": 1.606514921093094e-9,
+    "vt": 7784.261748512143,
+    "m": 23721.52594573062,
+    "t": 466.87595494028346
+   }
+  },
+  "electron": {
+   "payload": 326,
+   "published": 300,
+   "seconds": 401,
+   "maxG": 5.9,
+   "maxQkPa": 44.8,
+   "stagingSpeed": 2767,
+   "controls": {
+    "kick": 0.04636030825609938,
+    "a": 0.49203480843015507,
+    "b": -0.0023827162873941454
+   },
+   "end": {
+    "r": 6578137.001257895,
+    "vr": 0.00001505100723342423,
+    "vt": 7784.261778055159,
+    "m": 575.7971686042896,
+    "t": 401.4105108226509
+   }
+  },
+  "electronAir": {
+   "payload": 469,
+   "published": null,
+   "seconds": 401,
+   "maxG": 5.7,
+   "maxQkPa": 31.9,
+   "stagingSpeed": 3259,
+   "controls": {
+    "hold": 0.8556203950206577,
+    "a": 0.4620294295029899,
+    "b": -0.0022741736926715547
+   },
+   "end": {
+    "r": 6578137.000030626,
+    "vr": 2.2227143237074642e-7,
+    "vt": 7784.26174830153,
+    "m": 719.4432145535206,
+    "t": 401.4105108226509
+   }
+  },
+  "falcon9Kourou": {
+   "payload": 25460,
+   "published": null,
+   "seconds": 477,
+   "maxG": 5,
+   "maxQkPa": 42.9,
+   "stagingSpeed": 2854,
+   "controls": {
+    "kick": 0.038179077387375956,
+    "a": 0.5584605627906373,
+    "b": -0.0018831327762254086
+   },
+   "end": {
+    "r": 6578137.000007894,
+    "vr": -1.8803316681470506e-8,
+    "vt": 7784.261748186345,
+    "m": 29360.41637791214,
+    "t": 477.41344370273606
+   }
+  },
+  "falcon9Esrange": {
+   "payload": 22683,
+   "published": null,
+   "seconds": 478,
+   "maxG": 5,
+   "maxQkPa": 42.9,
+   "stagingSpeed": 2887,
+   "controls": {
+    "kick": 0.03763366199612773,
+    "a": 0.5405094572411632,
+    "b": -0.0017692273085296306
+   },
+   "end": {
+    "r": 6578136.999080728,
+    "vr": 0.000008506474983238643,
+    "vt": 7784.261775341558,
+    "m": 26583.269743294866,
+    "t": 477.5416171281219
+   }
+  }
+ },
+ "airLaunchGain": 0.439,
+ "esrangeLoss": 0.089,
+ "kourouGain": 0.022,
+ "elevator": {
+  "kevlar": 66643348120008730,
+  "zylon": 205364858022.53223,
+  "cntFibre": 3730611.313829682,
+  "cntBundle": 6.9372579034955
+ },
+ "elevatorTripDays": 7.5,
+ "track3gKm": 1034,
+ "track3gMoonKm": 48,
+ "spinG": 10968,
+ "polar": {
+  "esrange": 7846,
+  "florida": 7855
+ },
+ "iss": {
+  "design": 14.8,
+  "assembly": 12.7,
+  "total": 27.5,
+  "maxSpeedup": 1.85,
+  "hindcast": [
+   8.1,
+   9.6,
+   14.3
+  ],
+  "daysOfSpaceX2025": 66,
+  "from1993": {
+   "design": 5.7,
+   "total": 18.4,
+   "launchShare": 0.69,
+   "maxSpeedup": 3.22
+  },
+  "wholeProjectSimulated": {
+   "p10": 14.6,
+   "p50": 18.2,
+   "p90": 23.6,
+   "launchShare": 0.55
+  }
+ },
+ "builds": [
+  {
+   "project": "tiangong",
+   "hardware": "bespoke",
+   "rocket": "falcon9",
+   "p10": 6.3,
+   "p50": 8.8,
+   "p90": 12.6,
+   "flights": 6,
+   "share": {
+    "development": 0.88,
+    "production": 0.12,
+    "launch": 0.01,
+    "assembly": 0
+   },
+   "costB": 7,
+   "launchCostShare": 0.06
+  },
+  {
+   "project": "tiangong",
+   "hardware": "bespoke",
+   "rocket": "starshipNow",
+   "p10": 6.4,
+   "p50": 9,
+   "p90": 12.7,
+   "flights": 2,
+   "share": {
+    "development": 0.86,
+    "production": 0.12,
+    "launch": 0.01,
+    "assembly": 0
+   },
+   "costB": 6.8,
+   "launchCostShare": 0.03
+  },
+  {
+   "project": "tiangong",
+   "hardware": "bespoke",
+   "rocket": "starshipPlan",
+   "p10": 6.2,
+   "p50": 8.6,
+   "p90": 12.4,
+   "flights": 1,
+   "share": {
+    "development": 0.89,
+    "production": 0.11,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 6.6,
+   "launchCostShare": 0
+  },
+  {
+   "project": "tiangong",
+   "hardware": "bespoke",
+   "rocket": "teleporter",
+   "p10": 6.1,
+   "p50": 8.6,
+   "p90": 12.4,
+   "flights": 1,
+   "share": {
+    "development": 0.89,
+    "production": 0.11,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 6.6,
+   "launchCostShare": 0
+  },
+  {
+   "project": "tiangong",
+   "hardware": "industrial",
+   "rocket": "falcon9",
+   "p10": 4.2,
+   "p50": 6.2,
+   "p90": 9,
+   "flights": 6,
+   "share": {
+    "development": 0.94,
+    "production": 0.01,
+    "launch": 0.04,
+    "assembly": 0
+   },
+   "costB": 1.1,
+   "launchCostShare": 0.4
+  },
+  {
+   "project": "tiangong",
+   "hardware": "industrial",
+   "rocket": "starshipNow",
+   "p10": 4.3,
+   "p50": 6.3,
+   "p90": 9.1,
+   "flights": 2,
+   "share": {
+    "development": 0.93,
+    "production": 0.03,
+    "launch": 0.04,
+    "assembly": 0
+   },
+   "costB": 0.9,
+   "launchCostShare": 0.23
+  },
+  {
+   "project": "tiangong",
+   "hardware": "industrial",
+   "rocket": "starshipPlan",
+   "p10": 4.1,
+   "p50": 6.1,
+   "p90": 8.9,
+   "flights": 1,
+   "share": {
+    "development": 0.96,
+    "production": 0.04,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 0.7,
+   "launchCostShare": 0.01
+  },
+  {
+   "project": "tiangong",
+   "hardware": "industrial",
+   "rocket": "teleporter",
+   "p10": 4.1,
+   "p50": 6.1,
+   "p90": 8.9,
+   "flights": 1,
+   "share": {
+    "development": 0.96,
+    "production": 0.04,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 0.7,
+   "launchCostShare": 0
+  },
+  {
+   "project": "tiangong",
+   "hardware": "serial",
+   "rocket": "falcon9",
+   "p10": 3.1,
+   "p50": 4.5,
+   "p90": 6.5,
+   "flights": 6,
+   "share": {
+    "development": 0.93,
+    "production": 0,
+    "launch": 0.07,
+    "assembly": 0
+   },
+   "costB": 0.5,
+   "launchCostShare": 0.87
+  },
+  {
+   "project": "tiangong",
+   "hardware": "serial",
+   "rocket": "starshipNow",
+   "p10": 3.1,
+   "p50": 4.5,
+   "p90": 6.5,
+   "flights": 2,
+   "share": {
+    "development": 0.93,
+    "production": 0,
+    "launch": 0.07,
+    "assembly": 0
+   },
+   "costB": 0.3,
+   "launchCostShare": 0.75
+  },
+  {
+   "project": "tiangong",
+   "hardware": "serial",
+   "rocket": "starshipPlan",
+   "p10": 2.8,
+   "p50": 4.2,
+   "p90": 6.3,
+   "flights": 1,
+   "share": {
+    "development": 0.99,
+    "production": 0.01,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 0.1,
+   "launchCostShare": 0.13
+  },
+  {
+   "project": "tiangong",
+   "hardware": "serial",
+   "rocket": "teleporter",
+   "p10": 2.8,
+   "p50": 4.2,
+   "p90": 6.2,
+   "flights": 1,
+   "share": {
+    "development": 0.99,
+    "production": 0.01,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 0.1,
+   "launchCostShare": 0
+  },
+  {
+   "project": "iss",
+   "hardware": "bespoke",
+   "rocket": "falcon9",
+   "p10": 11.3,
+   "p50": 14,
+   "p90": 17.7,
+   "flights": 35,
+   "share": {
+    "development": 0.56,
+    "production": 0.43,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 44.6,
+   "launchCostShare": 0.06
+  },
+  {
+   "project": "iss",
+   "hardware": "bespoke",
+   "rocket": "starshipNow",
+   "p10": 12,
+   "p50": 14.8,
+   "p90": 18.7,
+   "flights": 13,
+   "share": {
+    "development": 0.53,
+    "production": 0.46,
+    "launch": 0.01,
+    "assembly": 0
+   },
+   "costB": 43.2,
+   "launchCostShare": 0.03
+  },
+  {
+   "project": "iss",
+   "hardware": "bespoke",
+   "rocket": "starshipPlan",
+   "p10": 11.2,
+   "p50": 13.8,
+   "p90": 17.8,
+   "flights": 6,
+   "share": {
+    "development": 0.57,
+    "production": 0.43,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 42.1,
+   "launchCostShare": 0
+  },
+  {
+   "project": "iss",
+   "hardware": "bespoke",
+   "rocket": "teleporter",
+   "p10": 11.1,
+   "p50": 13.7,
+   "p90": 17.4,
+   "flights": 6,
+   "share": {
+    "development": 0.57,
+    "production": 0.43,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 42,
+   "launchCostShare": 0
+  },
+  {
+   "project": "iss",
+   "hardware": "industrial",
+   "rocket": "falcon9",
+   "p10": 5.7,
+   "p50": 7.6,
+   "p90": 10.4,
+   "flights": 35,
+   "share": {
+    "development": 0.77,
+    "production": 0.02,
+    "launch": 0.21,
+    "assembly": 0
+   },
+   "costB": 6.8,
+   "launchCostShare": 0.38
+  },
+  {
+   "project": "iss",
+   "hardware": "industrial",
+   "rocket": "starshipNow",
+   "p10": 5.8,
+   "p50": 7.9,
+   "p90": 10.8,
+   "flights": 13,
+   "share": {
+    "development": 0.74,
+    "production": 0.08,
+    "launch": 0.17,
+    "assembly": 0
+   },
+   "costB": 5.4,
+   "launchCostShare": 0.22
+  },
+  {
+   "project": "iss",
+   "hardware": "industrial",
+   "rocket": "starshipPlan",
+   "p10": 5.3,
+   "p50": 7.3,
+   "p90": 10,
+   "flights": 6,
+   "share": {
+    "development": 0.81,
+    "production": 0.19,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 4.3,
+   "launchCostShare": 0.01
+  },
+  {
+   "project": "iss",
+   "hardware": "industrial",
+   "rocket": "teleporter",
+   "p10": 5.3,
+   "p50": 7.2,
+   "p90": 10,
+   "flights": 6,
+   "share": {
+    "development": 0.81,
+    "production": 0.19,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 4.2,
+   "launchCostShare": 0
+  },
+  {
+   "project": "iss",
+   "hardware": "serial",
+   "rocket": "falcon9",
+   "p10": 4.6,
+   "p50": 5.9,
+   "p90": 7.9,
+   "flights": 35,
+   "share": {
+    "development": 0.71,
+    "production": 0,
+    "launch": 0.29,
+    "assembly": 0
+   },
+   "costB": 3,
+   "launchCostShare": 0.86
+  },
+  {
+   "project": "iss",
+   "hardware": "serial",
+   "rocket": "starshipNow",
+   "p10": 4.5,
+   "p50": 6.1,
+   "p90": 8.2,
+   "flights": 13,
+   "share": {
+    "development": 0.69,
+    "production": 0,
+    "launch": 0.3,
+    "assembly": 0
+   },
+   "costB": 1.6,
+   "launchCostShare": 0.74
+  },
+  {
+   "project": "iss",
+   "hardware": "serial",
+   "rocket": "starshipPlan",
+   "p10": 3,
+   "p50": 4.4,
+   "p90": 6.4,
+   "flights": 6,
+   "share": {
+    "development": 0.95,
+    "production": 0.05,
+    "launch": 0,
+    "assembly": 0.01
+   },
+   "costB": 0.5,
+   "launchCostShare": 0.13
+  },
+  {
+   "project": "iss",
+   "hardware": "serial",
+   "rocket": "teleporter",
+   "p10": 3,
+   "p50": 4.4,
+   "p90": 6.4,
+   "flights": 6,
+   "share": {
+    "development": 0.95,
+    "production": 0.05,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 0.4,
+   "launchCostShare": 0
+  },
+  {
+   "project": "station",
+   "hardware": "bespoke",
+   "rocket": "falcon9",
+   "p10": 19.6,
+   "p50": 22.3,
+   "p90": 26.1,
+   "flights": 82,
+   "share": {
+    "development": 0.36,
+    "production": 0.64,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 106.1,
+   "launchCostShare": 0.06
+  },
+  {
+   "project": "station",
+   "hardware": "bespoke",
+   "rocket": "starshipNow",
+   "p10": 21,
+   "p50": 23.9,
+   "p90": 28.1,
+   "flights": 31,
+   "share": {
+    "development": 0.33,
+    "production": 0.66,
+    "launch": 0.01,
+    "assembly": 0
+   },
+   "costB": 102.8,
+   "launchCostShare": 0.03
+  },
+  {
+   "project": "station",
+   "hardware": "bespoke",
+   "rocket": "starshipPlan",
+   "p10": 20.1,
+   "p50": 22.8,
+   "p90": 26.8,
+   "flights": 15,
+   "share": {
+    "development": 0.35,
+    "production": 0.65,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 100.2,
+   "launchCostShare": 0
+  },
+  {
+   "project": "station",
+   "hardware": "bespoke",
+   "rocket": "teleporter",
+   "p10": 20.1,
+   "p50": 22.7,
+   "p90": 26.6,
+   "flights": 15,
+   "share": {
+    "development": 0.35,
+    "production": 0.65,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 100,
+   "launchCostShare": 0
+  },
+  {
+   "project": "station",
+   "hardware": "industrial",
+   "rocket": "falcon9",
+   "p10": 8.1,
+   "p50": 10,
+   "p90": 12.9,
+   "flights": 82,
+   "share": {
+    "development": 0.59,
+    "production": 0.02,
+    "launch": 0.4,
+    "assembly": 0
+   },
+   "costB": 16.1,
+   "launchCostShare": 0.38
+  },
+  {
+   "project": "station",
+   "hardware": "industrial",
+   "rocket": "starshipNow",
+   "p10": 8.3,
+   "p50": 10.4,
+   "p90": 13.5,
+   "flights": 31,
+   "share": {
+    "development": 0.56,
+    "production": 0.11,
+    "launch": 0.33,
+    "assembly": 0
+   },
+   "costB": 12.8,
+   "launchCostShare": 0.22
+  },
+  {
+   "project": "station",
+   "hardware": "industrial",
+   "rocket": "starshipPlan",
+   "p10": 7.4,
+   "p50": 9.4,
+   "p90": 12.2,
+   "flights": 15,
+   "share": {
+    "development": 0.63,
+    "production": 0.37,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 10.2,
+   "launchCostShare": 0.01
+  },
+  {
+   "project": "station",
+   "hardware": "industrial",
+   "rocket": "teleporter",
+   "p10": 7.4,
+   "p50": 9.3,
+   "p90": 12.2,
+   "flights": 15,
+   "share": {
+    "development": 0.63,
+    "production": 0.37,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 10,
+   "launchCostShare": 0
+  },
+  {
+   "project": "station",
+   "hardware": "serial",
+   "rocket": "falcon9",
+   "p10": 7,
+   "p50": 8.4,
+   "p90": 10.4,
+   "flights": 82,
+   "share": {
+    "development": 0.51,
+    "production": 0,
+    "launch": 0.49,
+    "assembly": 0
+   },
+   "costB": 7.1,
+   "launchCostShare": 0.86
+  },
+  {
+   "project": "station",
+   "hardware": "serial",
+   "rocket": "starshipNow",
+   "p10": 6.9,
+   "p50": 8.5,
+   "p90": 10.8,
+   "flights": 31,
+   "share": {
+    "development": 0.49,
+    "production": 0,
+    "launch": 0.5,
+    "assembly": 0
+   },
+   "costB": 3.8,
+   "launchCostShare": 0.74
+  },
+  {
+   "project": "station",
+   "hardware": "serial",
+   "rocket": "starshipPlan",
+   "p10": 3.3,
+   "p50": 4.7,
+   "p90": 6.8,
+   "flights": 15,
+   "share": {
+    "development": 0.89,
+    "production": 0.11,
+    "launch": 0,
+    "assembly": 0.01
+   },
+   "costB": 1.2,
+   "launchCostShare": 0.13
+  },
+  {
+   "project": "station",
+   "hardware": "serial",
+   "rocket": "teleporter",
+   "p10": 3.3,
+   "p50": 4.7,
+   "p90": 6.8,
+   "flights": 15,
+   "share": {
+    "development": 0.89,
+    "production": 0.11,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 1,
+   "launchCostShare": 0
+  },
+  {
+   "project": "moonBase",
+   "hardware": "bespoke",
+   "rocket": "starshipNow",
+   "p10": 10.3,
+   "p50": 13.3,
+   "p90": 17.8,
+   "flights": 41,
+   "share": {
+    "development": 0.58,
+    "production": 0,
+    "launch": 0.41,
+    "assembly": 0
+   },
+   "costB": 13.7,
+   "launchCostShare": 0.27
+  },
+  {
+   "project": "moonBase",
+   "hardware": "bespoke",
+   "rocket": "starshipPlan",
+   "p10": 7.2,
+   "p50": 9.7,
+   "p90": 13.6,
+   "flights": 23,
+   "share": {
+    "development": 0.8,
+    "production": 0.2,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 10.2,
+   "launchCostShare": 0.02
+  },
+  {
+   "project": "moonBase",
+   "hardware": "bespoke",
+   "rocket": "teleporter",
+   "p10": 7.1,
+   "p50": 9.7,
+   "p90": 13.5,
+   "flights": 22,
+   "share": {
+    "development": 0.8,
+    "production": 0.2,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 10,
+   "launchCostShare": 0
+  },
+  {
+   "project": "moonBase",
+   "hardware": "industrial",
+   "rocket": "starshipNow",
+   "p10": 8.8,
+   "p50": 11.4,
+   "p90": 15.1,
+   "flights": 41,
+   "share": {
+    "development": 0.51,
+    "production": 0,
+    "launch": 0.48,
+    "assembly": 0
+   },
+   "costB": 4.7,
+   "launchCostShare": 0.79
+  },
+  {
+   "project": "moonBase",
+   "hardware": "industrial",
+   "rocket": "starshipPlan",
+   "p10": 4.4,
+   "p50": 6.3,
+   "p90": 9.1,
+   "flights": 23,
+   "share": {
+    "development": 0.92,
+    "production": 0.07,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 1.2,
+   "launchCostShare": 0.18
+  },
+  {
+   "project": "moonBase",
+   "hardware": "industrial",
+   "rocket": "teleporter",
+   "p10": 4.3,
+   "p50": 6.3,
+   "p90": 9.1,
+   "flights": 22,
+   "share": {
+    "development": 0.93,
+    "production": 0.07,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 1,
+   "launchCostShare": 0
+  },
+  {
+   "project": "moonBase",
+   "hardware": "serial",
+   "rocket": "starshipNow",
+   "p10": 7.6,
+   "p50": 9.8,
+   "p90": 12.9,
+   "flights": 41,
+   "share": {
+    "development": 0.43,
+    "production": 0,
+    "launch": 0.57,
+    "assembly": 0
+   },
+   "costB": 3.8,
+   "launchCostShare": 0.97
+  },
+  {
+   "project": "moonBase",
+   "hardware": "serial",
+   "rocket": "starshipPlan",
+   "p10": 3,
+   "p50": 4.3,
+   "p90": 6.4,
+   "flights": 23,
+   "share": {
+    "development": 0.96,
+    "production": 0,
+    "launch": 0.04,
+    "assembly": 0
+   },
+   "costB": 0.3,
+   "launchCostShare": 0.69
+  },
+  {
+   "project": "moonBase",
+   "hardware": "serial",
+   "rocket": "teleporter",
+   "p10": 2.9,
+   "p50": 4.2,
+   "p90": 6.3,
+   "flights": 22,
+   "share": {
+    "development": 0.98,
+    "production": 0.02,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 0.1,
+   "launchCostShare": 0
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "bespoke",
+   "rocket": "starshipNow",
+   "p10": 357.9,
+   "p50": 374.6,
+   "p90": 392.4,
+   "flights": 2598,
+   "share": {
+    "development": 0.02,
+    "production": 0,
+    "launch": 0.98,
+    "assembly": 0
+   },
+   "costB": 823.8,
+   "launchCostShare": 0.28
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "bespoke",
+   "rocket": "starshipPlan",
+   "p10": 89.8,
+   "p50": 93.7,
+   "p90": 98.3,
+   "flights": 1127,
+   "share": {
+    "development": 0.09,
+    "production": 0.91,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 601.3,
+   "launchCostShare": 0.02
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "bespoke",
+   "rocket": "teleporter",
+   "p10": 88.8,
+   "p50": 92.6,
+   "p90": 97.4,
+   "flights": 1105,
+   "share": {
+    "development": 0.09,
+    "production": 0.91,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 590,
+   "launchCostShare": 0
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "industrial",
+   "rocket": "starshipNow",
+   "p10": 355.7,
+   "p50": 372.7,
+   "p90": 390.2,
+   "flights": 2598,
+   "share": {
+    "development": 0.02,
+    "production": 0,
+    "launch": 0.98,
+    "assembly": 0
+   },
+   "costB": 292.8,
+   "launchCostShare": 0.8
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "industrial",
+   "rocket": "starshipPlan",
+   "p10": 23.8,
+   "p50": 25.8,
+   "p90": 28.7,
+   "flights": 1127,
+   "share": {
+    "development": 0.23,
+    "production": 0.77,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 70.3,
+   "launchCostShare": 0.16
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "industrial",
+   "rocket": "teleporter",
+   "p10": 23.4,
+   "p50": 25.6,
+   "p90": 28.7,
+   "flights": 1105,
+   "share": {
+    "development": 0.23,
+    "production": 0.77,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 59,
+   "launchCostShare": 0
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "serial",
+   "rocket": "starshipNow",
+   "p10": 354.1,
+   "p50": 371,
+   "p90": 388.4,
+   "flights": 2598,
+   "share": {
+    "development": 0.01,
+    "production": 0,
+    "launch": 0.99,
+    "assembly": 0
+   },
+   "costB": 239.7,
+   "launchCostShare": 0.98
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "serial",
+   "rocket": "starshipPlan",
+   "p10": 11.6,
+   "p50": 13,
+   "p90": 15.1,
+   "flights": 1127,
+   "share": {
+    "development": 0.33,
+    "production": 0,
+    "launch": 0.67,
+    "assembly": 0
+   },
+   "costB": 17.2,
+   "launchCostShare": 0.66
+  },
+  {
+   "project": "solarPlant",
+   "hardware": "serial",
+   "rocket": "teleporter",
+   "p10": 5.7,
+   "p50": 7.1,
+   "p90": 9.2,
+   "flights": 1105,
+   "share": {
+    "development": 0.59,
+    "production": 0.41,
+    "launch": 0,
+    "assembly": 0
+   },
+   "costB": 5.9,
+   "launchCostShare": 0
+  }
+ ],
+ "levers": {
+  "tiangong/bespoke": {
+   "development": 4.1,
+   "production": 0.6,
+   "reliability": 0.1,
+   "launch": 0.1,
+   "assembly": 0
+  },
+  "tiangong/serial": {
+   "development": 2.2,
+   "launch": 0.2,
+   "reliability": 0.1,
+   "assembly": 0,
+   "production": 0
+  },
+  "iss/bespoke": {
+   "development": 4.1,
+   "production": 3.4,
+   "reliability": 0.7,
+   "launch": 0.1,
+   "assembly": 0
+  },
+  "iss/serial": {
+   "development": 2.2,
+   "launch": 1.3,
+   "reliability": 0.6,
+   "assembly": 0,
+   "production": 0
+  },
+  "station/bespoke": {
+   "production": 8.1,
+   "development": 4.1,
+   "reliability": 1.7,
+   "launch": 0.1,
+   "assembly": 0
+  },
+  "station/serial": {
+   "launch": 3,
+   "development": 2.2,
+   "reliability": 1.3,
+   "assembly": 0,
+   "production": 0
+  },
+  "moonBase/bespoke": {
+   "development": 4.1,
+   "launch": 3.6,
+   "reliability": 2,
+   "assembly": 0,
+   "production": 0
+  },
+  "moonBase/serial": {
+   "launch": 4,
+   "development": 2.2,
+   "reliability": 2,
+   "assembly": 0,
+   "production": 0
+  },
+  "solarPlant/bespoke": {
+   "launch": 258.9,
+   "reliability": 131.8,
+   "development": 4.1,
+   "assembly": 0,
+   "production": 0
+  },
+  "solarPlant/serial": {
+   "launch": 259.9,
+   "reliability": 131.8,
+   "development": 2.2,
+   "assembly": 0,
+   "production": 0
+  }
+ },
+ "robust": {
+  "tiangong/bespoke": {
+   "launch": 0,
+   "development": 1,
+   "production": 0,
+   "assembly": 0
+  },
+  "tiangong/serial": {
+   "launch": 0,
+   "development": 1,
+   "production": 0,
+   "assembly": 0
+  },
+  "iss/bespoke": {
+   "launch": 0.002,
+   "development": 0.614,
+   "production": 0.385,
+   "assembly": 0
+  },
+  "iss/serial": {
+   "launch": 0.218,
+   "development": 0.781,
+   "production": 0,
+   "assembly": 0
+  },
+  "station/bespoke": {
+   "launch": 0.01,
+   "development": 0.266,
+   "production": 0.725,
+   "assembly": 0
+  },
+  "station/serial": {
+   "launch": 0.523,
+   "development": 0.477,
+   "production": 0,
+   "assembly": 0
+  },
+  "moonBase/bespoke": {
+   "launch": 0.307,
+   "development": 0.688,
+   "production": 0.005,
+   "assembly": 0
+  },
+  "moonBase/serial": {
+   "launch": 0.748,
+   "development": 0.253,
+   "production": 0,
+   "assembly": 0
+  },
+  "solarPlant/bespoke": {
+   "launch": 0.848,
+   "development": 0.016,
+   "production": 0.136,
+   "assembly": 0
+  },
+  "solarPlant/serial": {
+   "launch": 1,
+   "development": 0,
+   "production": 0,
+   "assembly": 0
+  }
+ },
+ "crossover": {
+  "bespoke/falcon9": null,
+  "bespoke/starshipNow": null,
+  "industrial/falcon9": 1510,
+  "industrial/starshipNow": 2270,
+  "serial/falcon9": 1060,
+  "serial/starshipNow": 1020
+ },
+ "pricePerKg": {
+  "shuttle": 54545,
+  "falcon9": 4229,
+  "starshipNow": 1731,
+  "starshipPlan": 100
+ },
+ "issHardwarePerKg": 105952,
+ "breakEven": [
+  {
+   "t": 100,
+   "price": 11219
+  },
+  {
+   "t": 1000,
+   "price": 2036
+  },
+  {
+   "t": 10000,
+   "price": 1117
+  }
+ ]
+}

@@ -1,0 +1,605 @@
+<meta charset="utf-8">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Rymdbyggets flaskhals</title>
+<meta name="claude:search" content="Interaktiv simulator på svenska som räknar ut hur lång tid och hur mycket pengar det tar att bygga något i rymden, från beslut till färdigt. Välj projekt, raket och tillverkningssätt och se vad som bromsar. Innehåller också genomräknade genvägar som rymdhiss och luftstart, tester mot verkliga raketer, och svenska rymdjobb.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600;700&display=swap">
+<style>
+/* Layout: one reading column on a cool cloth-white ground; charts and the simulator
+   sit on white panels. The rocket is the only orange thing on the page, everything
+   done by people on the ground is blue, so its share is visible at a glance. */
+:root {
+  --bg: #f3f5f7; --panel: #ffffff; --ink: #16212c; --ink-2: #51606f; --rule: #d5dce3; --grid: #e6eaee;
+  --link: #1f5fae; --track: #eef1f4;
+  --dev: #1d4377; --prod: #3f83d1; --launch: #e8590c; --asm: #8dbbe8;
+  --r1: #7a2e05; --r2: #b8460a; --r3: #e8590c; --r4: #f39a63;
+  --on-dark: #ffffff; --on-light: #0b1118;
+  --body: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --head: "Barlow Condensed", "Arial Narrow", "Barlow", system-ui, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f151b; --panel: #171f27; --ink: #e8edf2; --ink-2: #9aa8b6; --rule: #2f3b46; --grid: #25303a;
+    --link: #8cbcf0; --track: #1f2932;
+    --dev: #3f6ea8; --prod: #6aa5e6; --launch: #f0702a; --asm: #b7d5f4;
+    --r1: #a8450f; --r2: #d9611f; --r3: #f58a4b; --r4: #fbbd94;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f151b; --panel: #171f27; --ink: #e8edf2; --ink-2: #9aa8b6; --rule: #2f3b46; --grid: #25303a;
+  --link: #8cbcf0; --track: #1f2932;
+  --dev: #3f6ea8; --prod: #6aa5e6; --launch: #f0702a; --asm: #b7d5f4;
+  --r1: #a8450f; --r2: #d9611f; --r3: #f58a4b; --r4: #fbbd94;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--ink); font: 400 17px/1.55 var(--body); }
+.page {
+  max-width: 1040px; margin-inline: auto; padding-block: clamp(28px, 5vw, 60px) 72px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: clamp(44px, 7vw, 76px);
+}
+.page > * { min-width: 0; }
+h1, h2, h3 { font-family: var(--head); font-weight: 700; text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.7rem, 8vw, 4.9rem); line-height: 0.98; letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.75rem, 4.2vw, 2.5rem); line-height: 1.08; }
+h3 { font-size: 1.25rem; line-height: 1.2; font-weight: 600; }
+p { margin: 0; max-width: 65ch; }
+section { display: grid; gap: 18px; }
+section > *, .panel > * { min-width: 0; }
+.lede { font-size: clamp(1.08rem, 2vw, 1.24rem); line-height: 1.5; margin-top: 18px; }
+.muted { color: var(--ink-2); }
+.small { font-size: 0.9rem; line-height: 1.5; }
+a { color: var(--link); text-underline-offset: 2px; }
+a:focus-visible, button:focus-visible, select:focus-visible, input:focus-visible, summary:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--link); outline-offset: 2px; border-radius: 3px;
+}
+.panel { background: var(--panel); border: 1px solid var(--rule); border-radius: 6px; padding: clamp(16px, 3vw, 28px); margin: 0; display: grid; gap: 20px; }
+
+/* time strips */
+.strip { display: grid; gap: 14px; position: relative; }
+.row { display: grid; gap: 5px; }
+.row-h { display: flex; justify-content: space-between; gap: 12px; font-size: 0.95rem; }
+.row-h b { font-weight: 600; white-space: nowrap; }
+.track { position: relative; display: flex; gap: 2px; height: 28px; }
+.seg { height: 28px; border-radius: 4px; flex: none; min-width: 0; display: flex; align-items: center; padding-left: 8px; font-size: 0.85rem; font-weight: 600; white-space: nowrap; transition: width 0.18s ease-out; }
+.seg:hover, .seg:focus-visible { filter: brightness(1.08); }
+.development { background: var(--dev); color: var(--on-dark); }
+.production { background: var(--prod); color: var(--on-light); }
+.launch { background: var(--launch); color: var(--on-light); }
+.assembly { background: var(--asm); color: var(--on-light); }
+.range { position: absolute; top: 50%; height: 2px; background: var(--ink); pointer-events: none; }
+.range::before, .range::after { content: ""; position: absolute; top: -5px; width: 2px; height: 12px; background: var(--ink); }
+.range::before { left: 0; } .range::after { right: 0; }
+.axis { position: relative; height: 24px; border-top: 1px solid var(--rule); font-size: 0.82rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.axis span { position: absolute; top: 4px; transform: translateX(-50%); white-space: nowrap; }
+.axis span:first-child { transform: none; } .axis span.last { transform: translateX(-100%); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.9rem; color: var(--ink-2); margin: 0; padding: 0; list-style: none; }
+.legend li { display: flex; align-items: center; gap: 7px; }
+.sw { width: 12px; height: 12px; border-radius: 3px; flex: none; }
+.ln { width: 18px; height: 3px; border-radius: 2px; flex: none; }
+
+/* simulator */
+.controls { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.controls label, .slider label { display: grid; gap: 5px; font-size: 0.88rem; color: var(--ink-2); font-weight: 500; }
+select { width: 100%; min-height: 44px; font: 500 1rem/1.2 var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--rule); border-radius: 4px; padding: 0 10px; }
+.slider { display: grid; gap: 4px; }
+.slider .val { color: var(--ink); font-size: 1.05rem; font-weight: 600; }
+input[type="range"] { width: 100%; height: 28px; accent-color: var(--launch); margin: 0; }
+.ticks { display: flex; justify-content: space-between; font-size: 0.82rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.figures { display: grid; grid-template-columns: auto auto minmax(0, 1fr); gap: 12px 40px; align-items: start; border-top: 1px solid var(--rule); padding-top: 20px; }
+.fig .n { font-family: var(--head); font-weight: 700; font-size: clamp(2.8rem, 7vw, 4.2rem); line-height: 1; }
+.fig .n small { font-size: 0.42em; font-weight: 600; }
+.verdict { font-size: 1.1rem; line-height: 1.4; font-weight: 500; padding-top: 0.5rem; }
+.levers { display: grid; gap: 9px; }
+.lever { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr) 5.2rem; gap: 12px; align-items: center; font-size: 0.95rem; }
+.lever .bar { height: 16px; background: var(--track); border-radius: 0 4px 4px 0; }
+.lever .bar i { display: block; height: 100%; border-radius: 0 4px 4px 0; transition: width 0.18s ease-out; }
+.lever .v { text-align: right; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+@media (max-width: 860px) { .controls { grid-template-columns: repeat(2, minmax(0, 1fr)); } .figures { grid-template-columns: auto minmax(0, 1fr); } .verdict { grid-column: 1 / -1; } }
+@media (max-width: 520px) { .controls { grid-template-columns: minmax(0, 1fr); } .lever { grid-template-columns: minmax(0, 1fr) auto; } .lever .bar { grid-column: 1 / -1; grid-row: 2; height: 12px; } .figures { gap: 12px 28px; } }
+
+button { font: 600 0.95rem/1.2 var(--body); color: var(--ink); background: transparent; border: 1px solid var(--ink-2); border-radius: 4px; padding: 10px 14px; min-height: 40px; cursor: pointer; justify-self: start; }
+button:hover { background: var(--track); }
+
+/* line chart */
+.plot { position: relative; }
+.plot svg { display: block; width: 100%; }
+.plot text { fill: var(--ink-2); font: 500 13px var(--body); }
+.plot text.name { fill: var(--ink); font-weight: 600; }
+.tip { position: absolute; z-index: 5; pointer-events: none; background: var(--ink); color: var(--bg); border-radius: 4px; padding: 8px 11px; font-size: 0.86rem; line-height: 1.45; max-width: 260px; }
+.tip div { display: flex; align-items: center; gap: 7px; white-space: nowrap; }
+.tip b { font-weight: 600; }
+
+/* tables */
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 0.95rem; line-height: 1.45; }
+th, td { text-align: left; vertical-align: top; padding: 11px 16px 11px 0; border-bottom: 1px solid var(--rule); }
+th { font-weight: 600; color: var(--ink-2); font-size: 0.88rem; }
+tbody th { color: var(--ink); font-size: 1rem; }
+td[data-l="Sista dag"] { white-space: nowrap; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td:last-child, th:last-child { padding-right: 0; }
+@media (max-width: 720px) {
+  .stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .stack, .stack tbody, .stack tr, .stack th, .stack td { display: block; }
+  .stack tr { padding-block: 14px; border-bottom: 1px solid var(--rule); }
+  .stack th, .stack td { border: 0; padding: 0 0 5px; }
+  .stack td[data-l]::before { content: attr(data-l) ": "; color: var(--ink-2); font-weight: 500; }
+}
+details summary { cursor: pointer; font-weight: 600; min-height: 32px; }
+details[open] summary { margin-bottom: 10px; }
+.points { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 40px; }
+.points > div { display: grid; gap: 8px; align-content: start; }
+@media (max-width: 720px) { .points { grid-template-columns: minmax(0, 1fr); } }
+.sources { columns: 2; column-gap: 40px; padding-left: 1.1em; margin: 0; font-size: 0.9rem; line-height: 1.5; }
+.sources li { break-inside: avoid; margin-bottom: 5px; }
+@media (max-width: 720px) { .sources { columns: 1; } }
+@media (prefers-reduced-motion: reduce) { .seg, .lever .bar i { transition: none; } }
+</style>
+
+<main class="page">
+  <header>
+    <h1>Raketen är inte längre flaskhalsen</h1>
+    <p class="lede">Hur bygger vi snabbare i rymden? Simuleringen här nedanför räknar tiden från beslut till färdigt bygge. Så länge delarna tillverkas för hand ger tio gånger fler raketer nästan ingenting, för det är utveckling och tillverkning som tar tid. Raketen bromsar fortfarande när lasten ska till månen eller högre banor, och när mer än ungefär 1&nbsp;000&nbsp;ton massproducerad hårdvara ska upp.</p>
+  </header>
+
+  <section aria-labelledby="h-iss">
+    <h2 id="h-iss">ISS väntade på raketer. Haven-1 gör det inte.</h2>
+    <p>Rymdfärjan var för långsam för ISS. Färdiga delar blev stående i Florida, och den sista stora fackverksdelen väntade i över sex år. Räknat från 1993, då stationen ritades om, gick mer än två tredjedelar av tiden åt till uppskjutning och montering.</p>
+    <figure class="panel">
+      <div class="strip" id="iss"></div>
+      <ul class="legend"><li><span class="sw development"></span>Beslut, konstruktion och tillverkning</li><li><span class="sw launch"></span>Uppskjutning och montering</li></ul>
+    </figure>
+    <p>För låg omloppsbana är det problemet löst. SpaceX lyfte omkring 2&nbsp;330&nbsp;ton under 2025. Hela ISS väger 420&nbsp;ton, alltså 66 dagars uppskjutningar i den takten. Ändå flyger den privata stationen Haven-1, som skulle ha kommit upp i augusti 2025, tidigast 2027. Raketen är en Falcon 9 och har funnits hela tiden. Det som saknas är en färdig station.</p>
+  </section>
+
+  <section aria-labelledby="h-sim" id="simulator">
+    <h2 id="h-sim">Försök motbevisa det</h2>
+    <p>Välj ett bygge och skruva upp antalet uppskjutningar. Välj rymdfärjan för att se hur det var förr. Varje svar bygger på 60–500 simulerade projekt med förseningar, haverier och flygstopp.</p>
+    <div class="panel">
+      <div class="controls">
+        <label for="c-project">Vad ska byggas?
+          <select id="c-project">
+            <option value="tiangong">Som Kinas rymdstation, 66&nbsp;ton</option>
+            <option value="iss" selected>En ny ISS, 420&nbsp;ton</option>
+            <option value="station">Rymdhotell, 1&nbsp;000&nbsp;ton</option>
+            <option value="moonBase">Månbas, 100&nbsp;ton på ytan</option>
+            <option value="solarPlant">Solkraftverk, 5&nbsp;900&nbsp;ton i hög bana</option>
+          </select></label>
+        <label for="c-rocket">Med vilken raket?
+          <select id="c-rocket">
+            <option value="shuttle">Rymdfärjan, som då</option>
+            <option value="falcon9">Falcon 9</option>
+            <option value="starshipNow" selected>Starship i dag</option>
+            <option value="starshipPlan">Starship som utlovat</option>
+          </select></label>
+        <label for="c-hardware">Hur tillverkas delarna?
+          <select id="c-hardware">
+            <option value="bespoke" selected>För hand, som ISS</option>
+            <option value="industrial">Industriellt (finns inte än)</option>
+            <option value="serial">Löpande band, som Starlink</option>
+          </select></label>
+        <label for="c-assembly">Hur sätts de ihop?
+          <select id="c-assembly">
+            <option value="docking" selected>Moduler som dockar själva</option>
+            <option value="eva">Rymdpromenader, som ISS</option>
+            <option value="robots">Svetsrobotar (gissning)</option>
+          </select></label>
+      </div>
+      <div class="slider">
+        <label for="c-rate"><span>Uppskjutningar per år till just det här projektet: <span class="val" id="rate-val"></span></span></label>
+        <input id="c-rate" type="range" min="0" max="3" step="0.02" value="0.95">
+        <div class="ticks" aria-hidden="true"><span>1</span><span>10</span><span>100</span><span>1&nbsp;000</span></div>
+      </div>
+      <div class="figures" aria-live="polite">
+        <div class="fig"><div class="n" id="o-years"></div><div class="small muted" id="o-range"></div></div>
+        <div class="fig"><div class="n" id="o-cost"></div><div class="small muted" id="o-cost-note"></div></div>
+        <p class="verdict" id="o-verdict"></p>
+      </div>
+      <div class="strip" id="build"></div>
+      <ul class="legend">
+        <li><span class="sw development"></span>Utveckling</li><li><span class="sw production"></span>Tillverkning</li><li><span class="sw launch"></span>Uppskjutning</li><li><span class="sw assembly"></span>Montering</li>
+      </ul>
+      <div>
+        <h3>Vad sparar mest tid?</h3>
+        <p class="small muted" style="margin:4px 0 14px">Raketen får flyga tio gånger oftare, eller aldrig haverera. Allt annat får bara en fördubbling, så jämförelsen är riggad till raketens fördel.</p>
+        <div class="levers" id="levers"></div>
+      </div>
+      <details><summary>Visa siffrorna som tabell</summary><div class="scroll"><table id="t-build"></table></div></details>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-cost">
+    <h2 id="h-cost">Raketpriset spelar roll först när hårdvaran är billig</h2>
+    <p>Linjerna visar hur stor del av notan som är uppskjutning, beroende på vad delarna kostar att bygga. Med ISS-dyra delar är dagens raketer några procent av priset, och helt gratis raketer hade knappt märkts. Med Starlink-billiga delar är raketen den största posten. Billigare raketer hjälper alltså den som bygger tusentals likadana satelliter, men knappt den som bygger en rymdstation för hand.</p>
+    <figure class="panel">
+      <div class="plot" id="cost" tabindex="0" role="img" aria-label="Linjediagram: uppskjutningens andel av totalkostnaden för fyra raketer, mot hårdvarans pris per kilo. Tabellen under diagrammet har samma siffror."></div>
+      <ul class="legend">
+        <li><span class="ln" style="background:var(--r1)"></span>Rymdfärjan, 54&nbsp;500&nbsp;dollar per kilo</li>
+        <li><span class="ln" style="background:var(--r2)"></span>Falcon 9, 4&nbsp;200</li>
+        <li><span class="ln" style="background:var(--r3)"></span>Starship i dag, 1&nbsp;700</li>
+        <li><span class="ln" style="background:var(--r4)"></span>Starship som utlovat, 100</li>
+      </ul>
+      <details><summary>Visa siffrorna som tabell</summary><div class="scroll"><table id="t-cost"></table></div></details>
+    </figure>
+  </section>
+
+  <section aria-labelledby="h-short">
+    <h2 id="h-short">Genvägarna, genomräknade</h2>
+    <p>Själva resan är redan snabb. En Falcon 9 når omloppsbana på åtta minuter i simuleringen, så där finns inget att vinna.</p>
+    <table class="stack">
+      <thead><tr><th>Idé</th><th>Vad simuleringen säger</th><th>Vad som hände i verkligheten</th><th>Dom</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Rymdhiss</th><td data-l="Simulering">Med den starkaste nanorörsfiber som går att tillverka måste kabeln vara 3,7&nbsp;miljoner gånger tjockare upptill än vid marken. Resan upp tar 7,5&nbsp;dygn i 200&nbsp;km/h.</td><td data-l="Verklighet">De 80&nbsp;gigapascal som ofta nämns gäller knippen som är 10–100&nbsp;nanometer tjocka.</td><td data-l="Dom"><b>Nej</b></td></tr>
+        <tr><th scope="row">Slunga (SpinLaunch)</th><td data-l="Simulering">Omkring 11&nbsp;000&nbsp;g i svängen. Ingen människa och nästan inga satelliter klarar det.</td><td data-l="Verklighet">Tio tester, ingen till omloppsbana. När bolagets satellitdel skickade upp sin första satellit i oktober 2026 åkte den med en Falcon 9.</td><td data-l="Dom"><b>Nej</b></td></tr>
+        <tr><th scope="row">Släppa raketen från ett flygplan</th><td data-l="Simulering">44&nbsp;% mer nyttolast för samma lilla raket. Fysiken håller.</td><td data-l="Verklighet">Virgin Orbit gjorde precis det och gick i konkurs i april 2023. Flygplanet sätter också taket för hur stor raketen kan bli.</td><td data-l="Dom"><b>Fungerar, går inte runt</b></td></tr>
+        <tr><th scope="row">Kärnkraftsraket</th><td data-l="Simulering">Inte simulerad. Den används först när man redan är i rymden.</td><td data-l="Verklighet">DARPA lade ner DRACO 2025, bland annat för att vanliga raketer hade blivit så billiga.</td><td data-l="Dom"><b>Inte för att komma upp</b></td></tr>
+        <tr><th scope="row">Skjuta upp från Kiruna</th><td data-l="Simulering">9&nbsp;% mindre nyttolast rakt österut än från Florida. För polära banor är platserna likvärdiga.</td><td data-l="Verklighet">Första satellituppskjutningen från Esrange har skjutits från 2026 till tidigast 2028.</td><td data-l="Dom"><b>Ja, för polära banor</b></td></tr>
+        <tr><th scope="row">Tillverka av material i rymden</th><td data-l="Simulering">Lönar sig först när transporten kostar mer än ungefär 1&nbsp;100&nbsp;dollar per kilo vid 10&nbsp;000&nbsp;ton, eller 11&nbsp;000 vid 100&nbsp;ton.</td><td data-l="Verklighet">NASA-forskaren Harry Jones drog samma slutsats: ju billigare raketer, desto sämre affär, utom för mycket stora eller långa uppdrag.</td><td data-l="Dom"><b>Inte i liten skala</b></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section aria-labelledby="h-against">
+    <h2 id="h-against">Det som talar emot slutsatsen</h2>
+    <p>Den tyngsta invändningen är pengarna. Modellen antar att någon betalar. En handbyggd ny ISS kostar runt 43&nbsp;miljarder dollar i simuleringen, och USA:s kongress gav NASA 273&nbsp;miljoner till nya rymdstationer för budgetåret 2026. I den takten tar bygget nästan 160&nbsp;år att betala, men 15&nbsp;år att bygga.</p>
+    <div class="points">
+      <div><h3>Starlink finns</h3><p>Över 11&nbsp;000 satelliter är uppe, ungefär två tredjedelar av alla som är i drift. Billiga raketer ledde alltså till ett enormt bygge. Men det är massproducerade satelliter med betalande kunder, inte en station.</p></div>
+      <div><h3>Stora kraftverk är raketberoende</h3><p>NASA räknade 2024 ut att uppskjutningen är 71–77&nbsp;% av kostnaden för solkraft i rymden, eftersom 12 av 13 flygningar bara bär bränsle. Simuleringen håller med: runt 370&nbsp;år i dagens takt, 13&nbsp;år med den utlovade.</p><button type="button" data-set="solarPlant,starshipNow,serial,docking">Kör solkraftverket</button></div>
+      <div><h3>Månen är raketberoende</h3><p>Varje landning kräver uppskattningsvis 6–22 tankflygningar, och att föra över bränsle mellan två Starship har aldrig testats. Provet är planerat till början av 2027.</p><button type="button" data-set="moonBase,starshipNow,serial,docking">Kör månbasen</button></div>
+      <div><h3>Billiga raketer kan korta utvecklingen</h3><p>Den som har råd att misslyckas kan bygga slarvigare, krascha och försöka igen. Det räknar modellen inte med. Samma dag som den skrevs, 22 december 2026, fångade SpaceX båda Starship-stegen på en och samma flygning för första gången, enligt Space.com och Gizmodo.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-jobs">
+    <h2 id="h-jobs">Så börjar man bygga på riktigt</h2>
+    <p>Den 22 december 2026 fanns 43 annonser hos sex rymdarbetsgivare i Platsbanken: 13&nbsp;i Linköping, 9 i Kiruna, 9 i Stockholm, 8 i Göteborg, 3 i Uppsala och 1 i Trollhättan. De här fyra bygger saker med händerna. De tre första kräver ingen ingenjörsexamen, men alla fyra kräver erfarenhet.</p>
+    <table class="stack">
+      <thead><tr><th>Jobb</th><th>Var</th><th>Vad man bygger</th><th>Sista dag</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><a href="https://arbetsformedlingen.se/platsbanken/annonser/31506741">TIG-svetsare, orbitalsvetsning</a></th><td data-l="Var">OHB Sweden, Stockholm</td><td data-l="Bygger">Framdrivningssystem till satelliter. Utbildning i orbitalsvetsning ingår för rätt person.</td><td data-l="Sista dag">21 mars 2027</td></tr>
+        <tr><th scope="row"><a href="https://arbetsformedlingen.se/platsbanken/annonser/31801175">NC-operatör, Team Rymd</a></th><td data-l="Var">GKN Aerospace, Trollhättan</td><td data-l="Bygger">Raketmunstycken. Verkstadsutbildning eller motsvarande erfarenhet.</td><td data-l="Sista dag">31 december 2026</td></tr>
+        <tr><th scope="row"><a href="https://arbetsformedlingen.se/platsbanken/annonser/31792361">Elektronikmontör</a></th><td data-l="Var">Beyond Gravity, Göteborg</td><td data-l="Bygger">Elektronik till satelliter. Teknisk gymnasieutbildning eller motsvarande.</td><td data-l="Sista dag">29 december 2026</td></tr>
+        <tr><th scope="row"><a href="https://arbetsformedlingen.se/platsbanken/annonser/31806924">Junior AIT-ingenjör</a></th><td data-l="Var">AAC Clyde Space, Uppsala</td><td data-l="Bygger">Monterar och testar satellitdelar i renrum.</td><td data-l="Sista dag">1 januari 2027</td></tr>
+      </tbody>
+    </table>
+    <div class="points">
+      <div><h3>Andra vägar</h3><p><b>Student:</b> REXUS/BEXUS flyger studentexperiment från Esrange. Årets ansökan stängde 8 oktober. <b>Företagsidé:</b> ESA BIC Sweden ger 50&nbsp;000&nbsp;euro, med tre ansökningsomgångar om året. <b>Egen satellit:</b> prisguider anger 40&nbsp;000–90&nbsp;000&nbsp;dollar för att skjuta upp den minsta kubsatelliten.</p></div>
+      <div><h3>Oddsen för drömmarna</h3><p><b>Astronaut:</b> 17 av 22&nbsp;500 sökande togs ut av ESA 2022, det vill säga 0,08&nbsp;%. <b>Eget raketbolag:</b> av 166 småraketprojekt i en branschgenomgång var 11 i drift. <b>Rymdaktier:</b> pengarna går till säljaren, inte till bolaget, utom vid nyemissioner.</p></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-test">
+    <h2 id="h-test">Hur bra är simuleringen?</h2>
+    <p>Raketmodellen är 9–13&nbsp;% för optimistisk, bland annat för att den flyger utan bränslereserv. Byggmodellen är också optimistisk, och takten i fabriken är det osäkraste antagandet. Därför kördes den i 2&nbsp;000 varianter där antagandena slumpades upp eller ner, de flesta med upp till en faktor två eller tre.</p>
+    <table class="stack">
+      <thead><tr><th>Test</th><th>Simulering</th><th>Facit</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Falcon 9 utan återvinning</th><td data-l="Simulering">24,9&nbsp;ton till låg bana</td><td data-l="Facit">22,8&nbsp;ton</td></tr>
+        <tr><th scope="row">Falcon 9, första steget landar</th><td data-l="Simulering">19,8&nbsp;ton</td><td data-l="Facit">17,5&nbsp;ton</td></tr>
+        <tr><th scope="row">Rocket Labs Electron</th><td data-l="Simulering">326&nbsp;kg</td><td data-l="Facit">300&nbsp;kg</td></tr>
+        <tr><th scope="row">Monteringen av ISS</th><td data-l="Simulering">8,1–14,3&nbsp;år, mitten 9,6</td><td data-l="Facit">12,7&nbsp;år</td></tr>
+        <tr><th scope="row">Hela ISS-projektet</th><td data-l="Simulering">14,6–23,6&nbsp;år. Uppskjutningarna tar drygt hälften av tiden, mot under 1&nbsp;% med dagens Falcon 9.</td><td data-l="Facit">18,4&nbsp;år räknat från 1993. Räknat från 1984 blev det 27,5&nbsp;år, och det missar modellen.</td></tr>
+        <tr><th scope="row">Samma raketbanor i ett oberoende program (SciPy)</th><td data-l="Simulering">126&nbsp;meters skillnad som mest</td><td data-l="Facit">under 1&nbsp;km var kravet</td></tr>
+        <tr><th scope="row">Är tio gånger fler raketer bästa åtgärden, om antagandena är fel?</th><td data-l="Simulering">Ny ISS byggd för hand: i 0&nbsp;% av varianterna. Månbas byggd för hand: 31&nbsp;%. Rymdhotell på löpande band: 52&nbsp;%. Solkraftverk på löpande band: 100&nbsp;%.</td><td data-l="Facit">Finns inte än</td></tr>
+      </tbody>
+    </table>
+    <details>
+      <summary>Alla antaganden</summary>
+      <table class="stack small">
+        <thead><tr><th>Antagande</th><th>Värde</th><th>Grund</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">För hand</th><td data-l="Värde">8 års utveckling, 70&nbsp;ton per år, 100&nbsp;000&nbsp;dollar per kilo</td><td data-l="Grund">Axioms första modul 2020–2028 och Starlab 2021–2029. ISS byggdes i 33&nbsp;ton per år, men då väntade färdiga delar på rymdfärjan. Att fabriken är dubbelt så snabb är en gissning. Priset är ISS 100&nbsp;miljarder dollar minus färjeflygningarna.</td></tr>
+          <tr><th scope="row">Löpande band</th><td data-l="Värde">4,3&nbsp;år, 2&nbsp;000&nbsp;ton per år, 1&nbsp;000&nbsp;dollar per kilo</td><td data-l="Grund">Starlink: från offentliggörande 2015 till första satsen 2019. 250&nbsp;000–1 miljon dollar per satellit på 800&nbsp;kilo.</td></tr>
+          <tr><th scope="row">Industriellt</th><td data-l="Värde">6&nbsp;år, 300&nbsp;ton per år, 10&nbsp;000&nbsp;dollar per kilo</td><td data-l="Grund">Gissning, mitt emellan de två andra.</td></tr>
+          <tr><th scope="row">Falcon 9</th><td data-l="Värde">17,5&nbsp;ton, 20 per år, 74&nbsp;miljoner dollar</td><td data-l="Grund">Listpris. Att en enda kund får 20 per år är en gissning.</td></tr>
+          <tr><th scope="row">Starship i dag</th><td data-l="Värde">52&nbsp;ton, 9 per år, 90&nbsp;% lyckade, 90&nbsp;miljoner dollar</td><td data-l="Grund">Uppskattad last på flygning 15. Tre flygningar på 84&nbsp;dagar. Priset är Starlabs kontrakt. Tillförlitligheten är en gissning.</td></tr>
+          <tr><th scope="row">Starship som utlovat</th><td data-l="Värde">100&nbsp;ton, 145 per år, 10&nbsp;miljoner dollar</td><td data-l="Grund">SpaceX egna mål. 25 + 44 uppskjutningar per år är godkända, 76 till väntar på FAA.</td></tr>
+          <tr><th scope="row">Månen och hög bana</th><td data-l="Värde">10 respektive 12 tankflygningar per last</td><td data-l="Grund">Uppskattningarna för månen går från 6 till 22. NASA:s rapport om solkraft 2024.</td></tr>
+          <tr><th scope="row">Montering</th><td data-l="Värde">En vecka per dockning. 4,5 rymdpromenader per del, en i veckan. Robotar: 100&nbsp;ton per år och 5 års extra utveckling.</td><td data-l="Grund">ISS: 189 promenader på 42 flygningar. Robotsiffran är ren gissning, eftersom den första robotsvetsen i öppen rymd planeras till mars 2027.</td></tr>
+          <tr><th scope="row">Lastutrymme</th><td data-l="Värde">70&nbsp;% av raketens maxvikt används</td><td data-l="Grund">Gissning. ISS-flygningarna låg på 62&nbsp;%.</td></tr>
+        </tbody>
+      </table>
+    </details>
+  </section>
+
+  <section aria-labelledby="h-src">
+    <h2 id="h-src">Källor</h2>
+    <p class="small muted">Lästa som sökutdrag den 22 december 2026, inte som hela sidor.</p>
+    <ul class="sources">
+      <li><a href="https://www.nasa.gov/history/40-years-ago-president-reagan-directs-nasa-to-build-a-space-station/">NASA: beslutet om rymdstationen 1984</a></li>
+      <li><a href="https://clintonwhitehouse3.archives.gov/WH/EOP/OSTP/other/spstfact.html">Vita huset: omritningen 1993</a></li>
+      <li><a href="https://nss.org/wp-content/uploads/2017/07/ISS-International-Space-Station-08-Facts.pdf">NASA: fakta om ISS</a></li>
+      <li><a href="https://gao.gov/assets/a239744.html">GAO: färdiga ISS-delar som inte kunde flyga</a></li>
+      <li><a href="https://webarchive.library.unt.edu/web/20090117183504/http://www.nasa.gov/centers/kennedy/stationpayloads/S6_truss.html">NASA: fackverksdelen S6, i Florida sedan 2002</a></li>
+      <li><a href="https://payloadspace.com/vast-delays-haven-1-launch-to-2027/">Payload: Haven-1 försenad till 2027</a></li>
+      <li><a href="https://behindtheblack.com/?p=120741">Behind the Black: Axioms modul försenad till 2028</a></li>
+      <li><a href="https://spacepolicyonline.com/news/great-news-for-nasa-in-the-house-senate-fy2026-appropriations-report/">SpacePolicyOnline: anslaget för nya stationer 2026</a></li>
+      <li><a href="https://spaceflightnow.com/?p=10300">Spaceflight Now: ISS, rymdpromenader och kostnad</a></li>
+      <li><a href="https://zeli.app/story/50546221">Massa till omloppsbana 2025, SpaceX mot övriga</a></li>
+      <li><a href="https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt">Space.com: Starship flygning 16</a></li>
+      <li><a href="https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204">Gizmodo: båda stegen fångade</a></li>
+      <li><a href="https://www.flightatlas.org/launches/16378-starlink-group-31-2-starship-flight-15">Flight Atlas: lasten på flygning 15</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Starship_Propellant_Transfer_Demonstration">Starship: bränsleöverföring</a></li>
+      <li><a href="https://satnews.com/2026/11/03/nasa-graphic-outlines-artemis-iv-starship-refueling-architecture-as-launch-estimates-vary/">SatNews: antalet tankflygningar</a></li>
+      <li><a href="https://www.fool.com/investing/2026/03/21/how-much-will-a-spacex-starship-launch-cost/">Motley Fool: Starlabs Starship-kontrakt</a></li>
+      <li><a href="https://spaceq.ca/starship-launches-456-a-year-starbase-faa-review/">SpaceQ: tillåtna Starship-flygningar</a></li>
+      <li><a href="https://www.nature.com/articles/472038d">Nature: vad rymdfärjan kostade</a></li>
+      <li><a href="https://ntrs.nasa.gov/citations/20230013555">Harry Jones, NASA: ta med eller tillverka</a></li>
+      <li><a href="https://www.nasa.gov/wp-content/uploads/2024/01/otps-sbsp-report-final-tagged-approved-1-8-24-tagged-v2.pdf">NASA: solkraft i rymden (2024)</a></li>
+      <li><a href="https://spaceodysseyhub.com/articles/starlink-unit-economics-2026">Vad en Starlink-satellit kostar</a></li>
+      <li><a href="https://fourweekmba.com/ai-starlink-is-66-of-active-satellites-2x-all-others-combined/">Starlinks andel av aktiva satelliter</a></li>
+      <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9565896">Nanorörsfiber, styrka</a></li>
+      <li><a href="https://keeptrack.space/deep-dive/spin-launch">SpinLaunch: tester och g-krafter</a></li>
+      <li><a href="https://www.satellitetoday.com/launch/2026/10/01/the-first-mission-milestones-onboard-spacexs-transporter-18-rideshare-launch/">Via Satellite: Meridians första satellit</a></li>
+      <li><a href="https://www.cnbc.com/amp/2023/05/23/virgin-orbit-bankruptcy-sale-rocket-lab-stratolaunch-vasts-launcher.html">CNBC: Virgin Orbits konkurs</a></li>
+      <li><a href="https://breakingdefense.com/2025/06/darpas-draco-nuclear-propulsion-project-roars-no-more/">Breaking Defense: DRACO läggs ner</a></li>
+      <li><a href="https://payloadspace.com/firefly-targets-swedish-launch-in-2028-under-new-franchise-model/">Payload: Esrange 2028</a></li>
+      <li><a href="https://news.lockheedmartin.com/2026-11-29-Lockheed-Martin-developed-JOINS-to-Test-Robotic-In-Space-Welding">Lockheed Martin: robotsvetsning i rymden</a></li>
+      <li><a href="https://www.esa.int/Newsroom/Press_Releases/ESA_presents_new_generation_of_ESA_astronauts">ESA: astronauturvalet 2022</a></li>
+      <li><a href="https://spacenews.com/?p=130557">SpaceNews: småraketer, branschgenomgång</a></li>
+      <li><a href="https://rexusbexus.net/rexusbexus-programme/how-to-apply/">REXUS/BEXUS</a></li>
+      <li><a href="https://www.esa-bic.se/apply">ESA BIC Sweden</a></li>
+      <li><a href="https://iuee.university/cubesat-launch-cost/">Prisguide för kubsatelliter</a></li>
+      <li><a href="https://jobsearch.api.jobtechdev.se/">Arbetsförmedlingens annons-API</a></li>
+    </ul>
+  </section>
+</main>
+
+<script src="model.js"></script>
+<script>
+(function () {
+  'use strict';
+  document.documentElement.lang = 'sv';
+  const S = window.SpaceSim;
+  const $ = (id) => document.getElementById(id);
+  const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+  const num = (x, d = 0) => x.toLocaleString('sv-SE', { minimumFractionDigits: d, maximumFractionDigits: d });
+  // Whole years from ten and up: the model is not better than that.
+  const yrs = (x) => (x >= 10 ? num(Math.round(x)) : num(x, 1));
+  const NB = '\u00a0';
+  const pct = (x) => num(x * 100, x > 0 && x < 0.01 ? 1 : 0) + NB + '%';
+  const NAMES = { development: 'Utveckling', production: 'Tillverkning', launch: 'Uppskjutning', assembly: 'Montering' };
+
+  // One tooltip for the page
+  const tip = el('div', 'tip'); tip.hidden = true; tip.setAttribute('role', 'status');
+  function showTip(host, x, y, fill, beside) {
+    if (tip.parentNode !== host) host.appendChild(tip);
+    tip.replaceChildren(); fill(tip); tip.hidden = false;
+    const w = tip.offsetWidth, h = tip.offsetHeight;
+    const left = !beside ? x - w / 2 : x + 14 + w <= host.clientWidth ? x + 14 : x - w - 14;
+    tip.style.left = Math.max(0, Math.min(host.clientWidth - w, left)) + 'px';
+    tip.style.top = (beside ? y : y - h - 10) + 'px';
+  }
+  const hideTip = () => { tip.hidden = true; };
+
+  function niceTicks(max) {
+    const raw = max / 5, mag = Math.pow(10, Math.floor(Math.log10(raw)));
+    const step = [1, 2, 5, 10].map((m) => m * mag).find((s) => s >= raw);
+    const t = []; for (let v = 0; v <= max + 1e-9; v += step) t.push(v);
+    return t;
+  }
+
+  // rows: [{label, total, parts: [[kind, years]], range: [p10, p90]}]
+  function drawStrip(host, rows, names, decimals) {
+    const show = (x) => (decimals == null ? yrs(x) : num(x, decimals)) + NB + 'år';
+    const max = Math.max(...rows.map((r) => Math.max(r.total, r.range ? r.range[1] : 0))) * 1.02;
+    const kids = rows.map((r) => {
+      const row = el('div', 'row'), head = el('div', 'row-h');
+      head.append(el('span', '', r.label), el('b', '', show(r.total)));
+      const track = el('div', 'track');
+      for (const [kind, years] of r.parts) {
+        const w = (years / max) * 100;
+        if (w < 0.25) continue;
+        const seg = el('div', 'seg ' + kind);
+        seg.style.width = `calc(${w}% - 2px)`;
+        seg.tabIndex = 0; seg.setAttribute('role', 'img');
+        const share = pct(years / r.total);
+        seg.setAttribute('aria-label', `${names[kind]}: ${show(years)}, ${share}`);
+        seg.append(el('span', '', show(years)));
+        const on = () => {
+          const a = seg.getBoundingClientRect(), b = host.getBoundingClientRect();
+          showTip(host, a.left - b.left + a.width / 2, a.top - b.top, (t) => { t.append(el('b', '', `${show(years)}, ${share}`), el('br'), names[kind]); });
+        };
+        seg.addEventListener('pointerenter', on); seg.addEventListener('focus', on);
+        seg.addEventListener('pointerleave', hideTip); seg.addEventListener('blur', hideTip);
+        track.append(seg);
+      }
+      if (r.range) {
+        const g = el('div', 'range');
+        g.style.left = (r.range[0] / max) * 100 + '%'; g.style.width = ((r.range[1] - r.range[0]) / max) * 100 + '%';
+        track.append(g);
+      }
+      row.append(head, track);
+      return row;
+    });
+    const axis = el('div', 'axis'); axis.setAttribute('aria-hidden', 'true');
+    niceTicks(max).forEach((v, i, all) => {
+      const s = el('span', i === all.length - 1 ? 'last' : '', num(v) + (i === all.length - 1 ? NB + 'år' : ''));
+      s.style.left = (v / max) * 100 + '%'; axis.append(s);
+    });
+    host.replaceChildren(...kids, axis);
+    fitLabels(host);
+  }
+  // A label is shown only where it fits inside its block
+  function fitLabels(host) {
+    host.querySelectorAll('.seg').forEach((s) => {
+      const t = s.firstChild, range = s.parentNode.querySelector('.range');
+      t.hidden = false;
+      let room = s.offsetWidth;
+      if (range) room = Math.min(room, range.offsetLeft - s.offsetLeft);
+      t.hidden = t.offsetWidth + 14 > room;
+    });
+  }
+
+  // ---------------------------------------------------------------- the ISS
+  const history = (label, ground, up) => ({ label, total: ground + up, parts: [['development', ground], ['launch', up]] });
+  // Dates: 25 Jan 1984, 9 Mar 1993, 20 Nov 1998, 21 Jul 2011; Jan 2020 to 2028; May 2023 to Q1 2027
+  const drawIss = () => drawStrip($('iss'), [
+    history('ISS, från beställningen 1984 till 2011', 14.82, 12.67),
+    history('ISS, från omritningen 1993 till 2011', 5.7, 12.67),
+    history('Axioms första modul, 2020 till 2028 enligt plan', 8, 0),
+    history('Haven-1, 2023 till 2027 enligt plan', 3.8, 0),
+  ], { development: 'Beslut, konstruktion och tillverkning', launch: 'Uppskjutning och montering' }, 1);
+
+  // --------------------------------------------------------------- simulator
+  const cache = new Map();
+  function run(c, n) {
+    const key = JSON.stringify([c, n]);
+    if (!cache.has(key)) { if (cache.size > 400) cache.clear(); cache.set(key, S.runBuild(c, n, 1)); }
+    return cache.get(key);
+  }
+  const LEVER_TEXT = {
+    launch: 'Tio gånger fler uppskjutningar', reliability: 'Raketer som aldrig havererar', development: 'Halverad utvecklingstid',
+    production: 'Dubbel tillverkningstakt', assembly: 'Dubbelt så snabb montering',
+  };
+
+  function render() {
+    const project = $('c-project').value, P = S.PROJECTS[project];
+    const beyond = P.flightsPerPiece > 1;
+    for (const o of $('c-rocket').options) if (o.value === 'shuttle' || o.value === 'falcon9') o.disabled = beyond;
+    if (beyond && !$('c-rocket').value.startsWith('starship')) { $('c-rocket').value = 'starshipNow'; resetRate(); }
+    const rocket = $('c-rocket').value, hardware = $('c-hardware').value, assembly = $('c-assembly').value;
+    const rate = Math.max(1, Math.round(Math.pow(10, +$('c-rate').value)));
+    const usual = S.ROCKETS[rocket].flightsPerYear;
+    const gift = rate / usual;
+    $('rate-val').textContent = num(rate) + (Math.abs(gift - 1) < 0.06 ? ' (grundläget)' : gift > 1 ? ` (${num(gift, gift < 10 ? 1 : 0)} gånger grundläget)` : ` (${pct(gift)} av grundläget)`);
+
+    const c = { ...S.configure({ ...P, rocket, hardware, assembly }), flightsPerYear: rate };
+    const events = Math.ceil(c.massT / c.pieceT) * (c.flightsPerPiece + 2);
+    const n = Math.max(60, Math.min(500, Math.round(90000 / events)));
+    const base = run(c, n);
+    const tele = run(S.configure({ ...P, rocket: 'teleporter', hardware, assembly }), n);
+    const cost = S.buildCost(c, base.flights);
+
+    const years = $('o-years'); years.textContent = yrs(base.p50); years.append(el('small', '', NB + 'år'));
+    $('o-range').textContent = `${yrs(base.p10)}–${yrs(base.p90)} år i 80 % av försöken`;
+    const b = cost.total / 1e9;
+    const co = $('o-cost'); co.textContent = b < 10 ? num(b, 1) : num(b); co.append(el('small', '', NB + 'mdr dollar'));
+    $('o-cost-note').textContent = `varav raketer ${pct(cost.launchShare)}, ${num(base.flights)} ${Math.round(base.flights) === 1 ? 'uppskjutning' : 'uppskjutningar'}`;
+
+    const [who, part] = [['Arbetet på marken', base.share.development + base.share.production], ['Raketen', base.share.launch], ['Monteringen i rymden', base.share.assembly]].sort((x, y) => y[1] - x[1])[0];
+    const gain = Math.max(0, base.mean - tele.mean);
+    let v = `${who} tar ${pct(part)} av tiden. Obegränsat med gratis raketer som aldrig havererar sparar ${gain < 1 ? 'mindre än ett år' : yrs(gain) + NB + 'år'}.`;
+    if (base.p50 > 80) v += ' Så länge väntar ingen, så i praktiken blir det inte byggt.';
+    $('o-verdict').textContent = v;
+
+    const parts = (r) => Object.keys(NAMES).map((k) => [k, r.share[k] * r.p50]);
+    drawStrip($('build'), [
+      { label: 'Ditt val', total: base.p50, parts: parts(base), range: [base.p10, base.p90] },
+      { label: 'Samma bygge med teleportör', total: tele.p50, parts: parts(tele), range: [tele.p10, tele.p90] },
+    ], NAMES);
+
+    const levers = Object.entries(S.LEVERS).map(([key, f]) => ({ key, saved: Math.max(0, base.mean - run(f(c), n).mean) })).sort((x, y) => y.saved - x.saved);
+    const top = Math.max(levers[0].saved, 1e-9);
+    $('levers').replaceChildren(...levers.map((l) => {
+      const row = el('div', 'lever'), bar = el('div', 'bar'), fill = el('i', l.key === 'reliability' ? 'launch' : l.key);
+      fill.style.width = (l.saved / top) * 100 + '%'; bar.append(fill);
+      row.append(el('span', '', LEVER_TEXT[l.key]), bar, el('span', 'v', (l.saved < 0.05 ? '0' : num(l.saved, l.saved < 10 ? 1 : 0)) + NB + 'år'));
+      return row;
+    }));
+
+    const t = $('t-build'), head = el('thead'), body = el('tbody');
+    const line = (cells, tag) => { const tr = el('tr'); cells.forEach((x, i) => tr.append(el(i ? tag : 'th', i ? 'num' : '', x))); return tr; };
+    head.append(line(['', 'Ditt val', 'Med teleportör'], 'th'));
+    for (const k in NAMES) body.append(line([NAMES[k] + ', år', num(base.share[k] * base.p50, 1), num(tele.share[k] * tele.p50, 1)], 'td'));
+    body.append(line(['Mitten av försöken, år', num(base.p50, 1), num(tele.p50, 1)], 'td'));
+    body.append(line(['80 % av försöken, år', `${num(base.p10, 1)}–${num(base.p90, 1)}`, `${num(tele.p10, 1)}–${num(tele.p90, 1)}`], 'td'));
+    for (const l of levers) body.append(line([LEVER_TEXT[l.key] + ', sparade år', num(l.saved, 1), ''], 'td'));
+    t.replaceChildren(head, body);
+  }
+
+  let queued = false;
+  const schedule = () => { if (!queued) { queued = true; requestAnimationFrame(() => { queued = false; render(); }); } };
+  function resetRate() { $('c-rate').value = Math.log10(S.ROCKETS[$('c-rocket').value].flightsPerYear).toFixed(2); }
+  $('c-rocket').addEventListener('change', () => { resetRate(); schedule(); });
+  for (const id of ['c-project', 'c-hardware', 'c-assembly']) $(id).addEventListener('change', schedule);
+  $('c-rate').addEventListener('input', schedule);
+  document.querySelectorAll('[data-set]').forEach((btn) => btn.addEventListener('click', () => {
+    const [p, r, h, a] = btn.dataset.set.split(',');
+    $('c-project').value = p; $('c-rocket').value = r; $('c-hardware').value = h; $('c-assembly').value = a;
+    resetRate(); render();
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    $('simulator').scrollIntoView({ behavior: calm ? 'auto' : 'smooth' });
+  }));
+
+  // -------------------------------------------------------------- cost chart
+  const LINES = [
+    { name: 'Rymdfärjan', price: 54545, color: '--r1', at: 0.78 },
+    { name: 'Falcon 9', price: 4229, color: '--r2', at: 0.62 },
+    { name: 'Starship i dag', price: 1731, color: '--r3', at: 0.3, left: true },
+    { name: 'Starship som utlovat', price: 100, color: '--r4', at: 0.1 },
+  ];
+  const MARKS = [{ x: 625, text: 'Starlink-satellit, 625' }, { x: 106000, text: 'ISS, 106 000' }];
+  const X0 = Math.log10(300), X1 = Math.log10(300000);
+  const NS = 'http://www.w3.org/2000/svg';
+  const svgEl = (tag, attrs, text) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); if (text != null) e.textContent = text; return e; };
+  let probe = null;
+  function drawCost() {
+    const host = $('cost'), W = Math.max(280, host.clientWidth), narrow = W < 600, H = narrow ? 300 : 360;
+    const L = 46, R = 14, T = 30, B = 46;
+    const x = (v) => L + ((Math.log10(v) - X0) / (X1 - X0)) * (W - L - R);
+    const y = (s) => T + (1 - s) * (H - T - B);
+    const svg = svgEl('svg', { viewBox: `0 0 ${W} ${H}`, height: H, 'aria-hidden': 'true' });
+    for (const s of [0, 0.25, 0.5, 0.75, 1]) {
+      svg.append(svgEl('line', { x1: L, x2: W - R, y1: y(s), y2: y(s), stroke: `var(${s ? '--grid' : '--rule'})`, 'stroke-width': 1 }));
+      svg.append(svgEl('text', { x: L - 8, y: y(s) + 4, 'text-anchor': 'end' }, num(s * 100) + NB + '%'));
+    }
+    for (const v of [1000, 10000, 100000]) svg.append(svgEl('text', { x: x(v), y: H - B + 18, 'text-anchor': 'middle' }, num(v)));
+    svg.append(svgEl('text', { x: L + (W - L - R) / 2, y: H - 6, 'text-anchor': 'middle' }, 'Vad hårdvaran kostar, dollar per kilo'));
+    for (const m of MARKS) {
+      svg.append(svgEl('line', { x1: x(m.x), x2: x(m.x), y1: T - 6, y2: y(0), stroke: 'var(--ink-2)', 'stroke-width': 1.5, 'stroke-dasharray': '6 4' }));
+      const right = m.x > 10000;
+      svg.append(svgEl('text', { x: x(m.x) + (right ? 0 : -6), y: T - 13, 'text-anchor': right ? 'end' : 'start' }, m.text));
+    }
+    for (const l of LINES) {
+      let d = '';
+      for (let i = 0; i <= 90; i++) { const v = Math.pow(10, X0 + ((X1 - X0) * i) / 90); d += (i ? 'L' : 'M') + x(v).toFixed(1) + ' ' + y(S.launchShareOfCost(l.price, v)).toFixed(1); }
+      svg.append(svgEl('path', { d, fill: 'none', stroke: `var(${l.color})`, 'stroke-width': 2.5, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }));
+      if (!narrow) svg.append(svgEl('text', { class: 'name', x: x((l.price * (1 - l.at)) / l.at) + (l.left ? -10 : 10), y: y(l.at) + (l.left ? 10 : -5), 'text-anchor': l.left ? 'end' : 'start' }, l.name));
+    }
+    const cross = svgEl('line', { y1: T, y2: y(0), stroke: 'var(--ink)', 'stroke-width': 1, visibility: 'hidden' });
+    svg.append(cross);
+    host.replaceChildren(svg);
+    probe = (px) => {
+      const i = Math.max(0, Math.min(90, Math.round(((px - L) / (W - L - R)) * 90)));
+      const v = Math.pow(10, X0 + ((X1 - X0) * i) / 90);
+      cross.setAttribute('x1', x(v)); cross.setAttribute('x2', x(v)); cross.setAttribute('visibility', 'visible');
+      showTip(host, x(v), T + 8, (t) => {
+        t.append(el('div', '', `Hårdvara för ${num(+v.toPrecision(2))} dollar per kilo`));
+        for (const l of LINES) {
+          const r = el('div'), k = el('span', 'ln'); k.style.background = `var(${l.color})`;
+          r.append(k, el('b', '', pct(S.launchShareOfCost(l.price, v))), l.name); t.append(r);
+        }
+      }, true);
+      return i;
+    };
+    probe.hide = () => { cross.setAttribute('visibility', 'hidden'); hideTip(); };
+    probe.toPx = (i) => L + (i / 90) * (W - L - R);
+  }
+  const host = $('cost'); let at = 45;
+  host.addEventListener('pointermove', (e) => { at = probe(e.clientX - host.getBoundingClientRect().left); });
+  host.addEventListener('pointerleave', () => probe.hide());
+  host.addEventListener('focus', () => { if (host.matches(':focus-visible')) probe(probe.toPx(at)); });
+  host.addEventListener('blur', () => probe.hide());
+  host.addEventListener('keydown', (e) => {
+    const d = { ArrowLeft: -3, ArrowRight: 3 }[e.key];
+    if (d) { e.preventDefault(); at = probe(probe.toPx(at + d)); }
+  });
+  (function costTable() {
+    const t = $('t-cost'), h = el('thead'), b = el('tbody'), hr = el('tr');
+    hr.append(el('th', '', 'Hårdvara, dollar per kilo')); for (const l of LINES) hr.append(el('th', 'num', l.name)); h.append(hr);
+    for (const [v, n] of [[625, '625 (Starlink)'], [1000, '1 000'], [10000, '10 000'], [106000, '106 000 (ISS)']]) {
+      const r = el('tr'); r.append(el('th', '', n)); for (const l of LINES) r.append(el('td', 'num', pct(S.launchShareOfCost(l.price, v)))); b.append(r);
+    }
+    t.append(h, b);
+  })();
+
+  resetRate(); drawIss(); render(); drawCost();
+  let width = innerWidth;
+  const relayout = () => { fitLabels($('iss')); fitLabels($('build')); drawCost(); };
+  addEventListener('resize', () => { if (innerWidth !== width) { width = innerWidth; relayout(); } });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(relayout);
+})();
+</script>
