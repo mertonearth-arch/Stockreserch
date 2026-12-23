@@ -1,6 +1,6 @@
 {
   "ticker": "BDRX",
-  "name": "Biodexa Pharmaceuticals plc",
+  "name": "Biodexa Pharmaceuticals Plc",
   "sector": "Healthcare",
   "theme": "Biotech Catalyst",
   "themeLabel": "hot sector",
@@ -8,28 +8,133 @@
   "addedOn": "2026-12-18",
   "addedReason": "ADR spiked sharply (reported +76% to +104%, uncertain) on an ADR-ratio change aimed at Nasdaq compliance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T21:24:19.728Z",
-  "fundamentals": {},
+  "lastResearched": "2026-12-23T15:18:45.755Z",
+  "fundamentals": {
+    "marketCap": {
+      "value": 1120000,
+      "asOf": "2026-11-17"
+    },
+    "float": {
+      "value": null
+    },
+    "sharesOutstanding": {
+      "value": 524239,
+      "asOf": "2026-11",
+      "note": "ADS count; each ADS currently represents 400 ordinary shares (post Oct. 2026 ratio change)"
+    },
+    "shortInterest": {
+      "value": null
+    },
+    "cash": {
+      "value": null,
+      "note": "Most recent located figure is GBP 4.03M as of 2025-06-30, now stale"
+    },
+    "debt": {
+      "value": null
+    },
+    "pe": {
+      "trailing": null,
+      "forward": null,
+      "note": "negative earnings",
+      "asOf": "2026-11-17"
+    },
+    "eps": [],
+    "revenue": [],
+    "growth": {
+      "metric": "net loss (GBP, clinical-stage, pre-revenue)",
+      "period": "FY2025",
+      "pct": null,
+      "note": "Net loss widened to GBP 6.38M in FY2025; prior-year figure not located for YoY comparison"
+    },
+    "nextEarnings": {
+      "date": null,
+      "confirmed": false,
+      "note": "next full-year (FY2026) results likely ~Q1 2027"
+    }
+  },
   "price": {
-    "last": null,
+    "last": 2.14,
     "changePct": null,
-    "asOf": "2026-12-18",
-    "note": "Sources disagree widely (+76% session vs. premarket quoted as high as +104%); a micro-cap, thinly-traded ADR -- no figure treated as confirmed"
+    "asOf": "2026-11-17"
   },
   "catalysts": [
+    {
+      "date": "2027-01-06",
+      "type": "other",
+      "headline": "Scheduled 1-for-40 ADR ratio change intended to maintain Nasdaq $1.00 minimum bid price compliance",
+      "impact": "Fourth ADR/share restructuring of 2026; ordinary shares unaffected",
+      "source": "https://webdisclosure.com/press-release/biodexa-sets-january-6-adr-ratio-change-after-multiple-2026-corporate-actions-Zys1j41HSGY"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "other",
+      "headline": "Nasdaq volatility-pause halt (code LUDP) on BDRX",
+      "impact": "Reason/resolution not confirmed in sources reviewed",
+      "source": "https://www.defconlevel.com/alert/2026-12-18-nasdaq-trade-halts-bdrx"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "other",
+      "headline": "Announced an ADR ratio change effective this date",
+      "impact": "fourth ADR/share restructuring of 2026",
+      "source": ""
+    },
     {
       "date": "2026-12-17",
       "type": "other",
       "headline": "Announced an ADR ratio change effective this date (1 ADR per 400 ordinary shares -> 1 per 16,000, i.e. a 1-for-40 reverse ADR split) aimed at regaining Nasdaq's $1.00 minimum-bid-price compliance. The large reported percentage move on Dec 18 is a mechanical/compliance artifact of this ratio change, not a reflection of new operating news.",
       "impact": "Reported +76% to +104% depending on source/timestamp; flagged as not fully reliable given the thin float and the mechanical nature of the ratio change",
       "source": "https://www.globenewswire.com/news-release/2026/12/17/3424091/0/en/adr-ratio-change.html"
+    },
+    {
+      "date": "2026-10-26",
+      "type": "other",
+      "headline": "1-for-8 reverse ADS ratio change became effective (ADS:ordinary ratio moved from 1:50 to 1:400)",
+      "impact": "Last reported ADS close before the change was $0.3832 (10/12)",
+      "source": "https://menafn.com/1112135122/ADR-Ratio-Change"
+    },
+    {
+      "date": "2026-10-23",
+      "type": "other",
+      "headline": "Nasdaq halted BDRX at 7:50pm ET under code T1 (halt pending news)",
+      "impact": "Trading resumed 10/26 at 9:00am ET; no clearly linked announcement identified",
+      "source": "https://www.merlintrader.com/?p=25337"
     }
   ],
   "conflicts": [
-    "This is functionally a reverse-split-style mechanical ADR ratio change (1-for-40), not an organic price move -- the large reported % gains (+76% to +104%) should not be read as a fundamental re-rating."
+    {
+      "field": "price/market cap",
+      "detail": "$2.14 close, $1.12M mcap (11/17) vs $0.460 (10/11)"
+    },
+    {
+      "field": "shares outstanding",
+      "detail": "524,239 ADSs (1 ADS = 400 ordinary shares, 11/26) vs 4.19M (undated) vs 50,506,308,922 ordinary shares / 5,050,630 ADSs (5/25)"
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "pm",
@@ -42,13 +147,24 @@
       "from": "daily"
     }
   ],
-  "notes": "New stub added via closing-movers search. Flagging per the standing reverse-split rule: this is an ADR ratio change, a split-like mechanical event, not organic price action. Full fundamentals not yet researched.",
+  "notes": "FLAG: BDRX (formerly Midatech Pharma) has undergone repeated ADR ratio changes in 2026 (~1-for-5 in April, a ~1-for-10,000 ordinary-share reorganization around mid-2026, 1-for-8 effective Oct. 26, and a further 1-for-40 scheduled for Jan. 6, 2027) plus multiple Nasdaq trading halts. Lead program is eRapa (oral rapamycin/sirolimus) in a registrational Phase 3 FAP trial initiated June 2025.",
   "lastPass": {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "5 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

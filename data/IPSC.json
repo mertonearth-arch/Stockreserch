@@ -8,15 +8,81 @@
   "addedOn": "2026-12-18",
   "addedReason": "fell ~13.7% intraday Dec 18, a giveback after a +21.3% jump the prior day on IND-related news",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T21:24:19.728Z",
-  "fundamentals": {},
+  "lastResearched": "2026-12-23T15:18:45.748Z",
+  "fundamentals": {
+    "marketCap": {
+      "value": 357960000,
+      "asOf": "2026-12-01",
+      "source": "fintel.io"
+    },
+    "float": {
+      "value": null,
+      "note": "2025 reading of 20.25M shares is stale given large 2026 share-count increase"
+    },
+    "sharesOutstanding": {
+      "value": 181240000,
+      "asOf": "~2026-12",
+      "note": "up sharply from ~87M as of FY2025 (2025-12-31) - implies significant dilution during 2026"
+    },
+    "shortInterest": {
+      "value": 32.52,
+      "asOf": "2026-11-13",
+      "note": "% of float; another source reports 33.11M shares short with 38.8 days to cover same period"
+    },
+    "cash": {
+      "value": 174100000,
+      "asOf": "2026-09-30",
+      "note": "cash, equivalents and investments; guided to support operations into Q1 2029"
+    },
+    "debt": {
+      "value": null,
+      "note": "not disclosed in sources reviewed"
+    },
+    "pe": {
+      "trailing": null,
+      "forward": null,
+      "note": "negative earnings",
+      "asOf": "2026-11-12"
+    },
+    "eps": [
+      {
+        "period": "FY2024",
+        "value": -1.61,
+        "basis": "GAAP",
+        "note": "derived from third-party aggregator; consistent with reported $126.6M net loss / ~79M weighted avg shares"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.14,
+        "basis": "GAAP",
+        "note": "aggregator figure does not cleanly reconcile with reported $9.6M net loss / ~87M weighted avg shares (implies closer to -$0.11)"
+      }
+    ],
+    "revenue": [],
+    "growth": {
+      "metric": "net cash used in operations YoY (operating cash burn)",
+      "period": "Q1 2026",
+      "pct": -26.9,
+      "note": "$25.3M used in Q1 2026 vs $34.6M in Q1 2025 (burn decreased)"
+    },
+    "nextEarnings": {
+      "date": "2027-03-12",
+      "confirmed": false
+    }
+  },
   "price": {
-    "last": null,
-    "changePct": -13.7,
-    "asOf": "2026-12-18",
-    "note": "Intraday figure (~2pm ET) per GuruFocus; no confirmed close"
+    "last": 1.97,
+    "changePct": 16.57,
+    "asOf": "2026-12-01"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "other",
+      "headline": "Gave back part of the prior day's +21.3% IND-news-driven gain",
+      "impact": "negative pullback",
+      "source": ""
+    },
     {
       "date": "2026-12-18",
       "type": "price move",
@@ -30,11 +96,57 @@
       "headline": "Shares rose +21.3% on IND-related news for the CNTY-813 program; company had previously guided to a Q4 2026 IND submission for this program.",
       "impact": "+21.3% on 2026-12-17",
       "source": "https://www.gurufocus.com/news/9264654/century-therapeutics-ipsc-stock-drops-137-today (referencing the prior day's move)"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Q3 2026 results: cash $174.1M, runway into Q1 2029; FDA alignment reached on CNTY-813 nonclinical package, Phase 1 manufacturing process and trial design; CNTY-813 IND submission still planned 4Q 2026",
+      "impact": "positive/neutral",
+      "source": "https://biospace.com/press-releases/century-therapeutics-reports-third-quarter-2026-financial-results-and-business-updates"
+    },
+    {
+      "date": "2026-03-12",
+      "type": "earnings",
+      "headline": "FY2025 results: net loss narrows 92% to $9.6M from $126.6M in FY2024, aided by $109.16M of collaboration revenue",
+      "impact": "positive",
+      "source": "https://www.itiger.com/news/2618131236"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    {
+      "field": "marketCap",
+      "detail": "$357.96M as of 2026-12-01 vs $306.9M same date (different source)"
+    },
+    {
+      "field": "FY2025 EPS",
+      "detail": "-$0.14 per aggregator vs implied ~-$0.11 from reported net loss / weighted shares"
+    }
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 16.57%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "pm",
@@ -47,14 +159,26 @@
       "from": "daily"
     }
   ],
-  "notes": "New stub added via closing-movers search. Full fundamentals not yet researched -- pending this name's next due full pass.",
+  "notes": "Share count roughly doubled during 2026 versus FY2025 year-end, indicating material dilution; exact financing event(s)/dates not confirmed.",
   "lastPass": {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
-      "move -13.7%"
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move 16.57%",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

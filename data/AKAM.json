@@ -4,77 +4,106 @@
   "sector": "Technology",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.659Z",
+  "lastResearched": "2026-12-23T15:18:45.786Z",
   "fundamentals": {
     "marketCap": {
-      "value": 12100000000,
-      "asOf": "2026-11-05",
-      "source": "Trefis"
+      "value": 19400000000,
+      "asOf": "2026-12-18",
+      "source": "Yahoo Finance delayed quote"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "sharesOutstanding": {
-      "value": 144000000,
-      "asOf": "2026-11-05",
-      "source": "Trefis"
+      "value": 162830000,
+      "asOf": "2026-12-18",
+      "source": "Yahoo Finance"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "only a stale Feb-2025 figure (6.71%) found — excluded as not current"
+      "value": null
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "debt": {
       "value": null,
-      "asOf": null
+      "note": "A separate report references Akamai raising ~$2.6B in debt to fund AI/edge infrastructure buildout during 2026, but exact current total debt balance not confirmed"
     },
     "pe": {
-      "trailing": null,
-      "forward": 12.8,
-      "note": "forward figure is price $83.9 / FY2026 non-GAAP EPS guidance midpoint $6.575 (company guidance, not analyst consensus); no GAAP trailing EPS found this pass",
-      "asOf": "2026-11-05"
+      "trailing": 32.6,
+      "forward": 14.43,
+      "note": "Wide disagreement across sources: trailing P/E reported as low as 16.37 (Stockopedia) and as high as ~40.5x (Simply Wall St); forward P/E reported as low as 11.07 (Yahoo Canada) and as high as 14.43 (Yahoo UK). Dates of these snapshots are unclear/inconsistent.",
+      "asOf": "2026-11 to 2026-12 (mixed)"
     },
     "eps": [
       {
         "period": "Q3 2026",
+        "value": 0.77,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
         "value": 1.77,
-        "basis": "non-GAAP — beat $1.67 consensus, down 5% YoY"
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1100000000,
+        "value": 1122000000,
         "yoy": 6
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 6
+      "pct": 6,
+      "note": "7% YoY in constant currency; cloud infrastructure services revenue grew 34% YoY"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-02-18",
+      "confirmed": false,
+      "note": "MarketBeat estimate based on prior-year pattern (Q4 2025 was reported 2026-02-19); not company-confirmed"
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": "2026-12-14",
-    "source": "No reliable live quote found; most recent dated snapshot was a stale $92.32 (+9.07%) figure as of 2026-11-18"
+    "last": 119.17,
+    "changePct": 6,
+    "asOf": "2026-12-18"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "price_move",
+      "headline": "AKAM stock up 6.00% to $119.17; up 26.64% month-to-date in December, no single confirmed cause identified for this specific session",
+      "impact": "Continuation of December rally",
+      "source": "https://finance.yahoo.com/quote/AKAM"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "analyst_action",
+      "headline": "HSBC upgrades Akamai to Buy from Hold, raises price target to $163 from $91",
+      "impact": "Helped lift shares ~20% over the following sessions from the Nov 27 close of $90.62",
+      "source": "https://247wallst.com/investing/2026/12/05/akamai-stock-is-up-20-this-week-hsbc-says-it-can-go-50-higher/"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "sector",
+      "headline": "NSA warning on AI-related threats to encryption lifts cybersecurity stocks broadly, including Akamai (~9% premarket jump)",
+      "impact": "Sector-wide tailwind, not company-specific news",
+      "source": "https://www.benzinga.com/quote/akam"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Akamai Q3 2026: revenue $1.122B (+6% YoY), non-GAAP EPS $1.77 beats $1.67 consensus; Q4 guidance ($1.145-$1.170B rev, $1.50-$1.70 non-GAAP EPS) came in below expectations; stock fell on weak guidance and rising capex (41% of revenue)",
+      "impact": "Mixed reaction: EPS beat but guidance and capex concerns pressured shares (reported down 3.3%-5.7% depending on source) immediately after",
+      "source": "https://stockstory.org/us/stocks/nasdaq/akam/news/earnings/akamai-nasdaqakam-reports-q3-2026-in-line-with-expectations-but-stock-drops-on-weak-guidance"
+    },
     {
       "date": "2026-11-05",
       "type": "earnings",
@@ -252,11 +281,40 @@
     }
   ],
   "conflicts": [
-    "Market cap/shares: Trefis (Nov 5, 2026) $12.1B / 144M shares vs Google Finance (~July 2026) $16.75B / 145.38M shares — implies the stock declined materially between July and November 2026, not independently confirmed"
+    {
+      "field": "price/marketCap",
+      "detail": "Nov 18, 2026 snapshot showed ~$84.64 and $12.14B market cap vs Dec 18, 2026 snapshot of $119.17 and ~$19.40B market cap -- large run-up in one month; both figures as reported by respective sources."
+    },
+    {
+      "field": "pe",
+      "detail": "Trailing P/E ranges from 16.37 to 40.5x and forward P/E from 11.07 to 14.43 depending on source/date; not reconciled."
+    }
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-05 catalyst found.",
+  "notes": "FY2025 and FY2024 annual EPS figures were not found in the sources retrieved; only Q3 2026 quarterly GAAP/non-GAAP figures confirmed.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -700,10 +758,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

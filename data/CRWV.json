@@ -8,51 +8,40 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover after Q3 2026 results reported to have topped estimates",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.900Z",
+  "lastResearched": "2026-12-23T15:18:45.758Z",
   "fundamentals": {
     "nextEarnings": {
-      "date": "2027-02-25",
-      "confirmed": false
+      "date": null,
+      "confirmed": false,
+      "note": "prior-quarter pattern suggests early-to-mid Feb 2027"
     },
     "marketCap": {
-      "value": 24550000000,
-      "asOf": "2026-11-11 (approx)",
-      "source": "Motley Fool (public float only); conflicts with a $50.6B / 521.25M-share stockanalysis.com snapshot from an earlier, unspecified date — see conflicts"
+      "value": null,
+      "note": "Sources conflict heavily and most are dated Nov 2026, not December: $26.88B (11/24), $29.5B (11/13), ~$31.6B (post-earnings), $48-49B (undated). No reliable December figure found."
     },
     "sharesOutstanding": {
-      "value": 556130000,
-      "asOf": "2026-11-11 (approx)",
-      "source": "Motley Fool; conflicts with ~447.57M (TipRanks) and ~521.25M (stockanalysis.com), different dates"
+      "value": null,
+      "note": "Conflicting: 527M, 556.13M (11/13), and 458.9M Class A shares only per 10-Q cover - dual-class structure likely explains the spread"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 46900000000,
+      "asOf": "~Q3 2026",
+      "note": "Also raised ~$4.2B via upsized convertible senior notes, set up an ATM for up to 35M shares, and closed a separate $4.3B investment-grade financing facility on 2026-12-14"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Negative earnings (Q3 2026 net loss) — one source displayed a negative trailing P/E (-9.37) but per system rules this is recorded as null, not a negative multiple",
-      "asOf": "2026-11-11"
+      "note": "negative earnings - Q3 2026 net loss $709M",
+      "asOf": "2026-11-10"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": null,
-        "basis": "not applicable — CoreWeave IPO'd in 2025, limited pre-IPO public per-share history"
-      },
-      {
-        "period": "FY2025",
-        "value": null,
-        "basis": "not established this pass"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -1.27,
-        "basis": "GAAP"
+        "period": "Q2 2026",
+        "value": -1.14,
+        "basis": "GAAP (vs -1.41 est., beat)"
       }
     ],
     "revenue": [
@@ -65,26 +54,31 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 168
+      "pct": 168,
+      "note": "Revenue $3.66B vs consensus $3.54B; backlog reached $132.5B; contracted power exceeded 4.6 GW"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 13.34,
+      "asOf": "2026-11-13",
+      "note": "74,211,562 shares short at the 10/30 settlement, up 35% from 54,939,326 on 9/15"
     }
   },
   "price": {
-    "last": 46.94,
-    "changePct": -5.03,
-    "asOf": "2026-12-10",
-    "source": "Fox Business quote page"
+    "last": 56.47,
+    "changePct": null,
+    "asOf": "2026-12-20"
   },
   "catalysts": [
+    {
+      "date": "2026-12-14",
+      "type": "offering",
+      "headline": "CoreWeave closes $4.3 billion investment-grade financing facility",
+      "impact": "Implied yield 7.4%, SOFR+300bps, matures Dec 2032; supports continued AI infrastructure buildout",
+      "source": "https://finviz.com/news/433169/coreweave-closes-43-billion-investment-grade-financing-facility-further-capitalizing-on-the-strength-of-its-contracted-customer-demand"
+    },
     {
       "date": "2026-12-14",
       "type": "financing",
@@ -162,6 +156,13 @@
     {
       "date": "2026-11-10",
       "type": "earnings",
+      "headline": "CoreWeave reports Q3 2026: revenue $3.66B (+168% YoY, beat consensus); backlog $132.5B; net loss $709M vs $110M YoY",
+      "impact": "Stock reported up as much as ~20-25% in the following session(s) per multiple sources; one source frames a separate move as a guidance cut - see conflicts",
+      "source": "https://www.ibtimes.com.au/coreweave-shares-surge-after-earnings-outlook-upgrade-1878402"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
       "headline": "Q3 2026 results: revenue $3.66B (+168% YoY), beat ~$3.54-3.55B consensus; GAAP EPS -$1.27 (missed consensus of roughly -$1.17 to -$1.55 depending on provider); raised FY2026 revenue guidance to $13.0B-$13.3B; backlog grew to $132.5B; adjusted EBITDA margin 62%",
       "impact": "Shares rose nearly 14% in after-hours trading on the report",
       "source": "247wallst.com / investinglive.com / pulse2.com (via WebSearch synthesis, reporting on company release)"
@@ -232,14 +233,52 @@
       "type": "price move",
       "headline": "CoreWeave shares tumble amid fresh data-center financing concerns",
       "source": "https://www.fool.com/investing/2026/10/14/why-coreweave-stock-tumbled-today/"
+    },
+    {
+      "date": "2026-04-09",
+      "type": "contract",
+      "headline": "CoreWeave and Meta announce $21 billion expanded AI infrastructure agreement through December 2032",
+      "impact": "Expands a prior $14.2B deal signed September 2025",
+      "source": "https://www.businesswire.com/news/home/20260409138818/en/CoreWeave-and-Meta-Announce-21-Billion-Expanded-AI-Infrastructure-Agreement/"
     }
   ],
   "conflicts": [
-    "Price: Fox Business shows a Dec 10 close of $46.94 (-5.03%); a separate aggregator snippet showed an intraday figure of $44.58 for a nearby date. Not reconciled.",
-    "Market cap/shares outstanding remain unresolvable: Companiesmarketcap ~527M shares ('August 2026'), ROIC.ai ~532M, TipRanks ~447.6M, TrendSpider ~559M — same conflict already on file, no new resolution found. Trading Economics shows a $48.05B market cap tied to a $47.94 price explicitly dated 'September 2026', not current."
+    {
+      "field": "post-Q3-earnings guidance direction",
+      "detail": "Guidance raised, stock +24.7% next session (multiple sources) vs a separate headline framing a stock slide after a guidance cut in the same general period"
+    },
+    {
+      "field": "share price (Nov-Dec 2026)",
+      "detail": "$48.73 (11/10), $60.77 (11/11, +24.7%), $53.13 (11/13), $43.75 (11/29), $56.47 (12/20)"
+    },
+    {
+      "field": "market cap",
+      "detail": "$26.88B (11/24) vs $29.5B (11/13) vs ~$31.6B (post-earnings) vs $48-49B (undated)"
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -573,13 +612,24 @@
       "from": "daily"
     }
   ],
-  "notes": "PM pass 2026-12-16: no catalyst dated after the existing 2026-12-07 ($3B equity offering) entry was found. No fresher reliable dated quote than the existing 2026-12-10 figure was found.",
+  "notes": "Dual-class (Class A/Class B) share structure likely explains the share-count and market-cap discrepancies. Not an ETF/warrant/unit.",
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
+    "date": "2026-12-23",
+    "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

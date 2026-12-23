@@ -8,55 +8,57 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.908Z",
+  "lastResearched": "2026-12-23T15:18:45.769Z",
   "fundamentals": {
     "marketCap": {
-      "value": 86960000000,
-      "asOf": "2026-12-16",
-      "source": "Kraken"
+      "value": 96430000000,
+      "asOf": "2026-12-10",
+      "source": "market data snapshot"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "source": null,
-      "note": "Implied ~397M from Sept 5 mkt cap/price, not independently sourced"
+      "value": 382880000,
+      "asOf": "recent",
+      "note": "a second source shows 396.79M, undated"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 17.8,
+      "asOf": "undated",
+      "note": "% of float per Barchart/BofA, described as highest of any S&P 500 stock; FINRA Nov 13 2026 settlement figure shows 32.86M shares short, 3.1 days to cover; an older figure shows 21.44M (6.22% of float)",
+      "source": "Barchart / FINRA"
     },
     "cash": {
       "value": 8000000000,
       "asOf": "2026-09-30",
-      "note": "Cash, equivalents and investments per Q3 2026 release; up from $6.9B at 2026-06-30, driven by $2.6B net proceeds from convertible notes, partly offset by a $950M litigation payment to Genevant Sciences/Arbutus Biopharma"
+      "note": "a separate source shows $5.17B cash for the same Q3 2026 period - conflict",
+      "source": "company disclosure"
     },
     "debt": {
-      "value": null,
-      "asOf": null,
-      "note": "A $2.6B convertible-notes issuance was referenced; total outstanding debt not found"
+      "value": 4180000000,
+      "asOf": "2026-09-30 (one source); a different source shows $1.30B total debt as of Q1 2026"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Trailing 4-quarter EPS still loss-weighted (Q3 2025 was a $(0.51) loss); insufficient data to compute a trailing P/E despite the Q3 2026 GAAP profit",
-      "asOf": "2026-11-06"
+      "note": "negative earnings: FY2025 GAAP diluted EPS -$7.26; Q3 2026 was profitable but TTM GAAP remains a net loss overall"
     },
     "eps": [
       {
-        "period": "Q3 2025 (year-ago)",
-        "value": -0.51,
-        "basis": "GAAP diluted"
+        "period": "FY2024",
+        "value": -9.28,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -7.26,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": 0.38,
-        "basis": "GAAP diluted",
-        "note": "One secondary source labeled this non-GAAP, but company-sourced coverage describes it as GAAP"
+        "basis": "GAAP"
       }
     ],
     "revenue": [
@@ -72,16 +74,14 @@
       "pct": 29
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "Q4/FY2026 report typically in February; exact date not found"
+      "date": "2027-02-12",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 214.8,
-    "changePct": -1.75,
-    "asOf": "2026-12-16",
-    "note": "Kraken snapshot, ~3:30pm ET. Same-day readings also showed $215.80 (Robinhood) and $218.01 (Vested) — see conflicts. Context: Fri 2026-12-11 close $235.11 (-7.2% on the week); Tue 2026-12-15 close $221.23 (-2.62%)."
+    "last": 238.7,
+    "changePct": -4.58,
+    "asOf": "2026-12-10"
   },
   "catalysts": [
     {
@@ -96,6 +96,13 @@
       "headline": "EMA's CHMP adopted a positive opinion recommending marketing authorization of mFLUSIVA, Moderna's mRNA seasonal influenza vaccine; still requires final European Commission authorization",
       "impact": null,
       "source": "https://finviz.com/news/432787/european-medicines-agencys-committee-for-medicinal-products-for-human-use-adopts-positive-opinion-recommending-marketing-authorization-of-mflusiva-modernas-mrna-seasonal-influenza-vaccine"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "price_move",
+      "headline": "Article notes Moderna stock went from $29 to $252 over the prior 11 months",
+      "impact": "major run-up in the stock through late 2026",
+      "source": "https://247wallst.com/investing/2026/12/03/moderna-stock-went-from-29-to-252-in-11-months-should-you-sell/"
     },
     {
       "date": "2026-12-03",
@@ -117,6 +124,13 @@
       "headline": "Moderna Analyst Day",
       "impact": "Event occurred the day before this report; specific content/outcome of the Analyst Day could not be confirmed in this pass.",
       "source": "unconfirmed; mentioned in passing by Mitrade coverage"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "earnings",
+      "headline": "Moderna Q3 2026: revenue $1.313B (+29% YoY), GAAP diluted EPS $0.38 (first profitable quarter in years) vs loss of $0.51 a year earlier; raises FY2026 revenue growth guidance to 15%-25% from 'up to 10%'; cuts R&D guidance by $200M to $2.7B",
+      "impact": "large beat, stock soared",
+      "source": "https://stockstory.org/us/stocks/nasdaq/mrna/news/earnings/"
     },
     {
       "date": "2026-11-06",
@@ -264,14 +278,42 @@
     }
   ],
   "conflicts": [
-    "Analyst consensus EPS for Q3 2026 cited differently across sources: Zacks -$1.10, StockStory -$1.25, 247wallst -$1.28 — not reconciled.",
-    "Most recent confirmed price point (2026-09-05, $54.35) predates the Nov 6, 2026 earnings beat; current price/market cap above are very likely understated relative to actual current levels.",
-    "Dec 16, 2026 intraday price: $214.80 (-1.75%, Kraken) vs $215.80 (Robinhood) vs $218.01 (Vested) — not reconciled; a CoinGecko figure of $145.26 looked clearly stale/wrong and was disregarded.",
-    "Market cap: ~$86.96B (Kraken) vs ~$88.49B (Robinhood) vs ~$94.42B (Vested), same day — not reconciled."
+    {
+      "field": "price/marketCap",
+      "detail": "$238.70-$238.90 (down ~4.58%, ~$96.4-96.5B market cap) on Dec 10 2026 vs $258.39 (+1.99%) on Dec 7 2026"
+    },
+    {
+      "field": "cash",
+      "detail": "$8.0B cash/investments as of Sept 30 2026 (company disclosure) vs $5.17B total cash for same period (separate source)"
+    },
+    {
+      "field": "shortInterest",
+      "detail": "17.8% of float (Barchart/BofA) vs 6.22% of float (one source) vs 32.86M shares short / 3.1 days to cover (Nov 13 2026 FINRA)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "Price has pulled back materially from the Dec 2 level on file ($252.67): $235.11 (Fri 12/11) -> $221.23 (Tue 12/15) -> ~$215-218 (today). No single catalyst identified for the decline beyond general post-Analyst-Day/post-melanoma-data risk-off already in the record. Next-earnings date still unconfirmed.",
+  "notes": "2026 run-up driven by oncology pipeline progress and raised guidance.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -764,10 +806,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

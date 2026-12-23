@@ -8,43 +8,51 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~30% premarket after Q3 2026 results",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T21:24:19.720Z",
+  "lastResearched": "2026-12-23T15:18:45.762Z",
   "fundamentals": {
     "marketCap": {
-      "value": 119310000,
-      "asOf": "2026-12-10",
-      "source": "Motley Fool, using 43.86M shares"
+      "value": 137000000,
+      "asOf": "2026-11-10",
+      "note": "Calculated: ~43.86M shares outstanding x $3.12"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "sharesOutstanding": {
       "value": 43860000,
-      "asOf": "2026-12-10",
-      "source": "Motley Fool / Fox Business"
+      "asOf": null,
+      "note": "consistent ~43.8-43.9M across sources"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 21330000,
+      "asOf": "2026-09-30 (Q3 2026)",
+      "note": "conflicts: $34.37M at 2026-06-30, $22.37M at 2026-03-31"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 309000,
+      "asOf": "2026-09-30 (Q3 2026)",
+      "note": "prior quarters showed ~$0 debt, so this appears to be a newly added small capital lease"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "GAAP net loss in Q3 2026; trailing annual EPS/PE not confirmed",
-      "asOf": null
+      "note": "negative earnings",
+      "asOf": "2026-11-10"
     },
     "eps": [
+      {
+        "period": "FY2024",
+        "value": 0.35,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2025",
+        "value": -1.13,
+        "basis": "GAAP diluted"
+      },
       {
         "period": "Q3 2026",
         "value": -0.19,
@@ -55,19 +63,13 @@
       "metric": "revenue YoY",
       "period": "Q3 2026",
       "pct": 361.3,
-      "note": "Biofuels-segment-driven ($87.8M of the $104.7M total); accompanied by an $8.4M net loss, not a profitability improvement"
+      "note": "off a depressed prior-year base (biofuels segment revenue was near-zero a year earlier); full-year FY2025 revenue had instead fallen ~61% YoY"
     },
     "nextEarnings": {
-      "date": "2027-02-08",
-      "confirmed": false,
-      "note": "Earnings Whispers estimate, not company-confirmed"
+      "date": null,
+      "confirmed": false
     },
     "revenue": [
-      {
-        "period": "Q3 2025",
-        "value": 22700000,
-        "yoy": null
-      },
       {
         "period": "Q3 2026",
         "value": 104700000,
@@ -76,13 +78,18 @@
     ]
   },
   "price": {
-    "last": 2.72,
-    "changePct": null,
-    "asOf": "2026-12-10",
-    "source": "Motley Fool",
-    "note": "No 2026-12-14 price confirmed; drift from $2.80 (Dec 4) to $2.79 (Dec 7) to $2.645 (Dec 8) to $2.72 (Dec 10)."
+    "last": 3.12,
+    "changePct": -38.5,
+    "asOf": "2026-11-10"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "dividend",
+      "headline": "Declared Q1 2027 cash dividend of $0.01/share (record date 2027-03-04, payable 2027-03-18)",
+      "impact": "Represents a cut from the $0.06/share dividend paid in March 2026",
+      "source": "https://finviz.com/news/433368/futurefuel-corp-declares-first-quarter-2027-cash-dividend"
+    },
     {
       "date": "2026-12-18",
       "type": "dividend",
@@ -205,6 +212,13 @@
     {
       "date": "2026-11-09",
       "type": "earnings",
+      "headline": "Q3 2026 revenue $104.7M (up from $22.7M YoY); GAAP net loss $8.4M (-$0.19/sh) vs prior-year loss $9.2M; biofuels revenue $87.8M; mgmt expects ~$7M positive Adj. EBITDA in Q4",
+      "impact": "Stock fell sharply the next session (close of $3.12 on 11/10 vs prior close $5.07, -38.5%)",
+      "source": "https://www.morningstar.com/news/globe-newswire/9873738/futurefuel-announces-third-quarter-2026-results"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
       "headline": "Q3 2026: revenue $104.7M (+361.3% YoY from $22.7M); GAAP net loss $8.4M (-$0.19/share) vs $9.2M loss a year earlier; Biofuels revenue $87.8M (from $7.1M) but $9.8M gross loss on elevated feedstock costs plus $8.7M derivative losses; Chemicals revenue $16.9M (from $15.6M) despite a 27% volume decline from customer turnarounds; booked orders for >90% of Q4 2026 biodiesel production capacity; guided to positive adjusted EBITDA in Q4 2026 and full-year 2026; outlined plan to rebuild cash to $50M over the next year",
       "impact": "Stock fell sharply the following session; magnitude reported inconsistently 38%-44% across sources",
       "source": "https://www.stocktitan.net/news/FF/future-fuel-announces-third-quarter-2026-d8j1np7v5xnb.html"
@@ -260,14 +274,36 @@
     }
   ],
   "conflicts": [
-    "Market cap: $119.31M (2026-12-10) vs $243.88M (2026-10-23, clearly stale given the Nov 10 ~40% price drop) vs $139.73M (undated) — not reconciled.",
-    "Nov 10, 2026 session decline magnitude: -43.98% (Kalkine) vs -38.46% (other aggregators, already on file) — not reconciled.",
-    "Short interest (both undated, from WebSearch, neither confirmed against an NYSE settlement date): StockAnalysis reports 672,167 shares short (1.53% of shares outstanding); Fintel reports 1,211,016 shares short (7.33 days to cover). Neither carries a usable date; existing shortInterest left null rather than guessing.",
-    "Cash: a Motley Fool snapshot described as 'Q1 2026 quarterly data' cites $22.37M cash and $0 total debt — roughly two quarters stale relative to the Q3 2026 period, and inconsistent with FF's own Q3 2026 earnings context (rebuilding cash to $50M over the next year). Too stale to use; existing cash/debt (null) left unchanged.",
-    "Price for Dec 8-11, 2026 reported inconsistently across sources, clustering but not agreeing: $2.72 (Morningstar, Dec 9) vs $2.62 (StockTitan, Dec 9) vs $2.65 (Schwab intraday, Dec 10) vs $2.83 (stockanalysis via search, Dec 11) vs $2.56 (6ix, Dec 8) vs $2.55 (TradingView, flagged 'all-time low', Dec 8). Cluster is broadly consistent with the on-file $2.72 (Dec 10) but does not reconcile cleanly; no price confirmed for Dec 15-18."
+    {
+      "field": "price/marketCap",
+      "detail": "Snapshots range from $2.84 (undated) to $5.79 (Aug 2026) to $3.28 (Jan 2026); market cap $139.7M to $253.97M depending on date"
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move -38.5%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "pm",
@@ -661,12 +697,25 @@
       "from": "daily"
     }
   ],
-  "notes": "PM pass 2026-12-18: no new catalysts found dated 2026-12-16 through 2026-12-18 beyond the already-known Q4 2026 dividend payment (today) and Q1 2027 dividend declaration (Dec 14). Both dividends re-confirmed via a third-party dividend calendar (HL.co.uk), no new figures. Price remains unresolved beyond the Dec 8-11 noisy cluster above; genuinely no confirmed newer price or news.",
+  "notes": "Small-cap biofuels/specialty-chemicals producer; results volatile and heavily influenced by biodiesel blending economics and derivative/hedging gains and losses.",
   "lastPass": {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move -38.5%",
       "conflicts updated"
     ],
     "tradingDay": true

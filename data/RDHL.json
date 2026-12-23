@@ -8,32 +8,139 @@
   "addedOn": "2026-12-18",
   "addedReason": "rose ~25-31% on termination of equity-based financing facilities and an improved cash position",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T21:24:19.727Z",
+  "lastResearched": "2026-12-23T15:18:45.751Z",
   "fundamentals": {
     "cash": {
       "value": 10300000,
       "asOf": "2026-11-30",
-      "source": "Company disclosure (preliminary)"
+      "note": "preliminary cash figure; remaining equity financing facilities expected to terminate by 2026-12-17"
+    },
+    "marketCap": {
+      "value": 4000000,
+      "asOf": "2026-12-11",
+      "note": "estimate based on Sept. 2025 share count"
+    },
+    "float": {
+      "value": null
+    },
+    "sharesOutstanding": {
+      "value": null,
+      "note": "ADS structure (each ADS = 10,000 ordinary shares) plus heavy 2026 dilution (+97.35% YoY per one source) makes a current reliable figure unavailable; last specific count was 3,329,857 ADSs as of 2025-09-03"
+    },
+    "shortInterest": {
+      "value": null
+    },
+    "debt": {
+      "value": null
+    },
+    "pe": {
+      "trailing": null,
+      "forward": null,
+      "note": "negative earnings",
+      "asOf": "2026-12-11"
+    },
+    "eps": [],
+    "revenue": [
+      {
+        "period": "H1 2026",
+        "value": 0,
+        "yoy": -100
+      },
+      {
+        "period": "H1 2025",
+        "value": 300000
+      }
+    ],
+    "growth": {
+      "metric": "revenue YoY",
+      "period": "H1 2026",
+      "pct": -100
+    },
+    "nextEarnings": {
+      "date": null,
+      "confirmed": false,
+      "note": "one aggregator lists an estimated ~2027-04-28 date (unconfirmed); company's reporting calendar has been irregular"
     }
   },
   "price": {
-    "last": null,
-    "changePct": 28,
-    "asOf": "2026-12-18",
-    "note": "Range reported +25% to +31% in early trading across sources; no single confirmed figure"
+    "last": 0.4542,
+    "changePct": null,
+    "asOf": "2026-12-11"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "other",
+      "headline": "Terminated all remaining equity-based financing facilities",
+      "impact": "ends dilutive ATM/equity-line financing arrangements",
+      "source": ""
+    },
     {
       "date": "2026-12-18",
       "type": "other",
       "headline": "Terminated all remaining equity-based financing facilities and disclosed an improved preliminary cash position of ~$10.3M as of 2026-11-30 (vs. $5.3M as of 2026-06-30), reducing dilution overhang.",
       "impact": "+25% to +31% in early trading",
       "source": "https://finviz.com/news/430635/redhill-biopharma-terminates-all-current-equity-based-financing-facilities-reports-cash-of-approximately-103-million"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "other",
+      "headline": "H.C. Wainwright initiates coverage with Buy rating and $5 price target",
+      "impact": "Price target implies large upside from sub-$1 share price",
+      "source": "https://finviz.com/news/433130/redhill-biopharma-receives-5-price-target-and-buy-rating-from-wall-street-analyst-nasdaq-rdhl"
+    },
+    {
+      "date": "2026-11-23",
+      "type": "regulatory",
+      "headline": "Awarded 478-day U.S. patent term extension for Rebyota, extending protection to Nov. 30, 2036",
+      "impact": "Rebyota + Clenpiq had combined 2025 net sales of $37.5M",
+      "source": "https://finviz.com/news/426175/redhill-biopharma-strengthens-long-term-commercial-value-of-rebyota-with-16-month-us-patent-extension-through-november-2036"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "earnings",
+      "headline": "H1 2026 financial results: no revenue recognized (vs $0.3M in H1 2025), net loss widened to $6.1M; confirmed August 2026 sale of entire 70% THI/Talicia interest to Apotex",
+      "impact": "Loss of commercial Talicia revenue stream; cash position in focus",
+      "source": "https://s28.q4cdn.com/226515471/files/doc_news/RedHill-Biopharma-Announces-Operational-Highlights-and-First-Half-2026-Financial-Results-2026.pdf"
+    },
+    {
+      "date": "2026-06-09",
+      "type": "regulatory",
+      "headline": "FDA granted Rare Pediatric Disease Designation for opaganib in neuroblastoma",
+      "impact": "Potential future Priority Review Voucher and extended exclusivity if approved",
+      "source": "https://www.redhillbio.com/news/news-details/2026/RedHills-Opaganib-Receives-FDA-Rare-Pediatric-Disease-Designation-for-Neuroblastoma-in-Addition-to-Current-Orphan-Drug-Designation/default.aspx"
     }
   ],
-  "conflicts": [],
+  "conflicts": [
+    {
+      "field": "price/marketCap",
+      "detail": "price $0.4542 / mcap ~$4.0M (12/11) vs price $0.4510 / mcap $3.55M (12/1) vs mcap ~$4.2M (12/4)"
+    }
+  ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "pm",
@@ -47,15 +154,25 @@
       "from": "daily"
     }
   ],
-  "notes": "New stub added via closing-movers search. Cash figure established from the catalyst disclosure itself; other fundamentals not yet researched.",
+  "notes": "No reliable per-share EPS figures found (ADS:ordinary-share conversion and heavy dilution make this unusually hard to pin down). Treat all share-count and market-cap figures with caution.",
   "lastPass": {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "5 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
       "cash updated",
-      "move 28%"
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

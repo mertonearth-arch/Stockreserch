@@ -8,68 +8,56 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.911Z",
+  "lastResearched": "2026-12-23T15:18:45.775Z",
   "fundamentals": {
     "marketCap": {
-      "value": 28570000000,
-      "asOf": "2026-11-10",
-      "source": "Fox Business"
+      "value": 31560000000,
+      "asOf": "2026-12-10",
+      "source": "Investing.com"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 1945730000,
+      "asOf": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "source": null,
-      "note": "Implied ~2.176B from mkt cap/price, not independently sourced"
+      "value": 2197690000,
+      "asOf": null,
+      "note": "conflicts with 2.46B as of 2026-12-11"
     },
     "shortInterest": {
       "value": null,
-      "asOf": null,
-      "source": null
+      "asOf": "2026-11-30",
+      "note": "41.61M shares short, 1.8 days to cover; conflicts with 34.2M shares for 2026-11-13 settlement"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "debt": {
-      "value": null,
-      "asOf": null,
-      "note": "Utility with a known large debt load; a specific current figure not sourced this session"
+      "value": 57390000000,
+      "asOf": "2025-12-31",
+      "note": "up from $53.57B at 2024-12-31"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 10.6,
       "forward": null,
-      "note": "Q3 2026 GAAP diluted EPS was positive ($0.34), but trailing P/E not computed; company guides on non-GAAP core EPS rather than GAAP",
-      "asOf": "2026-11-10"
+      "note": "Positive earnings; trailing P/E varies by source (9.6-10.6x)",
+      "asOf": "2026-12-10"
     },
     "eps": [
       {
-        "period": "FY2025 (full year)",
-        "value": 1.18,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "FY2025 (full year)",
-        "value": 1.5,
-        "basis": "non-GAAP core"
-      },
-      {
-        "period": "FY2024 (full year)",
+        "period": "FY2024",
         "value": 1.15,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
       },
       {
-        "period": "FY2024 (full year)",
-        "value": 1.36,
-        "basis": "non-GAAP core"
+        "period": "FY2025",
+        "value": 1.18,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": 0.34,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
@@ -81,29 +69,39 @@
       {
         "period": "Q3 2026",
         "value": 6188000000,
-        "yoy": -1,
-        "note": "vs $6,250M in Q3 2025 (operating revenue)"
+        "yoy": -0.99
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -1,
-      "note": "unchanged"
+      "pct": -0.99
     },
     "nextEarnings": {
       "date": "2027-02-11",
-      "confirmed": false,
-      "note": "Analyst-consensus estimate; consistent with last year's pattern (FY2025 results reported 2026-02-12). Not company-confirmed."
+      "confirmed": false
     }
   },
   "price": {
-    "last": 14.38,
-    "changePct": null,
-    "asOf": "2026-12-14",
-    "source": "FinancialContent (delayed quote, 2:56pm EST, Dec 14 2026)"
+    "last": 14.43,
+    "changePct": 6.2,
+    "asOf": "2026-12-14"
   },
   "catalysts": [
+    {
+      "date": "2026-12-14",
+      "type": "other",
+      "headline": "PCG shares jump ~6.2%, best single-day gain in a year; specific triggering news not identified in sources",
+      "impact": "Sharp rally",
+      "source": "https://www.trefis.com/stock/pcg/articles/635006/what-moved-pg-e-pcg-stock/2026-12-15"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "other",
+      "headline": "PG&E Corporation declared its Q4 2026 regular cash dividend",
+      "impact": "routine dividend",
+      "source": ""
+    },
     {
       "date": "2026-12-11",
       "type": "dividend",
@@ -130,6 +128,13 @@
       "type": "operations",
       "headline": "PG&E announced it reached 1,500 miles of power-line undergrounding completed to date as part of its wildfire-safety program, including 325 miles completed in 2026",
       "source": "https://finviz.com/news/419374/pge-achieves-1500-mile-milestone-in-major-wildfire-safety-undergrounding-effort"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "earnings",
+      "headline": "PG&E Q3 2026: GAAP EPS $0.34 (down from $0.37), non-GAAP core EPS $0.41 (down from $0.50); reaffirms 2026/2027 guidance and $2B cut to 2027 capital plan",
+      "impact": "Earnings decline YoY but guidance reaffirmed",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001004980/000100498026000056/pge-q32026pressrelease.htm"
     },
     {
       "date": "2026-10-22",
@@ -281,15 +286,54 @@
       "type": "M&A talks",
       "headline": "PG&E and KKR enter exclusive talks on a Pacific Generation transaction",
       "impact": "unclear / potential capital-raising event"
+    },
+    {
+      "date": "2026-02-26",
+      "type": "regulatory",
+      "headline": "Federal judge gives preliminary approval to contested $100 million investor settlement over wildfire safety compliance suit",
+      "impact": "Reduces litigation overhang though some investors opposed the deal",
+      "source": "https://news.bloomberglaw.com/securities-law/pg-e-to-pay-100-million-to-end-investors-fire-prevention-suit"
     }
   ],
   "conflicts": [
-    "Q3 2026 consensus revenue estimate cited two ways: $6.59B (energynewsbeat) vs $6.82B (another outlet) — not reconciled.",
-    "Q3 2026 Wildfire Fund amortization expense rose from $86M to $141M per 10-Q commentary tied to a Southern California Edison disclosure about its own Wildfire Fund receivable — context only, not a standalone dated catalyst since the specific filing date was not captured."
+    {
+      "field": "price",
+      "detail": "Investing.com $14.33 (12/10) vs financialcontent $13.79 (12/11) vs $14.38 (+5.81%, 12/14) vs Trefis $14.43 (+6.2% close, 12/14)"
+    },
+    {
+      "field": "marketCap/sharesOutstanding",
+      "detail": "~$31.56B on ~2.20B shares vs ~$33.95B on 2.46B shares (12/11)"
+    },
+    {
+      "field": "float",
+      "detail": "~1.9457B vs ~2.19B (both undated)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "No PG&E-specific news dated after the existing 2026-12-11 dividend-declaration catalyst was found (checked specifically for 12-15/12-16 news; none surfaced). Backfilled FY2025/FY2024 annual EPS (context only). Price continues its post-crash recovery trend ($13.13 on 11-10 -> $14.28 on 12-09 -> $14.38 on 12-14) — organic movement, no reverse-split concern.",
+  "notes": "Wildfire liability reserve held at $1.325 billion, before available insurance/Wildfire Fund recovery. Not an ETF/warrant/unit; no evidence of recent reverse split.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -776,10 +820,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

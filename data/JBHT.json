@@ -4,62 +4,60 @@
   "sector": "Industrials (transportation & logistics)",
   "theme": "Transportation & Logistics",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.700Z",
+  "lastResearched": "2026-12-23T15:18:45.793Z",
   "fundamentals": {
     "marketCap": {
-      "value": 21170000000,
-      "asOf": "2026-11-06",
-      "source": "Fox Business quote page (at price $218.54)",
-      "note": "Stale relative to the 2026-12-04 price of $237.04"
+      "value": 22270000000,
+      "asOf": "2026-12-03",
+      "source": "Motley Fool"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "source": null,
-      "note": "Implied ~96.9M from Nov 6 market cap / price, a derived estimate not a sourced figure"
+      "value": 93910000,
+      "asOf": "2026 (recent)",
+      "source": "Yahoo Finance / Motley Fool (TipRanks and Google Finance show 94.3M)"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 3750000,
+      "asOf": "Q3 2026",
+      "source": "Motley Fool"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 1120000000,
+      "asOf": "Q3 2026",
+      "note": "Other sources show $1.15B (Q2 2026) and $1.4B (Jun 30 2026) - likely different definitions/dates",
+      "source": "Motley Fool"
     },
     "pe": {
-      "trailing": 31.93,
+      "trailing": 33.6,
       "forward": null,
-      "note": "Trailing P/E as reported by Fox Business as of 2026-11-06",
-      "asOf": "2026-11-06"
+      "note": "Trailing based on TTM EPS of $7.11",
+      "asOf": "2026-12-03"
     },
     "eps": [
       {
         "period": "FY2024",
-        "value": null,
-        "basis": null
+        "value": 5.56,
+        "basis": "GAAP"
       },
       {
         "period": "FY2025",
-        "value": null,
-        "basis": null
+        "value": 6.12,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": 1.82,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
       }
     ],
     "revenue": [
@@ -72,19 +70,17 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 20,
-      "note": "Revenue ex-fuel-surcharge grew 13% YoY in the same quarter"
+      "pct": 20
     },
     "nextEarnings": {
       "date": "2027-01-15",
-      "confirmed": true
+      "confirmed": false
     }
   },
   "price": {
-    "last": 227.08,
-    "changePct": -2.56,
-    "asOf": "2026-12-10",
-    "source": "aggregated delayed market-data quote, 2:38pm EST"
+    "last": 238.93,
+    "changePct": null,
+    "asOf": "2026-12-03"
   },
   "catalysts": [
     {
@@ -239,6 +235,13 @@
     {
       "date": "2026-10-15",
       "type": "earnings",
+      "headline": "Q3 2026 results: EPS $1.82 (beat $1.81 consensus, up 3.4% YoY); revenue ~$3.68B (+20% YoY, beat $3.59B consensus); intermodal loads +8%, intermodal revenue +20% to $1.83B; gross margin 14.3% vs 15.0% prior year",
+      "impact": "mixed",
+      "source": "https://talkbusiness.net/2026/10/j-b-hunt-third-quarter-earnings-rise-narrowly-revenue-up-20/"
+    },
+    {
+      "date": "2026-10-15",
+      "type": "earnings",
       "headline": "J.B. Hunt reports Q3 2026: diluted EPS $1.82 beats $1.81 est.; revenue $3.68B beats $3.59B est., +20% YoY (+13% ex-fuel surcharge); Intermodal revenue +20%, ICS +57%, Dedicated +11% (op income -22%)",
       "source": "https://www.freightwaves.com/news/first-look-j-b-hunt-q3-earnings"
     },
@@ -314,11 +317,39 @@
     }
   ],
   "conflicts": [
-    "Price snapshots conflict across dates: Fox Business $218.54/$21.17B cap (2026-11-06) vs financialcontent.com $237.04 (2026-12-04) vs Benzinga $217.90 (2026-11-20) vs Coinglass $288.30 (2026-07-24)"
+    {
+      "field": "price",
+      "detail": "$238.93 then $237.04 (Dec 3, 2026) vs $227.92 (Nov 25, 2026) vs older snapshots near $288 (mid-2026) appear stale."
+    },
+    {
+      "field": "debt",
+      "detail": "$1.12B (Q3 2026) vs $1.15B (Q2 2026) vs $1.4B (Jun 30 2026) - likely methodology/date differences."
+    }
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-02 catalyst found.",
+  "notes": "Stock down roughly 14% from mid-September 2026 highs through the October earnings date. 52-week range roughly $130-$300 depending on source.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -768,10 +799,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "SOLS",
-  "name": "Solstice Advanced Materials Inc.",
+  "name": "Solstice Advanced Materials, Inc.",
   "sector": "Materials",
   "theme": "Advanced Materials",
   "themeLabel": "established",
@@ -8,52 +8,54 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.915Z",
+  "lastResearched": "2026-12-23T15:18:45.782Z",
   "fundamentals": {
     "marketCap": {
-      "value": 10330000000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business"
+      "value": null,
+      "note": "No reliable December 2026 market cap found; using 158.8M shares at $67.95 implies roughly ~$10.8B but this is a derived estimate"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 158800000,
+      "asOf": "~2026-11"
     },
     "sharesOutstanding": {
-      "value": 158889436,
-      "source": "Fidelity / Fox Business"
+      "value": 158800000,
+      "asOf": "~2026-11"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 3,
+      "asOf": "~2026-11-mid",
+      "note": "4.7M shares short = 3.0% of shares out, 2.2 days to cover; conflicts with a July 2026 reading of 11.3M shares / 7.1%"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 534000000,
+      "asOf": "2025-12-31"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 2000000000,
+      "asOf": "2025-12-31",
+      "note": "total long-term debt"
     },
     "pe": {
-      "trailing": 49.31,
+      "trailing": null,
       "forward": null,
-      "asOf": "2026-10-23",
-      "note": "Fox Business trailing P/E; EPS basis $1.32; figure is ~7 weeks old"
+      "note": "Trailing/forward P/E not found; company guides FY2026 adjusted diluted EPS of $2.90-$2.95"
     },
     "eps": [
       {
+        "period": "Q4 2025",
+        "value": 0.26,
+        "basis": "GAAP (secondary source, unconfirmed)"
+      },
+      {
         "period": "Q3 2026",
         "value": 0.5,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": 0.8,
-        "basis": "adjusted (non-GAAP) diluted",
-        "note": "Beat ~$0.69-0.70 consensus."
+        "basis": "non-GAAP (adjusted)"
       }
     ],
     "revenue": [
@@ -64,23 +66,29 @@
       }
     ],
     "growth": {
-      "metric": "net sales YoY",
+      "metric": "revenue YoY",
       "period": "Q3 2026",
       "pct": 8
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "likely Feb 2027 based on typical cadence"
+      "note": "Q4 2026 report expected ~February 2027 based on prior-year pattern"
     }
   },
   "price": {
-    "last": 67.43,
+    "last": 67.95,
     "changePct": null,
-    "asOf": "2026-12-10",
-    "source": "WebSearch aggregator snippet, 'current price 67.43, as of last trade Dec 10, 2026, 4:00 PM ET' — supersedes the stale $62.73 (2026-11-25) figure on file"
+    "asOf": "2026-12-15"
   },
   "catalysts": [
+    {
+      "date": "2026-12-10",
+      "type": "other",
+      "headline": "Confirmed quarterly dividend payment date (today's date)",
+      "impact": "routine dividend",
+      "source": ""
+    },
     {
       "date": "2026-12-10",
       "type": "other",
@@ -133,6 +141,13 @@
       "type": "product milestone",
       "headline": "Announced a key development milestone for its next-generation foam blowing agent; plans to begin sampling with selected global customers in early 2027",
       "source": "https://finviz.com/news/419573/solstice-advanced-materials-reaches-key-development-milestone-for-next-generation-foam-blowing-agent"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Solstice Advanced Materials reports Q3 2026 results: net sales $1,046M, up 8% YoY, beats guidance; GAAP diluted EPS $0.50 (vs -$0.22 prior year); adjusted diluted EPS $0.80 (beat $0.69 consensus); raised FY2026 outlook to net sales $4,195M-$4,220M, adjusted EPS $2.90-$2.95; absorbed $57M of costs tied to the terminated Element Solutions merger; repurchased $100M / 1.7M shares",
+      "impact": "beat and raise",
+      "source": "https://www.sec.gov/Archives/edgar/data/0002064953/000206495326000098/exhibit991-earningsrelease.htm"
     },
     {
       "date": "2026-11-04",
@@ -261,6 +276,13 @@
     },
     {
       "date": "2026-08-27",
+      "type": "other",
+      "headline": "Solstice Advanced Materials and Element Solutions mutually terminate their ~$14.5 billion merger agreement; Solstice shares rose ~15% to ~$65 the next day; separately approved a $500M buyback authorization",
+      "impact": "major strategic reversal",
+      "source": "https://www.chemengonline.com/solstice-advanced-materials-and-element-solutions-mutually-terminate-merger-agreement/"
+    },
+    {
+      "date": "2026-08-27",
       "type": "M&A termination",
       "headline": "Element Solutions and Solstice Advanced Materials announced the mutual termination of their previously disclosed merger agreement",
       "source": "https://www.placera.se/pressmeddelanden/element-solutions-solstice-advanced-materials-announces-mutual-termination-of-merger-agreement-with-element-solutions-20260827"
@@ -320,11 +342,39 @@
     }
   ],
   "conflicts": [
-    "A second source states 'As of 15/12/2026, Solstice Advanced Materials (SOLS) is trading at a share price of 67.95 USD, previous close 67.95 USD' — but the same page self-reports 'Last Updated: 04/11/2026', an internally inconsistent timestamp. Reporting both the $67.43 (Dec 10, dated and internally consistent) and $67.95 (labeled Dec 15 but contradicted by its own 'last updated' field) readings; treat the $67.95/Dec 15 figure with caution."
+    {
+      "field": "price",
+      "detail": "$67.95 (12/15) vs $63.63 (11/25) vs $62.41 (8/6)"
+    },
+    {
+      "field": "shortInterest % of float",
+      "detail": "3.0% of shares outstanding (mid-November) vs 7.1%-7.99% (June-August 2026)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalysts found beyond what is already on file (Dec 3 buyback increase to $1.5B, Dec 10 routine $0.075 dividend payment). Price update ($67.43 as of Dec 10) is the one meaningful change this pass versus the stale $62.73/Nov 25 figure previously on file.",
+  "notes": "Spun off from Honeywell on 2025-10-30, so full standalone-share EPS history for FY2024/FY2025 is limited. Not an ETF/warrant/unit. No evidence of a reverse split.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -955,10 +1005,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

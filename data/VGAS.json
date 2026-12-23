@@ -8,76 +8,76 @@
   "addedOn": "2026-12-03",
   "addedReason": "premarket gap up (~150-219% reported across sources) on a one-time special cash dividend",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.916Z",
+  "lastResearched": "2026-12-23T15:18:45.784Z",
   "fundamentals": {
     "marketCap": {
-      "value": 65400000,
-      "asOf": "2026-12-09",
-      "note": "derived: 44.5M shares (2026-09-30) x $1.47 (2026-12-09); not directly sourced — see conflicts"
+      "value": 29660000,
+      "asOf": "2026 (undated snapshot citing Q2 2026 balance sheet)",
+      "source": "Motley Fool (fool.com/quote/NASDAQ/VGAS)"
     },
     "sharesOutstanding": {
       "value": 44500000,
       "asOf": "2026-09-30",
-      "source": "SEC 8-K, Q3 2026 exhibit 99.1",
-      "note": "unchanged"
+      "source": "Verde Clean Fuels Q3 2026 results release (Class A + Class C combined)"
     },
     "cash": {
       "value": 52600000,
       "asOf": "2026-09-30",
-      "note": "unchanged"
+      "source": "Verde Clean Fuels Q3 2026 earnings release"
     },
     "debt": {
       "value": 0,
       "asOf": "2026-09-30",
-      "note": "company stated it has no debt; unchanged"
+      "note": "Company stated no debt as of 9/30/2026",
+      "source": "Verde Clean Fuels Q3 2026 earnings release"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings; early-stage/development company",
-      "asOf": "2026-09-30"
+      "note": "negative earnings",
+      "asOf": "2026-11-09"
     },
     "growth": {
-      "metric": "net loss YoY (narrowing)",
-      "period": "Q3 2026 vs Q3 2025",
+      "metric": "Q3 net loss YoY (narrowing)",
+      "period": "Q3 2026",
       "pct": -13,
-      "note": "unchanged; pre-revenue company"
+      "note": "Net loss narrowed to $2.0M from $2.3M YoY; company does not disclose product revenue (pre-commercialization, evaluating strategic alternatives for its STG+ technology)."
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "FY2026 results likely ~March 2027; unchanged, not confirmed"
+      "note": "No confirmed date found; FY2026 annual results likely early-mid 2027 based on pattern"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "dual-class structure (Class A/Class C) complicates a simple float figure; not separately disclosed"
+      "value": 907453,
+      "asOf": "2025-09 (stale)",
+      "source": "stockanalysis.com"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 1.81,
+      "asOf": "2026-11-13",
+      "source": "chartmill.com (49.53K shares short, basis of % of float unclear)"
     },
     "eps": [
       {
         "period": "Q3 2025",
         "value": -0.06,
-        "basis": "GAAP, per diluted Class A share"
+        "basis": "GAAP",
+        "note": "diluted, Class A common stock"
       },
       {
         "period": "Q3 2026",
         "value": -0.04,
-        "basis": "GAAP, per diluted Class A share"
+        "basis": "GAAP",
+        "note": "diluted, Class A common stock"
       }
     ],
     "revenue": []
   },
   "price": {
-    "last": 1.47,
+    "last": 0.95,
     "changePct": null,
-    "asOf": "2026-12-09",
-    "source": "Yahoo Finance (via search snapshot)"
+    "asOf": "2026-11-19"
   },
   "catalysts": [
     {
@@ -86,14 +86,52 @@
       "headline": "Verde Clean Fuels board declared a one-time special cash dividend of $0.54/share on Class A common stock, funded by ~$11.9M distribution from its OpCo; record date 2026-12-14, payable 2026-12-18, ex-dividend expected 2026-12-21. Warrant exercise price adjusts from $11.50 to $11.46/share. Company says this is not part of a regular dividend policy.",
       "impact": "Premarket gap (reported ~150-219% depending on source) on thin volume",
       "source": "https://www.sec.gov/Archives/edgar/data/0001841425/000162828026076490/verde1201268kexhibit991.htm"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Verde Clean Fuels reports Q3 2026 results: net loss narrows to $2.0M ($0.04/sh) from $2.3M ($0.06/sh) YoY; cash $52.6M, no debt",
+      "impact": "Loss narrowing on cost-savings initiatives; company evaluating strategic alternatives",
+      "source": "https://www.morningstar.com/news/business-wire/20261109656199/verde-clean-fuels-inc-reports-q3-2026-results"
     }
   ],
   "conflicts": [
-    "Dividend declaration date: one source states the board declared the special dividend on 2026-11-30, while the company's own 8-K/press release is dated 2026-12-01; record date (2026-12-14), payable date (2026-12-18), and $0.54/share amount agree across all sources.",
-    "VGAS price is wildly inconsistent across sources this pass, plausibly due to due-bill/when-issued pricing confusion ahead of the 2026-12-21 ex-dividend date: $1.00 (Investing.com, 2026-12-02), $1.52 (6ix.com, after a reported 19% single-day drop, 2026-12-08), $1.47 (Yahoo Finance, 2026-12-09), ~$1.49 (unnamed aggregator, 2026-12-12), $2.85 (WallStreetZen, 2026-12-03/05). Used the Yahoo 2026-12-09 reading as the latest reasonably-attributable figure, but confidence is low."
+    {
+      "field": "price",
+      "detail": "Sources disagree and most are undated: ~$0.95 (FXEmpire, 2026-11-19), ~$1.10 (2026-09-24), ~$0.99 (undated), ~$1.405 with $56.13M market cap (undated)."
+    },
+    {
+      "field": "marketCap",
+      "detail": "$28.00M as of 2026-09-18 per one snapshot vs $29.66M (Motley Fool, undated/Q2 context) vs $56.13M (undated)."
+    },
+    {
+      "field": "sharesOutstanding/float",
+      "detail": "44.5M total shares (Class A+C) per company Q3 2026 release vs 22.05M 'shares outstanding' (Fool/stockanalysis, appears to be Class A only) vs float of 907,453 shares (stale, Sept 2025). These are not reconciled."
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -209,12 +247,25 @@
       "from": "daily"
     }
   ],
-  "notes": "Nothing materially new found beyond price noise. The special dividend already on file (record date 2026-12-14, payable 2026-12-18, ex-dividend 2026-12-21) remains on track per the same 8-K; no new catalysts, filings or fundamentals changes located.",
+  "notes": "No full prior-fiscal-year (FY2024/FY2025 annual) EPS figures were found in search results; only Q3 2025 vs Q3 2026 quarterly comparisons were available. No revenue figures disclosed for Q3 2026.",
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

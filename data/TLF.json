@@ -4,49 +4,57 @@
   "sector": "Consumer Discretionary",
   "theme": "Consumer Apparel & Retail",
   "themeLabel": "nano-cap",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover on a reported Q3 2026 turnaround to profitability",
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.733Z",
+  "lastResearched": "2026-12-23T15:18:45.797Z",
   "fundamentals": {
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "likely ~Feb-Mar 2027 (FY ends Dec 31); not confirmed"
+      "date": "2027-02-22",
+      "confirmed": false
     },
     "marketCap": {
-      "value": 18100000,
-      "asOf": "2026-12-01",
-      "source": "massive.com"
+      "value": 17860000,
+      "asOf": "2026-12-04"
     },
     "sharesOutstanding": {
-      "value": 8143569,
-      "source": "tipranks.com"
+      "value": 8072875,
+      "asOf": "2026-02-19",
+      "source": "FY2025 10-K cover page"
     },
     "shortInterest": {
-      "value": 0.04,
-      "asOf": "2026-11-13",
-      "source": "massive.com",
-      "note": "3,430 shares short, 1.0 days to cover; Fox Business lists short interest as N/A"
+      "value": null,
+      "note": "conflicting basis: 10,796 shares short (~0.13% of shares outstanding) vs ~2.1% of float with ~1.0 days to cover"
     },
     "cash": {
       "value": 5700000,
       "asOf": "2026-09-30",
-      "note": "Q3 2026 release (~2026-11-10); decline attributed to $6.0M Q1 2026 dividends, higher inventory purchases, a new POS system, and new stores in Waco TX and Charleston SC"
+      "note": "down from $16.1M at 2025-12-31 (driven by a $6.0M Q1 special dividend, inventory purchases, new POS system, store capex)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "EPS figures conflict by roughly an order of magnitude across sources, likely complicated by a one-time asset-sale gain — not computing P/E until a primary-source EPS is confirmed",
-      "asOf": null
+      "note": "Investing.com shows a negative TTM EPS of -$0.205 (making trailing P/E null per rule); FY2025 full-year GAAP EPS was positive at $1.10 (boosted by a one-time $16.2M gain on headquarters sale) and Q3 2026 was positive ($0.06)",
+      "asOf": "undated"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": null,
+        "period": "FY2024",
+        "value": 0.04,
         "basis": "GAAP",
-        "note": "company reported net income of $0.5M vs a net loss of $1.4M in Q3 2025; a confirmed per-share figure was not found"
+        "note": "company press release figure; a separate source reported $0.09 for the same period"
+      },
+      {
+        "period": "FY2025",
+        "value": 1.1,
+        "basis": "GAAP",
+        "note": "includes a one-time $16.2M gain on sale of headquarters; underlying operations posted an operating loss of $1.0M"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 0.06,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
@@ -62,22 +70,26 @@
       "pct": 7.3
     },
     "float": {
-      "value": 8060000,
-      "asOf": "2026-11-09",
-      "source": "foxbusiness.com"
+      "value": null,
+      "note": "estimates conflict widely (4.22M, 7.55M, 8.06M shares) with no reliable single figure or consistent date"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": null
     }
   },
   "price": {
-    "last": 2.2,
+    "last": 2.18,
     "changePct": null,
-    "asOf": "2026-12-01",
-    "source": "reused from file; no fresher confirmed price located"
+    "asOf": "2026-12-04"
   },
   "catalysts": [
+    {
+      "date": "2026-12-08",
+      "type": "other",
+      "headline": "Trade-press coverage reported conflicting Q3 figures",
+      "impact": "see conflicts",
+      "source": ""
+    },
     {
       "date": "2026-12-08",
       "type": "other",
@@ -98,6 +110,13 @@
       "headline": "Tandy Leather reported a sharp turnaround in third-quarter (2026) profitability, per aggregator coverage; specific figures not independently located this session (Q3 2025 a year earlier had shown a $1.4M net loss)",
       "impact": "+10.7% premarket",
       "source": "https://investing.com/news/stock-market-news/premarket-movers-coreweave-nvidia-rally-fossil-tandy-leather-jump-5018694"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $18.5M (+7.3% YoY, U.S. sales +8.6%); net income $0.5M / EPS $0.06, vs. a prior-year quarter most sources describe as a $1.4M net loss / -$0.17 EPS; gross margin rose to 62.4% from 58.9%; 102 stores operated, including a new Charleston, SC store opened in the quarter",
+      "impact": "return to profitability after prior-year loss; shares reported up as much as 14.9% on the news in one source",
+      "source": "https://finviz.com/news/420964/tandy-leather-factory-shares-rise-149-as-q3-revenue-grows-73-and-company-returns-to-profit"
     },
     {
       "date": "2026-11-10",
@@ -142,13 +161,45 @@
     }
   ],
   "conflicts": [
-    "Q3 2026 revenue: company release states $18.5M (+7.3% YoY) vs trade press reporting ~$18M, roughly flat (+1.5% YoY) — company figure treated as more reliable",
-    "EPS: Fool $0.02 (TTM) vs TipRanks $1.11 vs Yahoo AU $1.10 vs Google Finance -$0.28 vs Fox Business -$0.20 — recorded verbatim, not averaged or resolved",
-    "Market cap: massive.com $18.1M (2026-12-01) vs Motley Fool $17.86M (undated)",
-    "Shares outstanding: TipRanks 8,143,569 vs Fox Business 8.19M"
+    {
+      "field": "Q3 2025 (prior-year) comparison figures",
+      "detail": "Most coverage states a $1.4 million net loss (-$0.17/sh) for Q3 2025; a separate article describes the prior-year period as break-even; another earnings table lists prior-year actual EPS as -$0.07. Not reconciled."
+    },
+    {
+      "field": "FY2024 EPS",
+      "detail": "One source reported FY2024 EPS of $0.09; the company's own press release reportedly states $0.04"
+    },
+    {
+      "field": "price",
+      "detail": "$2.18 (12/4) vs $2.27 (10/23) vs $2.36 (mid-2026)"
+    },
+    {
+      "field": "trailing EPS/P/E",
+      "detail": "Investing.com's TTM EPS of -$0.205 conflicts with FY2025's reported +$1.10 GAAP EPS and Q3 2026's positive $0.06 EPS - likely reflects different trailing windows and the one-time nature of the FY2025 gain"
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -388,12 +439,24 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-08 catalyst found.",
+  "notes": "Operating company (leather craft retailer), not an ETF/warrant/unit. No reverse split found - share count stable (~8.07M-8.51M) across 2025-2026 filings.",
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

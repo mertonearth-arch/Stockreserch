@@ -8,56 +8,59 @@
   "addedOn": "2026-11-11",
   "addedReason": "up ~122.9% premarket on positive mid-stage DMD trial data",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.912Z",
+  "lastResearched": "2026-12-23T15:18:45.776Z",
   "fundamentals": {
     "marketCap": {
-      "value": 301300000,
-      "asOf": "2026-12-01",
-      "source": "computed: 69.26M shares (Fox Business) x $4.35 close; see conflicts for other source figures"
+      "value": 299000000,
+      "asOf": "2026-12-10"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "sharesOutstanding": {
-      "value": 69260000,
-      "source": "Fox Business (Oct 23, 2026 snapshot); Google Finance showed 69.17M (July)"
+      "value": 69300000,
+      "asOf": "2026-09-30",
+      "source": "Q3 2026 10-Q"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": "2026-11-13",
-      "source": "TipRanks: 3.93M shares short, 1.0 days to cover (percent of float not given)"
+      "value": 3930000,
+      "asOf": "2026-11-15"
     },
     "cash": {
       "value": 104800000,
-      "asOf": "2026-11-10",
-      "source": "Finviz headline referencing PepGen Q3 2026 results: 'PepGen Reports Phase 2 Myotonic Dystrophy Trial Results and $104.8 Million Cash Position' (https://finviz.com/news/420311/pepgen-reports-phase-2-myotonic-dystrophy-trial-results-and-1048-million-cash-position)",
-      "note": "Conflicts with on-file $148.46M (Yahoo Finance \"Total Cash mrq\", undated) — different bases/dates, not averaged"
+      "asOf": "2026-09-30",
+      "source": "Q3 2026 earnings release"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
       "note": "negative earnings",
-      "asOf": null
+      "asOf": "2026-09-30"
     },
     "eps": [
       {
-        "period": "most recent FY (unclear which FY)",
+        "period": "FY2024",
+        "value": -2.85,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
         "value": -2.12,
-        "basis": "GAAP",
-        "note": "TipRanks figure; Fox Business annual table showed -2.1234 which appears to match"
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.28,
+        "basis": "GAAP"
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
-      "pct": null,
-      "note": "clinical-stage, pre-revenue; no revenue growth metric available"
+      "metric": "FREEDOM2 Phase 2 (10 mg/kg cohort) mean splicing correction",
+      "period": "November 2026 data cut",
+      "pct": 46.5
     },
     "nextEarnings": {
       "date": null,
@@ -67,11 +70,17 @@
   },
   "price": {
     "last": 4.32,
-    "changePct": null,
-    "asOf": "2026-12-10",
-    "source": "Kalkine.com.au article (Dec 10, 2026) — conflicts with on-file $4.37 for same date/source Tickeron"
+    "changePct": 8.45,
+    "asOf": "2026-12-10"
   },
   "catalysts": [
+    {
+      "date": "2026-11-13",
+      "type": "offering",
+      "headline": "PepGen closed its previously announced $125M public offering",
+      "impact": "Dilutive financing event",
+      "source": "https://finviz.com/news/420311/pepgen-reports-phase-2-myotonic-dystrophy-trial-results-and-1048-million-cash-position"
+    },
     {
       "date": "2026-11-13",
       "type": "offering/dilution",
@@ -112,6 +121,13 @@
       "headline": "PepGen's lead candidate (PGN-EDO51, Duchenne muscular dystrophy program) reported to have achieved the highest splicing correction yet seen in its mid-stage trial, per aggregator coverage; underlying primary source (company release / trial data) not independently located this session.",
       "impact": "+122.9% premarket on ~29M shares",
       "source": "https://benzinga.com/trading-ideas/movers/26/11/63080101/why-sanmina-shares-are-trading-higher-by-around-19-here-are-20-stocks-moving-premarket"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "regulatory",
+      "headline": "PepGen reports Q3 2026 results (net loss $19.4M, EPS -$0.28) and topline FREEDOM2 Phase 2 10 mg/kg DM1 cohort data showing 46.5% mean splicing correction, favorable safety; cash $104.8M",
+      "impact": "Positive mid-stage data drove a ~71% one-month rally into mid-December",
+      "source": "https://finviz.com/news/420311/pepgen-reports-phase-2-myotonic-dystrophy-trial-results-and-1048-million-cash-position"
     },
     {
       "date": "2026-11-10",
@@ -162,12 +178,42 @@
     }
   ],
   "conflicts": [
-    "AAII (Dec 2, 2026) headline says stock down 12.53% but article body says up 0.45% month-to-date - already flagged on file, still unresolved.",
-    "Price Dec 10, 2026: $4.32 (Kalkine) vs $4.37 (Tickeron, already on file) — same date, two different closes, not resolved.",
-    "Cash: $104.8M (Q3 2026 earnings release, ~Nov 10 2026) vs $148.46M (Yahoo Finance, undated 'mrq') — different figures, bases unclear; not averaged."
+    {
+      "field": "price",
+      "detail": "$4.42 (12/2, +1.6%) vs ~$4.32 close (12/10, +71% over trailing month) vs +8.45% gain on 12/10 with no identified news driver (described as technical trading)"
+    },
+    {
+      "field": "cash runway guidance",
+      "detail": "Secondary source says $104.8M cash funds operations into 2028; company's Q2 2026 release had guided runway into Q4 2027/2H 2027"
+    },
+    {
+      "field": "marketCap",
+      "detail": "$301.98M (intraday) vs $350.46M (dated 11/12) on same page"
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 8.45%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -452,12 +498,25 @@
       "from": "daily"
     }
   ],
-  "notes": "Found a Q3 2026 earnings/Phase 2 data catalyst (2026-11-10) that was missing from the on-file catalyst list. No catalysts found after Nov 13. Could not obtain a Dec 16 price from any reachable source (WebFetch unavailable).",
+  "notes": "Not an ETF/warrant/unit. No evidence of reverse split.",
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move 8.45%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
