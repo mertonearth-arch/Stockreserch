@@ -301,13 +301,16 @@ lib/cadence.js          tier logic
 lib/market-calendar.js  NYSE trading calendar (holiday guard)
 ```
 
-Tests — run both after any change to the engine:
+Tests — run all three after any change to the engine or the dashboard:
 ```
 node lib/cadence.test.js
 node lib/market-calendar.test.js
+node lib/build.test.js
 ```
 GitHub also runs every `*.test.js` file on each push (`.github/workflows/test.yml`). A red
-run is an alarm, not a stop: the push has already landed.
+run is an alarm, not a stop: the push has already landed. `build.test.js` builds the page
+from the real data, so it can also turn red after a pass that only changed data, for example
+when a filing was saved as an object instead of text.
 
 Manual controls:
 ```
