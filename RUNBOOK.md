@@ -43,12 +43,14 @@ Goal: know what changed overnight. No deep research.
    empty; PM will fill them.
 4. For symbols **already tracked**: check for overnight news, a new SEC filing, or a gap.
    Update `price`, append any new dated catalyst, list any new filing in `pendingFilings`.
-5. Write the batch and record it:
+5. Write the batch, record it, build and test:
    ```
    node bin/research.js record runs/batch-am.json
    node bin/research.js build
+   node lib/build.test.js && node lib/cadence.test.js && node lib/market-calendar.test.js
    ```
-6. Publish the dashboard (see *Publishing* below).
+6. Publish the dashboard (see *Publishing* below), but only if every test passed. If one is
+   red, follow *When a test is red* instead.
 
 An AM pass never demotes anything — the engine enforces this. It only wakes names up.
 
@@ -83,12 +85,15 @@ Goal: the real research on everything that came due.
    - **Sector / theme** — the group this name trades with. Reuse existing theme strings
      exactly (check `node bin/research.js status`) so groups don't fragment into synonyms.
 4. Batch ~5 tickers per parallel search round; do not serialize one at a time.
-5. Record, build, publish:
+5. Record, build and test:
    ```
    node bin/research.js record runs/batch-pm.json
    node bin/research.js build
    node bin/research.js status
+   node lib/build.test.js && node lib/cadence.test.js && node lib/market-calendar.test.js
    ```
+6. Publish the dashboard (see *Publishing* below), but only if every test passed. If one is
+   red, follow *When a test is red* instead.
 
 ---
 
@@ -153,7 +158,8 @@ Field notes:
 - `growth.pct` is a percent number, and may be negative. The bar diverges from zero.
 - `themeLabel` is descriptive only: `hot sector`, `hype sector`, `story stock`,
   `established`, `nano-cap`. It is not a rating.
-- `pendingFilings` is *recent* filings — it is rewritten each pass, not appended.
+- `pendingFilings` is *recent* filings — it is rewritten each pass, not appended. Each entry is
+  plain text, as in the example. An object is printed on the page as `[object Object]`.
 - Re-sending a catalyst that is already on file is free; it dedupes on date + headline and
   correctly counts as "nothing new".
 
@@ -169,7 +175,7 @@ fresh and throwaway. The watchlist state lives in git, so the pass MUST bookend 
 git pull --rebase
 ```
 
-**Last thing, after `build` and after publishing:**
+**Last thing, after publishing, or after a red test stopped it:**
 ```
 git add -A
 git commit -m "PM pass YYYY-MM-DD: <n> names, <what moved tiers>"
@@ -238,7 +244,8 @@ whatever was actually used.
 The dashboard is one Artifact at a stable URL — the same link every day. The URL is stored
 in `ARTIFACT.md`.
 
-- Build first: `node bin/research.js build` writes `dashboard.html`.
+- Build first: `node bin/research.js build` writes `dashboard.html`. Then run the tests, as in
+  step 5 of both passes. **Never publish while a test is red.**
 - **From a cloud run, read the live artifact before publishing.** A fresh session has never
   viewed it, so the first publish is refused to stop it clobbering a newer version:
   ```
@@ -253,6 +260,26 @@ in `ARTIFACT.md`.
   from the live version — but the read is still required before the publish is accepted.
 - Title stays `Cadence Desk`. Favicon stays the same.
 - If `ARTIFACT.md` has no URL, publish fresh and write the returned URL into it.
+
+### When a test is red
+
+A crash in `build` counts as red, too.
+
+1. **Look for a wrong value in the data first.** The message usually names the ticker. A crash
+   names only the field, for example `rec.pendingFilings.map is not a function`: check that
+   field in every record this pass wrote, against the example under *Batch file format*.
+   Correct the value by hand in `data/TICKER.json`, then build and test again. Do not `record`
+   the batch a second time: every name in it would count as researched twice, and quiet names
+   would drop a tier too early.
+2. **If the data is right and a test is still red, the fault is in the code.** Go straight here
+   if the message names a ticker that starts with `TEST-`; the test makes those up. Do not
+   publish, and do not change the code or the tests to get to green. Put the last page back:
+   ```
+   git checkout -- dashboard.html
+   ```
+   Then commit and push the research as usual, because a skipped push loses it. Make the red
+   test the first line of the report, and send a PushNotification saying that the dashboard was
+   not updated and why.
 
 ---
 
@@ -301,16 +328,18 @@ lib/cadence.js          tier logic
 lib/market-calendar.js  NYSE trading calendar (holiday guard)
 ```
 
-Tests — run all three after any change to the engine or the dashboard:
+Tests — both passes run them before publishing. Run all three after any change to the engine
+or the dashboard, too:
 ```
 node lib/cadence.test.js
 node lib/market-calendar.test.js
 node lib/build.test.js
 ```
 GitHub also runs every `*.test.js` file on each push (`.github/workflows/test.yml`). A red
-run is an alarm, not a stop: the push has already landed. `build.test.js` builds the page
-from the real data, so it can also turn red after a pass that only changed data, for example
-when a filing was saved as an object instead of text.
+run there is an alarm, not a stop: the push has already landed. GitHub finds a new test file by
+itself; the passes only run the ones named in step 5, so add it there. `build.test.js` builds
+the page from the real data, so it can also turn red after a pass that only changed data, for
+example when a filing was saved as an object instead of text.
 
 Manual controls:
 ```
