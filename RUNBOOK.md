@@ -306,6 +306,8 @@ Tests — run both after any change to the engine:
 node lib/cadence.test.js
 node lib/market-calendar.test.js
 ```
+GitHub also runs every `*.test.js` file on each push (`.github/workflows/test.yml`). A red
+run is an alarm, not a stop: the push has already landed.
 
 Manual controls:
 ```
