@@ -1,0 +1,72 @@
+{
+  "note": "Input to the AI-loop panel. Facts are either live (read from fundamentals) or cited (must match a dated catalyst on file). See RUNBOOK.md, 'The AI loop'.",
+  "chain": ["MU", "NLST", "GLW", "LITE", "NVDA", "MRVL", "TER", "SANM", "GNRC", "CRWV", "ORCL", "IREN", "CIFR", "AKAM"],
+  "maxAgeDays": 120,
+  "outsideMoney": {
+    "ticker": "ORCL", "date": "2026-10-18", "match": "FY2026 capex rose to $55.7B",
+    "capex": 55.7, "shortfall": 23.7,
+    "text": "Oracle spent $55.7B on capex in FY2026 with free cash flow of negative $23.7B"
+  },
+  "contradictions": [
+    {
+      "id": "promise",
+      "name": "Promised and earned",
+      "thesis": { "label": "The orders are signed", "facts": [
+        { "ticker": "ORCL", "date": "2026-12-14", "match": "RPO $638B", "text": "Oracle holds $638B of contracted future revenue" },
+        { "ticker": "CRWV", "date": "2026-11-10", "match": "backlog $132.5B", "text": "CoreWeave's backlog stands at $132.5B" }
+      ] },
+      "antithesis": { "label": "The customer has not earned the money yet", "facts": [
+        { "ticker": "ORCL", "date": "2026-12-04", "match": "20% below internal target", "text": "OpenAI's revenue run-rate reported about 20% below its internal target" },
+        { "ticker": "IREN", "date": "2026-12-11", "match": "roughly flat near $50 billion", "text": "OpenAI's annualized revenue reported roughly flat near $50 billion" }
+      ] }
+    },
+    {
+      "id": "burn",
+      "name": "Growing and bleeding",
+      "thesis": { "label": "The faster it grows", "facts": [
+        { "ticker": "CRWV", "live": "growth", "over": 0, "text": "CoreWeave revenue {pct} YoY" },
+        { "ticker": "ORCL", "live": "growth", "over": 0, "text": "Oracle revenue {pct} YoY" }
+      ] },
+      "antithesis": { "label": "The more it costs to stand still", "facts": [
+        { "ticker": "CRWV", "date": "2026-11-10", "match": "net loss widens to $709M from $110M", "text": "CoreWeave's quarterly net loss widened to $709M from $110M" },
+        { "ticker": "ORCL", "date": "2026-12-14", "match": "free cash flow -$24.4B", "text": "Oracle's free cash flow came in at -$24.4B" }
+      ] }
+    },
+    {
+      "id": "scarcity",
+      "name": "Abundant and scarce",
+      "thesis": { "label": "Compute is meant to become plentiful", "facts": [
+        { "ticker": "NVDA", "date": "2026-11-17", "match": "guided Q4 FY2027 revenue to $130.0B", "text": "NVIDIA guides the next quarter to $130.0B of revenue" },
+        { "ticker": "SANM", "date": "2026-11-10", "match": "+179% YoY to $2.37B", "text": "Sanmina's cloud and AI infrastructure revenue +179% to $2.37B" }
+      ] },
+      "antithesis": { "label": "What it is made of keeps getting dearer", "facts": [
+        { "ticker": "MU", "date": "2026-12-17", "match": "gross margin ~87%", "text": "Micron's gross margin on memory reaches about 87%" },
+        { "ticker": "GNRC", "date": "2026-10-28", "match": "45-50 weeks", "text": "Lead times for data-center generators run 45-50 weeks" }
+      ] }
+    },
+    {
+      "id": "ground",
+      "name": "Granted and refused",
+      "thesis": { "label": "The grid says yes", "facts": [
+        { "ticker": "CIFR", "date": "2026-09-16", "match": "conditional 3.2 GW", "text": "Texas grid operator grants Cipher a conditional 3.2 GW" },
+        { "ticker": "CRWV", "date": "2026-11-10", "match": ">1.85GW of active power", "text": "CoreWeave still expects more than 1.85GW of active power by year-end" }
+      ] },
+      "antithesis": { "label": "Politics says no", "facts": [
+        { "ticker": "CIFR", "date": "2026-11-04", "match": "moratorium on new data-center permitting", "text": "Texas elects a governor who ran on a moratorium on new data-center permitting" },
+        { "ticker": "NVDA", "date": "2026-11-16", "match": "New U.S. export rule", "text": "New U.S. rule bars advanced chips from foreign data centers serving Chinese customers" }
+      ] }
+    },
+    {
+      "id": "faith",
+      "name": "Record and retreat",
+      "thesis": { "label": "The best numbers on file", "facts": [
+        { "ticker": "MU", "date": "2026-12-17", "match": "+366% YoY", "text": "Micron reports a record quarter, revenue +366% YoY" },
+        { "ticker": "NVDA", "live": "growth", "over": 0, "text": "NVIDIA revenue {pct} YoY" }
+      ] },
+      "antithesis": { "label": "The price falls anyway", "facts": [
+        { "ticker": "MU", "date": "2026-12-18", "match": "Shares declined intraday", "disputes": "price", "text": "Micron trades 5% to 10% lower intraday the next session, no confirmed close" },
+        { "ticker": "NVDA", "date": "2026-12-14", "match": "lowest close since May 2025", "disputes": "price", "text": "NVIDIA closes at $123.62, lowest since May 2025" }
+      ] }
+    }
+  ]
+}

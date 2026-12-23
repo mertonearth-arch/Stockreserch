@@ -7,6 +7,7 @@
 //   node bin/research.js record <batch.json>
 //   node bin/research.js build
 //   node bin/research.js status
+//   node bin/research.js simulate [--phi 0.95] [--resolve 0.25] [--runs 1000] [--page out.html]
 //
 // The split is deliberate: `due` and `record` are the only two touchpoints a
 // research pass needs. Everything about WHICH names get worked and how often
@@ -178,6 +179,7 @@ function cmdBuild() {
     records: S.allTickers(),
     sectors: S.loadSectors(),
     watchlist: S.loadWatchlist(),
+    aiChain: S.loadAiChain(),
     // Only date-stamped run logs — the raw batch-*.json inputs live here too.
     runs: fs.existsSync(S.P.runs)
       ? fs.readdirSync(S.P.runs).filter((f) => /^\d{4}-\d{2}-\d{2}-\w+\.json$/.test(f)).sort().reverse().slice(0, 10)
@@ -188,9 +190,50 @@ function cmdBuild() {
   console.log('wrote ' + S.P.dashboard + ' (' + (out.length / 1024).toFixed(1) + ' KB)');
 }
 
-const commands = { due: cmdDue, add: cmdAdd, record: cmdRecord, status: cmdStatus, build: cmdBuild };
+// --- simulate ---------------------------------------------------------------
+// The AI loop as a what-if model. Reads the records, writes nothing back to them.
+function cmdSimulate() {
+  const AI = require('../lib/ai-panel');
+  const M = require('../lib/singularity');
+  const config = S.loadAiChain();
+  if (!config) { console.error('no ai-chain.json'); process.exit(1); }
+  const records = S.allTickers();
+
+  const page = flag('page', null);
+  if (page) {
+    fs.writeFileSync(page, require('../lib/build').renderAiPage({ records: records, aiChain: config }), 'utf8');
+    console.log('wrote ' + page);
+    return;
+  }
+
+  const phi = Number(flag('phi', AI.START.phi));
+  const resolve = Number(flag('resolve', AI.START.resolve));
+  const runs = Number(flag('runs', 1000));
+  if (!(phi >= 0) || !(resolve >= 0 && resolve <= 1) || !(runs >= 1)) {
+    console.error('usage: research.js simulate [--phi 0.2-1.2] [--resolve 0-1] [--runs n]');
+    process.exit(1);
+  }
+  const { read, opts } = AI.prepare(records, config, C.iso(new Date()));
+  read.problems.forEach((p) => console.warn('ai-chain: ' + p));
+  const e = M.ensemble(Object.assign({ phi: phi, resolve: resolve }, opts), runs);
+  const pct = (x) => (100 * x).toFixed(0).padStart(4) + '%';
+
+  console.log('WHAT-IF MODEL, NOT A FORECAST');
+  console.log('observed: chain growth +' + opts.anchor.growthPct + '%/yr, ' + pct(opts.anchor.outsideShare).trim() + ' of capex from outside');
+  console.log('dials:    phi ' + phi + ', ' + pct(resolve).trim() + ' of breaks resolved, ' + e.n + ' histories\n');
+  const label = { horizon: 'pass the horizon', faster: 'still speeding up', slower: 'slower than today', broken: 'less compute than today' };
+  M.OUTCOMES.forEach((o) => console.log(pct(e.shares[o]) + '  ' + label[o]));
+  console.log('\nmedian year of crossing: ' + (e.medianHorizon === null ? 'none cross' : e.medianHorizon.toFixed(1)) +
+    '   without contradictions: ' + (e.bare.outcome === 'horizon' ? e.bare.t.toFixed(1) : 'does not cross'));
+  console.log('median breaks per history: ' + e.medianBreaks + '\n');
+  const without = M.knockout(Object.assign({ phi: phi, resolve: resolve }, opts), runs);
+  read.items.forEach((i) => console.log('  ' + i.name.padEnd(24) + (i.open ? 'open ' : 'slack') +
+    '  first to break ' + pct(e.firstBreak[i.id]) + '   without it ' + pct(without[i.id].horizon) + ' pass'));
+}
+
+const commands = { due: cmdDue, add: cmdAdd, record: cmdRecord, status: cmdStatus, build: cmdBuild, simulate: cmdSimulate };
 if (!commands[cmd]) {
-  console.error('usage: research.js <due|add|record|build|status> [options]');
+  console.error('usage: research.js <due|add|record|build|status|simulate> [options]');
   process.exit(1);
 }
 commands[cmd]();

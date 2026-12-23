@@ -288,23 +288,59 @@ same protection applies.
 
 ---
 
+## The AI loop
+
+The dashboard panel "The AI loop and its contradictions" has two halves. Keep them apart:
+
+- **The contradictions are facts.** `ai-chain.json` lists five, each with two sides that are
+  both true at once. Every side rests on facts from `data/`, either `live` (revenue growth,
+  re-read at every build) or cited (`date` plus `match`, a phrase from the headline of a
+  catalyst on file).
+- **The simulation is a what-if model, not a forecast.** `lib/singularity.js` takes two observed
+  numbers, the chain's median revenue growth and the share of capex paid with outside money.
+  Everything else is an assumption, listed in `ASSUME` and shown in the panel. It writes nothing
+  back and must never influence a tier, a cadence or a research note. Do not quote its output
+  as research.
+
+The build enforces the desk's own rule: a cited fact is dropped, with an `ai-chain:` warning, if
+its catalyst is not on file or if any figure in its text is missing from that catalyst. A fact
+lapses after `maxAgeDays`, and a contradiction with no standing fact on one side shows as slack.
+
+**Upkeep, PM pass only.** After `record`, when a newer catalyst says the same thing with fresher
+figures, point the fact at it: change `date`, `match` and `text` together. Leave a lapsed fact
+alone if nothing newer supports it, because slack is a finding. Never word a fact to go beyond
+its catalyst. If the sources conflict on it, set `disputes` to a word from the conflict's field.
+
+```
+node bin/research.js simulate --phi 0.95 --resolve 0.25   # the numbers, in the terminal
+node bin/research.js simulate --page loop.html            # the panel on a page of its own
+```
+
+---
+
 ## Files
 
 ```
 watchlist.json      roll-up index: ticker -> tier, theme, last pass
 sectors.json        per-theme count history, for the week-over-week deltas
+ai-chain.json       the AI chain and its five contradictions (see "The AI loop")
 data/TICKER.json    the full record per name (fundamentals, catalysts, pass history)
 runs/YYYY-MM-DD-*.json   what each pass did
 dashboard.html      generated; never hand-edit
 ARTIFACT.md         the published URL to redeploy to
 lib/cadence.js          tier logic
 lib/market-calendar.js  NYSE trading calendar (holiday guard)
+lib/contradictions.js   checks ai-chain.json against the records
+lib/singularity.js      the what-if model; the page runs this same file
+lib/ai-panel.js         the panel, with its browser half in ai-panel.client.js
 ```
 
-Tests — run both after any change to the engine:
+Tests — run all of them after any change to the engine:
 ```
 node lib/cadence.test.js
 node lib/market-calendar.test.js
+node lib/contradictions.test.js
+node lib/singularity.test.js
 ```
 
 Manual controls:
