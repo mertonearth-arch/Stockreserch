@@ -1,6 +1,8 @@
 # Cadence Desk — run procedure
 
 This file is the whole job. A scheduled session starts cold, reads this, and executes it.
+If the prompt that started the session describes a step of the pass differently, the step here
+is the one that applies.
 Working directory: `C:\Users\merto\code\stock-research`
 
 There are two passes a weekday. **AM is cheap and narrow. PM is the real research.**
@@ -43,12 +45,14 @@ Goal: know what changed overnight. No deep research.
    empty; PM will fill them.
 4. For symbols **already tracked**: check for overnight news, a new SEC filing, or a gap.
    Update `price`, append any new dated catalyst, list any new filing in `pendingFilings`.
-5. Write the batch and record it:
+5. Write the batch, record it, build and test:
    ```
    node bin/research.js record runs/batch-am.json
    node bin/research.js build
+   node lib/build.test.js && node lib/cadence.test.js && node lib/market-calendar.test.js
    ```
-6. Publish the dashboard (see *Publishing* below).
+6. Publish the dashboard (see *Publishing* below), but only if every test passed. If one is
+   red, follow *When a test is red* instead.
 
 An AM pass never demotes anything — the engine enforces this. It only wakes names up.
 
@@ -75,20 +79,33 @@ Goal: the real research on everything that came due.
      default; if the company does not report revenue, use whatever it *does* disclose
      (margin, cash burn, production, treasury holdings, subscriber count) and name that
      metric. Pre-revenue names get `pct: null` and a note.
-   - **Catalysts** — dated headlines for the last ~6 months: earnings prints with the actual
-     figures, contracts, FDA/regulatory events, guidance changes, offerings and dilution
-     events, index adds, halts. Newest first. Include a source URL where you have one.
+   - **Catalysts** — dated headlines: earnings prints with the actual figures, contracts,
+     FDA/regulatory events, guidance changes, offerings and dilution events, index adds,
+     halts. Newest first. Include a source URL where you have one. Go back ~6 months for a
+     new name. For a name on file, only what is **not on file yet** (step 4).
    - **Next earnings date** — and whether it is confirmed or estimated.
    - **Float, shares outstanding, short interest, cash, debt** where published.
    - **Sector / theme** — the group this name trades with. Reuse existing theme strings
      exactly (check `node bin/research.js status`) so groups don't fragment into synonyms.
-4. Batch ~5 tickers per parallel search round; do not serialize one at a time.
-5. Record, build, publish:
+4. Batch ~5 tickers per parallel search round; do not serialize one at a time. For a name on
+   file, start from its `data/TICKER.json` and tell whoever searches what is there: the date of
+   the last full pass, the newest catalysts, the price and its date, the note. Ask what has
+   happened **since**. Asked for six months, they return the same old events in new words.
+   Then check every answer against the file before writing the batch:
+   - **Never write over a newer figure with an older one.** If nothing newer turned up, leave the
+     field out and it keeps its value. The engine guards only the price this way.
+   - **Replace `notes`, or send a notification, only if the text agrees with the newest catalysts
+     on file.** On 2026-12-23 a pass reported that Nvidia's CEO had resigned, when the file
+     already said that he was back.
+5. Record, build and test:
    ```
    node bin/research.js record runs/batch-pm.json
    node bin/research.js build
    node bin/research.js status
+   node lib/build.test.js && node lib/cadence.test.js && node lib/market-calendar.test.js
    ```
+6. Publish the dashboard (see *Publishing* below), but only if every test passed. If one is
+   red, follow *When a test is red* instead.
 
 ---
 
@@ -116,7 +133,7 @@ established — an omitted field keeps its previous value, an explicit `null` re
         "marketCap": { "value": 412000000, "asOf": "2026-08-31", "source": "stockanalysis" },
         "float": { "value": 18400000, "asOf": "2026-08-31" },
         "sharesOutstanding": { "value": 33100000 },
-        "shortInterest": { "value": 22.4, "asOf": "2026-08-15" },
+        "shortInterest": { "value": 22.4, "asOf": "2026-08-15", "note": "% of float" },
         "cash": { "value": 61000000, "asOf": "2026-06-30" },
         "debt": { "value": 0, "asOf": "2026-06-30" },
         "pe": { "trailing": null, "forward": 28.4, "note": "negative trailing earnings", "asOf": "2026-08-31" },
@@ -153,9 +170,15 @@ Field notes:
 - `growth.pct` is a percent number, and may be negative. The bar diverges from zero.
 - `themeLabel` is descriptive only: `hot sector`, `hype sector`, `story stock`,
   `established`, `nano-cap`. It is not a rating.
-- `pendingFilings` is *recent* filings — it is rewritten each pass, not appended.
-- Re-sending a catalyst that is already on file is free; it dedupes on date + headline and
-  correctly counts as "nothing new".
+- `pendingFilings` is *recent* filings — it is rewritten each pass, not appended. Each entry is
+  plain text, as in the example. An object is printed on the page as `[object Object]`.
+- `shortInterest.value` is a **percentage**, never a number of shares: the page prints `%` after
+  it. Say in the note whether it is of float or of shares outstanding. If only a share count was
+  published, write `"value": null` and put the count and its date in the note. Do not work out
+  the percentage yourself.
+- `price.asOf` is the day the price is from, not the day of the pass. The page shows it.
+- Leave out catalysts that are already on file. Only an exact copy of date and headline is
+  recognized. A reworded one does not count as new, but it ends up on the page twice.
 
 ---
 
@@ -169,7 +192,7 @@ fresh and throwaway. The watchlist state lives in git, so the pass MUST bookend 
 git pull --rebase
 ```
 
-**Last thing, after `build` and after publishing:**
+**Last thing, after publishing, or after a red test stopped it:**
 ```
 git add -A
 git commit -m "PM pass YYYY-MM-DD: <n> names, <what moved tiers>"
@@ -238,7 +261,8 @@ whatever was actually used.
 The dashboard is one Artifact at a stable URL — the same link every day. The URL is stored
 in `ARTIFACT.md`.
 
-- Build first: `node bin/research.js build` writes `dashboard.html`.
+- Build first: `node bin/research.js build` writes `dashboard.html`. Then run the tests, as in
+  step 5 of both passes. **Never publish while a test is red.**
 - **From a cloud run, read the live artifact before publishing.** A fresh session has never
   viewed it, so the first publish is refused to stop it clobbering a newer version:
   ```
@@ -253,6 +277,28 @@ in `ARTIFACT.md`.
   from the live version — but the read is still required before the publish is accepted.
 - Title stays `Cadence Desk`. Favicon stays the same.
 - If `ARTIFACT.md` has no URL, publish fresh and write the returned URL into it.
+
+### When a test is red
+
+A crash in `build` counts as red, too.
+
+1. **Look for a wrong value in the data first.** The message usually names the ticker. A crash
+   names only the field, for example `rec.pendingFilings.map is not a function`: check that
+   field in every record this pass wrote, against the example under *Batch file format*.
+   An impossible figure looks like `NVDA shortInterest: 333700000`: find the right one, or write
+   `null` and say why in the note.
+   Correct the value by hand in `data/TICKER.json`, then build and test again. Do not `record`
+   the batch a second time: every name in it would count as researched twice, and quiet names
+   would drop a tier too early.
+2. **If the data is right and a test is still red, the fault is in the code.** Go straight here
+   if the message names a ticker that starts with `TEST-`; the test makes those up. Do not
+   publish, and do not change the code or the tests to get to green. Put the last page back:
+   ```
+   git checkout -- dashboard.html
+   ```
+   Then commit and push the research as usual, because a skipped push loses it. Make the red
+   test the first line of the report, and send a PushNotification saying that the dashboard was
+   not updated and why.
 
 ---
 
@@ -270,9 +316,18 @@ new dated catalyst · earnings within 14 days · session move ≥ 8% · RVOL ≥
 appearance on the movers list · a material filing (S-1, S-3, 424B, 8-K, ATM,
 registered direct, 13D/G) · `"pin": true` set by hand on the record.
 
-"Quiet" is computed from the diff, never asserted. A pass is quiet only when no catalyst,
-no fundamentals field, no filing and no qualifying price move changed. So an honest
-"I researched it and found nothing" is what eases the cadence — which is the point.
+"Quiet" is computed, never asserted. A pass is quiet when it brings nothing **dated since the
+name's last full pass**: no catalyst, no filing, no session move ≥ 8% and no RVOL ≥ 3x. A
+catalyst from the last 14 days also counts if nothing is on file within a day of it, because
+then earlier passes missed it. On a first look everything counts. So an honest "I researched it
+and found nothing" is what eases the cadence — which is the point.
+
+These are saved but do not count:
+- Old events in new words. Until 2026-12-23 they did, and all 42 weekly checks sent the name
+  back to `daily`.
+- Changed fundamentals and reworded conflicts. If a changed figure is news, add the dated
+  catalyst that goes with it.
+- Catalysts that are still ahead. They wake the name when their day comes.
 
 ### Days with no session
 
@@ -301,11 +356,18 @@ lib/cadence.js          tier logic
 lib/market-calendar.js  NYSE trading calendar (holiday guard)
 ```
 
-Tests — run both after any change to the engine:
+Tests — both passes run them before publishing. Run all three after any change to the engine
+or the dashboard, too:
 ```
 node lib/cadence.test.js
 node lib/market-calendar.test.js
+node lib/build.test.js
 ```
+GitHub also runs every `*.test.js` file on each push (`.github/workflows/test.yml`). A red
+run there is an alarm, not a stop: the push has already landed. GitHub finds a new test file by
+itself; the passes only run the ones named in step 5, so add it there. `build.test.js` builds
+the page from the real data, so it can also turn red after a pass that only changed data, for
+example when a filing was saved as an object instead of text, or a figure is impossible.
 
 Manual controls:
 ```
