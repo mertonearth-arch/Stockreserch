@@ -8,69 +8,65 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.900Z",
+  "lastResearched": "2026-12-23T15:18:45.757Z",
   "fundamentals": {
     "marketCap": {
-      "value": 48270000,
-      "asOf": "2026-10-26",
-      "source": "Google Finance/aggregator snapshot; conflicts with a $53.23M same-period figure (stockanalysis.com) — see conflicts"
+      "value": null,
+      "note": "Not published by any source found; share-count conflicts make a reliable calculation unsafe"
     },
     "float": {
-      "value": 17100000,
-      "asOf": "2026-10-26",
-      "source": "Fox Business (Public Float)"
+      "value": null,
+      "note": "Conflicting figures: 12.57M vs 17.10M vs 44.412M, undated, cannot reconcile"
     },
     "sharesOutstanding": {
-      "value": 62970000,
-      "source": "Fox Business"
+      "value": 56520000,
+      "asOf": "unspecified",
+      "note": "Conflicts with 62,974,309 reported elsewhere"
     },
     "shortInterest": {
-      "value": 6.13,
-      "asOf": "2026-10-27",
-      "source": "Equibles (6.13% of float, 1.7 days to cover); conflicts with a separate 3.5M-shares/1.0-day figure as of 2026-09-30 — see conflicts"
+      "value": null,
+      "asOf": "2026-11-13",
+      "note": "3.61M shares short, 11.7 days to cover; conflicts with 3.9M shares/6.1% of float (10/27) and 2.06M shares/10.94% of float (undated)"
     },
     "cash": {
-      "value": 19500000,
-      "asOf": "2026-09-30"
+      "value": 19493000,
+      "asOf": "2026-09-30",
+      "note": "Company flagged substantial doubt about going concern; conflicts with aggregator figures of $46.03M and ~$38.3M net cash (both undated); company-reported figure treated as primary"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 693000,
+      "asOf": "unspecified"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Clinical-stage biotech, net loss — negative earnings, no meaningful P/E",
-      "asOf": "2026-09-30"
+      "note": "negative earnings",
+      "asOf": "2026-11-20"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": null,
-        "basis": "not established this pass"
-      },
-      {
-        "period": "FY2025",
-        "value": null,
-        "basis": "not established this pass"
+        "period": "Q1 2026",
+        "value": -0.34,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
-        "value": null,
-        "basis": "not established — Q3 2026 release found but per-share figure not captured in available search snippets"
+        "value": -0.26,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 2026",
-        "value": null,
-        "yoy": null
+        "period": "FY2025",
+        "value": 64000,
+        "yoy": -99.75
       }
     ],
     "growth": {
-      "metric": "no commercial product revenue (clinical-stage)",
-      "period": "Q3 2026",
-      "pct": null
+      "metric": "revenue YoY",
+      "period": "FY2025",
+      "pct": -99.75,
+      "note": "FY2025 revenue fell to $0.064M from $26.03M in FY2024 (a one-time licensing/collaboration payment did not recur); company is pre-commercial"
     },
     "nextEarnings": {
       "date": null,
@@ -78,12 +74,18 @@
     }
   },
   "price": {
-    "last": 0.53,
+    "last": 0.6013,
     "changePct": null,
-    "asOf": "2026-12-10",
-    "source": "Fool.com quote page (last close)"
+    "asOf": "2026-11-20"
   },
   "catalysts": [
+    {
+      "date": "2026-11-06",
+      "type": "other",
+      "headline": "Connect Biopharma shares rose ~24.6% to $1.235 at one point following positive Phase 2 data",
+      "impact": "positive",
+      "source": "https://www.rttnews.com/companies/44956/connect-biopharma-holdings-ltd-cntb"
+    },
     {
       "date": "2026-11-06",
       "type": "clinical trial",
@@ -105,6 +107,13 @@
       "impact": null,
       "source": "https://www.fiercebiotech.com/biotech/connects-dupixent-rival-reduces-copd-attacks-85-misses-secondary-goal",
       "note": "Exact release date not independently pinned down (reported via secondary coverage, not the primary press release); 'early October 2026' is the best-supported window"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "regulatory",
+      "headline": "CNTB +24.57% to $1.235 on positive Phase 2 rademikibart data as add-on treatment for acute COPD exacerbations (type 2 inflammation)",
+      "impact": "Large single-day stock gain tied to stated clinical catalyst",
+      "source": "https://www.rttnews.com/companies/44956/connect-biopharma-holdings-ltd-cntb"
     },
     {
       "date": "2026-09-16",
@@ -132,6 +141,13 @@
       "type": "clinical",
       "headline": "Lead candidate rademikibart failed to meet the primary endpoint in a Phase 2 asthma trial; the company's own release emphasized positive secondary findings (66% reduction in treatment failure, FEV1 improvement), but the stock reaction indicates the primary-endpoint miss dominated investor reaction",
       "impact": "-26% to -40% premarket (day range $0.91-$1.82 per one source)"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "earnings",
+      "headline": "Connect Biopharma Q2 2026 EPS beat estimate by $1.89",
+      "impact": "Earnings beat",
+      "source": "https://www.streetinsider.com/entities/Mark+Zuckerberg/cntb"
     },
     {
       "date": "2026-06-17",
@@ -167,13 +183,43 @@
     }
   ],
   "conflicts": [
-    "Fool.com shows a 2026-12-10 close of $0.53 alongside a same-day intraday range of $0.44-$0.56 and a separately quoted $0.44 figure whose timestamp is unclear. Prior value on file was $0.60 as of 2026-11-20.",
-    "Fool.com's same quote page also shows a current/intraday price of $0.44, down 16.81% on the day, with no clear date attached — may be a more recent session than the $0.53 Dec 10 close, or a scraping artifact. Both readings noted; not used to overwrite the dated $0.53 figure.",
-    "A separate Yahoo Finance snapshot (undated) shows 'Previous close 1.52', inconsistent with every other reading in the $0.44-$1.24 range over the last two months — almost certainly stale/mis-cached, noted but not used."
+    {
+      "field": "share price",
+      "detail": "$1.235 on 9/30 (+24.57%) vs $0.6013 on 11/20 - roughly a 51% decline between these two dated points; this looks like an ordinary price decline, not a reverse split"
+    },
+    {
+      "field": "shares outstanding",
+      "detail": "56.52M vs 62.97M"
+    },
+    {
+      "field": "cash",
+      "detail": "$19.493M (9/30, company release, going concern doubt) vs $46.03M (undated) vs ~$38.3M net cash (undated)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "PM pass 2026-12-16: no catalyst dated after the existing 2026-11-06 COPD data announcement was found. Fundamentals, EPS and nextEarnings unchanged/still unestablished.",
+  "notes": "Pre-commercial biotech with going-concern doubt disclosed as of Q3 2026. Not an ETF/warrant/unit.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -596,10 +642,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

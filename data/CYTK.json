@@ -8,54 +8,43 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.900Z",
+  "lastResearched": "2026-12-23T15:18:45.758Z",
   "fundamentals": {
     "marketCap": {
-      "value": 7280000000,
-      "asOf": "undated, described as current by source",
-      "source": "Fox Business quote page snapshot, paired with 139.30M shares outstanding; Fidelity shows a matching 139,303,351 share count"
+      "value": null,
+      "note": "Heavy conflict across sources/dates: $7.02B (undated), $9.18B (as of 9/30), $8.88B (undated), $10.81B (~Aug 2026, stale) - no figure confirmed as current"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "sharesOutstanding": {
-      "value": 139300000,
-      "asOf": "undated, described as current by source",
-      "source": "Fox Business / Fidelity quote pages — supersedes the file's flagged-stale ~119.43M (TipRanks, ~2025) figure"
+      "value": 139020000,
+      "asOf": "~2026-08",
+      "note": "stale; best available figure found"
     },
     "shortInterest": {
       "value": null,
-      "asOf": null,
-      "source": null
+      "note": "No current figure found; most recent dated figure ~15.9M shares short as of 4/30, too stale to report as current"
     },
     "cash": {
       "value": 1600000000,
       "asOf": "2026-09-30",
-      "source": "Company Q3 2026 release (down from $1.7B at 2026-06-30)"
+      "note": "down from $1.7B at 6/30/26"
     },
     "debt": {
-      "value": 1270000000,
-      "asOf": "undated (recent, approx.)",
-      "source": "Motley Fool quarterly table"
+      "value": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Negative earnings (net loss) — no meaningful P/E",
-      "asOf": "2026-09-30"
+      "note": "negative earnings",
+      "asOf": "2026-12-18"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": null,
-        "basis": "not established this pass"
-      },
-      {
-        "period": "FY2025",
-        "value": null,
-        "basis": "not established this pass"
+        "period": "Q3 2025",
+        "value": -2.55,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
@@ -71,22 +60,30 @@
       }
     ],
     "growth": {
-      "metric": "MYQORZO (aficamten) net product revenue, quarter-over-quarter",
-      "period": "Q3 2026 vs Q2 2026",
-      "pct": 76
+      "metric": "MYQORZO (aficamten) net product revenue, QoQ",
+      "period": "Q3 2026",
+      "pct": 76,
+      "note": "MYQORZO net product revenue $44.5M in Q3 2026, +76% vs Q2 2026; total Q3 2026 revenue ~$47.6M; YoY revenue comparison not meaningful - product only recently launched following Dec 2025 FDA approval"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "FY2025 Q4 results were reported 2026-02-24; same pattern suggests ~late Feb 2027"
     }
   },
   "price": {
-    "last": 52.32,
-    "changePct": -1.75,
-    "asOf": "2026-12-10",
-    "source": "Fox Business / Investing.com quote pages, corroborating the figure already on file"
+    "last": 50.38,
+    "changePct": null,
+    "asOf": "2026-12-18"
   },
   "catalysts": [
+    {
+      "date": "2026-12-08",
+      "type": "contract",
+      "headline": "Cytokinetics and Medison Pharma signed a global commercialization agreement",
+      "impact": "expands international commercial reach for MYQORZO/aficamten",
+      "source": ""
+    },
     {
       "date": "2026-12-08",
       "type": "commercial partnership",
@@ -147,6 +144,13 @@
       "headline": "Inducement grants under Nasdaq Listing Rule 5635(c)(4) to 18 new employees, options priced at $56.13/share (closing price that day)",
       "impact": null,
       "source": "Finviz (company press release)"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Cytokinetics reports Q3 2026: EPS -$1.37 (vs -$2.55 YoY); MYQORZO net product revenue $44.5M (+76% QoQ); total revenue ~$47.6M vs ~$42M est.; net loss $190.1M; cash $1.6B",
+      "impact": "Revenue and EPS beat vs. estimates",
+      "source": "https://www.biospace.com/press-releases/cytokinetics-reports-third-quarter-2026-financial-results-and-provides-business-update"
     },
     {
       "date": "2026-11-04",
@@ -264,13 +268,39 @@
     }
   ],
   "conflicts": [
-    "Fox Business page shows two slightly different December 10 figures in the same snippet: a close of $53.25 (-1.75%) and a $52.32 price next to a -0.93 change label. Not reconciled.",
-    "A Twelve Data snapshot claimed a Dec 15 price of $62.16 with an internally-inconsistent previous-close/percent-change pairing — unreliable, not used. It also conflicts with Schwab's $49.64 (-5.12%, 2026-12-11) and Motley Fool's $52.24 close (2026-12-08). The best-corroborated figure for the Dec 8-10 window remains ~$52-53, consistent with the price already on file.",
-    "Short interest could not be confirmed current; the only figure found (StockAnalysis, 14.03M shares / 11.89%) is tied to a stale November 2024 earnings-date context."
+    {
+      "field": "price (December 2026)",
+      "detail": "$50.38 as of 12/18 vs $53.25 as of 12/10"
+    },
+    {
+      "field": "market cap",
+      "detail": "$7.02B (undated) vs $9.18B (as of 9/30) vs $8.88B (undated) vs $10.81B (~Aug 2026, stale)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "PM pass 2026-12-16: no catalyst dated after the existing 2026-12-08 Medison Pharma collaboration was found.",
+  "notes": "Positive Phase 3 ACACIA-HCM (non-obstructive HCM) results presented at ESC Congress 2026 and published in NEJM; company plans a supplemental NDA submission in Q4 2026. FDA approval of aficamten for obstructive HCM occurred December 2025, outside the ~6-month catalyst window. Not an ETF/warrant/unit.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -816,10 +846,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

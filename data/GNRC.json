@@ -4,60 +4,72 @@
   "sector": "Industrials (power generation equipment)",
   "theme": "Backup Power & Energy Equipment",
   "themeLabel": "hot sector",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.693Z",
+  "lastResearched": "2026-12-23T15:18:45.791Z",
   "fundamentals": {
     "marketCap": {
-      "value": 12030000000,
-      "asOf": "2026-11-18",
-      "source": "Motley Fool (post-Q3 snapshot); conflicts with other dated snapshots, see conflicts"
+      "value": 11130000000,
+      "asOf": "2026-11-11",
+      "source": "Fox Business"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "sharesOutstanding": {
       "value": 58990000,
-      "source": "Fox Business / Fidelity, ~58.99M"
+      "asOf": "2026-11-11",
+      "source": "Fox Business"
     },
     "shortInterest": {
-      "value": 4.38,
-      "asOf": null,
-      "source": "StockAnalysis.com (2.61M shares short / ~4.38% of shares outstanding; exact as-of date not shown)"
+      "value": 4.36,
+      "asOf": "2026-10-22",
+      "source": "Ortex (% of free float, 2.4 days to cover)"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 393700000,
+      "asOf": "2026-09-30",
+      "source": "Zacks / Motley Fool"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 1330000000,
+      "asOf": "2026-09-30",
+      "note": "Motley Fool gives total debt as both $1.33B and $1.35B in different sections of the same page",
+      "source": "Motley Fool / Zacks"
     },
     "pe": {
-      "trailing": 40.37,
+      "trailing": 42.07,
       "forward": 15.65,
-      "note": "Trailing from Motley Fool (EPS TTM $5.05); forward from Yahoo Finance key-statistics snapshot; other sources (Fox Business 37.36, Yahoo 42.07) differ slightly by date",
-      "asOf": "2026-11-18"
+      "note": "Trailing P/E also reported as 37.36 and 42.76 depending on source",
+      "asOf": "2026-12"
     },
     "eps": [
       {
         "period": "FY2024",
-        "value": null,
-        "basis": null
+        "value": 5.39,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2024",
+        "value": 7.27,
+        "basis": "non-GAAP (adjusted)"
       },
       {
         "period": "FY2025",
-        "value": null,
-        "basis": null
+        "value": 2.69,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": 6.34,
+        "basis": "non-GAAP (adjusted)"
       },
       {
         "period": "Q3 2026",
         "value": 2.54,
-        "basis": "non-GAAP adjusted"
+        "basis": "non-GAAP (adjusted)"
       }
     ],
     "revenue": [
@@ -73,15 +85,15 @@
       "pct": 16
     },
     "nextEarnings": {
-      "date": "2027-02-10",
-      "confirmed": false
+      "date": null,
+      "confirmed": false,
+      "note": "FY2025 Q4 was reported 2026-02-11; by that pattern expected mid-February 2027"
     }
   },
   "price": {
-    "last": 203.99,
-    "changePct": null,
-    "asOf": "2026-11-25",
-    "source": "Motley Fool"
+    "last": 232.74,
+    "changePct": -0.4,
+    "asOf": "2026-12-18"
   },
   "catalysts": [
     {
@@ -103,6 +115,13 @@
       "headline": "Management reaffirms data-center backlog strength, says 2027 data-center revenue should well exceed $2 billion",
       "impact": "Reinforces the data-center growth narrative that has been driving the stock's 2026 re-rating.",
       "source": "Webull (\"Is Generac Holdings (GNRC) Fairly Valued Following Strong Earnings And Reaffirmed Guidance\")"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "earnings",
+      "headline": "Q3 2026: record net sales +16% YoY to $1.29B (missed ~$1.31B-$1.33B consensus); adjusted EPS $2.54 beat $2.38 consensus; C&I sales +28% to $552M, data center backlog near $4.5B; adjusted EBITDA margin guidance raised to 20.5%-21.0%",
+      "impact": "EPS beat / revenue miss, margin guidance raised on AI data-center demand",
+      "source": "https://finviz.com/news/409750/"
     },
     {
       "date": "2026-10-28",
@@ -193,6 +212,13 @@
       "source": "https://www.barchart.com/story/news/3521153/generac-nysegnrc-misses-q2-cy2026-sales-expectations; https://www.barchart.com/story/news/3545202/gnrc-q2-deep-dive-data-center-backlog-fuels-commercial-segment-expansion"
     },
     {
+      "date": "2026-02-11",
+      "type": "earnings",
+      "headline": "FY2025 results: GAAP net income $160M ($2.69/share) down from $316M ($5.39/share) in FY2024; Q4 2025 GAAP net loss $(24)M including a $104.5M product-liability provision",
+      "impact": "Full-year GAAP earnings declined on a large Q4 legal/settlement charge",
+      "source": "https://seekingalpha.com/pr/20395325"
+    },
+    {
       "date": "~2026-10-28",
       "type": "analyst_action",
       "headline": "Jefferies reiterated a Buy rating on GNRC and kept its price target at $279 following the Q3 2026 print.",
@@ -201,11 +227,38 @@
     }
   ],
   "conflicts": [
-    "Market cap/EPS/P-E vary by source and date: Motley Fool $12.03B cap / EPS TTM $5.05 / P-E 40.37; Fox Business $11.13B cap / EPS $5.13 / P-E 37.36; Yahoo $10.80B cap / trailing P-E 42.07 / forward P-E 15.65; none of these give an explicit as-of date for the cap figure beyond being post-Q3."
+    {
+      "field": "price",
+      "detail": "December 2026 prices disputed: $232.74 on 2026-12-18 vs $203.26 on 2026-12-10 vs $214.94 on 2026-12-07 - a large, fast swing not independently corroborated."
+    },
+    {
+      "field": "debt",
+      "detail": "Motley Fool states total debt as both $1.33B and $1.35B within the same source."
+    }
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-17 catalyst found; routine Form 4 insider filings (Dec 1, Dec 7) not catalyst-worthy.",
+  "notes": "Large reported single-day price swings in mid-December 2026 could not be corroborated with a stated news catalyst; flagged for verification.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -639,10 +692,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

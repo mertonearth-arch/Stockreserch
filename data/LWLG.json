@@ -4,91 +4,85 @@
   "sector": "Materials / Technology",
   "theme": "Advanced Materials",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": "2026-11-12",
   "addedReason": "premarket decliner on reported foundry integration delays",
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.702Z",
+  "lastResearched": "2026-12-23T15:18:45.793Z",
   "fundamentals": {
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Q4/FY2026 report likely late Feb-March 2027 based on prior-year pattern"
     },
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 462000000,
+      "asOf": "2026-12-07",
+      "source": "Motley Fool"
     },
     "sharesOutstanding": {
-      "value": null,
-      "source": null
+      "value": 154540000,
+      "asOf": "2026-12-07",
+      "source": "Motley Fool (Fidelity shows 154.17M, consistent)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Net losses — negative earnings, no trailing P/E",
-      "asOf": "2026-11-10"
+      "note": "negative earnings",
+      "asOf": "2026-12"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": 151110000,
+      "asOf": "2026 (recent)",
+      "source": "Fox Business"
     },
     "shortInterest": {
       "value": null,
-      "asOf": null,
-      "source": null,
-      "note": "A paid/promotional source cited ~877,000 shares short as of 2026-10-15, but is compensated by the company and considered unreliable — not used."
+      "note": "Most recent located figure (19.63M shares, 15.70% of shares outstanding) appears stale, predating the company's late-2025 share offering"
     },
     "cash": {
-      "value": 87800000,
-      "asOf": "2026-11-10",
-      "note": "Cash, equivalents and marketable securities, per Q3 2026 earnings release; up 27% from year-end 2025; guides runway through March 2028"
+      "value": 100000000,
+      "asOf": "2026-05-11",
+      "note": "a separate analysis cites a ~$96M cash buffer as of the Q2 2026 report"
     },
     "debt": {
-      "value": null,
-      "asOf": null,
-      "note": "Company funds via an at-the-market equity program rather than debt"
+      "value": null
     },
     "eps": [
       {
-        "period": "9M 2026",
-        "value": null,
-        "basis": "GAAP",
-        "note": "Net loss of $20.14M reported; per-share EPS not retrieved"
+        "period": "FY2024",
+        "value": -0.19,
+        "basis": "GAAP"
       },
       {
-        "period": "Q3 2026",
-        "value": null,
+        "period": "FY2025",
+        "value": -0.16,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q1 2026",
+        "value": -0.04,
         "basis": "GAAP",
-        "note": "Net loss of $7.22M reported (vs $5.10M Q3 2025); per-share EPS not retrieved"
+        "note": "Q3 2026 EPS not found in available sources"
       }
     ],
     "revenue": [
       {
         "period": "9M 2026",
         "value": 99418,
-        "yoy": null
-      },
-      {
-        "period": "Q3 2026",
-        "value": 37500,
-        "yoy": 28.6,
-        "note": "vs $29,166 in Q3 2025; de minimis pre-volume-production commercial revenue"
+        "yoy": 28
       }
     ],
     "growth": {
-      "metric": "operating cash burn (nine-month)",
+      "metric": "revenue YoY (pre-commercial; licensing/NRE revenue only)",
       "period": "9M 2026",
-      "pct": 44,
-      "note": "Nine-month operating cash use rose 44% YoY to $15.0M"
+      "pct": 28
     }
   },
   "price": {
-    "last": 4.9383,
+    "last": 2.99,
     "changePct": null,
-    "asOf": "2026-11-09",
-    "source": "Benzinga snapshot — carried forward unchanged, no newer quote found"
+    "asOf": "2026-12-07"
   },
   "catalysts": [
     {
@@ -104,6 +98,13 @@
       "headline": "Lightwave Logic fell on reports that foundry integration delays pushed expected volume production back to 2028",
       "impact": "-13% premarket",
       "source": "https://investing.com/news/stock-market-news/premarket-movers-coreweave-nvidia-rally-fossil-tandy-leather-jump-5018694"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026 results call held; nine-month 2026 revenue of $99,418 (+28% YoY); management does not expect significant high-volume production revenue until 2028 at the earliest (pushed back from prior 2027 guidance)",
+      "impact": "negative",
+      "source": "https://www.panabee.com/news/lightwave-logic-earnings-q3-2026"
     },
     {
       "date": "2026-11-10",
@@ -173,10 +174,39 @@
     }
   ],
   "conflicts": [
-    "Price snapshots conflict widely across sources: $4.9383 (2026-11-09), $4.23 (2026-10-13), an undated 'Dec 12' close of $4.14, $8.39 (2026-04-08), and $16.27 (2026-05-04) — the $16.27/$8.39 figures look inconsistent with later 2026 trading; no reverse split confirmed in any source, flagged per the impossible-price rule rather than guessing a ratio."
+    {
+      "field": "price",
+      "detail": "$2.99 (Dec 7, 2026) vs $4.23 (Oct 13, 2026) vs $16.27 (May 4, 2026) vs $8.39 (Apr 8, 2026) - large swings suggest a volatile, possibly dilution-affected stock; could also partly reflect source staleness."
+    },
+    {
+      "field": "marketCap",
+      "detail": "~$462M (Dec 7, 2026) vs ~$1.03B (Mar 12, 2026) - reflects the large price decline over the year."
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -450,12 +480,26 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-23 catalyst found.",
+  "notes": "Pre-revenue/micro-revenue company (licensing and NRE revenue only). Commercialization timeline has slipped from 2027 to 2028 per most recent Q3 2026 commentary. Shares outstanding rose from 146.1M (year-end 2025) to ~154M in 2026 due to ATM equity sales and option exercises; further dilution risk noted.",
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

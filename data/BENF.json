@@ -4,65 +4,64 @@
   "sector": "Financials",
   "theme": "Distressed / Restructuring",
   "themeLabel": "distressed",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.661Z",
+  "lastResearched": "2026-12-23T15:18:45.786Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": "sources disagree by 10x+ across different dates — see conflicts"
+      "value": 11860000,
+      "asOf": "2026-10-23",
+      "source": "YCharts"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "sources disagree — see conflicts"
+      "value": 14210000,
+      "asOf": "2026-04 (post 1-for-8 reverse split)",
+      "source": "stockanalysis.com / StockTitan"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "sources disagree — see conflicts"
+      "value": null
     },
     "cash": {
-      "value": 7610000,
-      "asOf": "2025 (period unclear)",
-      "source": "StockAnalysis"
+      "value": null
     },
     "debt": {
-      "value": 108390000,
-      "asOf": "2025 (period unclear)",
-      "source": "StockAnalysis"
+      "value": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "lossmaking; no analyst coverage found",
-      "asOf": "2026-12-10"
+      "note": "negative earnings",
+      "asOf": "2026"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "Q1 FY2027 (quarter ended 2026-06-30)",
+        "value": -0.47,
+        "basis": "GAAP"
+      }
+    ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
-      "pct": null
+      "metric": "interest income (Ben Liquidity segment)",
+      "period": "Q2 FY2027",
+      "pct": 5.5,
+      "note": "Ben Liquidity recognized $8.7M of interest income in fiscal Q2 2027, up 5.5% QoQ. No meaningful revenue YoY figure found; company reports negative GAAP revenue in some periods."
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "No confirmed date found; fiscal Q3 2027 (quarter ended 2026-12-31) report would be expected around February 2027 based on past pattern, but this is an inference, not a confirmed date"
     }
   },
   "price": {
-    "last": null,
+    "last": 0.8,
     "changePct": null,
-    "asOf": "2026-12-14",
-    "source": "No reconcilable current price — conflicting/stale snapshots only (Investing.com $3.325 as of 2026-04-30, Kraken $1.42 undated, Google Finance $2.09 undated)"
+    "asOf": "2026-10-23"
   },
   "catalysts": [
     {
@@ -71,6 +70,13 @@
       "headline": "Closed a $7.44 million AI fund deal with Quartus, receiving convertible preferred stock in return",
       "impact": "not established — low-confidence single-aggregator source, not a primary release; needs verification against a GlobeNewswire/8-K filing",
       "source": "https://www.minichart.com.sg/?p=4295028736"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "earnings",
+      "headline": "Beneficient reports fiscal Q2 2027 results: operating expenses fell 6.9% to $14.1M (including $1.5M goodwill impairment); operating loss of $17.3M vs operating income of $7.4M YoY",
+      "impact": "Swing to operating loss from operating income in the year-ago quarter",
+      "source": "https://www.morningstar.com/news/globe-newswire/9878913/beneficient-reports-second-quarter-fiscal-2027-results"
     },
     {
       "date": "2026-11-16",
@@ -215,6 +221,13 @@
       "source": null
     },
     {
+      "date": "2026-07-13",
+      "type": "contract",
+      "headline": "Beneficient closes $7.44M GP primary capital transaction with Quartus AI Fund II LP (commitment can scale up to $26.25M if fund reaches $150M target)",
+      "impact": "Second AI-focused fund deal with Quartus Capital Partners this year",
+      "source": "https://www.globenewswire.com/news-release/2026/07/13/3326487/0/en/Beneficient-Closes-7-44-Million-GP-Primary-Capital-Transaction.html"
+    },
+    {
       "date": "2026-05-07",
       "type": "legal",
       "headline": "Manhattan federal jury convicts Beneficient/GWG Holdings founder Bradley Heppner on all four counts: securities fraud, wire fraud, conspiracy, and making false statements to auditors",
@@ -241,6 +254,13 @@
       "source": "https://www.barchart.com/story/news/36569518/beneficient-announces-reverse-stock-split-to-regain-compliance-with-nasdaqs-minimum-bid-price"
     },
     {
+      "date": "2026-04-10",
+      "type": "contract",
+      "headline": "Beneficient closes $8.75M GP primary capital transaction with Quartus AI Fund LP, adding ~$9.77M to tangible book value (pro forma)",
+      "impact": "First of two Quartus AI fund deals in 2026",
+      "source": "https://marketchameleon.com/articles/b/2026/4/10/beneficient-8-75m-quartus-ai-transaction-adds-9-77m-tangible-book-value"
+    },
+    {
       "date": "2026-01-05",
       "type": "regulatory",
       "headline": "Beneficient regained compliance with Nasdaq's minimum bid price / listing requirements",
@@ -258,16 +278,53 @@
       "type": "regulatory",
       "headline": "Nasdaq confirmed Beneficient regained compliance with the bid-price rule and another listing requirement",
       "source": "search aggregation (iTiger/TipRanks)"
+    },
+    {
+      "date": "2025-12-15",
+      "type": "offering",
+      "headline": "1-for-8 reverse stock split effective for trading, to regain Nasdaq minimum bid price compliance; authorized Class A shares reduced from 5 billion to 625 million",
+      "impact": "Reduced share count roughly 8x",
+      "source": "https://www.stocktitan.net/news/BENF/beneficient-announces-reverse-stock-split-to-regain-compliance-with-pztci8k8wlys.html"
     }
   ],
   "conflicts": [
-    "Shares outstanding/market cap: StockAnalysis ~111.00M shares / ~$57.01M market cap (late 2025) vs Motley Fool ~19.18M shares / ~$19.37M (publicly-traded shares basis) vs Yahoo ~$45.639M market cap (undated) vs Trefis ~$3.64 price / ~$4.5M market cap (May 30, 2026) — these do not reconcile under any consistent share count, consistent with a reverse split and/or heavy subsequent dilution; do not guess a ratio",
-    "Short interest: StockAnalysis 283,399 shares (~0.26% of shares outstanding, prior month 1.08M) vs MarketBeat 7.54% of float — different dates/bases, not comparable",
-    "Cash/debt: StockAnalysis ($7.61M cash / $108.39M debt) vs Motley Fool ($7.48M cash / $98.14M debt) vs TipRanks ($4.48M cash+securities / $124.05M debt) — all close in magnitude but not identical; periods not confirmed to match"
+    {
+      "field": "price",
+      "detail": "No reliable current (December 2026) quote found. Dated snapshots across the year: $4.78 (2026-01-29), $3.87 (2026-03-24), $3.77 (2026-04-07), $3.25 (2026-07-26), $0.80 (2026-10-23, YCharts). 52-week range cited as $1.13-$12.48."
+    },
+    {
+      "field": "marketCap",
+      "detail": "$53.59M (Apr 7, 2026) vs $51.39M (Jul 26, 2026) vs $49.65M (Jul 10, 2026) vs $11.86M (Oct 23, 2026) -- sharp decline through the year, treat all as approximate."
+    },
+    {
+      "field": "splitHistory",
+      "detail": "Company also did a prior 1-for-80 reverse split effective 2024-04-18, in addition to the 1-for-8 split effective 2025-12-15. Current price levels reflect these reverse splits relative to older historical prices."
+    }
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-07 catalyst found; most recent confirmed price point ($0.56, Nov 17) is older than what's on file.",
+  "notes": "Flag: Reverse-split-adjusted pricing confirmed (1-for-8 effective 2025-12-15; also a 1-for-80 split in 2024). The AI fund deals are with Quartus Capital Partners-managed funds, not a named hyperscale/data-center AI deal.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -721,10 +778,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

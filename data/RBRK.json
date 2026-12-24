@@ -8,76 +8,96 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.914Z",
+  "lastResearched": "2026-12-23T21:16:05.093Z",
   "fundamentals": {
     "marketCap": {
-      "value": 18770000000,
-      "asOf": "2026-12-04",
-      "source": "earlier-week snapshot (trefis.com / search context, ~Dec 1-4 window); likely moved with the subsequent Dec 8 price change"
+      "value": 25970000000,
+      "asOf": "2026-10-31"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": "not found"
+      "value": 148470000,
+      "asOf": "~2026-03 (stale)"
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "not found"
+      "value": 209160000,
+      "asOf": "2026-10-31"
     },
     "shortInterest": {
-      "value": 8.55,
-      "asOf": "2026-10-30",
-      "source": "aggregator (% of float, ~12.70M shares short), ~4.9 days to cover",
-      "note": "a second source reports short % of float at 7.9%; a third figure of 13.07M shares short / 4.0 days to cover is also reported for the same date — unreconciled"
+      "value": 6.28,
+      "asOf": "~2026-03 (stale)",
+      "note": "12.70M shares short = 6.28% of shares out / 8.55% of float, 2.82 days to cover"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "company not yet GAAP profitable; only non-GAAP EPS guidance available (unchanged)",
-      "asOf": null
+      "forward": 282.68,
+      "note": "negative earnings (GAAP); forward P/E figure is stale/unconfirmed date"
     },
     "eps": [
       {
-        "period": "Q2 FY2027 (ended 2026-07-31)",
-        "value": 0.2,
+        "period": "FY2025",
+        "value": -7.48,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2026",
+        "value": -1.78,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2026",
+        "value": -0.01,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "Q3 FY2027",
+        "value": 0.27,
         "basis": "non-GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q2 FY2027",
-        "value": 427300000,
-        "yoy": 38
+        "period": "Q3 FY2027",
+        "value": 461500000,
+        "yoy": 32
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027 (reported 2026-12-01)",
-      "pct": 32,
-      "note": "unchanged; no newer print this pass"
+      "period": "Q3 FY2027 (ended 2026-10-31)",
+      "pct": 32
     },
     "nextEarnings": {
-      "date": "2027-03-11",
+      "date": null,
       "confirmed": false,
-      "note": "unchanged estimate; company has not officially announced the date"
+      "note": "Q4 FY2027 expected ~March 2027"
     }
   },
   "price": {
-    "last": 79.89,
-    "changePct": -2.01,
-    "asOf": "2026-12-15",
-    "source": "Benzinga quote snapshot (via WebSearch snippet); Twelve Data corroborates same $79.89 close, prior close $81.53, range $79.80-$83.25"
+    "last": 131.25,
+    "changePct": 9.67,
+    "asOf": "2026-12-18"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "other",
+      "headline": "RBRK shares jumped sharply intraday",
+      "impact": "Stock rose ~9.67% (one source) vs ~8.2% (another); specific driver not clearly stated",
+      "source": "https://www.financialcontent.com/quote/NY:RBRK/historical"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "other",
+      "headline": "Shares closed at $79.89, down 2.01% ($1.64), continuing recent volatility",
+      "impact": "note - figure predates the later 12/18 surge in other sources; retained as a dated data point",
+      "source": ""
+    },
     {
       "date": "2026-12-15",
       "type": "other",
@@ -153,6 +173,13 @@
       "headline": "Fiscal Q3 FY2026 results: revenue +32% YoY, adjusted EPS beat estimates, but Q4 revenue guidance came in below the quarter just reported, triggering a selloff; full-year non-GAAP EPS guidance raised to $0.70-0.72 from $0.47-0.53",
       "impact": "stock fell 13.2% to 15-16% depending on source (see conflicts)",
       "source": "https://247wallst.com/investing/2026/12/01/rubrik-stock-plunges-15-after-hours-despite-32-revenue-growth-and-higher-guidance/"
+    },
+    {
+      "date": "2026-11-30",
+      "type": "earnings",
+      "headline": "Rubrik reports Q3 FY2027 results: revenue $461.5M, up 32% YoY, beats $430.96M estimate; non-GAAP EPS $0.27; raised FY2027 revenue guidance to $1.732B-$1.734B; subscription ARR $1.78B (+32%)",
+      "impact": "beat and raise",
+      "source": "https://finviz.com/news/428092/rubrik-reports-third-quarter-fiscal-year-2027-financial-results"
     },
     {
       "date": "2026-11-30",
@@ -276,13 +303,53 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: 202.28M vs 167.37M vs 160.94M — not reconciled.",
-    "Magnitude of the Dec 1 post-earnings drop: 13.2% vs 15% vs 16%/16.4% across sources.",
-    "Existing prior pass (2026-12-15 PM, marked quiet/no changes) appears to have missed this continued price decline — the file's last recorded price was $104.25 as of 2026-12-11, roughly 23% above the $79.89 close later that same day. This reads as a genuine multi-day sector-wide cybersecurity-stock derating (consistent with contemporaneous 'Rubrik Slides 25% in 3 Months' coverage), not a data error, but flagging since it was apparently uncaptured in the prior pass."
+    {
+      "field": "price/changePct on 2026-12-18",
+      "detail": "$131.25, +9.67% vs $129.51, +8.2% (different sources)"
+    },
+    {
+      "field": "marketCap",
+      "detail": "$25.32B (10/9) vs $25.97B (10/31) vs $9.99B tied to stale March 2026 earnings data"
+    },
+    {
+      "field": "sharesOutstanding",
+      "detail": "209.16M (10/31) vs 202.28M (stale) vs 167.37M (stale)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "PM pass 2026-12-17: adds the Dec 8 Virtual Vault product announcement, which sits the day before the already-on-file, still-unexplained Dec 9 -8.5% drop. Could not find a company-specific explanation for that Dec 9 move -- it continues to read as part of a sector-wide cybersecurity-valuation pullback (Dec 7-15) rather than an RBRK-specific event. No new earnings or filing news; next earnings date remains unconfirmed (one estimate-only reference to ~March 2027).",
+  "notes": "No evidence this is an ETF/warrant/unit or that a reverse split occurred. Float, short interest, forward P/E sourced from pages tied to stale (~March 2026) data; treat with caution pending a live check.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily"
+    },
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 9.67%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -850,8 +917,8 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
+    "date": "2026-12-23",
+    "run": "pm",
     "quiet": true,
     "changes": [],
     "tradingDay": true

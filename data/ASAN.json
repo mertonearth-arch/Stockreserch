@@ -4,64 +4,86 @@
   "sector": "Technology",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "up ~14.3% on upbeat Q3 results and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.660Z",
+  "lastResearched": "2026-12-23T15:18:45.786Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": "not established this pass"
+      "value": 2180000000,
+      "asOf": "2026-11-30",
+      "source": "Motley Fool (at $9.50 close, 228.97M shares)"
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": 238000000,
+      "asOf": "2026-03-09",
+      "source": "Asana SEC filing (Class A 162,197,788 + Class B 75,890,280); stockanalysis.com separately lists 230.51M"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": 14.2,
+      "asOf": "2026 (recent)",
+      "source": "stockanalysis.com (14.20% of shares outstanding, 33.63% of float, 4.69 days to cover); Fintel reports a higher 38.67% of float figure for a different date"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative GAAP earnings",
-      "asOf": null
+      "note": "negative earnings (GAAP)",
+      "asOf": "2026-12-01"
     },
-    "eps": [],
-    "revenue": [],
+    "eps": [
+      {
+        "period": "Q3 2026 (year-ago quarter)",
+        "value": -0.29,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2027 (quarter ended 2026-10-31)",
+        "value": -0.14,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2027 (quarter ended 2026-10-31)",
+        "value": 0.09,
+        "basis": "non-GAAP"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "Q3 2027",
+        "value": 219300000,
+        "yoy": 9
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027",
-      "pct": null,
-      "note": "beat-and-raise reported but exact revenue figure not confirmed this pass"
+      "period": "Q3 2027",
+      "pct": 9
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-03-02",
+      "confirmed": false,
+      "note": "EarningsWhispers estimate based on prior-year pattern (FY2026 Q4 was reported 2026-03-02); not yet company-announced"
     },
     "float": {
       "value": null,
-      "asOf": null,
-      "source": null
+      "note": "sources gave short interest as % of float but not an absolute float share count"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 339850000,
+      "asOf": "2026-07-31",
+      "source": "Motley Fool (cash and short-term investments)"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 258330000,
+      "asOf": "2026 (recent, exact date unclear)",
+      "source": "Motley Fool"
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": "2026-12-14",
-    "source": "No reliable live quote found; most recent dated snapshot was a stale close of $9.98 (+2.57%) as of 2026-11-27"
+    "last": 10.12,
+    "changePct": 5.2,
+    "asOf": "2026-12-01"
   },
   "catalysts": [
     {
@@ -79,15 +101,62 @@
     {
       "date": "2026-12-01",
       "type": "earnings",
+      "headline": "Asana reports Q3 FY2027 results: revenue $219.3M (+9% YoY) beats guidance and $218.2M consensus; non-GAAP EPS $0.09 vs $0.07 YoY; raises FY27 revenue guidance to $862M-$864M",
+      "impact": "Stock rose ~5.2% to $10.12 on results; AI product adoption and upmarket strength cited as drivers, though billings missed expectations",
+      "source": "https://www.morningstar.com/news/business-wire/20261130559057/asana-announces-third-quarter-fiscal-2027-results"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
       "headline": "Asana reports Q3 FY2027 (quarter ended 2026-10-31): revenue $219.26M (+9.07% YoY) vs ~$218.21M consensus; non-GAAP EPS $0.09 vs $0.08 consensus; non-GAAP operating margin ~10%, up ~230bps YoY; raised FY2027 revenue and non-GAAP operating income outlook",
       "source": "https://www.earningswhispers.com/epsdetails/ASAN/202610"
+    },
+    {
+      "date": "2026-09-04",
+      "type": "price_move",
+      "headline": "Asana stock declined following Q3 guidance issued alongside Q2 earnings beat",
+      "impact": "Stock fell despite a Q2 beat, due to cautious Q3 outlook",
+      "source": "https://www.fool.com/investing/2026/09/04/why-asana-stock-flailed-on-friday/"
     }
   ],
   "conflicts": [
-    "Magnitude of the move: this pass's due-list context states +14.3%, but the only independently corroborated figure found was an initial +5.2% pop — not reconciled"
+    {
+      "field": "marketCap",
+      "detail": "$2.18B (Fool, at $9.50/228.97M shares) vs an older/stale Yahoo snapshot of ~$3.3B from an earlier period."
+    },
+    {
+      "field": "sharesOutstanding",
+      "detail": "238M (Asana SEC filing, Mar 2026) vs 230.51M (stockanalysis.com) vs 228.97M (Motley Fool) -- figures differ depending on date and whether Class A+B are combined."
+    },
+    {
+      "field": "shortInterest",
+      "detail": "14.20% of float (stockanalysis.com) vs 38.67% of float (Fintel) -- large discrepancy, dates not fully reconciled."
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -194,12 +263,26 @@
       "from": "daily"
     }
   ],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-12-02 Q3 FY2027 results catalyst found.",
+  "notes": "52-week range $5.38-$15.28 (Motley Fool). TTM revenue $828.13M, TTM net income -$154.24M per Fool.",
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

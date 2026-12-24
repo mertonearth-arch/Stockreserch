@@ -8,75 +8,110 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.914Z",
+  "lastResearched": "2026-12-23T21:16:05.083Z",
   "fundamentals": {
     "marketCap": {
-      "value": 42400000000,
-      "asOf": "2026-12-07",
-      "note": "computed: 671.33M shares outstanding (Nov 23, 2026 figure) x $63.17 close - not an officially reported market cap"
+      "value": 55700000000,
+      "asOf": "2026-12-21",
+      "note": "derived estimate: ~715.8M shares x $77.78 close"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "sharesOutstanding": {
-      "value": 671330000,
-      "asOf": "2026-11-23",
-      "source": "massive.com aggregator"
+      "value": 715800000,
+      "asOf": "2026-09-30"
     },
     "shortInterest": {
       "value": null,
-      "asOf": null,
-      "source": "not found"
+      "note": "stale - from a 2025 earnings-cycle snapshot (~2.43% of shares outstanding); no 2026 figure found"
     },
     "cash": {
-      "value": null,
-      "asOf": null,
-      "note": "not directly established; Q3 2026 operating cash flow $395M, FCF $364M per earnings summary"
+      "value": 3200000000,
+      "asOf": null
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 1790000000,
+      "asOf": null,
+      "note": "conflicts with $1.91B from another source"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative GAAP earnings (net loss)",
-      "asOf": null
+      "note": "negative earnings",
+      "asOf": "2026-09-30"
     },
-    "eps": [],
-    "revenue": [
+    "eps": [
+      {
+        "period": "FY2024",
+        "value": -1.55,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -1.54,
+        "basis": "GAAP"
+      },
       {
         "period": "Q3 2026",
-        "value": 1570000000,
+        "value": -0.32,
+        "basis": "GAAP"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "FY2025",
+        "value": 4900000000,
+        "yoy": 36
+      },
+      {
+        "period": "Q3 2026",
+        "value": 1600000000,
         "yoy": 16
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 16,
-      "note": "bookings (company's preferred engagement metric) fell 12% YoY to $1.697B in the same quarter - revenue and bookings diverged"
+      "pct": 16
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "expected ~February 2027; no exact date announced by the company"
+      "date": "2027-02-01",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 71.58,
-    "changePct": 2.76,
-    "asOf": "2026-12-11",
-    "source": "AAII (explicitly timestamped 'December 11, 2026, 4:02 PM CST'); note this is the same $71.58/+2.76% figure the on-file record dates to 2026-12-13 — likely the same close mis-dated by one source or the other"
+    "last": 77.78,
+    "changePct": 8.2,
+    "asOf": "2026-12-21"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "other",
+      "headline": "RBLX stock jumps 8.2% to $77.78 on strongest holiday user engagement since 2019; Oppenheimer raises price target to $84 from $55, reiterates Outperform",
+      "impact": "Continuation of a sharp December rally",
+      "source": "https://unusualwhales.com/news/roblox-stock-jumps-extends-rally-2026-12-21"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "other",
+      "headline": "JPMorgan and Piper Sandler both upgraded Roblox",
+      "impact": "positive analyst action",
+      "source": ""
+    },
     {
       "date": "2026-12-14",
       "type": "analyst",
       "headline": "JPMorgan and Piper Sandler both upgraded Roblox to Overweight (from Neutral), with price targets of $80 and $86 respectively; shares rose 5.69% in Monday premarket trading to $75.65",
       "source": "https://journalarta.com/en/2026/12/14/roblox-stock-jumps-jpmorgan-piper-sandler-upgrades/"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "other",
+      "headline": "Roblox shares rise ~8-12% as Bank of America upgrades stock to Buy (from Neutral), raising price target from $48 to $80, citing AI game-creation tools ('Roblox Build')",
+      "impact": "Large single-day rally on bullish AI narrative",
+      "source": "https://finviz.com/news/430531/roblox-shares-rise-611-as-bank-of-america-upgrades-stock-to-buy-citing-ai-game-development-tools"
     },
     {
       "date": "2026-12-08",
@@ -156,6 +191,13 @@
     {
       "date": "2026-10-29",
       "type": "earnings",
+      "headline": "Roblox Q3 2026: revenue ~$1.6B (+16% YoY), bookings $1.697B (-12% YoY, above high end of guidance), DAUs 138M (-9% YoY); issues Q4 2026 guidance of bookings down 10-15% YoY",
+      "impact": "Mixed results - revenue beat but bookings and DAU declines, soft Q4 bookings guidance",
+      "source": "https://gamesbeat.com/roblox-grows-revenues-in-q3-by-16-but-stock-falls-in-after-hours-trading/"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "earnings",
       "headline": "Q3 2026 results: revenue $1.57B (+16% YoY), bookings -12% YoY to $1.697B, net loss ~$230M (one source says $227M), adjusted EBITDA $138M; DAUs 138M (-9% YoY), hours ~34B (-15% YoY), average monthly unique payers 30M (-16% YoY); Q4 2026 guidance: revenue $1.47-1.58B, bookings $1.89-2.00B",
       "impact": "stock initially fell in after-hours trading on the report",
       "source": "https://gamesbeat.com/roblox-grows-revenues-in-q3-by-16-but-stock-falls-in-after-hours-trading/"
@@ -223,13 +265,49 @@
     }
   ],
   "conflicts": [
-    "Price: one source shows $71.58 (+2.76%) as of 2026-12-13; another shows $68.35 last updated 2026-12-10 - kept both, not averaged.",
-    "The $71.58 / +2.76% figure is dated 2026-12-11 by AAII (explicit timestamp) but 2026-12-13 by the on-file record's source — same number, two different dates, not resolved.",
-    "Dec 14 figure ($75.65) is a premarket quote, not a confirmed close; no settled Dec 14-16 closing price was found."
+    {
+      "field": "marketCap/sharesOutstanding",
+      "detail": "EUR26.19B market cap, 715.70M shares (12/17, in EUR) vs $31.01B market cap, 715.80M shares (undated) vs $33.44B (undated, stale $46.72 price) - none align with the ~$77.78 Dec 21 price, so marketCap here is a derived estimate"
+    },
+    {
+      "field": "cash/debt",
+      "detail": "$3.20B cash / $1.79B debt vs $3.20B cash / $1.91B debt (same period, different sources)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "New catalyst found: Dec 14, 2026 JPMorgan + Piper Sandler double-upgrade (separate from the already-on-file Dec 7 BofA upgrade). No Q4 2026 earnings date confirmation found this pass; nextEarnings stays as on file (~Feb 2027, unconfirmed).",
+  "notes": "Not an ETF/warrant/unit. No evidence of reverse split. Next earnings date estimated based on commentary that Q4/FY2026 results are expected in February 2027.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily"
+    },
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 8.2%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -664,8 +742,8 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
+    "date": "2026-12-23",
+    "run": "pm",
     "quiet": true,
     "changes": [],
     "tradingDay": true

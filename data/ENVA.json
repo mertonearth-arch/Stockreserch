@@ -8,40 +8,39 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.902Z",
+  "lastResearched": "2026-12-23T15:18:45.761Z",
   "fundamentals": {
     "marketCap": {
-      "value": 5060000000,
+      "value": 4020000000,
       "asOf": "2026-12-14",
-      "source": "financialcontent.com ENVA quote page (via WebSearch synthesis); supersedes prior $5.18B (Dec 9) figure on file"
+      "note": "Calculated: ~24.72M shares outstanding x $162.68"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "sharesOutstanding": {
-      "value": 24460078,
-      "asOf": "2026-11-27",
-      "source": "ValueResearchOnline.com; close to Fox Business 24.90M (Oct 23) and stockanalysis.com 24.72M (early 2026) — minor variance"
+      "value": 24720000,
+      "asOf": null,
+      "note": "conflicts: ~24.46M vs 24,885K (Q1 2026)"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 105960000,
+      "asOf": "2026-09-30 (Q3 2026)",
+      "note": "conflicts: $71.71M year-end 2025 vs $421.356M as of Q1 2026"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 5410000000,
+      "asOf": "2026-09-30 (Q3 2026)",
+      "note": "conflicts: $4.53B vs $4.83B as of Q1 2026"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 11.43,
       "forward": null,
-      "note": "Sources disagree: ValueResearchOnline trailing P/E 11.5 (2026-11-27) vs Fox Business trailing P/E 13.35 (2026-10-23) — not reconciled, see conflicts"
+      "note": "Trailing P/E varies: 13.35 (10/23), 13.66 (10/7), 11.43 (12/4)",
+      "asOf": "2026-12-04"
     },
     "eps": [
       {
@@ -52,12 +51,12 @@
       {
         "period": "FY2025",
         "value": 11.52,
-        "basis": "GAAP diluted (non-GAAP/adjusted EPS $12.96 vs $9.15 FY2024)"
+        "basis": "GAAP diluted"
       },
       {
         "period": "Q3 2026",
         "value": 4.06,
-        "basis": "GAAP diluted (already on file; adjusted EPS $4.48)"
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
@@ -73,18 +72,23 @@
       "pct": 26
     },
     "nextEarnings": {
-      "date": "2027-01-21",
-      "confirmed": false,
-      "note": "Analyst-estimate only (Earnings Whispers); company has not yet announced the official Q4/FY2026 call date."
+      "date": "2027-01-25",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 162.09,
-    "changePct": null,
-    "asOf": "2026-12-14",
-    "source": "financialcontent.com ENVA quote page (via WebSearch synthesis)"
+    "last": 162.68,
+    "changePct": -1.77,
+    "asOf": "2026-12-14"
   },
   "catalysts": [
+    {
+      "date": "2026-11-10",
+      "type": "other",
+      "headline": "Enova's board authorized a new $500 million share repurchase program",
+      "impact": "capital return",
+      "source": ""
+    },
     {
       "date": "2026-11-10",
       "type": "buyback",
@@ -103,6 +107,13 @@
       "headline": "Enova reported Q3 2026 adjusted EPS of $4.48 (narrowly beat $4.46 consensus, missed a $4.60 whisper number by 2.6%) on record revenue of $1.009B, its first $1B quarter",
       "impact": "Modest EPS beat; coverage flagged rising delinquencies and above-plan marketing spend as ongoing concerns",
       "source": "https://zacks.com/stock/news/3013347/enova-international-enva-beats-q3-earnings-and-revenue-estimates"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "earnings",
+      "headline": "Q3 2026 revenue up 26% YoY to $1.01B; adjusted EPS $4.48 (+33% YoY); diluted GAAP EPS $4.06 (+34%)",
+      "impact": "Beat Zacks consensus of $4.46 but reportedly missed the $4.60 Earnings Whisper number",
+      "source": "https://www.morningstar.com/news/pr-newswire/20261022cg79004/enova-reports-third-quarter-2026-results"
     },
     {
       "date": "2026-10-22",
@@ -146,6 +157,13 @@
     },
     {
       "date": "2026-09-14",
+      "type": "guidance",
+      "headline": "Issued FY2026 guidance: EPS $16.85-$17.50, revenue $3.78B-$3.94B",
+      "impact": "Reaffirmed growth trajectory ahead of Q3 print",
+      "source": "https://www.benzinga.com/quote/ENVA/earnings-forecasts"
+    },
+    {
+      "date": "2026-09-14",
       "type": "M&A",
       "headline": "Enova withdrew its OCC and Federal Reserve applications for the ~$369M cash-and-stock acquisition of Grasshopper Bancorp, which would have given it its first national bank charter",
       "impact": "Shares collapsed 25% the next trading day, from $226.72 to $169.15, erasing roughly $1.33B of market value; management cited unclear rules and political pressure",
@@ -184,14 +202,38 @@
     }
   ],
   "conflicts": [
-    "Revenue vs. whisper number: company beat the Zacks consensus but reportedly missed a higher 'whisper' EPS estimate of $4.60 by ~2.6% per Earnings Whispers — flagged as a different benchmark than the official consensus beat",
-    "An older AAII article (dated August 2026, referencing a 7/23/2026 report) cites a conflicting Q3 EPS of $4.31 that does not match the actual October 22, 2026 release — treated as stale/unreliable",
-    "Trailing P/E: 11.5 (ValueResearchOnline, 2026-11-27) vs 13.35 (Fox Business, 2026-10-23) — not reconciled.",
-    "Shares outstanding: 24.46M (Nov 27) vs 24.90M (Oct 23) vs 24.72M (stockanalysis.com, early 2026) — minor variance across sources."
+    {
+      "field": "price/marketCap",
+      "detail": "Oct 23: market cap $4.48B; Oct 7: $184.12, cap $4.58B; Dec 4: $165.81 close, cap $4.06B; Dec 14: $162.68, cap reported inconsistently as ~$5.08B"
+    },
+    {
+      "field": "nextEarnings date",
+      "detail": "2027-01-25 after close vs 2027-01-21 after close - not reconciled"
+    }
   ],
   "pendingFilings": [],
-  "notes": "PM pass 2026-12-16: no new dated catalysts found beyond the existing 2026-11-10 buyback-authorization entry. Filled in FY2024/FY2025 full-year GAAP and adjusted EPS from the company's own Jan 27, 2026 release (previously marked \"not established\"). Updated price/market cap to a newer Dec 14 reading.",
+  "notes": "No live quote confirmed for today (2026-12-23); most recent dated figure is from 2026-12-14.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -600,10 +642,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

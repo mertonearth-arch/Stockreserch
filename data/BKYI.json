@@ -4,51 +4,54 @@
   "sector": "Technology",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.663Z",
+  "lastResearched": "2026-12-23T15:18:45.787Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": 4800000,
+      "asOf": "2026-12-10",
+      "source": "Fox Business"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "not established — weighted avg diluted shares for Q3 2026 were 1,342,766 per company release, but this is a weighted average, not a point-in-time share count"
+      "value": 2040000,
+      "asOf": "2026-12-10",
+      "source": "Fox Business"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 2200000,
+      "asOf": "2026-09-30",
+      "source": "Q3 2026 10-Q / earnings release"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 12000,
+      "asOf": "2026-09-30",
+      "source": "Company earnings release (effectively debt-free aside from ~$12K European bank obligation; one third-party site lists $145.95K incl. lease liabilities)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
       "note": "negative earnings",
-      "asOf": "2026-12-10"
+      "asOf": "2026-11-13"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": -4.01,
-        "basis": "as reported per EarningsWhispers/Quiver — does NOT reconcile with the company's reported net loss of $(886,083) divided by weighted avg diluted shares of 1,342,766 (~-$0.66); see conflicts"
+        "period": "FY2024",
+        "value": -2.09,
+        "basis": "GAAP (restated post reverse-split)"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.69,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
@@ -58,13 +61,13 @@
         "yoy": -4.3
       },
       {
-        "period": "9 months ended Sept 2026",
-        "value": 5500000,
-        "yoy": 14
+        "period": "FY2025",
+        "value": 6100000,
+        "yoy": null
       }
     ],
     "growth": {
-      "metric": "software license revenue YoY",
+      "metric": "software license fee revenue YoY",
       "period": "Q3 2026",
       "pct": 39
     },
@@ -74,12 +77,18 @@
     }
   },
   "price": {
-    "last": null,
+    "last": 2.22,
     "changePct": null,
-    "asOf": "2026-12-14",
-    "source": "No reliable live quote found; most recent dated snapshot was a stale $1.93 (-2.53%) figure as of 2026-11-25"
+    "asOf": "2026-12-10"
   },
   "catalysts": [
+    {
+      "date": "2026-11-13",
+      "type": "earnings",
+      "headline": "Q3 2026: total revenue $1.48M (down from $1.55M YoY) but software license fees up 39%, gross margin 90% vs 77% YoY, net loss narrowed to $(886,083)",
+      "impact": "Mixed - hardware decline offset by strong software growth",
+      "source": "https://finviz.com/news/422534/"
+    },
     {
       "date": "2026-11-13",
       "type": "earnings",
@@ -223,6 +232,20 @@
       "source": "aggregator summary citing FY2025 10-K; original filing not independently verified in sandbox"
     },
     {
+      "date": "2026-05-13",
+      "type": "delisting",
+      "headline": "BIO-key suspended from Nasdaq Capital Market (bid price non-compliance + late FY2025 10-K); began trading on OTC Markets under ticker BKYI",
+      "impact": "Negative - exchange downgrade",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001019034/000143774926016455/bkyi20260512_8k.htm"
+    },
+    {
+      "date": "2026-04-30",
+      "type": "offering",
+      "headline": "1-for-10 reverse stock split effective, cutting shares outstanding from ~10.9M to ~1.1M",
+      "impact": "Taken to attempt to regain $1.00 Nasdaq bid-price compliance",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001019034/000143774926013905/ex_952849.htm"
+    },
+    {
       "date": "2026-04-30",
       "type": "corporate action",
       "headline": "1-for-10 reverse stock split effective",
@@ -245,13 +268,35 @@
     }
   ],
   "conflicts": [
-    "Q3 2026 EPS: EarningsWhispers and Quiver both report -$4.01/share, but this does not reconcile with net loss $(886,083) ÷ weighted avg diluted shares 1,342,766 (~-$0.66/share) — recorded as-is per both secondary sources pending 10-Q verification, not averaged or silently corrected",
-    "Consensus estimate for the above: EarningsWhispers cites a -$0.35 consensus vs Quiver's -$0.71 — these also disagree",
-    "Price: $3.27 (Oct 23, 2026) vs an unconfirmed >130% premarket spike reported by Benzinga on a Middle East government security-contract announcement (no date given) vs much lower early-2026 prices ($0.54 in April, $0.70 in January) — the share counts in the thousands/low-millions across periods (671,820 to 1,342,766 weighted shares) suggest the company has undergone reverse split(s); none of this reconciles to a confident current price"
+    {
+      "field": "price/marketCap",
+      "detail": "Sources wildly disagree: Fox Business $2.22/$4.80M (2026-12-10) vs Fool.com $22.98/$187.84M (2026-11-20, appears stale/pre-split) vs Yahoo OTCQB $4.98 (2026-07-10) vs Seeking Alpha $0.54 (2026-04-02). Current exchange venue is also disputed - Nasdaq suspended the stock to OTC Markets in May 2026 per SEC 8-K, but several quote pages still label it Nasdaq."
+    }
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-13 catalyst found.",
+  "notes": "Reverse split (1-for-10) effective 2026-04-30 - flag any pre-April-2026 historical price as not comparable on a post-split basis. Stock was suspended from Nasdaq and moved to OTC Markets effective 2026-05-13; current listing venue unconfirmed in latest sources.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -726,10 +771,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

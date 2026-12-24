@@ -4,86 +4,87 @@
   "sector": "Technology",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.685Z",
+  "lastResearched": "2026-12-23T15:18:45.789Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "source": "Not established this pass — search budget exhausted"
+      "value": 8700000000,
+      "asOf": "2026-10-23",
+      "source": "Yahoo Finance (conflicts with Fox Business $10.47B same-period figure)"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "asOf": null,
-      "source": "Not established this pass"
+      "value": 103950000,
+      "asOf": "2026-10-23",
+      "source": "Yahoo Finance (Fox Business reports 105.98M same period)"
     },
     "shortInterest": {
       "value": null,
-      "asOf": null,
-      "source": null
+      "asOf": "2026-12-21",
+      "source": "ShortSqueeze.com reports 4.51M shares short, 2.1 days to cover; percentage estimates elsewhere range ~4.6%-7.1% of float"
     },
     "cash": {
       "value": 1423000000,
       "asOf": "2026-10-31",
-      "source": "Company Q2 FY2027 earnings release"
+      "source": "Q2 FY2027 earnings release"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "pe": {
-      "trailing": null,
+      "trailing": 27.67,
       "forward": null,
-      "note": "Not established this pass — search budget exhausted before a sourced P/E could be confirmed",
-      "asOf": null
+      "note": "Trailing P/E disputed between sources (23.93 to 27.67)",
+      "asOf": "2026-10-23"
     },
     "eps": [
       {
-        "period": "FY2025 (fiscal year ended ~April 2025)",
-        "value": null,
-        "basis": "not established this pass"
+        "period": "FY2026",
+        "value": 4.14,
+        "basis": "GAAP diluted (one source copy shows $3.43 for the same period - see conflicts)"
       },
       {
-        "period": "FY2026 (fiscal year ended ~April 2026)",
-        "value": null,
-        "basis": "not established this pass"
+        "period": "FY2026",
+        "value": 2.57,
+        "basis": "non-GAAP diluted"
       },
       {
-        "period": "Q2 FY2027",
-        "value": null,
-        "basis": "revenue and margin confirmed; per-share EPS figure not captured in available search snippets"
+        "period": "Q2 2027",
+        "value": 0.94,
+        "basis": "non-GAAP diluted"
       }
     ],
     "revenue": [
       {
-        "period": "Q2 FY2027",
+        "period": "Q2 2027",
         "value": 496000000,
+        "yoy": 17
+      },
+      {
+        "period": "FY2026",
+        "value": 1739000000,
         "yoy": 17
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q2 FY2027",
+      "period": "Q2 2027",
       "pct": 17
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-18",
       "confirmed": false
     }
   },
   "price": {
-    "last": 83.01,
-    "changePct": null,
-    "asOf": "2026-11-18",
-    "source": "carried over from prior pass; no newer internally-consistent quote confirmed this pass"
+    "last": 79.44,
+    "changePct": 3.65,
+    "asOf": "2026-12-19"
   },
   "catalysts": [
     {
@@ -92,6 +93,20 @@
       "headline": "Following the Q2 FY2027 beat-and-weak-guide print, Stifel and RBC maintained Buy ratings; TD Cowen and Morgan Stanley maintained Hold ratings; Monness, Crespi, Hardt downgraded the stock.",
       "impact": "Mixed sell-side reaction to the quarter",
       "source": "https://www.investing.com/equities/elastic"
+    },
+    {
+      "date": "2026-11-19",
+      "type": "earnings",
+      "headline": "Q2 FY2027: revenue ~$496M (+17% YoY), non-GAAP diluted EPS $0.94 (+46.9% YoY, beat consensus by 16.1%), reached sustainable GAAP operating profitability; FY2027 revenue guidance raised to $2.0B-$2.008B; authorized $500M buyback; shares roughly flat as Cantor Fitzgerald cut price target from $100 to $75",
+      "impact": "Beat and raise, but muted stock reaction and one analyst target cut",
+      "source": "https://finviz.com/news/425525/"
+    },
+    {
+      "date": "2026-11-19",
+      "type": "contract",
+      "headline": "Elastic acquired AI observability startup HoneyHive; not expected to materially contribute to FY2027 revenue",
+      "impact": "Minor near-term, strategic AI-observability expansion",
+      "source": "https://www.marketbeat.com/instant-alerts/transcript-what-elastic-estc-said-on-its-q2-earnings-call-2026-11-19"
     },
     {
       "date": "2026-11-19",
@@ -190,11 +205,40 @@
     }
   ],
   "conflicts": [
-    "A separate aggregator page (minichart.com.sg, dated 2026-12-07) describes 'Q1 fiscal 2027' results with total revenue of $478M (+15% YoY) and a full-year non-GAAP operating margin outlook of ~19.4% — this conflicts with/appears mislabeled relative to the Q2 FY2027 figures above (revenue should be sequentially higher, not described as a separate 'Q1' result weeks after Q2 was already reported); flagged as likely a stale or mislabeled page rather than a genuine new data point"
+    {
+      "field": "FY2026 GAAP diluted EPS",
+      "detail": "Business Wire release text says $4.14; a FinancialContent republication of the same release says $3.43 for the identical line item. Could not resolve which is correct."
+    },
+    {
+      "field": "price/marketCap",
+      "detail": "Price moved substantially across 2026: $58.98 (6/23), $61.24 (7/28), $88.12 (9/27), $102.43 (10/23), $83.01 (11/18), $76.11 (11/19 premarket post-earnings), $79.44 (12/19, third-party quote)."
+    }
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-20 catalyst found; sources continue to show conflicting fiscal-quarter labels for the same report, consistent with the conflict already on file.",
+  "notes": "Fiscal year ends April 30; 'FY2026' = year ended 2026-04-30, 'Q2 FY2027' = quarter ended 2026-10-31.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -670,10 +714,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

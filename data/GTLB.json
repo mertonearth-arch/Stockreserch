@@ -8,31 +8,31 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~15.6% on a Q3 FY2026 earnings beat and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T21:24:19.724Z",
+  "lastResearched": "2026-12-23T15:18:45.766Z",
   "fundamentals": {
     "eps": [
       {
-        "period": "FY2026 (ended 2026-01-31)",
+        "period": "FY2025",
+        "value": -0.04,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2026",
         "value": -0.34,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
       },
       {
-        "period": "FY2026 (ended 2026-01-31)",
-        "value": 0.96,
-        "basis": "non-GAAP diluted"
+        "period": "Q3 FY2027",
+        "value": -0.12,
+        "basis": "GAAP"
       },
       {
-        "period": "Q3 FY2027 (ended 2026-10-31)",
+        "period": "Q3 FY2027",
         "value": 0.24,
-        "basis": "non-GAAP diluted"
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
-      {
-        "period": "FY2026",
-        "value": 955200000,
-        "yoy": 26
-      },
       {
         "period": "Q3 FY2027",
         "value": 293600000,
@@ -45,51 +45,50 @@
       "pct": 20.2
     },
     "marketCap": {
-      "value": null,
-      "asOf": null,
-      "note": "Still not cleanly established. A derived estimate of ~$8.3-8.4B (using ~169-170M shares, itself only aggregator-sourced and inconsistent with the 166.6M figure already on file, x the newly-resolved $49.36 price) is NOT presented as confirmed -- no single source gave both a current price and current share count together."
+      "value": 8550000000,
+      "asOf": "2026-12-18",
+      "source": "Motley Fool (publicly traded shares only)"
     },
     "sharesOutstanding": {
-      "value": 166600000,
-      "asOf": null,
-      "source": "stockanalysis.com-style aggregators, consistent 166.6-166.7M across multiple sources"
+      "value": 166620000,
+      "asOf": "recent, undated",
+      "source": "StockAnalysis.com"
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "GAAP trailing earnings are a net loss (FY2026 GAAP EPS -$0.34); no reliable forward multiple given unresolved price/market-cap conflict",
-      "asOf": "2026-12-14"
+      "forward": 65.06,
+      "note": "negative earnings (GAAP TTM EPS -$0.38); forward PE figure is undated",
+      "asOf": "2026-12-18 / undated"
     },
     "nextEarnings": {
       "date": "2027-03-02",
-      "confirmed": false,
-      "note": "estimate, consistent with past ~March 3 Q4 report cadence"
+      "confirmed": false
     },
     "float": {
-      "value": 161910000,
-      "asOf": null,
-      "source": "aggregator (undated), single source"
+      "value": 117640000,
+      "asOf": "2025 (stale)",
+      "source": "StockAnalysis.com"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": 9.81,
+      "asOf": "recent, undated (% of float); 8.17% of shares out",
+      "source": "StockAnalysis.com"
     },
     "cash": {
-      "value": 1184400000,
-      "asOf": "2026-10-31",
-      "source": "Q3 FY2027 10-Q, cash + cash equivalents + short-term investments ($251.0M cash + $933.4M short-term investments); down from $1,259.9M as of 2026-01-31"
+      "value": 1358000000,
+      "asOf": "2026-04-30 (stale vs. Oct-26 quarter end)",
+      "source": "StockAnalysis.com balance sheet"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 0,
+      "asOf": "recent, undated",
+      "source": "multiple sources show effectively no debt"
     }
   },
   "price": {
-    "last": 49.36,
-    "changePct": 0.2,
-    "asOf": "2026-12-16",
-    "source": "Morningstar via WebSearch (prior close $49.25); independently close-corroborated by a 2026-12-17 09:52am ET intraday quote of $49.47 from FinQuota -- both inside the known 52-week range ($18.73-$58.51), superseding the four previously-conflicting stale snapshots ($40.45/$45.57/$48.6/$53.89) on file"
+    "last": 51.44,
+    "changePct": null,
+    "asOf": "2026-12-18"
   },
   "catalysts": [
     {
@@ -97,6 +96,13 @@
       "type": "analyst coverage",
       "headline": "Wall Street Zen upgraded GitLab to Buy from Hold",
       "source": "https://www.marketbeat.com/instant-alerts/analyst-gitlab-nasdaq-gtlb-raised-to-buy-at-wall-street-zen-2026-12-05/"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "price_move",
+      "headline": "GitLab stock jumps sharply the day after Q3 FY2027 earnings beat",
+      "impact": "positive price reaction",
+      "source": "https://www.fool.com/investing/2026/12/02/why-gitlab-stock-skyrocketed-today/"
     },
     {
       "date": "2026-12-02",
@@ -138,18 +144,55 @@
     {
       "date": "2026-12-01",
       "type": "earnings",
+      "headline": "GitLab reports Q3 FY2027 revenue of $293.6M, up 20.2% YoY (4.1% above guidance); non-GAAP EPS $0.24-$0.26 depending on source; raises full-year revenue guidance to $1.156B-$1.158B and non-GAAP EPS guidance to $0.90-$0.91; net ARR growth accelerated to 56% YoY",
+      "impact": "earnings beat and raised guidance",
+      "source": "https://about.gitlab.com/press/releases/"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
       "headline": "Q3 FY2027 results: revenue $293.6M (+20.2% YoY, 4.1% above guidance midpoint) vs ~$282M est.; non-GAAP EPS $0.24 vs $0.20 est.; non-GAAP operating margin 14.8%; operating cash flow $63.5M; net ARR growth reached 56%; 1,800+ customers now committed >$135M",
       "impact": "Shares rose as much as +15.6% to +22.7% depending on measurement point",
       "source": "https://grafa.com/en/news/united-states/gitlab-q3-fiscal-2027-revenue-rises-20-percent"
     }
   ],
   "conflicts": [
-    "Short interest: 5.108M sh / 3.87% of float vs 13.61M sh / 9.81% of float vs 14.21M sh — not reconciled.",
-    "Shares outstanding: 166.6-166.7M (on file, multiple aggregators) vs. new conflicting figures of ~169.95M (DefiLlama, companiesmarketcap.com, Aug 2026) vs ~152.5M (TipRanks, flagged stale/June-dated) — not reconciled; market cap therefore not computed as a confirmed figure (see fundamentals.marketCap note).",
-    "The four previously-logged stale price snapshots ($40.45/$45.57/$48.6/$53.89, market caps $7.41B-$8.96B) are now superseded by a better-corroborated pairing of $49.36 (close, 12-16) and $49.47 (intraday, 12-17) from two independent sources -- kept here for the record rather than deleted."
+    {
+      "field": "Q3 FY2027 non-GAAP EPS",
+      "detail": "$0.24 diluted per company release vs $0.26 adjusted per Motley Fool vs 24 cents per Benzinga (beat 20-cent consensus)"
+    },
+    {
+      "field": "marketCap",
+      "detail": "$8.55B per Motley Fool as of 2026-12-18 vs $9.47B per StockAnalysis.com, undated"
+    },
+    {
+      "field": "price",
+      "detail": "$51.44 close Dec 18 2026 vs $54.76 Oct 9 2026 vs $36.48 Aug 4 2026"
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "pm",
@@ -326,13 +369,23 @@
       "from": "daily"
     }
   ],
-  "notes": "PM pass 2026-12-18: price is now meaningfully better-resolved ($49.36 close 12-16, $49.47 intraday 12-17, two independent sources agreeing within $0.11) -- a real improvement over the previously unreconciled four-way spread. Market cap remains unresolved because share-count sources still disagree. No new catalysts, filings, or news found dated 2026-12-16 through 2026-12-18.",
+  "notes": "Fiscal year ends Jan 31. No evidence of reverse split; prior-year prices are lower due to broad 2026 rally/pullback, not a split.",
   "lastPass": {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
       "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

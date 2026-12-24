@@ -8,77 +8,91 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T21:24:19.718Z",
+  "lastResearched": "2026-12-23T21:16:05.092Z",
   "fundamentals": {
     "marketCap": {
-      "value": 166900000,
-      "asOf": "2026-12-04",
-      "source": "Derived: 384.54M shares outstanding (company disclosure as of 2026-08-03) x $0.434 price (2026-12-04)",
-      "note": "Two other sources show materially different figures — see conflicts."
+      "value": 75130000,
+      "asOf": "2026-12-18",
+      "source": "financialcontent.com delayed quote"
     },
     "float": {
       "value": null,
-      "asOf": null,
-      "source": null
+      "note": "not reliably found"
     },
     "sharesOutstanding": {
-      "value": 384534486,
-      "asOf": "2026-08-03",
-      "source": "Company disclosure, repeated by AAII/Motley Fool"
+      "value": 300520000,
+      "asOf": "2026-12-18",
+      "note": "conflicts with 10-Q figure of 384,534,486 shares as of 2026-08-03 and another source showing ~332M"
     },
     "shortInterest": {
       "value": 9.41,
-      "asOf": "2026-11-13",
-      "source": "Fintel (% of float)",
-      "note": "Massive.com reports 19.74M shares short with 2.0 days-to-cover as of the same date vs Fintel's 2.56 days-to-cover — unreconciled"
+      "asOf": null,
+      "note": "9.41% of float per one source (date unclear); an older reading showed 14.59%"
     },
     "cash": {
-      "value": null,
-      "asOf": null,
-      "note": "A secondary source cites ~$71.3M usable cash as of 2026-10-31, unverified against company filings."
+      "value": 124400000,
+      "asOf": "2026-09-30",
+      "note": "cash, cash equivalents and restricted cash per Q3 10-Q; a separate 'usable cash' figure of $71.3M as of 2026-10-31 was also reported"
     },
     "debt": {
-      "value": 177000000,
-      "asOf": "2026-09-30",
-      "note": "total debt incl. $41.7M convertible bonds issued by subsidiary Microvast Power Systems (MPS)"
+      "value": 196000000,
+      "asOf": "2026-10-31",
+      "note": "debt due within 12 months per one earnings summary; includes a $41.7M bond maturing January 2027 and ~$104M short-term bank borrowings reported at mid-2026 - figures not fully reconciled"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (Q3 2026 net loss $76.8M)",
+      "note": "negative earnings",
       "asOf": "2026-11-09"
     },
     "eps": [
       {
+        "period": "FY2024",
+        "value": -0.61,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.09,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": 0.04,
+        "basis": "non-GAAP"
+      },
+      {
         "period": "Q3 2026",
-        "value": null,
-        "basis": "GAAP",
-        "note": "net loss of $76.8M reported; per-share EPS not disclosed in sources found"
+        "value": -0.2,
+        "basis": "GAAP"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -63
+      "pct": -62.8
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "expected ~Feb-Mar 2027 based on past cadence"
+      "date": "2027-02-08",
+      "confirmed": false
     },
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 46000000,
-        "yoy": -63
+        "value": 45800000,
+        "yoy": -62.8
+      },
+      {
+        "period": "FY2025",
+        "value": 427500000,
+        "yoy": 12.6
       }
     ]
   },
   "price": {
-    "last": 0.2244,
-    "changePct": -10.88,
-    "asOf": "2026-12-14",
-    "source": "Tickeron, intraday Monday session vs Friday's (2026-12-11) official close of $0.2518"
+    "last": 0.25,
+    "changePct": -6.68,
+    "asOf": "2026-12-18"
   },
   "catalysts": [
     {
@@ -128,6 +142,13 @@
       "headline": "MVST closed at $0.2518, down 17.98% on the session, with after-hours trading at $0.2629; largely unwound a December rally from the Nov 24 52-week low of $0.2001 to an intraday high of $0.5151 on Dec 3",
       "impact": "-17.98%",
       "source": "Yahoo Finance via WebSearch"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Q3 2026: revenue collapses 62.8% YoY to $45.8M (missed consensus by ~38%); net loss $76.8M incl. $35.7M impairment; management issues going-concern warning; shares fell ~56% premarket",
+      "impact": "highly negative",
+      "source": "https://finviz.com/news/419605/microvast-reports-third-quarter-2026-financial-results"
     },
     {
       "date": "2026-11-09",
@@ -218,14 +239,57 @@
       "headline": "CEO Yang Wu converted full $25.0M principal of his convertible loan into Microvast common stock.",
       "impact": null,
       "source": "https://longbridge.com/news/287981163"
+    },
+    {
+      "date": "2026-03-16",
+      "type": "earnings",
+      "headline": "FY2025 results: record revenue $427.5M (+12.6% YoY); GAAP EPS -$0.09 vs -$0.61 FY2024; gross margin fell to 28.6% on $32.5M inventory impairment",
+      "impact": "mixed",
+      "source": "https://www.globenewswire.com/news-release/2026/03/16/3256778/0/en/Microvast-Reports-2025-Financial-Results.html"
     }
   ],
   "conflicts": [
-    "Price action leading to Dec 14 is volatile and not fully reconciled across sources: $0.4340 close (Dec 4) → intraday high $0.5151 (Dec 3) → $0.2518 close (Dec 11, -17.98%) → $0.2244 intraday (Dec 14, -10.88%).",
-    "No price found for Dec 15-18, 2026 despite search; scattered single-source snapshots for days just before Dec 14 ($0.26/mktcap ~$100.05M dated 'Dec 13'; $0.3277/-24.49% dated Dec 7 close per Schwab; $0.4340 dated Dec 4 close) do not reconcile cleanly with the confirmed $0.2244 (-10.88%) on Dec 14 -- treated as unreliable aggregator noise, not a confirmed trend."
+    {
+      "field": "marketCap",
+      "detail": "$75.13M as of 2026-12-18 vs ~$100.05M as of 2026-12-13"
+    },
+    {
+      "field": "shortInterest",
+      "detail": "9.41% of float (undated recent) vs 14.59% (older)"
+    }
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily"
+    },
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "pm",
@@ -611,14 +675,12 @@
       "from": "daily"
     }
   ],
-  "notes": "PM pass 2026-12-18: no confirmed price newer than 2026-12-14. No refinancing outcome yet on the Jan 31, 2027 MPS convertible-bond maturity (still 'negotiating' per Q3 2026 disclosure). New granular detail (not previously on file, same underlying Nov 9 earnings event, not re-logged as a separate catalyst): of the company's cash, $30.4M sits in China and $14.4M in Europe, both currently non-repatriable to the US per management; total debt due within 12 months (~$196M) breaks down as $41.7M MPS convertible bond + ~$84.0M PRC bank loans + other. Confirmed the Aug 26, 2026 Nasdaq minimum-bid-price deficiency notice (180-day cure to ~late Feb 2027) remains open with no regained-compliance news found.",
+  "notes": "Going-concern doubt disclosed in Q3 2026 filing; company exploring asset sales/lender negotiations. Sub-$0.30 price plus wide share-count disagreement raises the possibility of a reverse split, but none was confirmed in sources reviewed - flagging for verification rather than asserting one occurred.",
   "lastPass": {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "conflicts updated"
-    ],
+    "quiet": true,
+    "changes": [],
     "tradingDay": true
   }
 }

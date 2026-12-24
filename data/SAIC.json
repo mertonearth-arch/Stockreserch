@@ -4,51 +4,53 @@
   "sector": "Technology",
   "theme": "Government IT & Defense Services",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.727Z",
+  "lastResearched": "2026-12-23T15:18:45.794Z",
   "fundamentals": {
     "marketCap": {
       "value": 7120000000,
       "asOf": "2026-12-07",
-      "source": "massive.com aggregator"
+      "source": "massive.com"
     },
     "float": {
-      "value": 41560000,
-      "asOf": null,
-      "source": "Fox Business"
+      "value": null
     },
     "sharesOutstanding": {
-      "value": 41900000,
-      "asOf": null,
-      "source": "Fox Business / Fidelity (41,897,635); see conflicts for a stale higher figure"
+      "value": null,
+      "note": "Not found in available sources; market cap divided by price implies roughly 42-43M shares, but that is inference, not a disclosed figure"
     },
     "shortInterest": {
-      "value": 4.92,
-      "asOf": "2026-11-13",
-      "source": "massive.com: 2.16M shares short, 5.3 days to cover; stockanalysis.com: 2.29M shares / 4.92% of float / 3.18 days to cover (conflicting days-to-cover)"
+      "value": null
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": 182000000,
+      "asOf": "2026-01-30",
+      "source": "FY2026 (fiscal year ended) earnings release"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": 2490000000,
+      "asOf": "2026-10-30",
+      "note": "Principal amount per Q3 FY2027 10-Q summary; was $2,501M at 2026-01-30"
     },
     "pe": {
-      "trailing": 17.85,
-      "forward": null,
-      "note": "trailing P/E per massive.com (Dec 7, 2026); see conflicts for other readings",
-      "asOf": "2026-12-07"
+      "trailing": 17.57,
+      "forward": 14.72,
+      "asOf": "2026-12-07",
+      "note": "other sources show trailing 16.41-16.6, reflecting different price dates"
     },
     "eps": [
       {
-        "period": "Q3 FY2027 (quarter ended Oct 30, 2026)",
-        "value": 3.07,
-        "basis": "non-GAAP/adjusted"
+        "period": "FY2026",
+        "value": 7.7,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2026",
+        "value": 10.75,
+        "basis": "non-GAAP (adjusted)"
       },
       {
         "period": "Q3 FY2027",
@@ -56,42 +58,42 @@
         "basis": "GAAP"
       },
       {
-        "period": "Q3 FY2026 (year-ago quarter)",
-        "value": 2.58,
-        "basis": "non-GAAP/adjusted"
+        "period": "Q3 FY2027",
+        "value": 3.07,
+        "basis": "non-GAAP (adjusted)"
       }
     ],
     "revenue": [
       {
         "period": "Q3 FY2027",
-        "value": 1932000000,
-        "yoy": 4
-      },
-      {
-        "period": "Q3 FY2026",
-        "value": 1866000000,
-        "yoy": null
+        "value": 1930000000,
+        "yoy": 3.5
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
-      "pct": 4,
-      "note": "organic growth cited separately as ~3%/3.5%"
+      "pct": 3.5
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4 FY2027 report likely ~March 2027; not officially announced"
+      "note": "FY2026 Q4/full-year results were reported 2026-03-16, implying similar March 2027 timing"
     }
   },
   "price": {
-    "last": 159.95,
-    "changePct": null,
-    "asOf": "2026-12-11",
-    "source": "aggregator quote"
+    "last": 167,
+    "changePct": -1.57,
+    "asOf": "2026-12-07"
   },
   "catalysts": [
+    {
+      "date": "2026-12-03",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results: revenue ~$1.93B (+3.5% YoY, beat $1.82B consensus); adjusted diluted EPS $3.07 vs $2.58 prior year (GAAP $2.27 vs $1.69); raised FY2027 revenue guidance to ~$7.375B and adjusted EPS guidance to ~$11.50; awarded ~$793M of new contracts by space/intelligence customers; free cash flow $160M vs $135M prior year",
+      "impact": "positive",
+      "source": "https://www.govconwire.com/articles/saic-q3-fy2027-results-raised-guidance"
+    },
     {
       "date": "2026-12-03",
       "type": "earnings",
@@ -263,14 +265,40 @@
     }
   ],
   "conflicts": [
-    "Incoming CFO name: one source says 'Ken Crews', another says 'Ken Kruse'",
-    "Trailing P/E: 17.85 (massive.com, Dec 7) vs 16.41 (Fox Business, undated) vs 14.75 (Yahoo Finance, July 2026 - likely stale)",
-    "Shares outstanding: ~41.9M (Fox Business/Fidelity) vs 46.87M (stockanalysis.com, appears stale) with corresponding market cap of $5.45B on that stale page vs $7.12B current",
-    "Short interest days-to-cover: 5.3 (massive.com) vs 3.18 (stockanalysis.com)"
+    {
+      "field": "price/marketCap/PE",
+      "detail": "massive.com: $167.00, $7.12B market cap, P/E 17.57 (Dec 7, 2026) vs Value Research Online: $168.65, ~$5.961B market cap, P/E 16.6 (Dec 4, 2026) - market-cap figures differ by $1.1B+ despite similar share prices, implying different share-count assumptions."
+    },
+    {
+      "field": "debt",
+      "detail": "Q3 FY2027 principal debt of $2,490M vs a separate aggregator figure of ~$2,675M (appears to include lease liabilities) for an earlier May 2026 period."
+    }
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — the Dec 3 FY2027 Q3 earnings beat/guidance raise is already on file (dated 2026-12-03); also found a Dec 1 dividend declaration ($0.37/share, payable 2027-01-27) not yet on file, but holding it for a lower-priority future pass given it's routine and undated beyond the declaration day itself. No other news dated after Dec 3 found.",
+  "notes": "Shares outstanding and float were not located in any search result. FY2027 guidance was raised twice in 2026, following a cut in Feb 2026 preliminary release.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -777,10 +805,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

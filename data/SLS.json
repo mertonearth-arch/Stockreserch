@@ -8,48 +8,45 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T21:24:19.726Z",
+  "lastResearched": "2026-12-23T21:16:05.094Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "asOf": null,
-      "source": "not established this pass"
+      "note": "No reliable current figure found; a page showing ~$1.5B was based on a stale $8.37 price and is not usable"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "sharesOutstanding": {
       "value": null,
-      "asOf": null,
-      "source": "not established"
+      "note": "Total post-offering share count not found; company sold 13,269,231 shares (incl. full greenshoe) at $13.00 closing 2026-11-20"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "not established"
+      "value": null
     },
     "cash": {
       "value": 134700000,
       "asOf": "2026-09-30",
-      "source": "SELLAS Q3 2026 earnings release",
-      "note": "Predates the $172.5M gross Nov 20 offering close"
+      "source": "Q3 2026 10-Q"
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (clinical-stage, pre-revenue)",
-      "asOf": null
+      "note": "negative earnings",
+      "asOf": "2026-11-12"
     },
     "eps": [
       {
-        "period": "Q2 2026",
-        "value": -0.05,
+        "period": "FY2024",
+        "value": -0.5,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.25,
         "basis": "GAAP"
       },
       {
@@ -60,30 +57,43 @@
     ],
     "revenue": [],
     "growth": {
-      "metric": "cash position",
+      "metric": "R&D expense YoY (pre-commercial biotech; revenue not meaningful)",
       "period": "Q3 2026",
-      "pct": null,
-      "note": "Pre-revenue clinical-stage company. Cash was $134.7M as of 2026-09-30, since supplemented by $172.5M gross from the Nov 20 offering close."
+      "pct": 66.7,
+      "note": "R&D was $7.0M in Q3 2026 vs $4.2M in Q3 2025"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4 2026 not yet scheduled; company has historically reported mid-Feb/mid-Aug"
+      "note": "FY2025 annual results were reported 2026-03-19; FY2026 annual results likely ~March 2027"
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": "2026-12-16",
-    "note": "Price reporting for the Dec 11-16 window is severely inconsistent across sources and does not arithmetically reconcile: chaining single-source day-over-day moves suggests a cumulative decline of roughly 30-36% from $16.56 (Dec 11, confirmed) down to approximately $10.53 (Kalkine, Dec 16) -- but the individual readings along the way (-9.90% to $14.92 on Dec 14 per IBTimes; a separately-headlined '15% plunge' the same day per Stocktwits; -9.2% to a $15.037 close on Dec 15 per Defenseworld; -7.47% to $10.53 on Dec 16 per Kalkine, which separately found no news explaining that specific move) do not cleanly chain together. NOT treated as a confirmed price; flagging prominently for a live-quote check before this figure is relied on."
+    "last": 10.72,
+    "changePct": -6,
+    "asOf": "2026-12-16"
   },
   "catalysts": [
+    {
+      "date": "2027-01-13",
+      "type": "other",
+      "headline": "SELLAS CEO Angelos Stergiou scheduled to present at an upcoming investor conference",
+      "impact": "visibility event",
+      "source": ""
+    },
     {
       "date": "2027-01-13",
       "type": "investor conference",
       "headline": "SELLAS CEO Angelos Stergiou scheduled to present at the 45th Annual J.P. Morgan Healthcare Conference (Jan 11-14, 2027), on Jan 13",
       "impact": null,
       "source": "https://stocktwits.com/news-articles/markets/equity/sellas-to-outline-2027-milestones-gps-sls-009-updates-at-jp-morgan-conference-retail-calls-it-biggest-positive-news-since-regal-results/cN5WFIxR9Ms"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "other",
+      "headline": "Shares fall sharply (reports vary -6% to -7.47% intraday, down ~39% from Dec. 9 levels) after preliminary Phase 2 data on tambiciclib (SLS009) in frontline AML disappoints investors",
+      "impact": "CEO said nothing changed in pipeline fundamentals",
+      "source": "https://stocktwits.com/news-articles/markets/equity/sls-stock-rout-sellas-ceo-nothing-changed-drug-pipeline-retail-reassurances/cNdcEEDRacn"
     },
     {
       "date": "2026-12-15",
@@ -156,6 +166,13 @@
     {
       "date": "2026-11-20",
       "type": "offering",
+      "headline": "Closed underwritten public offering of 13,269,231 shares at $13.00 (incl. full exercise of underwriters' option), gross proceeds $172.5M",
+      "impact": "Significant dilution; strengthens cash position ahead of BLA prep",
+      "source": "https://finviz.com/news/425868/sellas-life-sciences-announces-closing-of-underwritten-public-offering-and-full-exercise-of-the-underwriters-option-to-purchase-additional-shares"
+    },
+    {
+      "date": "2026-11-20",
+      "type": "offering",
       "headline": "Offering closed with underwriters' option fully exercised: 13,269,231 shares at $13.00, gross proceeds $172.5M",
       "source": "https://www.quiverquant.com/news/SELLAS+Life+Sciences+Group+Closes+%24172.5+Million+Public+Offering+of+Common+Stock"
     },
@@ -206,6 +223,13 @@
       "headline": "Priced the public offering: 11,538,462 shares at $13.00/share (gross ~$150.0M), plus underwriters' 30-day option for up to 1,730,769 additional shares; J.P. Morgan and TD Cowen lead, Mizuho as additional bookrunner; closing expected 2026-11-20",
       "impact": null,
       "source": "SEC 8-K Exhibit 99.1 (sec.gov/Archives/edgar/data/0001390478/000110465926130331/)"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "regulatory",
+      "headline": "Positive pivotal Phase 3 REGAL trial: GPS (galinpepimut-S) vaccine cut risk of death 41% (HR 0.59, p=0.035) vs best available therapy in AML; median OS 24.0 vs 14.7 months",
+      "impact": "Shares reportedly up >150% on the news; company plans FDA discussions on accelerated filing and BLA submission in H1 2027",
+      "source": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Announces-Positive-Pivotal-Phase-3-REGAL-Trial-Data-Showing-Immunotherapeutic-Cancer-Vaccine-Galinpepimut-S-GPS-Demonstrated-a-Statistically-Significant-and-Clinically-Meaningful-Improvement-in-Overall-Survival-in-Patients-with-A"
     },
     {
       "date": "2026-11-17",
@@ -273,6 +297,13 @@
       "type": "offering/dilution",
       "headline": "Announced a proposed underwritten public offering of $150.0M of common stock (plus a 30-day underwriter option for an additional $22.5M), under the company's March 2026 Form S-3 shelf; J.P. Morgan and TD Cowen as joint book-running managers. Pricing/final terms not yet located.",
       "source": "ir.sellaslifesciences.com"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Q3 2026 results: net loss ~$10.1M, cash $134.7M (down from $138.3M at Q2), R&D $7.0M vs $4.2M YoY, G&A $4.3M vs $2.9M YoY",
+      "impact": "Spending increase tied to advancing both GPS/REGAL and tambiciclib programs",
+      "source": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-Reports-Third-Quarter-2026-Financial-Results-and-Provides-Corporate-Update/default.aspx"
     },
     {
       "date": "2026-11-12",
@@ -402,12 +433,43 @@
     }
   ],
   "conflicts": [
-    "Due-list's -8.11% session move for 2026-12-14 could not be independently corroborated; closest confirmed points remain $17.66 (+5.94%, 12/3), $18.08 (+2%, 12/4), $17.27 (-4%+, 12/7).",
-    "Price for Dec 11-16, 2026 is severely inconsistent across sources and does not arithmetically reconcile -- individual single-source day-over-day percentage moves (-9.90% Dec 14 IBTimes; separate '15% plunge' headline same day Stocktwits; -9.2% Dec 15 Defenseworld; -7.47% Dec 16 Kalkine) chain to a cumulative ~30-36% decline from $16.56 to ~$10.53, but none of the individual figures agree with each other on magnitude or base price. Kalkine separately states it found no company-specific news explaining the Dec 16 move. Flagging for a live-quote check; not used to update the price field."
+    {
+      "field": "price on ~Dec 16, 2026",
+      "detail": "$10.72 close, -6% on the day, -39% from Dec 9 (one source) vs $10.53 close, -7.47% (another)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "PM pass 2026-12-18: new frontline-AML ASH data (Group 4, 89% ORR in a 9-patient TP53-mutated subgroup) is a genuinely new catalyst distinct from the already-on-file relapsed/refractory poster. Price action since Dec 11 is reported as a large decline (~30%+) across multiple sources but the specific figures are mutually inconsistent and not used to update the price field -- needs a live-quote check. No REGAL/FDA regulatory update beyond what's on file. J.P. Morgan Healthcare Conference (Jan 13, 2027) appearance unchanged.",
+  "notes": "Two distinct drug candidates: GPS/galinpepimut-S (AML vaccine, Phase 3 REGAL - positive Nov 17) and tambiciclib/SLS009 (CDK9 inhibitor, separate Phase 2 program - disappointing preliminary data triggered the mid-Dec selloff). Do not conflate the two.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily"
+    },
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "pm",
@@ -937,13 +999,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "2 new catalyst(s)",
-      "conflicts updated"
-    ],
+    "quiet": true,
+    "changes": [],
     "tradingDay": true
   }
 }

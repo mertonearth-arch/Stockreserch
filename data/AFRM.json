@@ -4,82 +4,101 @@
   "sector": "Financials",
   "theme": "Fintech & Consumer Credit",
   "themeLabel": "established",
-  "tier": "weekly",
+  "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-15T21:26:19.654Z",
+  "lastResearched": "2026-12-23T15:18:45.785Z",
   "fundamentals": {
     "marketCap": {
-      "value": 20520000000,
-      "asOf": "2026-11-25",
-      "source": "Motley Fool (fool.com), ~339.01M shares outstanding basis"
+      "value": 23200000000,
+      "asOf": "2026-12-19",
+      "source": "Schwab"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": "not disclosed separately from shares outstanding in sources checked"
+      "value": 291850000,
+      "asOf": "2026-06-30",
+      "source": "Benzinga short interest table"
     },
     "sharesOutstanding": {
-      "value": 339010000,
-      "asOf": "2026-11-25",
-      "source": "Motley Fool (fool.com)"
+      "value": 334899000,
+      "asOf": "2026 (recent)",
+      "source": "Benzinga"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": null,
-      "source": "conflicting, undated figures only — see conflicts"
+      "value": 6.62,
+      "asOf": "2026-07-10 (reporting 6/30/2026 settlement)",
+      "source": "Benzinga short interest table (16.92M shares short as of 2026-11-13 per Massive, days-to-cover 3.2)"
     },
     "cash": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "debt": {
-      "value": null,
-      "asOf": null
+      "value": null
     },
     "pe": {
-      "trailing": null,
-      "forward": null,
-      "note": "mixed GAAP profitability across recent quarters; no clean trailing EPS or analyst-consensus forward figure established this pass",
-      "asOf": "2026-12-10"
+      "trailing": 51.7,
+      "forward": 26.5,
+      "note": "Sources conflict widely (9.9x to 71x trailing seen across snapshots); figures above are from Simply Wall St (trailing, ~$282M earnings/$14.6B market cap basis) and Seeking Alpha 2026 consensus (forward); treat as approximate, not reconciled",
+      "asOf": "2026 (mixed dates)"
     },
     "eps": [
       {
-        "period": "Q1 FY2026 (Jul-Sep 2025)",
+        "period": "FY2025 Q1 (Sep 2025 quarter)",
         "value": 0.23,
-        "basis": "GAAP, per Zacks"
+        "basis": "GAAP"
       },
       {
-        "period": "Q1 FY2027 (Jul-Sep 2026)",
+        "period": "Q1 2027 (Sep 2026 quarter)",
         "value": 0.47,
-        "basis": "adjusted, per Zacks — beat $0.35 consensus"
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q1 FY2026 (Jul-Sep 2025)",
-        "value": 933000000,
-        "yoy": 34
+        "period": "Q1 2027",
+        "value": 1260000000,
+        "yoy": 35
       }
     ],
     "growth": {
-      "metric": "GMV (Gross Merchandise Volume) YoY",
-      "period": "Q1 FY2027 (Jul-Sep 2026)",
-      "pct": 34
+      "metric": "revenue YoY",
+      "period": "Q1 2027 (quarter ended 2026-09-30)",
+      "pct": 35
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-02-04",
+      "confirmed": false,
+      "note": "Listed on third-party earnings calendars (Arincen, FXEmpire); no company press release confirming this date found"
     }
   },
   "price": {
-    "last": null,
+    "last": 63.48,
     "changePct": null,
-    "asOf": "2026-12-14",
-    "source": "No reliable live quote found (WebFetch blocked for all finance sites tried); undated/stale snapshots only"
+    "asOf": "2026-12-09"
   },
   "catalysts": [
+    {
+      "date": "2026-12-19",
+      "type": "guidance",
+      "headline": "Affirm CFO says holiday growth 'firing on all cylinders'; stock still down ~14% in 2026 YTD",
+      "impact": "Management commentary on strong Nov/Dec GMV trends despite stock underperformance",
+      "source": "https://www.tikr.com/blog/affirm-cfo-says-holiday-growth-is-firing-on-all-cylinders-the-stock-is-still-down-14-in-2026"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Affirm reports fiscal Q1 2027 results: revenue $1.26B (+35% YoY) beats $1.21B consensus; GAAP diluted EPS $0.47; GMV +34% to $14.4B",
+      "impact": "Revenue beat; EPS comparison muddled by differing consensus figures and one-time warrant/tax expenses ($51.1M enterprise partner warrant expense, $40.9M tax expense)",
+      "source": "https://www.panabee.com/news/affirm-earnings-q1-2027"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "guidance",
+      "headline": "Affirm guides fiscal Q2 2027 revenue to $1.435B-$1.465B and raises full-year GMV outlook above $65.25B",
+      "impact": "Forward guidance for holiday quarter",
+      "source": "https://www.americanbanker.com/payments/news/affirm-firing-on-all-cylinders-with-earnings-beat"
+    },
     {
       "date": "2026-11-05",
       "type": "earnings",
@@ -207,13 +226,44 @@
     }
   ],
   "conflicts": [
-    "Market cap: Motley Fool ~$20.52B (339.01M shares) vs TradingView ~$22.79B vs Yahoo Finance ~$19.0B (early June 2026) — different dates, not reconciled",
-    "Short interest: Benzinga 19.33M shares (~6.62% of public float) vs StockAnalysis 15.12M shares (~4.75% of shares outstanding) — undated/different reporting periods",
-    "Q1 FY2026 EPS vs consensus: Zacks says $0.23 beat an $0.11 estimate; another source says adjusted EPS $0.23 missed a $0.62 estimate; a third cites EPS $0.61 missing by $0.01 — sources disagree on which EPS basis (GAAP vs adjusted) and which consensus figure is being compared"
+    {
+      "field": "marketCap",
+      "detail": "$21.32B (Kalshi) vs $22.43B (StockAnalysis) vs $23.2B (Schwab, dated 2026-12-19, used as primary above)."
+    },
+    {
+      "field": "pe",
+      "detail": "Trailing P/E reported anywhere from ~9.9x to ~71x across different snapshots/sources; not reconciled."
+    },
+    {
+      "field": "float/sharesOutstanding",
+      "detail": "Float figures range from ~292M (Benzinga) to ~294M (Equibles, stale); shares outstanding 333M (MarketBeat) vs 334.9M (Benzinga) vs 318M (StockAnalysis, stale 2025 data)."
+    }
   ],
   "pendingFilings": [],
   "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-05 fiscal Q1 2027 earnings catalyst found.",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "weekly"
+    },
     {
       "date": "2026-12-15",
       "run": "pm",
@@ -744,10 +794,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

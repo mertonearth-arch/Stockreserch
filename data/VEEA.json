@@ -8,73 +8,96 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-18T05:34:17.916Z",
+  "lastResearched": "2026-12-23T15:18:45.783Z",
   "fundamentals": {
     "marketCap": {
-      "value": 13300000,
-      "asOf": "2026-12-13",
-      "source": "quantisnow.com (4.1M shares x $3.26)"
+      "value": null,
+      "note": "Post-split reported figures range $5.29M-$31.25M depending on source/date"
     },
     "float": {
-      "value": null,
-      "asOf": null,
-      "source": null
+      "value": null
     },
     "sharesOutstanding": {
-      "value": 4071515,
-      "asOf": "2026-11-10",
-      "source": "SEC Form 10-Q cover page (filed 2026-11-12)",
-      "note": "confirms/supersedes the prior 3.11M fool.com estimate with a primary-filing figure; also 253,329 shares of Series A Convertible Preferred outstanding"
+      "value": null,
+      "note": "Conflicting post-split share counts: 3.11M and 4.07M on different pages; a separate 55.12M figure appears to be stale pre-reverse-split data"
     },
     "shortInterest": {
-      "value": 195800,
-      "asOf": "~2026-12-13",
-      "source": "quantisnow.com",
-      "note": "+6.0% vs prior reading; 1.3 days to cover — conflicts with a Benzinga figure, see conflicts"
+      "value": null
     },
     "cash": {
-      "value": null,
-      "asOf": null,
-      "note": "not found this pass"
+      "value": 1600000,
+      "asOf": "2026-09-30"
     },
     "debt": {
-      "value": 0,
+      "value": 17100000,
       "asOf": "2026-09-30",
-      "note": "revolving credit line balance was $0 at 2026-09-30 per the Q3 10-Q (down from $14.0M at 2025-12-31)"
+      "note": "total debt per one source (incl. $10.6M term loan + $3.4M related-party notes); another shows $10.6M long-term debt only; revolver balance fell to $0 at 9/30 from $14.0M at 12/31/25"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "note": "negative earnings"
     },
-    "eps": [],
-    "revenue": [],
+    "eps": [
+      {
+        "period": "FY2024",
+        "value": -1.88,
+        "basis": "GAAP",
+        "note": "restated for stock split per one aggregator; a separate aggregator shows a different, unreconciled figure"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.16,
+        "basis": "GAAP",
+        "note": "one aggregator shows -$0.16 (post-split basis); another shows -$3.20 on an unclear share basis; both describe the same ~$6.66M FY2025 net loss"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "Q3 2026",
+        "value": 72135,
+        "yoy": -50.2
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "9M 2026 vs 9M 2025",
-      "pct": 84.8,
-      "note": "per Q3 2026 10-Q ($428,773 vs $232,094); however the Q3-only quarter fell -50.2% YoY ($72,135 vs $144,926) — flagging the divergence between the 9-month and single-quarter trend"
+      "period": "Q3 2026 (quarter ended 2026-09-30)",
+      "pct": -50.2,
+      "note": "Revenue minimal in absolute terms ($72,135 vs $144,926 a year earlier); FY2025 revenue was $222,018, up 56.6% YoY per one source"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "StockAnalysis listed an estimated earnings date of 2026-11-13, which has likely already passed without a report being located"
+      "note": "No confirmed next earnings date found; near-term focus is the NovaGen transaction"
     }
   },
   "price": {
-    "last": 3.26,
+    "last": null,
     "changePct": null,
-    "asOf": "2026-12-13",
-    "source": "quantisnow.com aggregator (close)"
+    "asOf": null,
+    "note": "Post-reverse-split price data is extremely inconsistent across sources (readings from ~$0.20 to ~$6.30, plus a clearly erroneous ~$2,930 reading); no reliable current quote established"
   },
   "catalysts": [
+    {
+      "date": "2026-12-07",
+      "type": "contract",
+      "headline": "Veea and NovaGen Longevity signed a definitive share exchange agreement",
+      "impact": "Implies a value for NovaGen of ~$1.08 billion (including milestone shares); NovaGen holders would receive Series B preferred shares convertible into 70% of Veea's common stock (up to 95% with milestones); Veea intends to spin off its existing non-healthcare edge-infrastructure business before closing",
+      "source": "https://www.morningstar.com/news/globe-newswire/9891407/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement"
+    },
     {
       "date": "2026-12-07",
       "type": "other",
       "headline": "Veea and NovaGen Longevity signed a definitive share exchange agreement under which NovaGen becomes a wholly-owned subsidiary of Veea (implied NovaGen value ~$1.08B including milestone shares, following a 2026-09-14 term sheet); NovaGen holders would receive preferred shares convertible into 70% (up to 95% with milestones) of Veea's fully-diluted common stock; Veea separately intends to spin off its non-healthcare cloud-managed edge infrastructure business; on the same date Veea amended its agreement with investor White Lion Capital, cancelling certain warrants and waiving rights that could have restricted a planned ATM equity offering with Roth Capital",
       "impact": null,
       "source": "https://www.morningstar.com/news/globe-newswire/9891407/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Veea files Q3 2026 Form 10-Q: Q3 net loss ~$3.66M; nine-month net loss ~$12.36M; Q3 net sales $72,135 (down from $144,926 a year earlier); revolving credit balance fell to $0 from $14.0M at 2025-12-31",
+      "impact": "negative",
+      "source": "https://kalkine.com/news/announcements/veea-inc-reports-q3-2026-net-loss-of-366m"
     },
     {
       "date": "2026-11-12",
@@ -203,6 +226,13 @@
     {
       "date": "2026-09-14",
       "type": "contract",
+      "headline": "Veea and NovaGen Group B.V. sign non-binding term sheet for a proposed business combination; GeoNova Capital committed a binding $10 million cornerstone investment in NovaGen",
+      "impact": "sets up the Dec 7 definitive agreement",
+      "source": "https://www.quiverquant.com/news/Veea+and+NovaGen+Group+Sign+Term+Sheet+for+Business+Combination+and+Launch+NovaGen+Health+Networks"
+    },
+    {
+      "date": "2026-09-14",
+      "type": "contract",
       "headline": "Signed a non-binding term sheet for a ~$750M business combination with NovaGen Group B.V. (regenerative medicine/longevity) to form 'NovaGen Health Networks' on VeeaONE; GeoNova Capital signed a term sheet for a proposed $10M cornerstone investment. Parties targeted a definitive agreement 'within the coming weeks' -- STILL NOT EXECUTED as of the most recent information found in this session",
       "impact": "+82-90% after-hours 2026-09-14, continuing into 2026-09-15 premarket",
       "source": "SEC 8-K (sec.gov/Archives/edgar/data/0001840317/000121390026100507/ea0305721-8k_veea.htm)"
@@ -253,6 +283,13 @@
     },
     {
       "date": "2026-08-26",
+      "type": "offering",
+      "headline": "Veea announces a 1-for-20 reverse stock split, effective 4:30pm ET 2026-08-28",
+      "impact": "post-split trading began 8/31 under the same ticker with new CUSIP",
+      "source": "https://www.nasdaq.com/press-release/veea-inc-announces-reverse-stock-split-2026-08-26"
+    },
+    {
+      "date": "2026-08-26",
       "type": "other",
       "headline": "Veea announced a 1-for-20 reverse stock split, effective after the close 2026-08-28, trading post-split from the 2026-08-31 open under the same ticker with new CUSIP 693489205",
       "impact": null,
@@ -279,13 +316,40 @@
     }
   ],
   "conflicts": [
-    "VEEA price: wide unresolved spread across undated/ambiguous-date sources this pass ($5.96, $4.50, $1.70, $5.20, $0.21), in addition to the already-flagged Fool $4.49 (2026-11-05) vs Yahoo $5.20 (undated) conflict; a 1-for-20 reverse split effective 2026-08-28 is a likely contributor to cross-source confusion.",
-    "Price: multiple inconsistent December 2026 readings — $2.91 (Upstox, 2026-12-11), $3.16 (AngelOne, 2026-12-12), $3.26 (Quantisnow, 2026-12-13 close) vs. a Benzinga snapshot showing $0.5868 tagged '2026-12-15' that appears mislabeled/stale (underlying historical data runs only through 2025) — not used.",
-    "Short interest: Quantisnow shows ~195,800 shares short around 2026-12-13 vs. Benzinga's 130,630 shares (0.68%) tagged 2026-12-15 — the latter is paired with the suspect $0.5868 price above, so not reconciled."
+    {
+      "field": "price (post-split, 2026)",
+      "detail": "~$0.20-$0.35 (various) vs ~$5.20-$6.30 (undated) vs ~$2,930 (one source, likely a formatting/currency error)"
+    },
+    {
+      "field": "sharesOutstanding",
+      "detail": "3.11M vs 4.07M vs 55.12M (appears stale pre-split)"
+    }
   ],
   "pendingFilings": [],
-  "notes": "Shares outstanding now confirmed via primary Q3 2026 10-Q cover page (4,071,515 as of 2026-11-10). No new catalysts found beyond the 2026-12-07 NovaGen Longevity definitive share-exchange agreement already on file.",
+  "notes": "FLAG: Veea executed a 1-for-20 reverse stock split effective 2026-08-28/31 - pre-split historical prices/share counts are not comparable. Veea's core disclosed business is commercial edge-computing/IoT hardware and connectivity, with only general mentions of government-agency customers; no specific government IT or defense contract was found despite the assigned theme - worth flagging for a possible theme reassignment given the pending NovaGen healthcare pivot. VEEA itself is common stock, not a warrant/unit (a related warrant trades as VEEAW).",
   "history": [
+    {
+      "date": "2026-12-23",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-18",
       "run": "am",
@@ -752,10 +816,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-18",
-    "run": "am",
-    "quiet": true,
-    "changes": [],
+    "date": "2026-12-23",
+    "run": "pm",
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }
