@@ -3,8 +3,8 @@
 > Research productivity is a *product* of several factors, so someone 50% better than a colleague on each of eight factors is about 25 times as productive.
 > — a paraphrase (not a quotation) of William Shockley's 1957 argument (1.5⁸ ≈ 25.6)
 
-> "The result of life and work = Way of thinking × Passion × Ability."
-> — Kazuo Inamori (founder of Kyocera and KDDI). "Way of thinking" runs from −100 to +100.
+> The outcome of life or work = attitude × effort × ability.
+> — Kazuo Inamori (founder of Kyocera and KDDI), as Kyocera's English pages give the formula. Attitude runs from −100 to +100, the other two from 0 to 100. Other translations say "way of thinking" for attitude and "passion" for effort; this atlas uses those below.
 
 [← Chapter 1](01-premise-and-evidence.md) · [Index](README.md) · [Next: Psychology →](03-psychology.md)
 
@@ -58,18 +58,18 @@ What follows takes each multiplier in turn: what it is, who embodies it and how,
 **Evidence.**
 - **Cognitive ability [A].** SMPY found that among children in the *top 1%* at age 13, those in the top quarter of that 1% earned doctorates, patents and peer-reviewed publications at substantially higher rates than those in the bottom quarter. The "threshold hypothesis" (IQ stops mattering above ~120) is not supported for top-level STEM achievement.
 - **Counterexample [D/C].** Feynman reportedly scored ~125 on a school IQ test (per James Gleick). Shockley and Alvarez were rejected by Terman's screening and both won Nobels. **Lesson:** ability is a powerful *population-level* predictor and a noisy *individual-level* one. Tests are imperfect, and ability is domain-shaped. Feynman's mathematical-physical intuition was off the charts even if a verbal-heavy test didn't capture it.
-- **Energy [C].** Biographers of almost every figure note unusual stamina. Edison worked marathon hours and slept in catnaps. Churchill took an afternoon nap so he could run "two days in one". Simonton's historiometric work repeatedly finds high energy and productivity among the eminent. Energy is partly constitutional and partly managed. Ericsson's top violinists **slept more, including naps**, than the less accomplished groups.
+- **Energy [C].** Biographers of almost every figure note unusual stamina. Edison worked marathon hours and slept in catnaps. Churchill took an afternoon nap to get "two days in one—well, at least one and a half" (as a friend, Walter Graebner, recalled it [D]). Simonton's historiometric work repeatedly finds high energy and productivity among the eminent. Energy is partly constitutional and partly managed. Ericsson's top violinists **slept more, including naps**, than the less accomplished groups.
 - **Temperament [B].** Feist's 1998 meta-analysis found that creative scientists are higher in openness, autonomy, confidence and dominance, and are sometimes hostile. Artists are higher in openness and emotional instability and lower in conscientiousness.
 - **Era and place [B/C].** Benjamin Jones showed the age of great achievement rose across the 20th century as knowledge piled up. Gladwell's *Outliers* popularized cohort effects, such as how many personal-computing founders were born around 1955. Treat his specific examples as illustrations, not proof. The **relative-age effect** (more elite hockey players born early in the selection year, documented by Barnsley et al. 1985) is real and replicated in many sports, though modest in size.
 - **Emergenesis [B].** Lykken's argument means the children of geniuses usually regress toward the mean. Einstein's sons didn't repeat him. Even so, the Curie family won five Nobels (Marie twice, Pierre, Irène and Frédéric Joliot-Curie), and the Braggs (father and son) shared one. Families transmit environment and access as much as genes.
 
 **How the great handled their gifts.** They mostly didn't overcome their substrate. They **chose games where their substrate was a multiplier**:
-- **Buffett** on temperament: "Success in investing doesn't correlate with IQ once you're above the level of 125… what you need is the temperament to control the urges that get other people into trouble." (Paraphrased from many talks. The point is consistent even where the exact wording varies.) He picked a game where his particular gift, emotional flatness under price volatility combined with voracious reading, mattered more than raw IQ.
+- **Buffett** on temperament: "Success in investing doesn't correlate with I.Q. once you're above the level of 125. Once you have ordinary intelligence, what you need is the temperament to control the urges that get other people into trouble in investing." (As quoted from a 1999 *BusinessWeek* interview. Some copies print 25 instead of 125, and I have not seen the original.) He picked a game where his particular gift, emotional flatness under price volatility combined with voracious reading, mattered more than raw IQ.
 - **Temple Grandin** used her autistic visual thinking to redesign livestock-handling systems. It was a perfect fit between her mind and the problem.
 - **Ramanujan** had little formal training but an extraordinary pattern-sense. He thrived once paired with **G. H. Hardy**, who supplied rigor.
 - **Churchill**, by many accounts prone to dark moods (he called it the "black dog"), was poorly suited to peacetime politics and catastrophically wrong in several roles (Gallipoli 1915; the return to the gold standard in 1925, attacked by Keynes in *The Economic Consequences of Mr. Churchill*). He was nearly ideally suited to existential crisis in 1940. **Fit between person and moment beats raw quality.** Historians debate whether "black dog" amounted to clinical depression, so treat it as contested.
 
-**Counterexamples to "gifts are destiny":** the Terman cohort; the many chess and violin prodigies who disappear; the Polgár sisters (László Polgár claimed "geniuses are made, not born" and raised three strong chess players, Judit reaching world #8 overall). Even the Polgár case is confounded, since the same parents supplied both the genes and the environment, and the three sisters still varied widely.
+**Counterexamples to "gifts are destiny":** the Terman cohort; the many chess and violin prodigies who disappear; the Polgár sisters (László Polgár told the *Washington Post* in 1992 that "a genius is not born, but is educated and trained", usually shortened to "geniuses are made, not born", and raised three strong chess players, Judit reaching world #8 overall). Even the Polgár case is confounded, since the same parents supplied both the genes and the environment, and the three sisters still varied widely.
 
 **Raise G (as far as it can be raised).** You can't change your IQ much, but you can:
 - protect the hardware: sleep, exercise, avoid ruinous substances. Many great careers ended through the body first.
@@ -98,9 +98,9 @@ What follows takes each multiplier in turn: what it is, who embodies it and how,
 
 **Don't over-read this convergence.** Almost any description of learning will have a beginner, an intermediate and an advanced stage, so four traditions agreeing is partly a tautology. What is less trivial, and more useful, is the claim that each stage needs a *different kind of teacher*. The practical implication is that **you need different things at different stages.** Beginners need delight and a kind teacher. Intermediates need precision and a demanding one. Advanced practitioners need to break rules they fully understand.
 
-6. **Range before depth: the sampling period (Epstein 2019; Côté's developmental model of sport) [B].** Elite athletes in most sports sampled several sports before specializing. **Roger Federer** played badminton, basketball, football, skiing, wrestling, swimming and skateboarding before committing to tennis. **Tiger Woods**, the famous counterexample, was swinging clubs before age 2. Golf is a "kind" domain. Root-Bernstein et al. (2008) found Nobel laureates were **far more likely than average scientists to have serious artistic avocations.** The ratio rose with how involved the art form was, peaking at roughly 22× for amateur performers (acting, dance, magic). This is correlational. Openness, energy and class could drive both.
+6. **Range before depth: the sampling period (Epstein 2019; Côté's developmental model of sport) [B].** Elite athletes in most sports sampled several sports before specializing. **Roger Federer** played badminton, basketball, football, skiing, wrestling, swimming and skateboarding before committing to tennis. **Tiger Woods**, the famous counterexample, was swinging clubs before age 2. Golf is a "kind" domain. Root-Bernstein et al. (2008) found Nobel laureates were **far more likely than average scientists to have serious artistic avocations.** Press reports put the overall gap at roughly 3×. Much larger ratios circulate for single art forms, such as ~22× for amateur performers. I found that one only in a slide deck by the study's author, not in the paper itself [D]. This is correlational. Openness, energy and class could drive both.
 7. **Learn by building and teaching.** "What I cannot create, I do not understand" was on Feynman's blackboard at his death in 1988. Chandrasekhar wrote a definitive monograph to **close** each decade-long field before moving on. (The packaged "Feynman technique" you see online is a modern internet invention loosely based on his habits; flag it as such.)
-8. **Read like a learning machine.** Munger (USC Law commencement, 2007): "I constantly see people rise in life who are not the smartest, sometimes not even the most diligent, but they are learning machines." Of Buffett he said in the same speech: "Without Warren Buffett being a learning machine, a continuous learning machine, the record would have been absolutely impossible." Also Munger: "In my whole life, I have known no wise people… who didn't read all the time — none, zero." Weinberg's lesson 4: **learn the history of your field.** Tu Youyou found artemisinin's cold-extraction method in a **4th-century text by Ge Hong** after hot extraction failed, and won the 2015 Nobel for it.
+8. **Read like a learning machine.** Munger (USC Law commencement, 2007): "I constantly see people rise in life who are not the smartest, sometimes not even the most diligent, but they are learning machines." Of Buffett he said in the same speech: "Without Warren Buffett being a learning machine, a continuous learning machine, the record would have been absolutely impossible." Also Munger (2004 Berkshire meeting): "In my whole life, I have known no wise people (over a broad subject matter area) who didn't read all the time — none, zero." Weinberg's lesson 4: **learn the history of your field.** Tu Youyou found artemisinin's cold-extraction method in a **4th-century text by Ge Hong** after hot extraction failed, and won the 2015 Nobel for it.
 
 ### Exemplars (R in action)
 
@@ -160,7 +160,7 @@ Pull together Hamming (importance), Medawar (solubility), Marks (non-consensus),
 - **Geoffrey Hinton.** He kept working on neural networks through two AI winters (backpropagation paper 1986, AlexNet 2012), then won the 2018 Turing Award and the 2024 Nobel in Physics.
 - **Subrahmanyan Chandrasekhar.** Eddington publicly ridiculed his limit on white-dwarf mass (1935). Chandra **switched fields roughly every decade**, writing a definitive book to close each one, and won the Nobel in 1983. Re-aiming periodically is a method.
 - **Andy Grove (1985).** He asked Gordon Moore: "If we got kicked out and the board brought in a new CEO, what do you think he would do?" Answer: get out of memories. They did, and Intel became the microprocessor company. **Re-aiming at a strategic inflection point.**
-- **Steve Jobs (1997).** He cut Apple's sprawling product line to a 2×2 grid (consumer/pro × desktop/portable). "Focus is about saying no."
+- **Steve Jobs (1997).** He cut Apple's sprawling product line to a 2×2 grid (consumer/pro × desktop/portable). In May that year, before the cut, he had told Apple's developers that "focusing is about saying no."
 - **John Templeton (1939).** He borrowed $10,000 to buy 100 shares of every NYSE-listed stock trading at $1 or less, about 104 companies, many already in bankruptcy. Reportedly only four became worthless, and the basket roughly quadrupled within a few years. This was "maximum pessimism" as an edge.
 - **Galenson's two routes to edge.** **Conceptual** innovators (Picasso, Orson Welles' *Citizen Kane* at 25, Fitzgerald's *Gatsby* at 28, T. S. Eliot's *Prufrock*) find a radical idea and execute it boldly, early. **Experimental** innovators (Cézanne, Hitchcock's *Vertigo* at 58 and *Psycho* at 60, Mark Twain's *Huckleberry Finn* at 49, Robert Frost) find their edge through decades of iterative search. **Know which you are.** They need different strategies.
 
@@ -235,7 +235,7 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 
 | Form | Mechanism | Exemplars |
 |---|---|---|
-| **Partners** | Complementary skills and error correction | Buffett–Munger; Kahneman–Tversky; Lennon–McCartney; Watson–Crick (with Franklin's data); Picasso–Braque ("roped together like mountaineers"); Jobs–Wozniak; Hewlett–Packard; Page–Brin; the Wright brothers, who argued constantly ("scrapping") |
+| **Partners** | Complementary skills and error correction | Buffett–Munger; Kahneman–Tversky; Lennon–McCartney; Watson–Crick (with Franklin's data); Picasso–Braque (Braque: "like two mountaineers roped together"); Jobs–Wozniak; Hewlett–Packard; Page–Brin; the Wright brothers, who argued constantly ("scrapping") |
 | **Institutions** | Designed environments that make ordinary people produce extraordinary output | **Bell Labs** (Mervin Kelly designed long corridors to force collisions): transistor, information theory, Unix, the laser, cellular networks. **Manhattan Project** (Groves + Oppenheimer). **Toyota** (Ohno). **Pixar** (Catmull). **Renaissance Technologies** (Simons hired scientists, not traders, shared all code and pooled pay; the Medallion fund reportedly averaged ~66% a year before fees and ~39% after, 1988–2018. These are simple averages of unaudited returns from a private fund, reported by Zuckerman (2019). Compounded figures are lower, and how much lower is disputed). **Lockheed Skunk Works** (Kelly Johnson's 14 rules; the XP-80 in 143 days) |
 | **Scenius** (Brian Eno's term) | Genius emerges from dense scenes with shared standards, rivalry and exchange | **Vienna 1900** (Freud, Mahler, Klimt, Schoenberg, Wittgenstein); **Göttingen and Copenhagen** (quantum mechanics); **Paris 1920s** (Stein, Hemingway, Picasso, Joyce); **Bloomsbury**; the **Harlem Renaissance**; **Budapest's gymnasia** (the "Martians"); **Silicon Valley** (Fairchild's offspring); the **PayPal mafia** |
 | **Capital** | Other people's money | Buffett's insurance **float**: leverage with no margin calls, which is the crucial safety feature |
@@ -270,7 +270,7 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 
 ### Why it is a multiplier and not a footnote
 - **Timing is random** (Sinatra 2016; Liu 2018). If your best work can come at any point, then **exiting early truncates your lottery.**
-- **Compounding is back-loaded.** Buffett made the overwhelming majority of his wealth (well over 90%) after age 60. Hamming: "Knowledge and productivity are like compound interest." The curve is flat for years and then turns steep.
+- **Compounding is back-loaded.** Buffett made the overwhelming majority of his wealth (well over 90%) after age 60. Hamming, explaining what his boss Hendrik Bode had told him: "Knowledge and productivity are like compound interest." The curve is flat for years and then turns steep.
 - **Peak ages are rising** (Jones). In many fields, **late** work is now the norm.
 - **Late bloomers are real (though statistically rarer):** Ray Kroc met the McDonald brothers at 52. Colonel Sanders started franchising in his 60s. Julia Child published *Mastering the Art of French Cooking* at 49. Kahneman published *Noise* at 87. Matisse, after cancer surgery, invented his cut-paper works in his 70s and 80s, adapting the medium to his body.
 
@@ -278,10 +278,10 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 
 | Who | Rule |
 |---|---|
-| **Warren Buffett** | "Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1." Also: "It takes 20 years to build a reputation and five minutes to ruin it." |
-| **Charlie Munger** | "All I want to know is where I'm going to die, so I'll never go there." (Inversion, after the mathematician Carl Jacobi: "invert, always invert.") |
+| **Warren Buffett** | "Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1." Also: "It takes 20 years to build a reputation and five minutes to ruin it." (Both are widely attributed and known only second-hand [D].) |
+| **Charlie Munger** | "I wish I knew where I was going to die, and then I'd never go there." (Harvard School speech, 1986. Munger credits the line to "a rustic", so it is a folk saying he repeated. For inversion he also cites the mathematician Carl Jacobi's "invert, always invert", which has no known primary source.) |
 | **Ed Thorp** | Bet a *fraction* of Kelly. Under-betting costs little and over-betting can ruin you |
-| **Ray Dalio** | Lost almost everything after publicly predicting a depression in 1982 and had to borrow $4,000 from his father. Rebuilt around "15 uncorrelated return streams" and **Pain + Reflection = Progress** |
+| **Ray Dalio** | Lost almost everything after publicly predicting a depression in 1982 and had to borrow $4,000 from his father. Rebuilt around "fifteen to twenty good, uncorrelated return streams" and **Pain + Reflection = Progress** |
 | **Nassim Taleb** | The barbell: extremely safe plus small, convex bets; never the fragile middle |
 | **Jensen Huang** | NVIDIA nearly died in 1996. His long-running mantra is that the company is "30 days from going out of business." Paranoia used as survival technology |
 | **Andy Grove** | *Only the Paranoid Survive* (1996) |
@@ -318,8 +318,8 @@ Non-consensus is necessary for outsized wins, but **most non-consensus bets are 
 | Austin's type | What it is | Which multiplier earns it |
 |---|---|---|
 | **Chance I**: blind luck | Pure accident | None. It's ε |
-| **Chance II**: luck from motion | "Keep on going and chances are you'll stumble on something" (attributed to Charles Kettering) | **A**: attempts and movement |
-| **Chance III**: luck from the prepared mind | Pasteur's "chance favors only the prepared mind" | **R**: you recognize what the accident means (Fleming saw it; others had thrown such plates away) |
+| **Chance II**: luck from motion | "Keep on going and the chances are you will stumble on something, perhaps when you are least expecting it" (Charles Kettering, as printed in *The Rotarian*, 1952) | **A**: attempts and movement |
+| **Chance III**: luck from the prepared mind | Pasteur (Lille, 1854): "In the fields of observation chance favours only the prepared mind" | **R**: you recognize what the accident means (Fleming saw it; others had thrown such plates away) |
 | **Chance IV**: luck from individualized action | Luck that only *you* could have had, because of your peculiar mix of hobbies, knowledge and habits | **G and E**: your unique combination (Root-Bernstein's artist-scientists; Hassabis's games + neuroscience) |
 
 **This is the most actionable idea in the luck literature: you can't control Chance I, but you can multiply your exposure to Chances II, III and IV.**
@@ -338,7 +338,7 @@ Approximate, my judgment, scored 1–10. The point is the **shape**, not the num
 | Person | G | R | E | A | T | S | Binding constraint / note |
 |---|---|---|---|---|---|---|---|
 | **Einstein** | 10 | 9 | 10 | 6 | 6 | 7 | Later in life, **E** failed: 30 years on a unified field theory with no attack |
-| **Buffett** | 8 | 9 | 9 | 5 | 10 (float, letters, Munger) | **10** | Survival and torque. Low attempts by design: "a punch card with 20 holes" |
+| **Buffett** | 8 | 9 | 9 | 5 | 10 (float, letters, Munger) | **10** | Survival and torque. Low attempts by design: the lifetime card with only twenty punches that he told students to imagine |
 | **Edison** | 7 | 8 | 7 | **10** | 9 (Menlo Park) | 8 | E was sometimes poor: DC vs. AC, the ore-milling venture |
 | **Ramanujan** | 10 | 6 (no mentor until 26) | 8 | 9 | 4 until Hardy, then 8 | **2** (died at 32) | Survival. Greatness truncated |
 | **Shockley** | 10 | 9 | 9 | 7 | **−** (drove off his own people) | 4 (reputation self-destroyed) | Psyche and Torque. Inamori's negative "way of thinking" |

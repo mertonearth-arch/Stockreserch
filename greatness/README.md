@@ -49,7 +49,7 @@ It is **multiplicative**: Shockley (physics, 1957), Inamori (business), Munger (
 | 8 | [Application: investing and the Cadence Desk](08-investing-application.md) | Base rates that should humble anyone picking stocks; the great investors through GREATS; five kinds of edge; **an honest critique of this repo's own watchlist system**; a pre-decision checklist |
 | 9 | [The roster](09-roster.md) | Every person: method, psychology, shadow, principles, connections; computed hubs, bridges and the principle × domain table (generated) |
 | 10 | [Sources](10-sources.md) | Graded bibliography, with volume, issue and pages checked against Crossref and OpenAlex |
-| 11 | [Verification log](11-verification-log.md) | How every source and person was checked (2026-12-15), what that check found wrong, and what is still unverified |
+| 11 | [Verification log](11-verification-log.md) | How every source, person (2026-12-15) and quotation (2026-12-24) was checked, what was wrong, and what is still unverified |
 
 **Reading paths.** 30 minutes: this page → Ch 1.4–1.5 → Ch 2.1–2.2 → Ch 6.1. For building a practice: Ch 2 → 3 → 7. For connecting the dots: open `atlas.html`, then Ch 5. Investing: Ch 8 first, then 2.8 (Survival) and 6.
 
@@ -76,6 +76,13 @@ That validates ids, tags and edge types, runs the force-directed layout (needs `
 
 ## Corrections log
 
+**Quote check, 2026-12-24.** About 90 distinct quotations were checked. **About half needed a change or a warning.** The full table is in [log 11.5](11-verification-log.md). The most important findings:
+
+- **Wrong words in quotation marks.** 31 quotes had wording that was wrong, cut short or not a quote at all, including both Chapter 8 epigraphs (Buffett, Marks), one in Chapter 7 (Bezos), and "Do what you love", which Steve Jobs did not say at Stanford.
+- **Wrong person or missing context.** Eisenhower was repeating an old Army saying. Hamming was relaying his boss, Hendrik Bode. "Seek truth from facts" is from the *Han Shu*, not Deng. "Form follows function" is Louis Sullivan, not the Bauhaus. Munger's "where I'm going to die" is a folk saying he credited to "a rustic".
+- **No primary source found:** Buffett's "Rule No. 1", his "say no to almost everything", Munger's "the big money is in the waiting" and Jacobi's "invert, always invert". They stay in the text, flagged.
+- **The 2026-12-15 log overstated its own checks.** It marked a "22×" Nobel-laureate figure as confirmed when I had it only from memory. It is now downgraded. Four other statements in that log were also wrong, and are corrected there.
+
 **Source check, 2026-12-15.** Every citation, book and person was checked against Crossref, OpenAlex, Wikidata, publisher pages and catalogues. The method and the full list are in the [verification log](11-verification-log.md). The most important findings:
 
 - **Warren Buffett died on 1 December 2026.** The roster still had him alive, and the 2026-12-13 self-review below wrongly said no one in the roster had died in 2026. I had checked that from memory, not against a source.
@@ -98,6 +105,6 @@ That validates ids, tags and edge types, runs the force-directed layout (needs `
 ## Caveats
 
 - **Curated, not a census.** The sample over-represents the famous, the Western, the male and the recognized. Network statistics depend on what was documented and on where I chose to look. A missing edge means "not recorded here", not "no influence". Hub rankings would shift with a different sample.
-- **Written from knowledge, then checked.** Every citation and person was checked against outside records on 2026-12-15 (see the [verification log](11-verification-log.md)). That shows the sources exist and are cited correctly. It does not show their findings are right. About 120 attributed quotes were checked only against my own knowledge. Biographical anecdotes are graded [D] for a reason.
+- **Written from knowledge, then checked.** Every citation and person was checked against outside records on 2026-12-15 (see the [verification log](11-verification-log.md)). That shows the sources exist and are cited correctly. It does not show their findings are right. About 90 quotations were checked on 2026-12-24, but only eight against the original document. The others depend mostly on Wikiquote or on search excerpts of the source. Biographical anecdotes are graded [D] for a reason.
 - **This is not financial advice.** Chapter 8 critiques a process. It makes no recommendation about any security.
 - Nothing in the Cadence Desk system (`bin/`, `lib/`, `data/`, `runs/`, `dashboard.html`) was changed by this work; the atlas lives entirely in `greatness/`.

@@ -55,7 +55,7 @@ The GREATS multipliers (Chapter 2) describe *what* must be high. The tension pai
 |---|---|
 | **Exemplars** | Henry Ford (moving assembly line, 1913), Alfred Sloan (the multi-divisional GM), Taiichi Ohno (Toyota Production System), W. Edwards Deming, Mervin Kelly (Bell Labs), Leslie Groves (Manhattan Project), Andy Grove (Intel, OKRs), Jeff Bezos (Amazon's mechanisms), Jim Simons (Renaissance), Ed Catmull (Pixar), Sam Walton, Kazuo Inamori, Lee Kuan Yew (Singapore), Kelly Johnson (Skunk Works) |
 | **GREATS shape** | **T (torque) maxed.** They multiply *other people's* R and A |
-| **Method** | Design environments, incentives and feedback loops so ordinary people produce extraordinary output. Measure obsessively. Write mechanisms down (Bezos: "Good intentions don't work. Mechanisms do."). Go to the shop floor (Ohno's *genchi genbutsu*; Walton visiting competitors' stores) |
+| **Method** | Design environments, incentives and feedback loops so ordinary people produce extraordinary output. Measure obsessively. Write mechanisms down (an Amazon saying that Bezos liked to repeat: "Good intentions don't work. Mechanisms do."). Go to the shop floor (Ohno's *genchi genbutsu*; Walton visiting competitors' stores) |
 | **Psyche** | Impersonal obsession with process. Paranoia (Grove). Frugality (Walton, Bezos). Often cold or demanding |
 | **Domain fit** | Operations, organizations, cities, states, funds, research labs |
 | **Failure mode** | **Rigidity once the system works.** Ford refused to replace the Model T and GM overtook him. Bureaucracy smothers the next idea (Kodak, Xerox). Cruelty becomes culture |
@@ -69,7 +69,7 @@ The GREATS multipliers (Chapter 2) describe *what* must be high. The tension pai
 |---|---|
 | **Exemplars** | Charlie Munger (latticework of mental models), Richard Feynman (as teacher: the *Lectures*), Peter Drucker, Herbert Simon, John Boyd (OODA; "Destruction and Creation"), Carl Sagan, Howard Gardner, Daniel Kahneman (as author), Stephen Jay Gould, Michael Mauboussin, Arthur Koestler (*The Act of Creation*, "bisociation") |
 | **GREATS shape** | R extremely broad. T through media and teaching. E: they find gaps *between* fields |
-| **Method** | Collect the big models from many disciplines (Munger: "80 or 90 important models carry about 90% of the freight"). Find isomorphisms. Translate between fields. Teach in order to understand |
+| **Method** | Collect the big models from many disciplines (Munger, 1994: "80 or 90 important models will carry about 90% of the freight in making you a worldly-wise person"). Find isomorphisms. Translate between fields. Teach in order to understand |
 | **Psyche** | Omnivorous curiosity, fox-like thinking, pleasure in explaining |
 | **Domain fit** | Investing, strategy, science writing, interdisciplinary research, management |
 | **Failure mode** | **Shallowness**: a "man with a hammer" (Munger's own warning) applying a favored model everywhere. Charisma without original contribution |
@@ -87,7 +87,7 @@ The GREATS multipliers (Chapter 2) describe *what* must be high. The tension pai
 | **Psyche** | Low need for approval, high pain tolerance, sometimes social isolation. Burry has described himself as having Asperger's |
 | **Domain fit** | Investing, science at paradigm edges, frontier technology |
 | **Failure mode** | **The contrarian graveyard:** wrong contrarians (cold fusion, Pauling's vitamin C, many short-sellers of great companies); **right but too early** (Wegener, General Magic); contrarianism as identity, opposing because it's the consensus |
-| **Counter-move** | Pre-write what would prove you wrong. Separate "consensus is wrong" from "I am right". Keep position sizes survivable. Soros told Druckenmiller in 1992 to "go for the jugular" when conviction was high, but the same pair were known for cutting fast when wrong. Sizing up and stopping out are one skill |
+| **Counter-move** | Pre-write what would prove you wrong. Separate "consensus is wrong" from "I am right". Keep position sizes survivable. By Druckenmiller's later account, Soros pushed him in 1992 to "go for the jugular" when conviction was high [D], but the same pair were known for cutting fast when wrong. Sizing up and stopping out are one skill |
 
 ---
 

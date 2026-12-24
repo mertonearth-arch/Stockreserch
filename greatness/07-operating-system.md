@@ -1,8 +1,8 @@
 # Chapter 7 — The Operating System: Turning the Atlas into Daily Practice
 
-> "Plans are worthless, but planning is everything." — Dwight D. Eisenhower, 1957
+> "Plans are worthless, but planning is everything." — Dwight D. Eisenhower, 1957, repeating a saying he "heard long ago in the Army"
 
-> "Good intentions never work, you need good mechanisms to make anything happen." — Jeff Bezos
+> "Good intentions don't work. Mechanisms do." — an Amazon saying (Bryar & Carr, *Working Backwards*, 2021), often credited to Jeff Bezos
 
 [← Chapter 6](06-counterexamples-and-shadows.md) · [Index](README.md) · [Next: Application to Investing →](08-investing-application.md)
 

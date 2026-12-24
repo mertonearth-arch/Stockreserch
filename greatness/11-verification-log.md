@@ -2,7 +2,7 @@
 
 [← Chapter 10](10-sources.md) · [Index](README.md)
 
-**Checked on 2026-12-15.** This framework was first written from memory. This log records what has since been checked against outside records, what that check found wrong, and what is still unverified.
+**Sources and people checked on 2026-12-15. Quotations checked on 2026-12-24.** This framework was first written from memory. This log records what has since been checked against outside records, what that check found wrong, and what is still unverified.
 
 **What "verified" means here, and what it doesn't.** A verified citation means the work exists, and its authors, year and journal match what the text says. **It does not mean the work's finding is true.** A real, correctly cited paper can still be wrong, small or unreplicated. That judgment is the evidence grade in [Chapter 10](10-sources.md), and it is mine.
 
@@ -12,13 +12,14 @@
 
 | What | How it was checked | Result |
 |---|---|---|
-| **Journal articles** (60 in the bibliography plus 15 cited only in the text) | Matched by title, authors and year in **Crossref** and **OpenAlex**. Where the first hit was a different work, it was re-searched by DOI or exact title. Abstracts were read through OpenAlex where a claim rested on a specific number | All found. Volume, issue and pages added to Chapter 10. Five entries corrected (11.3) |
+| **Journal articles** (60 in the bibliography plus 9 entries in section 10.7) | Matched by title, authors and year in **Crossref** and **OpenAlex**. Where the first hit was a different work, it was re-searched by DOI or exact title. Abstracts were read through OpenAlex where a claim rested on a specific number | All found except one (Barnsley et al., 1985). Volume, issue and pages added to Chapter 10. Five entries corrected (11.3) |
 | **Books** (99) | **Wikidata** and **OpenAlex** records first (72 matched automatically), then publisher pages, library catalogues and reviews by web search for the other 27 | All exist as cited. Two corrected and two dates qualified (11.3) |
 | **Talks, essays and memos** (Hamming, Munger, Marks, Boyd, Graham, Kasparov, Rota, Dyson, Weinberg) | Publisher or archive pages and transcripts found by web search | All exist. Dates added. One Munger quote and two Hamming quotes corrected (11.3) |
 | **People's dates** (241) | **Wikidata**, matched by exact Wikipedia article (231) or by label with manual checks (10). Disagreements were checked against Wikipedia and news reports | Two errors, one of them serious (11.2) |
 | **Key numbers in the chapters** | The study's abstract or full text where reachable, otherwise two independent secondary sources | 11.4 lists what holds. 11.3 lists what didn't |
+| **Quotations** (about 90 distinct, on 2026-12-24) | Primary documents where reachable, then Wikiquote and Quote Investigator, then search excerpts | About half needed a change or a warning (11.5) |
 
-Tools that refused or rate-limited requests (Google Books, parts of Wikipedia, some university hosts) were routed around. Nothing below rests on a single blog post unless it says so.
+Where a site was unreachable or rate-limited (Google Books, parts of Wikipedia, some university hosts), another source was used. Nothing below rests on a single blog post unless it says so.
 
 ---
 
@@ -37,7 +38,7 @@ Tools that refused or rate-limited requests (Google Books, parts of Wikipedia, s
 | Yann LeCun | b. 1960 | did not match cleanly | Born 8 July 1960 per Wikipedia |
 | Michael Mauboussin | b. 1964 | did not match cleanly | Born February 1964 per secondary sources |
 
-All other 236 people matched on birth and death years.
+All other 235 people matched on birth and death years.
 
 ---
 
@@ -56,8 +57,8 @@ All other 236 people matched on birth and death years.
 | Ch. 2, Hamming on important problems | Loose wording | "…are not important problems because we do not have an attack" | Same transcript |
 | Ch. 2, Medallion fund | "~66% a year gross, 1988–2018" | ~66% before fees and ~39% after, but these are **simple averages of unaudited private-fund returns**. The compounded figures are lower, and how much lower is disputed (Cornell 2020; a 2024 working paper argues under 35% before fees) | Zuckerman (2019) as quoted by Cornell and others |
 | Ch. 3, Munger "edge of competence" | Presented as a known quote | Marked as an **undated interview line, grade D**. I could not trace it to a primary source | — |
-| Ch. 5 and Ch. 8, Buffett's ten-year bet | "≈7.1% vs ≈2.2% a year, 2008–2017" | Those were the figures **through 2016**. The final 2008–2017 score: index fund **+125.8% (≈8.5% a year)**. The five funds of funds compounded **≈0.3% to ≈6.5% a year, averaging about 3%** | Berkshire 2017 letter (Feb. 2018), as reported by several outlets |
-| Ch. 6, "Darwin's precursor short workdays" | Garbled phrase | "Darwin's short working days (about four focused hours)" | Currey (2013) |
+| Ch. 5 and Ch. 8, Buffett's ten-year bet | "≈7.1% vs ≈2.2% a year, 2008–2017" | Those were the figures **through 2016**. The final 2008–2017 score: index fund **+125.8% (≈8.5% a year)**. The five funds of funds compounded **≈0.3% to ≈6.5% a year, averaging about 3%** | Berkshire 2017 letter (Feb. 2018), read directly on 2026-12-24 |
+| Ch. 6, "Darwin's precursor short workdays" | Unclear phrase | "Darwin's short working days (about four focused hours)" | Secondary accounts of his routine |
 | Ch. 10, Marton (2006) | Subtitle "Nine Hungarians…" | **"Nine Jews Who Fled Hitler and Changed the World"** is the published subtitle. "Nine Hungarians" appears in some reviews and catalogues | Simon & Schuster; WorldCat |
 | Ch. 10, Pencavel | "2014/2015" | 2015, *Economic Journal* 125(589) (online 2014) | Crossref |
 | Ch. 10, Levitt | Year only | 2021, *Review of Economic Studies* 88(1). The NBER working paper is from 2016 | Crossref |
@@ -72,7 +73,7 @@ All other 236 people matched on birth and death years.
 
 ## 11.4 Key claims that held up
 
-Each of these was checked against the study's abstract or full text, or failing that, two independent secondary sources.
+Each of these was checked against the study's abstract or full text, or failing that, two independent secondary sources. Two rows were first marked from memory and were re-checked on 2026-12-24 (see the end of 11.5).
 
 | Claim | Status |
 |---|---|
@@ -98,21 +99,106 @@ Each of these was checked against the study's abstract or full text, or failing 
 | Carlson et al. (2015): NFL bankruptcies keep accumulating for 12 years after retirement (~16%) | Confirmed |
 | Tharp & Gallimore: Wooden, 2,326 coded acts, ~50% pure instruction, praise and scolding each under 7% | Confirmed |
 | Munger's partnership: −31.9% (1973) and −31.5% (1974), ≈53% combined | Confirmed |
-| Root-Bernstein et al. (2008): laureates ~22× more likely than other scientists to be amateur performers | Confirmed |
-| Kyaga et al. (2013): writers ~50% more likely to die by suicide | Confirmed |
+| Root-Bernstein et al. (2008): laureates ~22× more likely than other scientists to be amateur performers | **Not confirmed.** Press reports support roughly 3× for artistic hobbies overall. ~22× appears only in the author's slide deck |
+| Kyaga et al. (2013): writers ~50% more likely to die by suicide | Confirmed ("almost 50 per cent", Karolinska press release; some news reports say twice) |
 | Weinberg (2003): "go for the messes" | Confirmed (*Nature* 426) |
-| Buffett: 90/10 index-and-bonds instruction for his wife's trust | Confirmed (2013 letter) |
-| Buffett: "ovarian lottery" | Confirmed |
+| Buffett: 90/10 index-and-bonds instruction for his wife's trust | Confirmed (2013 letter, read directly) |
+| Buffett: "ovarian lottery" | Confirmed (Giving Pledge text) |
 | Marks: "Dare to Be Great" memo, 7 September 2006 | Confirmed (Oaktree archive) |
 | Boyd: "Destruction and Creation", 3 September 1976 | Confirmed (Air University edition) |
 
 ---
 
-## 11.5 Still unverified or weak
+## 11.5 Quote check, 2026-12-24
+
+**Result: about 90 distinct quotations checked.** 41 were corrected (31 for wording, 10 for attribution or context). 7 are real or plausible but can't be pinned down, and carry a flag or a note here. 40 held up. 4 were already presented as misquotations, and that held up too.
+
+**How strong each check is:**
+
+- **[P] Primary document read:** Berkshire letters, the Hamming transcript, and presidential speeches at the American Presidency Project. Only eight quotations reached this level.
+- **[W] Reference page read:** Wikiquote or Quote Investigator, usually with a book, page or date.
+- **[S] Search excerpt only:** a search engine quoted the page or book, and I did not open the page itself. This is the weakest level. The wording is probably right, but it could still be off by a word.
+
+### Wording that was wrong
+
+| Where | Was | Now | Basis |
+|---|---|---|---|
+| Ch. 8 epigraph, Buffett | "Most institutional and individual investors will find the best way…" | "Most investors, both institutional and individual, will find that the best way…" | [P] [1996 letter](https://www.berkshirehathaway.com/letters/1996.html) |
+| Ch. 8 epigraph, Marks | "You can't do the same things others do…" (2011 book) | Not confirmed in the book. Replaced by "You can't take the same actions as everyone else and expect to outperform" | [S] "I Beg to Differ" memo, 2022 |
+| Ch. 7 epigraph, Bezos | "Good intentions never work, you need good mechanisms…" | "Good intentions don't work. Mechanisms do." An Amazon saying | [S] *Working Backwards* |
+| Ch. 3, Jobs | "Do what you love" | "The only way to do great work is to love what you do" | [W] Stanford 2005 |
+| Ch. 2, Jobs | "Focus is about saying no", tied to the product cut | "focusing is about saying no", said in May 1997, before the cut | [S] WWDC 1997 |
+| Ch. 3, Bezos | "Day 2 is death" | "Day 2 is stasis," ending in "death" | [S] 2016 letter |
+| Ch. 3 and 6, Walton | "…I copied from someone else" | "…I've copied from somebody else" | [S] *Made in America* |
+| Ch. 2 and 5, Munger | Two different versions of "where I'm going to die" | One version, credited to "a rustic", as Munger did | [S] 1986 speech transcript |
+| Ch. 4, Munger | "80 or 90 important models carry…" | "…will carry about 90% of the freight in making you a worldly-wise person" | [S] USC 1994 |
+| Ch. 2, Munger | "no wise people… who" | Restored the cut words, "(over a broad subject matter area)", and added the year | [S] 2004 meeting |
+| Ch. 2, Buffett on IQ | Shortened and called a paraphrase | Full wording. Copies disagree on 125 or 25 | [W] *BusinessWeek*, 1999 |
+| Ch. 2, Buffett punch card | "a punch card with 20 holes" in quotation marks | Described, not quoted | [S] No primary text found |
+| Ch. 3, Buffett | "very successful people say no…" | "really successful people say no…" | [S] No date or venue anywhere |
+| Map, Buffett on Fisher | "85% Graham, 15% Fisher" | "I'm 15% Phil Fisher, and 85% Benjamin Graham" | [S] *Forbes*, 1 Nov 1969 |
+| Ch. 2 and 8, Dalio | "15 uncorrelated return streams" | "fifteen to twenty good, uncorrelated return streams" | [S] *Principles* |
+| Ch. 8, Marks | "Avoid the losers and…" | "If we avoid the losers, the winners will take care of themselves" | [S] Oaktree memo |
+| Ch. 2 epigraph, Inamori | "Way of thinking × Passion × Ability" in quotation marks | Attitude × effort × ability, Kyocera's own English | [S] Kyocera |
+| Ch. 3, Inamori | "to serve humankind" | "contribute to the advancement of society and humankind" | [S] Kyocera |
+| Ch. 5, Huang | "30 days from bankruptcy" | "30 days from going out of business" | [S] |
+| Ch. 5, Wooden | "little things make big things happen" | "…make the big things happen" | [S] *Wooden on Leadership* |
+| Ch. 5, FDR | "Take a method and try it…" | "It is common sense to take a method and try it: If it fails…" | [P] [Oglethorpe, 1932](https://www.presidency.ucsb.edu/documents/address-oglethorpe-university-atlanta-georgia) |
+| Ch. 6, Ford | "any color as long as it's black" | "any color that he wants so long as it is black" | [W] *My Life and Work*, 1922 |
+| Ch. 3 epigraph, Fitzgerald | "ideas in mind" | "ideas in the mind" | [W] |
+| Ch. 3 epigraph, Frankl | Stopped at "circumstances." | Restored "to choose one's own way" | [W] |
+| Ch. 2, Pasteur | "chance favors only the prepared mind" | "In the fields of observation chance favours only the prepared mind" | [W] Lille, 1854 |
+| Ch. 2, Kettering | "Keep on going and chances are you'll…" | Fuller wording, dated | [S] *The Rotarian*, 1952 |
+| Ch. 2 and 5, Braque | "roped together like mountaineers" | "like two mountaineers roped together". Another translation has "a pair of climbers" | [W] Mullins, 1968 |
+| Ch. 2, Churchill | "two days in one" | "two days in one—well, at least one and a half", as a friend recalled it | [S] |
+| Ch. 2 and map, Polgár | "geniuses are made, not born" | "a genius is not born, but is educated and trained" | [S] *Washington Post*, 1992 |
+| Ch. 5, Lee Kuan Yew | "Does it work?" | "Our test was: does it work?" | [S] Undated |
+| Map, Thiel | "do few people agree" | "do very few people agree" | [W] |
+
+### Right words, wrong credit or missing context
+
+| Where | Correction | Basis |
+|---|---|---|
+| Ch. 3, 5, 7 and map, Eisenhower | "Plans are worthless, but planning is everything" is exact, but he called it a statement "I heard long ago in the Army" | [P] [1957 speech](https://www.presidency.ucsb.edu/documents/remarks-the-national-defense-executive-reserve-conference) |
+| Ch. 2 and 5, Hamming | "Knowledge and productivity are like compound interest" is his explanation of what **Hendrik Bode** was telling him | [P] [Transcript](https://www.cs.virginia.edu/~robins/YouAndYourResearch.html) |
+| Ch. 5, "form follows function" | Louis Sullivan (1896), "form ever follows function". Not a Bauhaus line | [W] |
+| Ch. 5, "seek truth from facts" | From the *Han Shu*. Not coined by Deng or Mao | [W] |
+| Ch. 3, "crossing the river by feeling the stones" | A traditional saying. Chen Yun used it in December 1980 and Deng popularized it later | [W] |
+| Ch. 2 and 5, Jacobi | "Invert, always invert" is hearsay. No primary source found | [W] |
+| Ch. 4, Soros | "Go for the jugular" comes from Druckenmiller's later account. Other people give other versions | [S] |
+| Ch. 3, Munger | "The big money is not in the buying and selling…" is also credited to Livermore. No primary source for either | [S] |
+| Ch. 2, Buffett | "Rule No. 1" is widely attributed. A checkable version is "The first rule is don't lose, and the second rule is never forget the first rule" | [W] |
+| Ch. 2, Buffett | "It takes 20 years to build a reputation" is known from a 2005 book by someone else | [W] |
+
+### Kept, but not pinned down
+
+Bezos on doubling experiments. Munger on the "edge" of competence. Munger's "sit on your ass". Pauli's "not even wrong". Pólya on von Neumann ("the only student I was ever afraid of"). Lynch's "know what you own". Feynman's "burned out" passage, which is in the book but whose exact wording I could not confirm.
+
+### Held up
+
+- **[P]:** Hamming on Bell Labs and on having "an attack"; Buffett's playing field and scoreboard (2013); FDR's "bold, persistent experimentation".
+- **[W] or [S]:** Feynman (fool yourself; what I cannot create; nature cannot be fooled; the notebook of things he didn't know), Medawar, Jobs (connecting things; the heaviness of being successful), Gates, Simon, Soros via Druckenmiller, Quiller-Couch, Einstein (combinatory play; dice), Berlin and Archilochus, Theodore Roosevelt, Hilbert, Erdős, Torvalds, Stephen King, Bruce Lee, Weinberg, Stigler, Catmull, Grove, Paul Graham, Stockdale via Collins, Sendall, Buffett on Marks's memos, Buffett's "ovarian lottery", Grothendieck, Wiles, Churchill's "black dog", "disagree and commit", Jordan's invented slight, and Munger's two "learning machine" lines.
+- **Already presented as misquotes, and they are:** Einstein on insanity, Picasso on stealing, Edison's 10,000 ways, and Jordan's 9,000 shots (an advert).
+
+### Mistakes in the 2026-12-15 version of this log
+
+- **"~22×" for amateur performers among laureates was marked "Confirmed".** I had it from memory. Outside sources support roughly 3× overall. The 22× figure turned up only in a slide deck by the study's author. Downgraded here and in Chapter 2.
+- **"~50% more likely to die by suicide" (Kyaga)** was also marked from memory. It has now been checked. The Karolinska press release says "almost 50 per cent".
+- **"15 journal articles cited only in the text, all found."** Section 10.7 has 15 works, but only 9 rows are journal articles, and one paper in them (Barnsley et al., 1985) was never found in an index.
+- **"All other 236 people matched."** The number is 235: 241 minus two errors and four disagreements.
+- **"About 120 quotes".** That was a rough count that included repeats and titles.
+- **"Darwin's precursor short workdays"** was called a garbled phrase. It meant that Darwin is a precursor to the post-1900 sample. The four-hours figure is supported by several secondary accounts. I have not seen Currey's text.
+
+---
+
+## 11.6 Still unverified or weak
 
 Treat these as claims, not facts.
 
-- **About 120 attributed quotes** in Chapters 2–4 and 7 were checked against my own knowledge only, apart from the Hamming and Munger lines above. Famous quotes are often misattributed, so before you repeat one, find it in a primary source.
+- **Most quotations** rest on a reference page or a search excerpt, not the original document (11.5). Before you repeat one in public, find it in the original.
+- **Terms and slogans were not looked up one by one:** Pólya's "work backwards", Kahneman's "what you see is all there is", Dalio's "Pain + Reflection = Progress", Munger's "man with a hammer", and Lynch's "invest in what you know".
+- **The number in Buffett's IQ line** (125 or 25) is unresolved. I could not reach the 1999 article.
+- **Root-Bernstein's ratio tables** were not read, so no specific multiple should be quoted from that study.
 - **Simonton's claim** that delinquents and depressed patients show similarly raised rates of parental loss is cited second-hand. I have not read the original studies.
 - **Sisk's r ≈ .10** is from the paper body, not the abstract.
 - **Barnsley et al. (1985)**, the original relative-age paper, is known only from later citations. The 1988 follow-up is confirmed.

@@ -4,11 +4,12 @@
 
 Grades: **[A]** large-sample, replicated or natural-experiment · **[B]** solid quantitative, interpretation disputed · **[C]** historiometric or qualitative across many cases · **[D]** memoir, anecdote, attributed quote.
 
-I first wrote this from memory. On 2026-12-15 every entry below was checked against outside records:
+I first wrote this from memory. On 2026-12-15 the entries below were checked against outside records:
 
 - **Journal articles:** matched in Crossref or OpenAlex by title, authors, year and journal. Volume, issue and pages below come from those records.
 - **Books, essays and talks:** checked against Wikidata, OpenAlex, publisher pages or library catalogues.
 - **People's dates:** all 241 checked against Wikidata.
+- **Quotations** (added 2026-12-24): about 90 checked against primary texts where reachable, otherwise Wikiquote, Quote Investigator or search excerpts. See [log 11.5](11-verification-log.md).
 
 The method, every correction this check forced, and what is still unverified are in **[the verification log](11-verification-log.md)**. A matching record shows that a work exists and is cited correctly. It does **not** show that the work's finding is true: the grade column is my judgment of that. Where a number is approximate, the text says "about", "roughly" or "reportedly". Check page-level details before quoting any figure in public.
 
@@ -51,7 +52,7 @@ The method, every correction this check forced, and what is still unverified are
 | Liu, L., Dehmamy, N., Chown, J., Giles, C. L. & Wang, D. (2021). "Understanding the onset of hot streaks across artistic, cultural, and scientific careers." *Nature Communications* 12 | A | Explore → exploit |
 | Wang, Y., Jones, B. & Wang, D. (2019). "Early-career setback and future career impact." *Nature Communications* 10 | A | Near-miss effect |
 | Azoulay, P., Fons-Rosen, C. & Graff Zivin, J. (2019). "Does science advance one funeral at a time?" *American Economic Review* 109(8): 2889–2920 | A | Incumbents block outsiders |
-| Root-Bernstein, R. et al. (2008). "Arts foster scientific success." *Journal of Psychology of Science and Technology* 1(2): 51–63 | B | Artistic avocations of laureates |
+| Root-Bernstein, R. et al. (2008). "Arts foster scientific success." *Journal of Psychology of Science and Technology* 1(2): 51–63 | B | Artistic avocations of laureates (abstract-level only; the paper's ratio tables were not read) |
 | Kyaga, S. et al. (2013). "Mental illness, suicide and creativity: 40-year prospective total population study." *Journal of Psychiatric Research* 47(1): 83–90 | A | Creativity and mental illness |
 | Eisenstadt, J. M. (1978). "Parental loss and genius." *American Psychologist* 33(3): 211–223 | C | Orphanhood effect (and its double edge) |
 | Wang, D. & Barabási, A.-L. (2021). *The Science of Science* | B | Synthesis |

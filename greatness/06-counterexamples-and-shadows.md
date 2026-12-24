@@ -22,11 +22,11 @@ This chapter exists because you asked to be challenged. Every rule in Chapters 2
 | **Work in teams** | The Manhattan Project, Bell Labs | Committee-designed failures; groupthink (the Bay of Pigs, Janis) | **Teams increase average impact and can suppress dissent; design for dissent** |
 | **Have a mentor in a great lineage** | Self-made outliers: Ramanujan (until 26), Faraday (precursor), many founders | Tiger cubs who blew up (Hwang); the Belichick tree | **A lineage transmits methods, not judgment** |
 | **Be humble (Level 5)** | Jobs, Musk, Ellison: famously un-humble and spectacularly successful | Humble, kind leaders run over by competitors; the Good-to-Great companies' later decline | **Humility about being right, ambition about the problem.** Narcissism raises variance (Chatterjee & Hambrick) |
-| **Be confident** | Highly doubtful people who still did great work (Darwin's precursor delays; Kafka's self-loathing) | Overconfident founders: most startup failures; Dunning–Kruger-style errors in markets | **Confident in process, calibrated in prediction** |
+| **Be confident** | Highly doubtful people who still did great work (Darwin, a precursor, who delayed publishing for years; Kafka's self-loathing) | Overconfident founders: most startup failures; Dunning–Kruger-style errors in markets | **Confident in process, calibrated in prediction** |
 | **Work extreme hours** | Darwin's short working days (about four focused hours); Ericsson's 4-hour cap; Kahneman's steady pace | Burnout casualties; investment-banking health studies; the overwork deaths Japan calls *karōshi* | **Intense practice seems to cap around 4 hours a day (Ericsson's violinists); extra hours buy exposure more than depth** |
 | **Wake early / follow the morning routine** | Night workers: Kafka, Proust (precursor), many programmers | Countless early risers with ordinary results | **The routine's *consistency* matters, not the clock time** |
 | **Read voraciously** | Doers who read little and learned by building (many engineers and athletes) | Endless readers who never act ("tsundoku", the Japanese word for buying books that pile up unread) | **Read to act; tie reading to a live problem (the Feynman dozen)** |
-| **Reason from first principles** | Analogical reasoners who copied smartly: Walton ("I copied"), much of Japanese industry in the 1950s–60s | Musk's repeated "full self-driving next year" predictions since roughly 2016; first-principles cranks reinventing broken wheels | **First principles for questioning, analogy for speed; check base rates** |
+| **Reason from first principles** | Analogical reasoners who copied smartly: Walton ("I've copied from somebody else"), much of Japanese industry in the 1950s–60s | Musk's repeated "full self-driving next year" predictions since roughly 2016; first-principles cranks reinventing broken wheels | **First principles for questioning, analogy for speed; check base rates** |
 | **Concentrate (hedgehog)** | Diversified quants (RenTech's thousands of small bets); index investors beating most active managers | Concentrated blow-ups: Hwang, Bill Miller 2008, LTCM | **Concentrate only with real edge and survivable sizing** |
 | **Fail fast** | Domains where failure is irreversible: surgery, aviation, nuclear | "Fail fast" startups that never iterate on anything learned | **Fail fast only on two-way doors (Bezos)** |
 | **Visualize success** | — | Oettingen's research: positive fantasies about outcomes can **reduce** effort and achievement. Mental contrasting (WOOP) works better | **Visualize obstacles and process (Phelps), not only the trophy** |
@@ -41,7 +41,7 @@ Danny Miller (*The Icarus Paradox*, 1990) showed how organizations' greatest str
 
 | Person / entity | The strength | How it became the weakness |
 |---|---|---|
-| **Henry Ford** | Standardization ("any color as long as it's black") | Refused to update the Model T; GM's segmentation won |
+| **Henry Ford** | Standardization ("any color that he wants so long as it is black") | Refused to update the Model T; GM's segmentation won |
 | **Einstein** | Faith in a deterministic, elegant universe | Spent ~30 years fighting quantum mechanics' probabilistic core |
 | **Kodak** | Dominance of film chemistry | Sasson's 1975 digital camera was shelved to protect film |
 | **Nokia / BlackBerry** | Engineering excellence and keyboards | Dismissed the iPhone's touchscreen |
