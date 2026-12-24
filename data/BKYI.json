@@ -1,22 +1,24 @@
 {
   "ticker": "BKYI",
   "name": "BIO-key International, Inc.",
-  "sector": "Technology",
+  "sector": "Technology / Identity & Access Management",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.787Z",
+  "lastResearched": "2026-12-24T21:34:16.850Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4800000,
-      "asOf": "2026-12-10",
-      "source": "Fox Business"
+      "value": 3570000,
+      "asOf": "2026-12-18",
+      "source": "Implied from aggregator price x share count"
     },
     "float": {
-      "value": null
+      "value": 1910000,
+      "asOf": "2026-12-10",
+      "source": "Fox Business"
     },
     "sharesOutstanding": {
       "value": 2040000,
@@ -67,19 +69,22 @@
       }
     ],
     "growth": {
-      "metric": "software license fee revenue YoY",
+      "metric": "total revenue YoY",
       "period": "Q3 2026",
-      "pct": 39
+      "pct": -4.5,
+      "note": "Total revenue $1.48M vs $1.55M a year earlier; software license fees up 39% YoY, gross margin improved to 90% from 77%, net loss narrowed to $(886,083)"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-03-02",
+      "confirmed": false,
+      "note": "FXEmpire estimate for Q4/FY2026 annual report; no company-confirmed date found"
     }
   },
   "price": {
-    "last": 2.22,
-    "changePct": null,
-    "asOf": "2026-12-10"
+    "last": 1.97,
+    "changePct": -6.19,
+    "asOf": "2026-12-18",
+    "source": "Delayed aggregator quote (4:00 PM EST)"
   },
   "catalysts": [
     {
@@ -268,14 +273,27 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "Sources wildly disagree: Fox Business $2.22/$4.80M (2026-12-10) vs Fool.com $22.98/$187.84M (2026-11-20, appears stale/pre-split) vs Yahoo OTCQB $4.98 (2026-07-10) vs Seeking Alpha $0.54 (2026-04-02). Current exchange venue is also disputed - Nasdaq suspended the stock to OTC Markets in May 2026 per SEC 8-K, but several quote pages still label it Nasdaq."
-    }
+    "Market cap: $4.80M as of 2026-12-10 (prior pass baseline) vs $3.57M implied by 2026-12-18 quote — real decline plausible (price fell ~6.2% that day) but not reconciled against a single consistent share count.",
+    "Short interest: ~203.89K shares short as of ~2026-11-13 vs. a separate undated claim of 71.29% of float (995,329 shares) — inconsistent, both unverified.",
+    "EPS: one aggregator shows -$6.62 while its own income-statement table shows ~-$264.64 for the same period — internally inconsistent, likely stale pre-reverse-split figure; not used."
   ],
   "pendingFilings": [],
-  "notes": "Reverse split (1-for-10) effective 2026-04-30 - flag any pre-April-2026 historical price as not comparable on a post-split basis. Stock was suspended from Nasdaq and moved to OTC Markets effective 2026-05-13; current listing venue unconfirmed in latest sources.",
+  "notes": "No new dated catalyst found after baseline (2026-11-13 Q3 2026 earnings) through 2026-12-24. Several Middle East government/defense contract announcements found are all dated October 2026, prior to baseline cutoff. No cash, debt, or trailing/forward P/E could be established.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -771,21 +789,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
       "growth updated",
+      "nextEarnings updated",
       "marketCap updated",
       "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

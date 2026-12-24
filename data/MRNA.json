@@ -1,27 +1,27 @@
 {
   "ticker": "MRNA",
   "name": "Moderna, Inc.",
-  "sector": "Healthcare (biotechnology)",
+  "sector": "Health Care / Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.769Z",
+  "lastResearched": "2026-12-24T21:34:16.879Z",
   "fundamentals": {
     "marketCap": {
-      "value": 96430000000,
-      "asOf": "2026-12-10",
-      "source": "market data snapshot"
+      "value": 97940000000,
+      "asOf": "2026-12-17",
+      "source": "247wallst.com"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 382880000,
-      "asOf": "recent",
-      "note": "a second source shows 396.79M, undated"
+      "value": 404000000,
+      "asOf": "2026-09-30",
+      "source": "roic.ai"
     },
     "shortInterest": {
       "value": 17.8,
@@ -30,35 +30,31 @@
       "source": "Barchart / FINRA"
     },
     "cash": {
-      "value": 8000000000,
+      "value": 5170000000,
       "asOf": "2026-09-30",
-      "note": "a separate source shows $5.17B cash for the same Q3 2026 period - conflict",
-      "source": "company disclosure"
+      "source": "roic.ai / Motley Fool"
     },
     "debt": {
-      "value": 4180000000,
-      "asOf": "2026-09-30 (one source); a different source shows $1.30B total debt as of Q1 2026"
+      "value": 4230000000,
+      "asOf": "2026-09-30",
+      "source": "roic.ai (Motley Fool shows $4.18B)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings: FY2025 GAAP diluted EPS -$7.26; Q3 2026 was profitable but TTM GAAP remains a net loss overall"
+      "note": "negative trailing earnings (ttm EPS figures negative despite a profitable Q3 2026); no forward PE available",
+      "asOf": "2026-12-10"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -9.28,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -7.26,
-        "basis": "GAAP"
+        "period": "TTM (as of ~2026-12)",
+        "value": -6.91,
+        "basis": "aggregator, roic.ai"
       },
       {
         "period": "Q3 2026",
         "value": 0.38,
-        "basis": "GAAP"
+        "basis": "GAAP diluted (reported 2026-11-06)"
       }
     ],
     "revenue": [
@@ -71,7 +67,8 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 29
+      "pct": 29.2,
+      "note": "revenue ~$1.31B, driven by higher international COVID-19 vaccine sales; FY2026 revenue growth guidance raised to 15%-25% from prior 'up to 10%'"
     },
     "nextEarnings": {
       "date": "2027-02-12",
@@ -79,11 +76,19 @@
     }
   },
   "price": {
-    "last": 238.7,
-    "changePct": -4.58,
-    "asOf": "2026-12-10"
+    "last": 242.05,
+    "changePct": 9.6,
+    "asOf": "2026-12-17",
+    "source": "247wallst.com/Motley Fool; intraday high reported at $282.50 (+27.9%) before paring gains"
   },
   "catalysts": [
+    {
+      "date": "2026-12-17",
+      "type": "clinical trial data",
+      "headline": "Moderna and Merck announced that a mid-stage (Phase 2, ~210-patient) bladder cancer trial of their combination therapy met a pre-specified interim efficacy threshold for disease-free survival; no specific data released",
+      "impact": "positive; shares closed +9.6% to $242.05 (intraday as high as +27.9% to $282.50) on 2026-12-17",
+      "source": "https://www.fool.com/investing/2026/12/17/why-moderna-soared-today/"
+    },
     {
       "date": "2026-12-13",
       "type": "other",
@@ -278,22 +283,33 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "$238.70-$238.90 (down ~4.58%, ~$96.4-96.5B market cap) on Dec 10 2026 vs $258.39 (+1.99%) on Dec 7 2026"
-    },
-    {
-      "field": "cash",
-      "detail": "$8.0B cash/investments as of Sept 30 2026 (company disclosure) vs $5.17B total cash for same period (separate source)"
-    },
-    {
-      "field": "shortInterest",
-      "detail": "17.8% of float (Barchart/BofA) vs 6.22% of float (one source) vs 32.86M shares short / 3.1 days to cover (Nov 13 2026 FINRA)"
-    }
+    "Trailing EPS: roic.ai -6.91 vs investing.com -7.25 vs stockanalysis.com -12.33 (all undated/ttm)",
+    "Shares outstanding: roic.ai 404.00M vs stockanalysis.com 382.88M vs Motley Fool 396.79M",
+    "Market cap/price trajectory: fundlibrary.com shows a 2026-12-15 close of $218.63 (-3.76%), financialcontent.com shows $238.70 on 2026-12-10, then 247wallst.com reports $242.05 on 2026-12-17 — directionally consistent but no single source confirms the full daily sequence",
+    "YTD gain cited variably as ~721%, ~733%, and ~755% across different dated articles"
   ],
   "pendingFilings": [],
-  "notes": "2026 run-up driven by oncology pipeline progress and raised guidance.",
+  "notes": "This Dec 17 bladder-cancer trial catalyst is new vs the baseline's last-known catalyst (2026-12-13 Vietnam/VNVC MOU). No MRNA-specific news found dated 2026-12-18 through 2026-12-24 beyond general retrospectives.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "move 9.6%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -806,20 +822,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "1 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "nextEarnings updated",
+      "growth updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
       "debt updated",
+      "move 9.6%",
       "conflicts updated"
     ],
     "tradingDay": true

@@ -1,18 +1,19 @@
 {
   "ticker": "SOLS",
   "name": "Solstice Advanced Materials, Inc.",
-  "sector": "Materials",
+  "sector": "Specialty/Advanced Materials (refrigerants, electronics & specialty materials)",
   "theme": "Advanced Materials",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.782Z",
+  "lastResearched": "2026-12-24T21:34:16.901Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "No reliable December 2026 market cap found; using 158.8M shares at $67.95 implies roughly ~$10.8B but this is a derived estimate"
+      "value": 11430000000,
+      "asOf": "2026-12-22",
+      "source": "calculated: ~158.8M shares outstanding (per baseline) x $71.97; baseline flagged no reliable figure"
     },
     "float": {
       "value": 158800000,
@@ -38,14 +39,15 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "Trailing/forward P/E not found; company guides FY2026 adjusted diluted EPS of $2.90-$2.95"
+      "forward": 24.6,
+      "asOf": "2026-12-22",
+      "note": "forward P/E calculated off the company's own FY2026 adjusted-diluted-EPS guidance midpoint ($2.925 of a $2.90-$2.95 range); trailing GAAP TTM EPS not established"
     },
     "eps": [
       {
-        "period": "Q4 2025",
-        "value": 0.26,
-        "basis": "GAAP (secondary source, unconfirmed)"
+        "period": "Q3 2025",
+        "value": -0.22,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
@@ -55,7 +57,7 @@
       {
         "period": "Q3 2026",
         "value": 0.8,
-        "basis": "non-GAAP (adjusted)"
+        "basis": "adjusted/non-GAAP"
       }
     ],
     "revenue": [
@@ -77,11 +79,18 @@
     }
   },
   "price": {
-    "last": 67.95,
-    "changePct": null,
-    "asOf": "2026-12-15"
+    "last": 71.97,
+    "asOf": "2026-12-22",
+    "source": "aggregator stock-history page (tickeron.com); Morningstar separately showed $71.80 as a delayed pre-open quote timestamped 2026-12-23"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "litigation",
+      "headline": "Solstice Advanced Materials, together with The Chemours Co., filed a complaint with the U.S. International Trade Commission under Section 337 of the Tariff Act of 1930 against iGas and affiliates, alleging patent infringement on HFO-1234yf (automotive A/C refrigerant) and R-454B (residential/commercial cooling) refrigerants; parallel patent-infringement suit also filed in U.S. federal court in Florida",
+      "impact": "Seeks to block allegedly infringing refrigerant imports/sales in the U.S.; follows earlier (October 2026) parallel enforcement actions in Germany and Japan. No ITC docket number, specific patents, or damages amount disclosed",
+      "source": "https://www.morningstar.com/news/pr-newswire/20261221ny24877/solstice-advanced-materials-takes-legal-action-to-block-allegedly-patent-infringing-refrigerant-imports-into-us"
+    },
     {
       "date": "2026-12-10",
       "type": "other",
@@ -342,18 +351,26 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$67.95 (12/15) vs $63.63 (11/25) vs $62.41 (8/6)"
-    },
-    {
-      "field": "shortInterest % of float",
-      "detail": "3.0% of shares outstanding (mid-November) vs 7.1%-7.99% (June-August 2026)"
-    }
+    "Price: $71.97 (2026-12-22) vs $71.80 (2026-12-23 delayed pre-open) vs $70.59 (2026-12-16) vs $73.65 (2026-12-18, company IR page, flagged by source itself as possibly stale) — roughly $3 range with no single clean official close identified",
+    "52-week low cited as ~$45.73 by one source vs ~$48.37 by another"
   ],
   "pendingFilings": [],
-  "notes": "Spun off from Honeywell on 2025-10-30, so full standalone-share EPS history for FY2024/FY2025 is limited. Not an ETF/warrant/unit. No evidence of a reverse split.",
+  "notes": "Important background not in the baseline: Solstice had agreed (2026-07-06) to acquire Element Solutions in a ~$14.5B cash-and-stock deal, but the two companies mutually TERMINATED that merger in late August 2026 (no breakup fee) after investor pushback, and Solstice separately entered a $500M buyback program at that time. This is old news (pre-dates baseline's 2026-12-10 cutoff), not a new catalyst, but noted since baseline omitted it entirely. A further $1.0B increase to the share-repurchase authorization was announced 2026-12-03 (also before baseline's cutoff, not counted as new). Shares outstanding/float/short interest/cash/debt not independently re-verified; using baseline's ~158.8M shares.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -1005,21 +1022,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "1 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "growth updated",
-      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

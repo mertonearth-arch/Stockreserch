@@ -8,12 +8,13 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.771Z",
+  "lastResearched": "2026-12-24T21:34:16.882Z",
   "fundamentals": {
     "marketCap": {
-      "value": 1874000000,
-      "asOf": "2026-12-16",
-      "source": "Investing.com"
+      "value": 1420000000,
+      "asOf": "2026-12-17",
+      "source": "Upstox",
+      "note": "conflicts with baseline's $1.874B (Investing.com, 2026-12-16) taken one day earlier at a similar price — discrepancy appears to trace to differing shares-outstanding counts"
     },
     "float": {
       "value": null
@@ -70,7 +71,8 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 149
+      "pct": 149,
+      "note": "Q3 2026 net sales rose 149% YoY to $105.1M, including initial Samsung license fees; reported Nov 10, 2026, predates this pass's new-catalyst window but is the latest disclosed growth figure"
     },
     "nextEarnings": {
       "date": null,
@@ -78,11 +80,26 @@
     }
   },
   "price": {
-    "last": 4.83,
+    "last": 4.96,
     "changePct": null,
-    "asOf": "2026-12-16"
+    "asOf": "2026-12-17",
+    "source": "Upstox, day range $4.83-$5.08"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "management",
+      "headline": "Netlist announced the appointment of Noel Whitley (returning from Skyworks Solutions, previously Netlist VP of IP & Licensing) as General Counsel, and James Hickey (managing partner/president, MB Interim Leaders LLC) to the Board of Directors; Hickey's board appointment effective Nov 17, 2026, will serve on compensation and audit committees",
+      "impact": "governance/leadership change",
+      "source": "https://www.storagenewsletter.com/2026/12/21/netlist-announces-appointment-of-noel-whitley-as-general-counsel-and-james-hickey-to-board-of-directors/"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "event",
+      "headline": "Netlist management participated in the 15th Annual NYC Summit investor event",
+      "impact": "investor-relations event, not a financial disclosure",
+      "source": "https://finviz.com/news/429641/netlist-announces-participation-in-15th-annual-nyc-summit"
+    },
     {
       "date": "2026-12-03",
       "type": "other",
@@ -342,18 +359,26 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$4.83 (Investing.com, Dec 16, 2026) vs $4.96 (Upstox, Dec 17, 2026)"
-    },
-    {
-      "field": "marketCap",
-      "detail": "$1.874B vs $1.42B using same approximate price/date, implying different share counts used"
-    }
+    "Market cap: baseline Investing.com $1.874B (2026-12-16) vs Upstox $1.42B (2026-12-17) — one day apart at similar share prices, implying very different shares-outstanding assumptions",
+    "Shares outstanding across sources: StockAnalysis ~317.92M; Fidelity/Motley Fool ~388.04M; Google Finance/Equibles ~349.58M; a separate Google Finance listing ~333.32M; MarketBeat (stale) ~292.63M. Not resolved",
+    "Short interest: Massive.com reports 15.73M shares short as of 2026-11-13 vs Equibles (stale, Aug 2026) 36.4M shares/10.4% of float vs Benzinga 6.85% of float — left out of fundamentals given the spread"
   ],
   "pendingFilings": [],
-  "notes": "Revenue and EPS are currently dominated by one-time patent litigation settlement and license recognition (Samsung, Micron), not organic product growth.",
+  "notes": "No earnings-magnitude catalyst found after the Dec 3 baseline pullback other than routine IR/governance items above. Could not establish P/E, EPS periods, float, cash, or debt reliably given share-count conflicts; left null/omitted.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "growth updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -902,21 +927,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "nextEarnings updated",
+      "2 new catalyst(s)",
+      "growth updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

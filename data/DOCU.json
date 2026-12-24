@@ -1,27 +1,26 @@
 {
   "ticker": "DOCU",
   "name": "DocuSign, Inc.",
-  "sector": "Technology",
+  "sector": "Technology / Enterprise Software",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-12-04",
   "addedReason": "Reported Q3 FY2027 results after close 2026-12-03; one of the day's top gainers in StockTitan's 2026-12-04 live recap (+16.15% intraday).",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.747Z",
+  "lastResearched": "2026-12-24T21:34:16.856Z",
   "fundamentals": {
     "marketCap": {
-      "value": 16500000000,
-      "asOf": "2026-12-04",
-      "source": "fool.com"
+      "value": 14850000000,
+      "asOf": "2026-12-18",
+      "source": "Robinhood"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 186900000,
-      "asOf": "2026-09-30",
-      "note": "conflicts with 194.29M (undated)"
+      "value": 195000000,
+      "note": "approximate — company guided to 193-196M diluted shares for FY2027"
     },
     "shortInterest": {
       "value": 6.41,
@@ -38,31 +37,31 @@
       "note": "not confirmed in sources reviewed"
     },
     "pe": {
-      "trailing": 48.73,
-      "forward": 13.72,
-      "note": "forward figure from a stale 2026-08-24 snapshot",
-      "asOf": "2026-12-04"
+      "trailing": null,
+      "forward": null,
+      "note": "insufficient data to build a reliable TTM GAAP EPS or forward consensus EPS figure"
     },
     "eps": [
       {
-        "period": "FY2026 (ended 2026-01-31)",
+        "period": "FY2025 (ended Jan 2025)",
+        "value": 5.08,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2026 (ended Jan 2026)",
         "value": 1.48,
-        "basis": "GAAP"
+        "basis": "GAAP diluted"
       },
       {
-        "period": "FY2026 (ended 2026-01-31)",
+        "period": "FY2026 (ended Jan 2026)",
         "value": 3.84,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP diluted"
       },
       {
-        "period": "Q3 FY2027",
-        "value": 0.57,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 FY2027",
+        "period": "Q3 FY2027 (ended Oct 31 2026)",
         "value": 1.25,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP diluted",
+        "note": "aggregator-sourced, not directly confirmed against primary release"
       }
     ],
     "revenue": [
@@ -80,21 +79,28 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
-      "pct": 9.6
+      "pct": 9.6,
+      "note": "revenue $896.9M, reported 2026-12-03"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4 FY2027 report expected ~March 2027 based on prior-year pattern"
+      "note": "Q4 FY2027 report expected ~March 2027 (unchanged from baseline)"
     }
   },
   "price": {
-    "last": 87.96,
-    "changePct": null,
-    "asOf": "2026-12-04",
-    "note": "stock closed down 5.4% at $76.72 on 2026-12-03 ahead of earnings (released after close), then rallied; close of $87.96 on 2026-12-04 implies roughly +15% over that stretch"
+    "last": 80.15,
+    "asOf": "2026-12-18",
+    "source": "Robinhood"
   },
   "catalysts": [
+    {
+      "date": "2026-12-10",
+      "type": "other",
+      "headline": "Named 'Overall Contract Automation Solution of the Year' in the 7th annual LegalTech Breakthrough Awards",
+      "impact": "minor/non-material award",
+      "source": "https://finviz.com/news/432435/docusign-named-overall-contract-automation-solution-of-the-year-in-2026-legaltech-breakthrough-awards"
+    },
     {
       "date": "2026-12-08",
       "type": "other",
@@ -149,17 +155,28 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "sharesOutstanding",
-      "detail": "186.9M as of 2026-09-30 vs 194.29M, undated"
-    },
-    {
-      "field": "shortInterest",
-      "detail": "6.41% of float as of 2026-10-15 vs 8.27% of shares outstanding, undated"
-    }
+    "Price: Robinhood shows $80.15 as of 2026-12-18 with $14.85B market cap; Investing.com shows $78.68 with $14.57B; an undated Investing.com (UK) page shows $88.76 and $16.30B, closer to baseline's $16.5B as of 2026-12-04 — undated/early-December figures appear stale relative to Dec 18 readings",
+    "FY2025 vs FY2026 GAAP EPS of $5.08 vs $1.48 is a large YoY decline that appears driven by a one-time item rather than core operating deterioration; not independently confirmed"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -311,24 +328,20 @@
     }
   ],
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "1 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
+      "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true
   },
-  "notes": "AI/agentic push (Iris assistant, Agent Studio, IAM platform integrations) is the primary non-earnings narrative but mostly undated in sources reviewed."
+  "notes": "Baseline's 2026-12-08 catalyst (wave of price-target increases following the Dec 3, 2026 Q3 FY2027 beat-and-raise) remains the most recent material catalyst. No new earnings, M&A, regulatory, or guidance catalyst found between 2026-12-08 and 2026-12-24 beyond the minor LegalTech award."
 }

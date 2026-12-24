@@ -1,38 +1,39 @@
 {
   "ticker": "IPSC",
   "name": "Century Therapeutics, Inc.",
-  "sector": "Healthcare",
+  "sector": "Healthcare / Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "fell ~13.7% intraday Dec 18, a giveback after a +21.3% jump the prior day on IND-related news",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.090Z",
+  "lastResearched": "2026-12-24T21:34:16.875Z",
   "fundamentals": {
     "marketCap": {
-      "value": 357960000,
-      "asOf": "2026-12-01",
-      "source": "fintel.io"
+      "value": 304800000,
+      "asOf": "2026-12-16",
+      "source": "Calculated: $1.69 x 180,354,809 shares outstanding (10-Q cover, as of 2026-05-01) — not directly sourced"
     },
     "float": {
       "value": null,
       "note": "2025 reading of 20.25M shares is stale given large 2026 share-count increase"
     },
     "sharesOutstanding": {
-      "value": 181240000,
-      "asOf": "~2026-12",
-      "note": "up sharply from ~87M as of FY2025 (2025-12-31) - implies significant dilution during 2026"
+      "value": 180354809,
+      "asOf": "2026-05-01",
+      "source": "company 10-Q cover page"
     },
     "shortInterest": {
-      "value": 32.52,
+      "value": 33100000,
       "asOf": "2026-11-13",
-      "note": "% of float; another source reports 33.11M shares short with 38.8 days to cover same period"
+      "note": "33.1M shares short, 38.8 days to cover (FINRA settlement)",
+      "source": "curvedtrading.com / massive.com"
     },
     "cash": {
       "value": 174100000,
       "asOf": "2026-09-30",
-      "note": "cash, equivalents and investments; guided to support operations into Q1 2029"
+      "source": "company Q3 2026 release; guided to fund operations into Q1 2029"
     },
     "debt": {
       "value": null,
@@ -41,39 +42,39 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-12"
+      "note": "pre-revenue/negative earnings; Q3 2026 net loss $23.5M, EPS -$0.11",
+      "asOf": "2026-11"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -1.61,
+        "period": "Q3 2025",
+        "value": null,
         "basis": "GAAP",
-        "note": "derived from third-party aggregator; consistent with reported $126.6M net loss / ~79M weighted avg shares"
+        "note": "prior-year net loss $34.4M cited; per-share figure not found"
       },
       {
-        "period": "FY2025",
-        "value": -0.14,
-        "basis": "GAAP",
-        "note": "aggregator figure does not cleanly reconcile with reported $9.6M net loss / ~87M weighted avg shares (implies closer to -$0.11)"
+        "period": "Q3 2026",
+        "value": -0.11,
+        "basis": "GAAP basic/diluted"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "net cash used in operations YoY (operating cash burn)",
-      "period": "Q1 2026",
-      "pct": -26.9,
-      "note": "$25.3M used in Q1 2026 vs $34.6M in Q1 2025 (burn decreased)"
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "Pre-revenue/platform-stage biotech; Q3 2026 collaboration revenue $0. Net loss narrowed to $23.5M from $34.4M YoY; R&D expense fell to $18.1M from $22.5M YoY"
     },
     "nextEarnings": {
       "date": "2027-03-12",
-      "confirmed": false
+      "confirmed": false,
+      "note": "unchanged from baseline"
     }
   },
   "price": {
-    "last": 1.97,
-    "changePct": 16.57,
-    "asOf": "2026-12-01"
+    "last": 1.69,
+    "changePct": null,
+    "asOf": "2026-12-16",
+    "source": "Tickeron (article dated 2026-12-17)"
   },
   "catalysts": [
     {
@@ -113,17 +114,28 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "marketCap",
-      "detail": "$357.96M as of 2026-12-01 vs $306.9M same date (different source)"
-    },
-    {
-      "field": "FY2025 EPS",
-      "detail": "-$0.14 per aggregator vs implied ~-$0.11 from reported net loss / weighted shares"
-    }
+    "Price: some undated/conflicting aggregator snapshots this pass (e.g. financialcontent.com showing $0.5719 'Dec 15' and TradingView undated $0.5685) appear stale/erroneous vs the $1.69 (2026-12-16) and ~$1.74-1.97 range seen elsewhere — treat sub-$1 figures as unreliable, not a genuine reverse split or crash"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -167,12 +179,22 @@
       "from": "daily"
     }
   ],
-  "notes": "Share count roughly doubled during 2026 versus FY2025 year-end, indicating material dilution; exact financing event(s)/dates not confirmed.",
+  "notes": "No news/catalyst found dated after the baseline's 2026-12-18 pullback note. Cantor Fitzgerald initiated coverage at Overweight on 2026-12-01 (before baseline date, not new). No company press release found in the 2026-12-19 to 2026-12-24 window.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

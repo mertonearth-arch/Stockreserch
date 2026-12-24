@@ -1,19 +1,19 @@
 {
   "ticker": "AFRM",
   "name": "Affirm Holdings, Inc.",
-  "sector": "Financials",
+  "sector": "Financial Services",
   "theme": "Fintech & Consumer Credit",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.785Z",
+  "lastResearched": "2026-12-24T21:34:16.843Z",
   "fundamentals": {
     "marketCap": {
       "value": 23200000000,
       "asOf": "2026-12-19",
-      "source": "Schwab"
+      "source": "Baseline figure (Schwab), unchanged — no newer figure found"
     },
     "float": {
       "value": 291850000,
@@ -21,37 +21,28 @@
       "source": "Benzinga short interest table"
     },
     "sharesOutstanding": {
-      "value": 334899000,
-      "asOf": "2026 (recent)",
-      "source": "Benzinga"
+      "value": 318060000,
+      "asOf": "stale/undated",
+      "note": "Older stockanalysis.com snapshot; predates FY2026 10-K, should be re-verified"
     },
     "shortInterest": {
-      "value": 6.62,
-      "asOf": "2026-07-10 (reporting 6/30/2026 settlement)",
-      "source": "Benzinga short interest table (16.92M shares short as of 2026-11-13 per Massive, days-to-cover 3.2)"
+      "value": 16300000,
+      "asOf": "2026-10-early",
+      "source": "Equibles.com: ~16.3M shares short, 4.8% of float, 3.6 days to cover (early October 2026)"
     },
-    "cash": {
-      "value": null
-    },
-    "debt": {
-      "value": null
-    },
+    "cash": null,
+    "debt": null,
     "pe": {
-      "trailing": 51.7,
-      "forward": 26.5,
-      "note": "Sources conflict widely (9.9x to 71x trailing seen across snapshots); figures above are from Simply Wall St (trailing, ~$282M earnings/$14.6B market cap basis) and Seeking Alpha 2026 consensus (forward); treat as approximate, not reconciled",
-      "asOf": "2026 (mixed dates)"
+      "trailing": 14.01,
+      "forward": 40.16,
+      "asOf": "~2026-03-31",
+      "note": "Figures are stale (Q1/spring 2026 snapshot via Yahoo Finance); sources disagree — see conflicts"
     },
     "eps": [
       {
-        "period": "FY2025 Q1 (Sep 2025 quarter)",
-        "value": 0.23,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q1 2027 (Sep 2026 quarter)",
-        "value": 0.47,
-        "basis": "GAAP"
+        "period": "TTM (as of ~March 2026 snapshot)",
+        "value": 0.69,
+        "basis": "GAAP diluted, per Yahoo Finance"
       }
     ],
     "revenue": [
@@ -63,27 +54,42 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q1 2027 (quarter ended 2026-09-30)",
-      "pct": 35
+      "period": "FY2026 (ended 2026-09-30)",
+      "pct": 33
     },
     "nextEarnings": {
       "date": "2027-02-04",
       "confirmed": false,
-      "note": "Listed on third-party earnings calendars (Arincen, FXEmpire); no company press release confirming this date found"
+      "note": "Consistent with baseline; still only on third-party earnings calendars — no company press release confirming this date found"
     }
   },
   "price": {
-    "last": 63.48,
-    "changePct": null,
-    "asOf": "2026-12-09"
+    "last": 68.31,
+    "changePct": -0.28,
+    "asOf": "2026-12-18",
+    "source": "Charles Schwab (schwab.wallst.com) quote page, 4:00pm ET 12/18/2026"
   },
   "catalysts": [
+    {
+      "date": "2026-12-19",
+      "type": "guidance",
+      "headline": "(Baseline, unchanged) Affirm CFO says holiday growth 'firing on all cylinders'; stock still down ~14-18% in 2026 YTD depending on source",
+      "impact": "Management commentary on strong Nov/Dec GMV trends; company guides December-quarter GMV to $17.9B-$18.2B",
+      "source": "https://www.tikr.com/blog/affirm-cfo-says-holiday-growth-is-firing-on-all-cylinders-the-stock-is-still-down-14-in-2026"
+    },
     {
       "date": "2026-12-19",
       "type": "guidance",
       "headline": "Affirm CFO says holiday growth 'firing on all cylinders'; stock still down ~14% in 2026 YTD",
       "impact": "Management commentary on strong Nov/Dec GMV trends despite stock underperformance",
       "source": "https://www.tikr.com/blog/affirm-cfo-says-holiday-growth-is-firing-on-all-cylinders-the-stock-is-still-down-14-in-2026"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "regulatory",
+      "headline": "Affirm receives FDIC approval to establish Affirm Bank (Nevada-chartered industrial loan company)",
+      "impact": "Affirm Bank targeted for fiscal 2028 launch (starts July 1, 2027); approval conditions require Affirm Bank to maintain at least a 15% leverage ratio and Affirm Holdings to backstop the bank's capital/liquidity",
+      "source": "https://www.morningstar.com/news/business-wire/20261209497670/affirm-receives-fdic-approval-to-establish-affirm-bank"
     },
     {
       "date": "2026-11-05",
@@ -226,22 +232,33 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "marketCap",
-      "detail": "$21.32B (Kalshi) vs $22.43B (StockAnalysis) vs $23.2B (Schwab, dated 2026-12-19, used as primary above)."
-    },
-    {
-      "field": "pe",
-      "detail": "Trailing P/E reported anywhere from ~9.9x to ~71x across different snapshots/sources; not reconciled."
-    },
-    {
-      "field": "float/sharesOutstanding",
-      "detail": "Float figures range from ~292M (Benzinga) to ~294M (Equibles, stale); shares outstanding 333M (MarketBeat) vs 334.9M (Benzinga) vs 318M (StockAnalysis, stale 2025 data)."
-    }
+    "YTD stock performance: TIKR reports AFRM down ~14% in 2026 YTD as of 2026-12-19; Stocktwits reports AFRM down ~18% YTD — figures not reconciled.",
+    "Trailing P/E: Yahoo Finance shows trailing P/E 14.01 (TTM diluted EPS $0.69) as of a ~March 2026 snapshot; Seeking Alpha shows GAAP TTM P/E of 55.18 and non-GAAP TTM P/E of 21.38 as of late March 2026 — large discrepancy likely due to GAAP vs non-GAAP EPS basis; neither could be confirmed as current for 2026-12-24.",
+    "Short interest: Equibles shows ~16.3M shares short / 4.8% of float (early Oct 2026, rising); Benzinga (older/undated) shows 6.62% of float — different dates/methodology, not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "Quiet pass 2026-12-15 — no news dated after the existing 2026-11-05 fiscal Q1 2027 earnings catalyst found.",
+  "notes": "No new dated catalyst found after the baseline's 2026-12-19 CFO commentary through 2026-12-24. Next earnings date (2027-02-04) remains unconfirmed by the company.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -794,18 +811,16 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
       "shortInterest updated",
       "cash updated",

@@ -1,27 +1,27 @@
 {
   "ticker": "BENF",
   "name": "Beneficient",
-  "sector": "Financials",
+  "sector": "Financial Services / Alternative Asset Management",
   "theme": "Distressed / Restructuring",
   "themeLabel": "distressed",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.786Z",
+  "lastResearched": "2026-12-24T21:34:16.848Z",
   "fundamentals": {
     "marketCap": {
       "value": 11860000,
       "asOf": "2026-10-23",
-      "source": "YCharts"
+      "source": "YCharts (carried from prior pass; no reliable newer figure confirmed)"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 14210000,
-      "asOf": "2026-04 (post 1-for-8 reverse split)",
-      "source": "stockanalysis.com / StockTitan"
+      "value": 19180000,
+      "asOf": "undated",
+      "source": "Motley Fool (undated snapshot)"
     },
     "shortInterest": {
       "value": null
@@ -40,28 +40,29 @@
     },
     "eps": [
       {
-        "period": "Q1 FY2027 (quarter ended 2026-06-30)",
-        "value": -0.47,
-        "basis": "GAAP"
+        "period": "Q2 FY2027 (qtr ended 2026-09-30)",
+        "value": -1.49,
+        "basis": "GAAP, attributable to common Class A shareholders"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "interest income (Ben Liquidity segment)",
+      "metric": "GAAP revenue YoY",
       "period": "Q2 FY2027",
-      "pct": 5.5,
-      "note": "Ben Liquidity recognized $8.7M of interest income in fiscal Q2 2027, up 5.5% QoQ. No meaningful revenue YoY figure found; company reports negative GAAP revenue in some periods."
+      "pct": null,
+      "note": "GAAP revenue was -$25.3M vs -$2.8M a year earlier (fair-value/NAV-driven negative revenue from consolidated trust investments); not a standard YoY growth percentage"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-16",
       "confirmed": false,
-      "note": "No confirmed date found; fiscal Q3 2027 (quarter ended 2026-12-31) report would be expected around February 2027 based on past pattern, but this is an inference, not a confirmed date"
+      "note": "Motley Fool aggregator estimate for fiscal Q3 2027; no company-confirmed date found"
     }
   },
   "price": {
-    "last": 0.8,
+    "last": 0.64,
     "changePct": null,
-    "asOf": "2026-10-23"
+    "asOf": "2026-12-17",
+    "source": "Tickeron — low-confidence aggregator"
   },
   "catalysts": [
     {
@@ -288,22 +289,27 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "No reliable current (December 2026) quote found. Dated snapshots across the year: $4.78 (2026-01-29), $3.87 (2026-03-24), $3.77 (2026-04-07), $3.25 (2026-07-26), $0.80 (2026-10-23, YCharts). 52-week range cited as $1.13-$12.48."
-    },
-    {
-      "field": "marketCap",
-      "detail": "$53.59M (Apr 7, 2026) vs $51.39M (Jul 26, 2026) vs $49.65M (Jul 10, 2026) vs $11.86M (Oct 23, 2026) -- sharp decline through the year, treat all as approximate."
-    },
-    {
-      "field": "splitHistory",
-      "detail": "Company also did a prior 1-for-80 reverse split effective 2024-04-18, in addition to the 1-for-8 split effective 2025-12-15. Current price levels reflect these reverse splits relative to older historical prices."
-    }
+    "Market cap/price: inconsistent across sources/dates — ~$45-50M (Jul 2026, price ~$3.42, shares 14.49M) vs ~$17.26M (undated, price $0.90, shares 19.18M) vs $11.86M (2026-10-23, prior pass baseline) vs implied ~$12.3M using Tickeron's $0.64 (2026-12-17). Decline consistent with dilutive financing (Quartus stock-for-capital deals) but not confirmed as a reverse split.",
+    "Shares outstanding: 14.49M (~Jul 2026) vs 18.98-19.18M (more recent-looking)."
   ],
   "pendingFilings": [],
-  "notes": "Flag: Reverse-split-adjusted pricing confirmed (1-for-8 effective 2025-12-15; also a 1-for-80 split in 2024). The AI fund deals are with Quartus Capital Partners-managed funds, not a named hyperscale/data-center AI deal.",
+  "notes": "No new dated catalyst found after prior pass's baseline (2026-12-07, Quartus $7.44M AI fund deal) through 2026-12-24. An apparent '$8.75M GP primary capital transaction with Quartus' traced to primary sources actually closed 2026-04-10 — older deal misdated by aggregators, not counted as new. Q2 FY2027 results (reported 2026-11-16) showed a $22.1M net loss attributable to common ($1.49/share); predates baseline cutoff, included as context only. No cash, debt, float, short interest, or P/E data could be established.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -778,21 +784,15 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
       "eps updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

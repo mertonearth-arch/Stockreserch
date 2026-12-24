@@ -8,20 +8,21 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.784Z",
+  "lastResearched": "2026-12-24T21:34:16.906Z",
   "fundamentals": {
     "marketCap": {
-      "value": 5060000000,
-      "asOf": "2026-12-14",
-      "source": "Motley Fool (calculated on publicly traded shares at $39.69 close)"
+      "value": 3580000000,
+      "asOf": "2026-12-21",
+      "source": "Calculated: $28.03 close x 127.52M shares (Motley Fool share count); baseline $5.06B (12/14) no longer applies after the 12/21 selloff",
+      "note": "derived figure, not directly reported by a single source for this date"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
       "value": 127520000,
-      "asOf": "2026-12",
-      "source": "Motley Fool / Schwab"
+      "asOf": "2026-12-14",
+      "source": "Motley Fool (fool.com/quote/nasdaq/viking-therapeutics-inc/vktx)"
     },
     "shortInterest": {
       "value": null
@@ -29,7 +30,7 @@
     "cash": {
       "value": 960000000,
       "asOf": "2026-09-30",
-      "source": "Viking Therapeutics Q3 2026 earnings release (cash, cash equivalents and short-term investments)"
+      "source": "Company Q3 2026 press release (cash, cash equivalents and short-term investments, boosted by a September 2026 common stock + convertible note raise)"
     },
     "debt": {
       "value": null,
@@ -37,19 +38,12 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-10-28"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -1.01,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -3.19,
+        "period": "Q3 2025",
+        "value": -0.81,
         "basis": "GAAP"
       },
       {
@@ -60,23 +54,31 @@
     ],
     "revenue": [],
     "growth": {
-      "metric": "cash position (no revenue; clinical-stage, pre-revenue)",
-      "period": "Q3 2026",
+      "metric": "revenue",
+      "period": "9M 2026",
       "pct": null,
-      "note": "Revenue was $0.00M in Q3 2026 per Earnings Whispers; company is pre-commercial. Cash/ST investments stood at $960M as of 9/30/2026 vs $706M at FY2025 year-end."
+      "note": "Pre-revenue clinical-stage company; zero product revenue reported for the nine months ended 2026-09-30"
     },
     "nextEarnings": {
       "date": "2027-02-09",
       "confirmed": false,
-      "note": "FXEmpire projection only; not a company-confirmed date"
+      "note": "Chartmill/data-provider estimate (after market close); no company press release confirming the date found as of 2026-12-24. Pattern: FY2025 results were announced in early Feb and reported 2026-02-11."
     }
   },
   "price": {
-    "last": 34.94,
-    "changePct": null,
-    "asOf": "2026-12-10"
+    "last": 28.03,
+    "changePct": -27.72,
+    "asOf": "2026-12-21",
+    "source": "journalarta.com citing market data; corroborated by Unusual Whales premarket print of $32.88 (-15.2%) at 7:42am ET same day, implying a prior Friday close near $38.8"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "competitor_deal",
+      "headline": "VKTX shares fell ~25-28% (sources vary: ~24.9% to 27.72%) after AbbVie announced a licensing deal for Guangdong Raynovent Biotech's obesity drug RAY1225 ($150M upfront, up to $2.05B in milestones plus royalties) -- not a Viking-specific event, but removes AbbVie as a speculated acquirer of Viking amid unconfirmed takeover rumors built on corporate-jet flight-tracking speculation",
+      "impact": "negative; William Blair said the deal likely takes one of the most prominent potential Viking buyers out of the running; analysts do not expect any acquisition before Viking's Phase 3 VK2735 (obesity) data, now expected 2H 2027",
+      "source": "https://www.tikr.com/blog/viking-therapeutics-sinks-26-as-abbvies-2-2-billion-obesity-deal-dents-takeover-hopes"
+    },
     {
       "date": "2026-12-10",
       "type": "insider_sale",
@@ -169,6 +171,13 @@
       "headline": "Viking Therapeutics reported Q3 2026 results: net loss widened to $183.2M (-$1.55/share, GAAP) on rising trial spending; cash/investments stood at $960M after a capital raise reported as ~$550M net proceeds by one source and ~$575M by another (combined common stock and convertible note offerings); VK2735 Phase 3 obesity programs continuing to advance. Company said available funds should support operations through at least 2027-12-31.",
       "impact": "Widening losses reflect ramp in late-stage trial costs; runway extended via the Q3 capital raise.",
       "source": "https://www.mitrade.com/insights/news/live-news/article-0-2207197-20261029"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "earnings",
+      "headline": "Viking Therapeutics reported Q3 2026 financial results: net loss $183.2M (-$1.55/share) vs -$0.81/share Q3 2025; cash/investments $960M as of 9/30/2026; zero revenue; VK2735 Phase 3 programs advancing",
+      "impact": "wider loss than year-ago, driven by higher R&D/G&A spend; consensus estimates for the loss varied by source (-$1.00 to -$1.06 vs actual -$1.55, i.e. a miss)",
+      "source": "https://www.rttnews.com/3704901/viking-therapeutics-reports-wider-q3-loss-as-vk2735-phase-3-programs-advance.aspx"
     },
     {
       "date": "2026-10-28",
@@ -287,18 +296,32 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$34.94 on 2026-12-10 vs $32.20 on 2026-12-08 vs $39.69 close on 2026-12-14 (Motley Fool) — sources disagree and no single authoritative current quote was found for Dec 23."
-    },
-    {
-      "field": "marketCap",
-      "detail": "$5.06B (Fool, at $39.69) vs $4.39B (Massive, at $32.20) depending on date/price used."
-    }
+    "Dec 21 drop magnitude: ~24.9% (one source) vs 27.72% (journalarta.com) vs ~28% (Stocktwits, 'wiping out $1.37 billion in market value') -- not reconciled to a single figure.",
+    "Shares outstanding: Motley Fool/Fox Business cite 127.52M (consistent across Nov 6 and Dec 14 snapshots) vs StockAnalysis/Google Finance citing ~116.1-116.65M (undated) -- not reconciled; used the higher, more recently-dated figure for market cap calc.",
+    "Next-earnings consensus EPS estimate itself conflicts across sources (Earnings Whispers -$1.00 vs 24/7 Wall St -$1.06) for the already-reported Q3 2026 print."
   ],
   "pendingFilings": [],
-  "notes": "No confirmed next earnings date found; company has not yet announced Q4/FY2026 report date as of search.",
+  "notes": "No Dec 23/24 closing price was found in available sources; the most recent confirmed price is the Dec 21, 2026 close of $28.03 (-27.72%) following the AbbVie/Raynovent licensing news. This is a material move not in the baseline (which only had a routine Dec 10 director Form 144 insider-sale filing as its last catalyst) and should be treated as the dominant recent catalyst for this name.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "move -27.72%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -814,21 +837,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
-      "debt updated",
+      "move -27.72%",
       "conflicts updated"
     ],
     "tradingDay": true

@@ -8,34 +8,27 @@
   "addedOn": "2026-12-18",
   "addedReason": "appeared on after-hours earnings-movers coverage following its Dec 17, 2026 close report",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.770Z",
+  "lastResearched": "2026-12-24T21:34:16.882Z",
   "fundamentals": {
     "marketCap": {
-      "value": 51600000000,
-      "asOf": "2026-12-04",
-      "source": "Massive.com"
+      "value": 47100000000,
+      "asOf": "2026-12-18",
+      "source": "Derived: 1,483,498,703 shares outstanding (Nike FY2026 10-K, as of 2026-07-08) x $31.75 close; not a directly-sourced figure"
     },
     "sharesOutstanding": {
-      "value": 1480000000,
-      "asOf": "2026-08-31",
-      "source": "Yahoo Finance; Motley Fool cites ~1.2B for publicly traded class only"
+      "value": 1483498703,
+      "asOf": "2026-07-08",
+      "source": "Nike FY2026 10-K"
     },
     "pe": {
-      "trailing": 17,
+      "trailing": null,
       "forward": null,
-      "note": "Forward P/E estimates ranged widely across sources (20x-41x) depending on date/provider",
-      "asOf": "2026-12-02"
+      "note": "trailing/forward EPS basis not established this pass"
     },
     "eps": [
       {
-        "period": "FY2025",
-        "value": 2.16,
-        "basis": "GAAP",
-        "note": "implied prior-year comparison; not independently confirmed"
-      },
-      {
-        "period": "FY2026",
-        "value": 2.1,
+        "period": "Q2 FY2026",
+        "value": 0.53,
         "basis": "GAAP"
       },
       {
@@ -84,17 +77,32 @@
     }
   },
   "price": {
-    "last": 34.74,
-    "changePct": -3.69,
-    "asOf": "2026-12-04"
+    "last": 31.75,
+    "changePct": -6.65,
+    "asOf": "2026-12-18",
+    "source": "Aggregated: stablecoininsider.org (citing Reuters/StockAnalysis.com), corroborated by money365.market at $31.77/-6.57%"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "price_move",
+      "headline": "NKE shares fell to their lowest closing level since 2013 (a 13-year low) following the Q2 FY2027 miss",
+      "impact": "closed down 6.6%-6.65% on the session per two aggregated sources, resolving prior pass's 'no confirmed close' gap (residual conflicts noted below)",
+      "source": "https://247wallst.com/investing/2026/12/20/nike-stock-is-at-a-13-year-low-is-it-a-buying-opportunity/"
+    },
     {
       "date": "2026-12-18",
       "type": "price move",
       "headline": "Shares declined intraday the session following the Dec 17 Q2 FY2027 'double miss' (revenue $11.0B -11% YoY, below ~$11.10B consensus; EPS $0.37, below ~$0.38-0.39 consensus); coverage attributes the decline to the miss plus continued China-market weakness. Stock was already down roughly 45-47% YTD heading into the print (two sources give slightly different YTD figures). No confirmed closing price available as of this pass.",
       "impact": "-4.8% to -5.5% intraday on 2026-12-18, no confirmed close",
       "source": "Aggregated via WebSearch: GuruFocus, Tickerspark, Benzinga/Tradingpedia/Investing.com 'double miss' coverage"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "earnings",
+      "headline": "Nike Q2 FY2027 (ended Nov 30, 2026): revenue $11.02B, -11% YoY, below ~$11.10B consensus; diluted EPS $0.37 vs $0.53 a year earlier (below ~$0.38-0.39 consensus); net income $543M, -31% YoY; Greater China revenue -29% YoY to $1.01B; North America -8% to $5.21B; all four regions declined. Reaffirmed FY2027 guidance",
+      "impact": "double miss on revenue and EPS",
+      "source": "https://pulse2.com/nike-reports-q2-revenue-of-11-billion-down-11-as-operating-income-falls-18"
     },
     {
       "date": "2026-12-17",
@@ -118,21 +126,26 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$34.94 (Dec 3, 2026, -1.47%) vs $35.46 close (Dec 2, 2026) vs $34.74 (Dec 4, 2026, -3.69%)"
-    },
-    {
-      "field": "marketCap",
-      "detail": "$51.6B (Dec 4) vs $52.67B (publicly traded shares only) vs $57.95B (Aug 31) vs $60.14B (Nov 6)"
-    },
-    {
-      "field": "pe.forward",
-      "detail": "Sources ranged from 20.12x to 41.31x across different snapshots/dates - not reconcilable"
-    }
+    "NKE Dec 18, 2026 close: $31.75 (-6.65%) vs $31.77 (-6.57%) vs a Benzinga snippet $32.45 (-4.6%) vs Finimize listing $33.83 tagged 'closed 17 Dec 2026' (-4.14%); no primary exchange source reachable to settle it",
+    "Later, lower-confidence price points also diverge: $31.94 on Dec 21 ('at last check') and $32.26 on Dec 22 (intraday) — neither confirmed as official close"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -186,23 +199,17 @@
       "from": "daily"
     }
   ],
-  "notes": "52-week range roughly $31.97-$69.14, implying a large YTD decline.",
+  "notes": "Resolves prior pass's open item: the Dec 17 'double miss' Q2 FY2027 print is confirmed with full detail, and the Dec 18 reaction is now corroborated as a ~6.6% decline to a 13-year closing low, though the exact print remains contested. FY2025/FY2026 annual EPS and trailing/forward P/E could not be established; left null.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
       "2 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
-      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

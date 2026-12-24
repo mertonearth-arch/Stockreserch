@@ -1,14 +1,14 @@
 {
   "ticker": "MU",
   "name": "Micron Technology, Inc.",
-  "sector": "Technology (semiconductors)",
+  "sector": "Technology / Semiconductors",
   "theme": "Memory Technology & IP Licensing",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "appeared on after-hours earnings-movers coverage following its Dec 17, 2026 close report",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.770Z",
+  "lastResearched": "2026-12-24T21:34:16.880Z",
   "fundamentals": {
     "marketCap": {
       "value": 949760000000,
@@ -46,28 +46,19 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "trailing GAAP EPS strongly positive (FY2026 $74.33) but no sourced trailing/forward multiple found"
+      "note": "TIKR cited ~4.9x forward earnings at the 2026-12-17 close as a rough contemporaneous estimate; not independently confirmed",
+      "asOf": "2026-12-17"
     },
     "eps": [
       {
-        "period": "FY2026",
-        "value": 74.33,
-        "basis": "GAAP"
+        "period": "Q1 FY2026 (year-ago comp)",
+        "value": 4.78,
+        "basis": "adjusted"
       },
       {
-        "period": "FY2026",
-        "value": 75.52,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "Q1 FY2027",
-        "value": 41.19,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q1 FY2027",
+        "period": "Q1 FY2027 (reported 2026-12-17)",
         "value": 39.93,
-        "basis": "non-GAAP"
+        "basis": "adjusted, beat $38.49 consensus"
       }
     ],
     "revenue": [
@@ -83,27 +74,51 @@
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "adjusted EPS YoY",
       "period": "Q1 FY2027",
-      "pct": 366
+      "pct": 735,
+      "note": "adj. EPS $39.93 vs $4.78 a year earlier; revenue was a record $63.61B (guided Q2 FY2027 revenue of $66.5-69.5B, adj. EPS $42.50-44.50, both above consensus)"
     },
     "nextEarnings": {
       "date": "2027-03-17",
-      "confirmed": false
+      "confirmed": false,
+      "note": "unchanged from baseline"
     }
   },
   "price": {
-    "last": 837,
-    "changePct": null,
-    "asOf": "2026-12-17"
+    "last": 800,
+    "changePct": -0.79,
+    "asOf": "2026-12-21",
+    "source": "Motley Fool; close of $800.00, down $6.37 from the prior ($806.37) close"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "price move",
+      "headline": "MU closed at $800.00, down $6.37 (-0.79%) from the Dec 18 close",
+      "impact": "mildly negative",
+      "source": "Motley Fool"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "price move",
+      "headline": "MU closed at $806.37, down $53.44 (-6.22%) from the Dec 17 close of $859.81, despite the record beat-and-raise, as elevated pre-print expectations (stock had run up >55% in recent months) and capex/startup-cost commentary weighed on shares",
+      "impact": "negative, -6.22% on the session",
+      "source": "MarketBeat/journalarta.com via WebSearch aggregation"
+    },
     {
       "date": "2026-12-18",
       "type": "price move",
       "headline": "Shares declined intraday the session following the Dec 17 record Q1 FY2027 beat and raise; multiple intraday snapshots conflict and no confirmed close is available (-9.87% to $774.91 at 10:29am ET per a CNBC-sourced quote; -8.4% per Investing.com; roughly -5% to -7% in pre-market per other aggregators). Commentary attributes the decline to elevated expectations heading into the print (stock had already run up over 55% in recent months) and modest capex/startup-cost commentary on the call, despite the headline beat; some commentary called the weakness 'short-sighted'. Newly-cited analyst price targets post-print range from $990 (Raymond James, cut from $1,500, kept Outperform) up to $2,000 at the high end of the aggregate range.",
       "impact": "-5% to -10% intraday on 2026-12-18, magnitude unreconciled, no confirmed close",
       "source": "Aggregated via WebSearch: benzinga.com/markets/earnings/26/12/64277691, parameter.io, moneycheck.com, blockonomi.com"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "earnings / capital return",
+      "headline": "Micron reported record fiscal Q1 FY2027 results (revenue $63.61B, adj. EPS $39.93, both beating consensus) after market close; board authorized a large increase to the buyback program and declared a $0.15/share quarterly dividend, record date 2026-12-28, payable 2027-01-13",
+      "impact": "mixed: beat-and-raise with record results, but stock fell in the following session on valuation/expectations and modest capex/startup-cost commentary",
+      "source": "https://finviz.com/news/434967/micron-technology-inc-reports-record-results-for-the-first-quarter-of-fiscal-2027"
     },
     {
       "date": "2026-12-17",
@@ -127,17 +142,26 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "marketCap",
-      "detail": "$949.76B on Dec 17 2026 vs $975.83B post-earnings vs $868.2B on Dec 12 2026 vs $946.71B undated"
-    },
-    {
-      "field": "price",
-      "detail": "$837.00 on Dec 17 2026 vs $801.79 previous close vs $765.00 on Dec 12 2026"
-    }
+    "Dec 18, 2026 close: this pass's best-supported figure is $806.37 (-6.22% from the $859.81 Dec 17 close), consistent with the subsequent Dec 21 close of $800.00. This differs from the baseline entry's intraday CNBC-sourced snapshot of -9.87% to $774.91 at 10:29am ET and other intraday reads of -8.4%/-5% to -7%; no single source showed full intraday-to-close reconciliation, so the $806.37 confirmed-close figure and baseline's intraday snapshots are reported as separate, unreconciled data points",
+    "Buyback size: one snippet described a '$36.00 billion increase' to the repurchase program on 2026-12-17; unusually large relative to Micron's market cap context and could not be independently corroborated — flagged as possibly a scraping error"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -194,24 +218,17 @@
       "from": "daily"
     }
   ],
-  "notes": "Revenue and EPS figures for FY2026/Q1 FY2027 reflect an extraordinary AI-driven memory (DRAM/HBM) pricing and demand super-cycle narrative; magnitude of YoY growth (256%-366%) is unusually large but corroborated by Micron's own investor relations press releases.",
+  "notes": "This pass narrows the baseline's unreconciled Dec 18 intraday-move conflict by locating a specific, self-consistent closing-price chain for Dec 17 ($859.81) -> Dec 18 ($806.37) -> Dec 21 ($800.00). No MU-specific news found for Dec 22-24, 2026. Market cap not independently re-confirmed this pass; baseline's $949.76B (2026-12-17) left as last known figure.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
       "growth updated",
       "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

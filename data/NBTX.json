@@ -1,14 +1,14 @@
 {
   "ticker": "NBTX",
   "name": "Nanobiotix S.A.",
-  "sector": "Healthcare",
+  "sector": "Health Care / Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "fell ~31.6% premarket Dec 18 on a J&J-sponsored trial timeline delay",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.751Z",
+  "lastResearched": "2026-12-24T21:34:16.882Z",
   "fundamentals": {
     "marketCap": {
       "value": 1560000000,
@@ -21,9 +21,9 @@
       "note": "paired with a 48.39M shares-outstanding reading; not independently dated"
     },
     "sharesOutstanding": {
-      "value": 50950000,
-      "asOf": null,
-      "note": "ranges 48.39M-50.95M across sources"
+      "value": 48390000,
+      "asOf": "unknown",
+      "source": "stockanalysis.com (TipRanks shows 50,619,583; Motley Fool shows 50.95M)"
     },
     "shortInterest": {
       "value": null,
@@ -32,7 +32,7 @@
     "cash": {
       "value": 110900000,
       "asOf": "2026-06-30",
-      "note": "EUR110.9M as of H1 2026, after a ~EUR86M gross follow-on offering in May 2026; year-end 2025 cash was EUR52.8M"
+      "source": "Nanobiotix company release (EUR, not USD); up from EUR52.8M at 2025-12-31 after a ~EUR86M May 2026 raise; funds operations into 2029"
     },
     "debt": {
       "value": 112000000,
@@ -42,31 +42,25 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-03-31"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -1.44,
-        "basis": "GAAP (EUR)"
-      },
-      {
-        "period": "FY2025",
-        "value": -0.5,
-        "basis": "GAAP (EUR)"
+        "period": "H1 2026",
+        "value": -0.7,
+        "basis": "GAAP, EUR (net loss widened to EUR34.3M)"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "net loss YoY",
-      "period": "FY2025",
-      "pct": -64.8,
-      "note": "net loss narrowed to EUR24.0M from EUR68.1M in FY2024, helped by a one-off EUR21.8M non-cash licensing-amendment accounting impact"
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "clinical-stage/pre-commercial biotech; no material recurring product revenue disclosed"
     },
     "nextEarnings": {
       "date": "2027-03-31",
-      "confirmed": false
+      "confirmed": false,
+      "note": "unchanged from baseline; Motley Fool shows an estimated date of 2027-03-30"
     }
   },
   "price": {
@@ -75,6 +69,13 @@
     "asOf": "2026-11-13"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "clinical trial delay",
+      "headline": "Nanobiotix disclosed (after the Dec 17 close) that partner Johnson & Johnson now expects the J&J-run Phase 3 NANORAY-312 trial of JNJ-1900 (NBTXR3) in locally advanced head-and-neck cancer to reach primary completion in Q4 2028, versus a prior 1H2027 expectation — shares sank 38% on the news",
+      "impact": "negative; -38% on 2026-12-18, pushing back 'a key validation' catalyst by roughly 18 months",
+      "source": "https://www.tikr.com/blog/nanobiotix-sinks-38-as-jj-run-phase-3-slips-to-2028-pushing-back-a-key-validation"
+    },
     {
       "date": "2026-12-18",
       "type": "other",
@@ -88,6 +89,13 @@
       "headline": "J&J (which sponsors/controls the NANORAY-312 trial of JNJ-1900/NBTXR3, a radio-enhancer partnered program) pushed the estimated primary completion date out to Q4 2028 from a previously guided 1H2027 interim-readout window -- a disappointing delay.",
       "impact": "-31.6% premarket",
       "source": "https://www.benzinga.com/trading-ideas/movers/26/12/64284941/12-health-care-stocks-moving-friday-s-pre-market-session"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "regulatory",
+      "headline": "FDA granted Johnson & Johnson Fast Track designation for JNJ-1900 (with chemoradiotherapy followed by consolidation durvalumab) in locally advanced, unresectable stage IIB/III lung cancer",
+      "impact": "positive, though pre-dates and was overshadowed by the Dec 18 Phase 3 delay disclosure",
+      "source": "biopharmawatch.com NBTX program-update summary"
     },
     {
       "date": "2026-09-24",
@@ -112,13 +120,30 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "marketCap/price",
-      "detail": "$30.66, market cap $1.56B as of 2026-11-13 vs $43.77 as of 2026-08-21 with 52-week range $8.03-$57.14; other undated snapshots show market cap as low as ~$311.74M"
-    }
+    "Market cap, pre-drop: Motley Fool ~$1.48B on $29.13 (2026-12-10); Tickertape ~$1.45B on $30.15 (2026-11-06); investing.com ~$1.52B on $29.89 (undated) — roughly agree with each other but conflict with baseline's three-way split ($1.56B vs ~$311.74M and ~$2.09B)",
+    "No confirmed post-drop closing price found. Last confirmed pre-drop price was $31.125 at the 2026-12-14 close. A naive 38% reduction would imply ~$18-19 but this is NOT a reported figure — flagged as unverified estimate, not fact",
+    "EPS basis: Motley Fool TTM -$1.27 vs Benzinga H1 2026 non-GAAP -$0.82 vs GAAP H1 2026 -EUR0.70 per share — different currencies/bases",
+    "Shares outstanding: 48.39M vs 50,619,583 vs 50.95M"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -153,24 +178,19 @@
       "from": "daily"
     }
   ],
-  "notes": "NANORAY-312 (head & neck cancer) is partnered/sponsored by Johnson & Johnson (licensed JNJ-1900, formerly NBTXR3, in 2023), so Nanobiotix's own catalysts are mostly regulatory/financial rather than direct trial-readout events.",
+  "notes": "The Dec 18, 2026 38% drop found in this pass is the detailed, sourced version of the baseline's vague 'J&J news drove a decline' entry — confirming/enriching detail rather than a brand-new catalyst. No NBTX-specific news dated 2026-12-19 through 2026-12-24 beyond a routine 2026-12-09 voting-rights filing (not material). Price field omitted rather than guessed given unresolved post-drop gap.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
       "growth updated",
       "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

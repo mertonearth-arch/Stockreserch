@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.789Z",
+  "lastResearched": "2026-12-24T21:34:16.864Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3880000000,
-      "asOf": "2026-12",
-      "source": "Fox Business (conflicts with Yahoo Finance's earlier $2.364B and $2.471B snapshots)"
+      "value": 3800000000,
+      "asOf": "2026-12-18",
+      "source": "Simply Wall St"
     },
     "float": {
       "value": 150330000,
@@ -36,25 +36,19 @@
       "value": null
     },
     "pe": {
-      "trailing": 62.45,
+      "trailing": null,
       "forward": null,
-      "note": "Trailing P/E conflicts across sources (58.67 to 78.16 to 62.45)",
-      "asOf": "2026-12"
+      "note": "One Motley Fool reference cites a ~52x trailing P/E but did not disclose the EPS basis used — left null rather than reuse an unverifiable multiple"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 0.02,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "FY2025",
-        "value": 0.19,
-        "basis": "GAAP diluted"
-      },
-      {
         "period": "Q3 2026",
         "value": 0.1,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "Q3 2025",
+        "value": 0.05,
         "basis": "GAAP diluted"
       }
     ],
@@ -72,13 +66,15 @@
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "No Q4/FY2026 earnings date announced yet; prior-year pattern (date announced 2026-02-05, reported 2026-02-26) suggests early/late Feb 2027"
     }
   },
   "price": {
     "last": 22.86,
-    "changePct": 3.16,
-    "asOf": "2026-12-18"
+    "changePct": null,
+    "asOf": "2026-12-18",
+    "source": "aggregated web search snapshot (Simply Wall St)"
   },
   "catalysts": [
     {
@@ -232,18 +228,25 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "marketCap",
-      "detail": "Trefis $1.9B (2026-06-30) vs BamSEC $2.056B (2026-06-18) vs Yahoo $2.364B (undated) vs Fox Business $3.88B (Dec 2026) - large spread likely reflecting date differences plus stock run-up through H2 2026."
-    },
-    {
-      "field": "shortInterest",
-      "detail": "Figures from 5.57% to 16.59% depending on source/date, no single current reliable reading."
-    }
+    "Market cap/price: Macrotrends $3.733B (2026-12-02), Investsnips $3.55B at $21.41 (2026-12-14), Simply Wall St $3.8B at $22.86 (undated), YCharts $3.784B and Motley Fool $3.69B (both undated) — all roughly consistent but none pinned to 2026-12-24"
   ],
   "pendingFilings": [],
-  "notes": "Insiders (CEO and Executive Chair) have been large net sellers across 2026 with no recorded open-market insider purchases in the trailing 12 months.",
+  "notes": "No new dated catalyst found after baseline's 2026-11-09 insider-sale item, through 2026-12-24. Q3 2026 results (reported 2026-11-05, beat on revenue/EPS, FY2026 revenue growth guidance raised to ~23.5%) predate the baseline lastCatalyst date and are context only, not a new catalyst.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -668,20 +671,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
       "pe updated",
-      "revenue updated",
-      "growth updated",
+      "eps updated",
+      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

@@ -8,11 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.783Z",
+  "lastResearched": "2026-12-24T21:34:16.903Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Reported figures ($13M-$19M) are tied to stale/conflicting prices"
+      "value": 10223000,
+      "asOf": "2026-12-04",
+      "source": "Yahoo Finance"
     },
     "float": {
       "value": null
@@ -46,8 +47,9 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "H1 2026 (six months ended 2026-06-30)",
-      "pct": 173
+      "period": "FY2025",
+      "pct": 107,
+      "note": "From a company release dated 2026-05-18 (pre-dates this pass's catalyst window). A separate 2026-03-30 release had projected 130%-140% FY2025 growth"
     },
     "nextEarnings": {
       "date": null,
@@ -55,10 +57,10 @@
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": null,
-    "note": "Sources for TURB price are extremely inconsistent across dates (figures from $0.57 to $20.45 within a reported 52-week range); no reliable December 2026 quote found"
+    "last": 0.7684,
+    "changePct": -1.54,
+    "asOf": "2026-12-04",
+    "source": "Yahoo Finance; no later dated print found through 2026-12-24"
   },
   "catalysts": [
     {
@@ -211,14 +213,24 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$3.18 (4/2) vs $0.67 (2/10); 52-week range reported as both $0.57-$20.45 and $0.85-$20.45"
-    }
+    "52-week price range reported inconsistently: one shows $0.57-$6.50, another shows a 52-week high of $20.45 — a >3x discrepancy not explained by any news found. Could reflect different snapshot dates spanning a large decline, a data/feed error, or an unreported reverse split. Not resolved; flagging rather than guessing a ratio",
+    "Market cap: baseline flagged reported figures of $13M-$19M as tied to stale/conflicting prices; this pass finds ~$10.2M (2026-12-04), lower than that range — not reconciled given the price-range inconsistency noted above"
   ],
   "pendingFilings": [],
-  "notes": "Spain-based (Valencia) battery storage/energy management equipment maker, Nasdaq-listed via ADSs. Nasdaq minimum-bid-price deficiency notice combined with reported 52-week high near $20 and recent trading well under $1 is consistent with a large price decline rather than a confirmed reverse split; none executed as of latest sources. Not an ETF/warrant/unit.",
+  "notes": "No new catalyst found after the baseline's 2026-12-15 entry (shareholders approved the IM2 Energia Solar/Greentech Solutions acquisition from related party Umbrella Global Energy at the 2026-12-14 EGM) through 2026-12-24. Undated items seen in aggregator listings — a Nasdaq minimum-stockholders'-equity compliance notice, a $100M mixed securities shelf registration, a securities purchase agreement for 1,000,000 ADS, and a Rosen Law Firm securities-investigation notice — could not be confirmed to a specific date and are not included as dated catalysts.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "growth updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -651,21 +663,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "revenue updated",
       "growth updated",
-      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

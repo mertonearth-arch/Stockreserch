@@ -1,25 +1,28 @@
 {
   "ticker": "VEEA",
   "name": "Veea Inc.",
-  "sector": "Technology (edge computing / connectivity)",
+  "sector": "Technology",
   "theme": "Government IT & Defense Services",
   "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.783Z",
+  "lastResearched": "2026-12-24T21:34:16.905Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "Post-split reported figures range $5.29M-$31.25M depending on source/date"
+      "note": "Baseline flagged range $5.29M-$31.25M; new search found range ~$9.8M-$28.77M across Yahoo/StockAnalysis/Google/TipRanks, all undated or pre-dating the Dec reverse-split-adjusted price action. Too inconsistent to assert a single figure."
     },
     "float": {
-      "value": null
+      "value": 12470000,
+      "asOf": "undated 2026 snapshot",
+      "source": "stockanalysis.com snippet via WebSearch"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Conflicting post-split share counts: 3.11M and 4.07M on different pages; a separate 55.12M figure appears to be stale pre-reverse-split data"
+      "value": 50200000,
+      "asOf": "undated 2026 snapshot",
+      "note": "TipRanks lists 50,232,880; StockAnalysis lists ~50.41M; Google Finance shows 55.12M as of an undated July snapshot. Unclear whether all figures are post the Aug 31 2026 1-for-20 reverse split -- treated as low-confidence."
     },
     "shortInterest": {
       "value": null
@@ -35,23 +38,9 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
       "note": "negative earnings"
     },
-    "eps": [
-      {
-        "period": "FY2024",
-        "value": -1.88,
-        "basis": "GAAP",
-        "note": "restated for stock split per one aggregator; a separate aggregator shows a different, unreconciled figure"
-      },
-      {
-        "period": "FY2025",
-        "value": -0.16,
-        "basis": "GAAP",
-        "note": "one aggregator shows -$0.16 (post-split basis); another shows -$3.20 on an unclear share basis; both describe the same ~$6.66M FY2025 net loss"
-      }
-    ],
+    "eps": [],
     "revenue": [
       {
         "period": "Q3 2026",
@@ -60,24 +49,31 @@
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q3 2026 (quarter ended 2026-09-30)",
+      "metric": "net sales YoY",
+      "period": "Q3 2026",
       "pct": -50.2,
-      "note": "Revenue minimal in absolute terms ($72,135 vs $144,926 a year earlier); FY2025 revenue was $222,018, up 56.6% YoY per one source"
+      "note": "Q3 2026 net sales $72,135 vs $144,926 in Q3 2025 per Kalkine summary of 10-Q; nine-month sales $428,773 vs $232,094 (up YoY). Net loss widened to $3.66M in Q3 2026 vs net income $1.38M in Q3 2025; nine-month net loss $12.36M."
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "No confirmed next earnings date found; near-term focus is the NovaGen transaction"
+      "note": "No confirmed date found; near-term focus remains the NovaGen transaction"
     }
   },
   "price": {
-    "last": null,
+    "last": 2.93,
     "changePct": null,
-    "asOf": null,
-    "note": "Post-reverse-split price data is extremely inconsistent across sources (readings from ~$0.20 to ~$6.30, plus a clearly erroneous ~$2,930 reading); no reliable current quote established"
+    "asOf": "2026-12-16",
+    "source": "Investing.com (za.investing.com/equities/plum-acquisition-i), via WebSearch snippet; no Dec 24 print found"
   },
   "catalysts": [
+    {
+      "date": "2026-12-07",
+      "type": "contract",
+      "headline": "(baseline, carried forward) Veea and NovaGen Longevity signed definitive share exchange agreement, implied ~$1.08B value for NovaGen",
+      "impact": "Deal has NOT closed as of this pass; a Dec 16, 2026 release still describes it as a pending transaction ('recently announced'; NovaGen 'would become' a wholly owned subsidiary upon closing), and no 8-K reporting closing, shareholder vote, or Nasdaq approval was found through 2026-12-24",
+      "source": "https://www.morningstar.com/news/globe-newswire/9891407/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement"
+    },
     {
       "date": "2026-12-07",
       "type": "contract",
@@ -164,6 +160,13 @@
       "type": "regulatory/listing",
       "headline": "Shares rose 47.3% to $5.70 after the company said it resolved remaining governance deficiencies and regained full Nasdaq listing compliance (announced 2026-10-08)",
       "source": "Quiver Quant news summary"
+    },
+    {
+      "date": "2026-10-08",
+      "type": "regulatory",
+      "headline": "Veea announced it regained full compliance with Nasdaq's continued listing requirements (governance/board-committee deficiencies resolved after a director's death), having already cured the minimum bid-price deficiency on 2026-09-15 following its Aug 31, 2026 1-for-20 reverse stock split",
+      "impact": "positive (removes near-term delisting risk)",
+      "source": "https://finviz.com/news/400707/veea-regains-full-compliance-with-nasdaq-continued-listing-requirements"
     },
     {
       "date": "2026-10-08",
@@ -316,18 +319,30 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price (post-split, 2026)",
-      "detail": "~$0.20-$0.35 (various) vs ~$5.20-$6.30 (undated) vs ~$2,930 (one source, likely a formatting/currency error)"
-    },
-    {
-      "field": "sharesOutstanding",
-      "detail": "3.11M vs 4.07M vs 55.12M (appears stale pre-split)"
-    }
+    "Market cap/price: Investing.com (za) shows $2.93 as of 2026-12-16; other undated Yahoo/Google/TipRanks snapshots show prices from $0.17 to $6.30 and market caps from $9.8M to $31.25M -- likely a mix of pre- and post- Aug 2026 1-for-20 reverse-split data and stale captures; could not reconcile to one figure.",
+    "Shares outstanding: TipRanks/StockAnalysis ~50.2-50.4M vs Google Finance 55.12M (undated) -- not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "FLAG: Veea executed a 1-for-20 reverse stock split effective 2026-08-28/31 - pre-split historical prices/share counts are not comparable. Veea's core disclosed business is commercial edge-computing/IoT hardware and connectivity, with only general mentions of government-agency customers; no specific government IT or defense contract was found despite the assigned theme - worth flagging for a possible theme reassignment given the pending NovaGen healthcare pivot. VEEA itself is common stock, not a warrant/unit (a related warrant trades as VEEAW).",
+  "notes": "Reverse split (1-for-20, effective 2026-08-31) was undertaken to cure a Nasdaq minimum-bid-price deficiency; full Nasdaq compliance (including governance) was confirmed 2026-10-08. The NovaGen Longevity share-exchange deal signed 2026-12-07 remains pending/unclosed as of 2026-12-24; no closing date, shareholder vote date, or termination was found.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -816,22 +831,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
       "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

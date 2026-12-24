@@ -1,19 +1,20 @@
 {
   "ticker": "RARE",
   "name": "Ultragenyx Pharmaceutical Inc.",
-  "sector": "Healthcare",
+  "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.778Z",
+  "lastResearched": "2026-12-24T21:34:16.893Z",
   "fundamentals": {
     "marketCap": {
       "value": 2000000000,
       "asOf": "2026-12-10",
-      "note": "conflicts significantly with another same-day figure of ~$1.32B"
+      "source": "baseline (prior pass)",
+      "note": "baseline flagged a same-day conflicting read of ~$1.32B; not resolved this pass"
     },
     "float": {
       "value": null
@@ -30,16 +31,18 @@
     },
     "cash": {
       "value": 401000000,
-      "asOf": "2026-09-30"
+      "asOf": "2026-09-30",
+      "source": "Ultragenyx Q3 2026 earnings release"
     },
     "debt": {
-      "value": null
+      "value": 1190000000,
+      "asOf": "~Q3 2026",
+      "source": "Motley Fool balance-sheet snapshot (Long-Term Debt $1.11B + Short-Term Debt $80M)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "note": "negative earnings"
     },
     "eps": [
       {
@@ -72,18 +75,20 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": 8.1
+      "period": "FY2025",
+      "pct": 20
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "FY2025 results reported 2026-02-12; FY2026 full-year results would be expected ~Feb 2027, unconfirmed"
     }
   },
   "price": {
-    "last": 18.99,
+    "last": 19.63,
     "changePct": -3.26,
-    "asOf": "2026-12-10"
+    "asOf": "2026-12-10",
+    "source": "Fox Business"
   },
   "catalysts": [
     {
@@ -375,18 +380,28 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "$18.62 close, ~$1.32B market cap on 70.81M shares (12/8) vs $18.99 (-3.26%), ~$2B market cap on 101.92M shares (12/10) - share counts used differ substantially"
-    },
-    {
-      "field": "sharesOutstanding",
-      "detail": "96.43M to 98.49M to 101.92M across sources"
-    }
+    "Market cap: baseline $2.0B vs a same-day conflicting figure of ~$1.32B — unresolved",
+    "Cash: company-reported $401M vs a Motley Fool snapshot showing total cash of $266.00M with a sub-line of $158.00M"
   ],
   "pendingFilings": [],
-  "notes": "Not an ETF/warrant/unit. No evidence of reverse split. Also received accelerated approval for Genglycos (glycogen storage disease type Ia) shortly before Fayuvi approval.",
+  "notes": "Baseline catalyst (founder/CEO Emil Kakkis retirement) confirmed via independent sources: CFO Howard Horn named interim CEO while the Board searches for a permanent successor; 2026 revenue guidance and full-year GAAP profitability/positive operating cash flow guidance reaffirmed. No new dated catalyst found after that through 2026-12-24.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -915,18 +930,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
       "pe updated",
-      "eps updated",
-      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
       "debt updated",
       "conflicts updated"

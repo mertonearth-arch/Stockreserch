@@ -1,19 +1,19 @@
 {
   "ticker": "GNRC",
   "name": "Generac Holdings Inc.",
-  "sector": "Industrials (power generation equipment)",
+  "sector": "Industrials",
   "theme": "Backup Power & Energy Equipment",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.791Z",
+  "lastResearched": "2026-12-24T21:34:16.870Z",
   "fundamentals": {
     "marketCap": {
-      "value": 11130000000,
-      "asOf": "2026-11-11",
-      "source": "Fox Business"
+      "value": 13380000000,
+      "asOf": "2026-12-07",
+      "source": "financialcontent.com"
     },
     "float": {
       "value": null
@@ -40,36 +40,26 @@
       "source": "Motley Fool / Zacks"
     },
     "pe": {
-      "trailing": 42.07,
-      "forward": 15.65,
-      "note": "Trailing P/E also reported as 37.36 and 42.76 depending on source",
+      "trailing": null,
+      "forward": null,
+      "note": "Conflicting trailing P/E figures found across sources (67.37 vs 49.40 on different Google Finance snapshots; 17.20 on stockanalysis.com appears stale/pre-split-adjusted); not reconciled, left null rather than guess",
       "asOf": "2026-12"
     },
     "eps": [
       {
         "period": "FY2024",
-        "value": 5.39,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2024",
         "value": 7.27,
-        "basis": "non-GAAP (adjusted)"
-      },
-      {
-        "period": "FY2025",
-        "value": 2.69,
-        "basis": "GAAP"
+        "basis": "adjusted (non-GAAP)"
       },
       {
         "period": "FY2025",
         "value": 6.34,
-        "basis": "non-GAAP (adjusted)"
+        "basis": "adjusted (non-GAAP)"
       },
       {
         "period": "Q3 2026",
         "value": 2.54,
-        "basis": "non-GAAP (adjusted)"
+        "basis": "adjusted (non-GAAP)"
       }
     ],
     "revenue": [
@@ -85,15 +75,16 @@
       "pct": 16
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-17",
       "confirmed": false,
-      "note": "FY2025 Q4 was reported 2026-02-11; by that pattern expected mid-February 2027"
+      "note": "TradingView estimate; company has not issued a confirmed date as of 2026-12-24"
     }
   },
   "price": {
-    "last": 232.74,
-    "changePct": -0.4,
-    "asOf": "2026-12-18"
+    "last": 214.94,
+    "changePct": null,
+    "asOf": "2026-12-07",
+    "source": "financialcontent.com quote snapshot"
   },
   "catalysts": [
     {
@@ -227,18 +218,26 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "December 2026 prices disputed: $232.74 on 2026-12-18 vs $203.26 on 2026-12-10 vs $214.94 on 2026-12-07 - a large, fast swing not independently corroborated."
-    },
-    {
-      "field": "debt",
-      "detail": "Motley Fool states total debt as both $1.33B and $1.35B within the same source."
-    }
+    "Market cap: financialcontent.com $13.38B (2026-12-07) vs Schwab $13.1B (2026-12-10) vs GuruFocus $13.09B (undated) — all roughly consistent but not identical",
+    "Trailing P/E: one Google Finance snapshot shows 67.37, another shows 49.40, same undated period"
   ],
   "pendingFilings": [],
-  "notes": "Large reported single-day price swings in mid-December 2026 could not be corroborated with a stated news catalyst; flagged for verification.",
+  "notes": "No new dated catalyst found after baseline's 2026-11-17 lastCatalyst (PWRmicro award) through 2026-12-24. Q3 2026 results (reported ~2026-10-28, before baseline's lastCatalyst) showed record net sales of $1.29B (+16% YoY) and adjusted EPS of $2.54; data-center backlog cited at ~$4.5B with an Amazon deal implying $2.4B of combined deliveries in 2027-2028 — predates baseline window so not reported as a new catalyst here. FY2025 GAAP diluted EPS not located; only adjusted/non-GAAP EPS figures confirmed.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -692,20 +691,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

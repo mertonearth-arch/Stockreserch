@@ -1,19 +1,19 @@
 {
   "ticker": "MVST",
   "name": "Microvast Holdings, Inc.",
-  "sector": "Industrials",
+  "sector": "Industrials / Electrical Equipment",
   "theme": "EV Battery & Energy Storage",
   "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.092Z",
+  "lastResearched": "2026-12-24T21:34:16.881Z",
   "fundamentals": {
     "marketCap": {
-      "value": 75130000,
-      "asOf": "2026-12-18",
-      "source": "financialcontent.com delayed quote"
+      "value": 101250000,
+      "asOf": "2026-12-23",
+      "source": "YCharts"
     },
     "float": {
       "value": null,
@@ -32,7 +32,7 @@
     "cash": {
       "value": 124400000,
       "asOf": "2026-09-30",
-      "note": "cash, cash equivalents and restricted cash per Q3 10-Q; a separate 'usable cash' figure of $71.3M as of 2026-10-31 was also reported"
+      "source": "Microvast Q3 2026 press release (2026-11-09), down from $169.2M at 2025-12-31"
     },
     "debt": {
       "value": 196000000,
@@ -42,24 +42,13 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-09"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -0.61,
+        "period": "Q3 2025",
+        "value": 0,
         "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -0.09,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": 0.04,
-        "basis": "non-GAAP"
       },
       {
         "period": "Q3 2026",
@@ -70,7 +59,8 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -62.8
+      "pct": -62.8,
+      "note": "Q3 2026 revenue $45.8M, down 62.8% YoY; gross margin 5.2%; GAAP net loss $76.8M"
     },
     "nextEarnings": {
       "date": "2027-02-08",
@@ -90,9 +80,10 @@
     ]
   },
   "price": {
-    "last": 0.25,
-    "changePct": -6.68,
-    "asOf": "2026-12-18"
+    "last": 0.2633,
+    "changePct": 2.41,
+    "asOf": "2026-12-23",
+    "source": "YCharts"
   },
   "catalysts": [
     {
@@ -249,17 +240,26 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "marketCap",
-      "detail": "$75.13M as of 2026-12-18 vs ~$100.05M as of 2026-12-13"
-    },
-    {
-      "field": "shortInterest",
-      "detail": "9.41% of float (undated recent) vs 14.59% (older)"
-    }
+    "Price/market cap: financialcontent.com showed $0.2500 at the 2026-12-18 close (matching baseline's $75.13M cap); Benzinga showed $0.2675 as of 2026-12-18 7:54pm EST (after-hours); YCharts shows $0.2633 (+2.41%) at the 2026-12-23 close with a $101.25M market cap — none agree and span different times/dates",
+    "Shares outstanding: implied ~380M from Q3 2026 GAAP net loss divided by loss-per-share; separate sources cited 300.52M and 130M — not reconciled"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -675,12 +675,19 @@
       "from": "daily"
     }
   ],
-  "notes": "Going-concern doubt disclosed in Q3 2026 filing; company exploring asset sales/lender negotiations. Sub-$0.30 price plus wide share-count disagreement raises the possibility of a reverse split, but none was confirmed in sources reviewed - flagging for verification rather than asserting one occurred.",
+  "notes": "No MVST-specific dated catalyst found after the baseline's 2026-12-18 cap snapshot through 2026-12-24. The baseline-flagged 2027-01-31 Microvast Power Systems $41.7M convertible-bond maturity and going-concern disclosure remain the key forward-looking solvency catalysts; nothing newer found. Total debt figure not established (omitted rather than guessed).",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "marketCap updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

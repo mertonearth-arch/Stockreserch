@@ -1,19 +1,20 @@
 {
   "ticker": "GLW",
   "name": "Corning Incorporated",
-  "sector": "Industrials",
+  "sector": "Industrials/Materials",
   "theme": "Advanced Materials",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.790Z",
+  "lastResearched": "2026-12-24T21:34:16.869Z",
   "fundamentals": {
     "marketCap": {
-      "value": 102310000000,
-      "asOf": "2026-11-06",
-      "source": "Fox Business"
+      "value": 91280000000,
+      "asOf": null,
+      "source": "aggregator snapshot paired with a ~$94.38 price point; exact date not confirmed",
+      "note": "conflicts with baseline's $102.31B (asOf 2026-11-06)"
     },
     "float": {
       "value": null
@@ -45,29 +46,19 @@
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 0.58,
+        "period": "Q3 2026",
+        "value": 0.78,
         "basis": "GAAP diluted"
-      },
-      {
-        "period": "FY2024",
-        "value": 1.96,
-        "basis": "non-GAAP (core)"
-      },
-      {
-        "period": "FY2025",
-        "value": 1.83,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "FY2025",
-        "value": 2.52,
-        "basis": "non-GAAP (core)"
       },
       {
         "period": "Q3 2026",
         "value": 0.91,
-        "basis": "non-GAAP (core); one source reports $0.78 diluted GAAP for the same quarter"
+        "basis": "core/non-GAAP"
+      },
+      {
+        "period": "Q3 2025",
+        "value": null,
+        "note": "GAAP EPS up 56% YoY and core EPS up 36% YoY, per-share base figures not independently found"
       }
     ],
     "revenue": [
@@ -81,19 +72,43 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 18.9
+      "pct": 18
     },
     "nextEarnings": {
       "date": "2027-01-27",
-      "confirmed": false
+      "confirmed": false,
+      "note": "matches baseline; one third-party estimate (Investing.com) instead suggests 2027-02-03"
     }
   },
   "price": {
-    "last": 107.1,
-    "changePct": null,
-    "asOf": "2026-12-07"
+    "last": 88.83,
+    "changePct": -7.96,
+    "asOf": "2026-12-11",
+    "source": "Seeking Alpha ('Corning slides after six-session rally')",
+    "note": "most recent reasonably-dated price point found; no reliable Dec 22-24 quote located"
   },
   "catalysts": [
+    {
+      "date": "2026-12-17",
+      "type": "other",
+      "headline": "MarketBeat reported Corning climbing about 6% amid a broad market rally",
+      "impact": "market-wide move, not company-specific",
+      "source": "https://www.marketbeat.com/instant-alerts/"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "other",
+      "headline": "Corning stock closed up 6.48% per TradingKey market-movers coverage",
+      "impact": "continuation of high volatility, no distinct fundamental driver identified",
+      "source": "https://www.tradingkey.com/news/market-movers/262351755-market-movers-glw-20261216"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "other",
+      "headline": "Corning shares fell roughly 7% following the Federal Reserve's benchmark rate increase on 2026-12-09",
+      "impact": "negative — rate-sensitive, high-multiple AI-infrastructure-linked stock reaction, not company-specific",
+      "source": "https://stockstory.org/us/stocks/nyse/glw/news/why-up-down/corning-stock-trades-up-here-is-why"
+    },
     {
       "date": "2026-12-07",
       "type": "other",
@@ -107,6 +122,13 @@
       "headline": "Stock fell 5.72% amid a newly announced domestic manufacturing expansion (three new plants), which raises projected 2026 capital expenditures to roughly $2.0 billion",
       "impact": "-5.72%",
       "source": "https://www.tradingkey.com/news/market-movers/262335759-market-movers-glw-20261204"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "other",
+      "headline": "Corning appointed Daniel L. Eggers to its board of directors and its audit and finance committees",
+      "impact": "governance update",
+      "source": "https://simplywall.st/stock/NYSE/GLW"
     },
     {
       "date": "2026-12-01",
@@ -225,18 +247,28 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "No confirmed December 2026 closing price found; best anchor is $107.10 close on 2026-12-07 and $108.49 on 2026-11-17."
-    },
-    {
-      "field": "Q3 2026 EPS/revenue",
-      "detail": "Core EPS $0.91/core revenue $5.08B vs GAAP net sales $4,855M framed as a 'miss' against $5.05B consensus; one source gives GAAP diluted EPS as $0.78 for the same quarter."
-    }
+    "Market cap: baseline $102.31B (2026-11-06) vs aggregator $91.28B (undated, paired with ~$94.38 price) vs stale Yahoo snapshot $190.24B (2026-06-26, discarded as unreliable)",
+    "Price: Seeking Alpha $88.83 (~Dec 11-12) vs TwelveData $88.11 (Dec 15) vs TradingKey's +6.48% Dec 16 and MarketBeat's +6% Dec 17, which if applied sequentially from ~$88 would imply ~$99-100 by Dec 17, not independently confirmed",
+    "Next earnings date: baseline 2027-01-27 vs Investing.com's 2027-02-03 — neither explicitly confirmed by Corning IR"
   ],
   "pendingFilings": [],
-  "notes": "P/E and market cap figures vary enormously by source/date; treat all valuation multiples as approximate pending a live quote.",
+  "notes": "December 2026 saw unusually large single-day swings (+8.1% Dec 1, -7% Dec 9, +6.48% Dec 16, +6% Dec 17) attributed to AI-infrastructure demand optimism, Fed rate action, and sector-wide profit-taking/rebound — no single new company-specific fundamental catalyst found between baseline's 2026-12-07 entry and 2026-12-24. Could not establish a confident current price or market cap given conflicting data above; treat as a data-quality gap for GLW.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -661,21 +693,15 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
+      "4 new catalyst(s)",
       "eps updated",
-      "revenue updated",
       "growth updated",
+      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

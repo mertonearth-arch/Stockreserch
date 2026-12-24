@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.761Z",
+  "lastResearched": "2026-12-24T21:34:16.859Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4020000000,
-      "asOf": "2026-12-14",
-      "note": "Calculated: ~24.72M shares outstanding x $162.68"
+      "value": 4060000000,
+      "asOf": "2026-12-04",
+      "source": "Motley Fool"
     },
     "float": {
       "value": null
@@ -24,12 +24,14 @@
       "note": "conflicts: ~24.46M vs 24,885K (Q1 2026)"
     },
     "shortInterest": {
-      "value": null
+      "value": 7.7,
+      "asOf": "2026-10-15",
+      "note": "One source gives 7.71% of float (1.81M shares, 5.3 days to cover) as of 2026-10-15; another dated to 2026-08-14 shows ~8.3% of float; Benzinga separately shows 10.8% short float with unclear date"
     },
     "cash": {
-      "value": 105960000,
-      "asOf": "2026-09-30 (Q3 2026)",
-      "note": "conflicts: $71.71M year-end 2025 vs $421.356M as of Q1 2026"
+      "value": 105957000,
+      "asOf": "2026-09-30",
+      "note": "Cash and cash equivalents per Q3 2026 earnings release; restricted cash separate $390.443M. Total liquidity reported at $1.3B as of 2026-09-30"
     },
     "debt": {
       "value": 5410000000,
@@ -39,24 +41,14 @@
     "pe": {
       "trailing": 11.43,
       "forward": null,
-      "note": "Trailing P/E varies: 13.35 (10/23), 13.66 (10/7), 11.43 (12/4)",
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-04",
+      "note": "Trailing P/E based on TTM EPS $14.51. Forward P/E not reliably established — FY2027 consensus EPS estimates ranged from $16.87 to $20.34-$20.95, too inconsistent to report"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 7.43,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "FY2025",
-        "value": 11.52,
-        "basis": "GAAP diluted"
-      },
-      {
         "period": "Q3 2026",
-        "value": 4.06,
-        "basis": "GAAP diluted"
+        "value": 4.48,
+        "basis": "adjusted, +33% YoY vs $3.36 in Q3 2025"
       }
     ],
     "revenue": [
@@ -69,17 +61,20 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 26
+      "pct": 26,
+      "note": "Total revenue $1.01B vs $803M in Q3 2025. First quarter ever above $1B. Originations +31% YoY to $2.6B (12th straight quarter of 20%+ YoY origination growth)"
     },
     "nextEarnings": {
-      "date": "2027-01-25",
-      "confirmed": false
+      "date": "2027-01-26",
+      "confirmed": false,
+      "note": "Sources vary slightly: Motley Fool shows Jan 26, 2027; baseline previously had Jan 25, 2027"
     }
   },
   "price": {
-    "last": 162.68,
-    "changePct": -1.77,
-    "asOf": "2026-12-14"
+    "last": 165.81,
+    "changePct": null,
+    "asOf": "2026-12-04",
+    "source": "Motley Fool (page also carries an 'AI Generated Oct 23, 2026' tag, so the Dec 4 date label should be treated with caution)"
   },
   "catalysts": [
     {
@@ -202,18 +197,30 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "Oct 23: market cap $4.48B; Oct 7: $184.12, cap $4.58B; Dec 4: $165.81 close, cap $4.06B; Dec 14: $162.68, cap reported inconsistently as ~$5.08B"
-    },
-    {
-      "field": "nextEarnings date",
-      "detail": "2027-01-25 after close vs 2027-01-21 after close - not reconciled"
-    }
+    "Short interest: ~7.71% of float (2026-10-15) vs ~8.3% of float (2026-08-14) vs Benzinga's 10.8% short float (date unclear)",
+    "Next earnings date: 2027-01-25 (baseline) vs 2027-01-26 (Motley Fool) — minor discrepancy, neither confirmed",
+    "Price/market cap: $165.81/$4.06B (Motley Fool, labeled Dec 4 2026 but also tagged 'AI Generated Oct 23, 2026') vs Fox Business $176.69 close on 2026-10-23 ($4.48B) — likely reflects real price decline but the Dec 4 date label is not fully trustworthy"
   ],
   "pendingFilings": [],
-  "notes": "No live quote confirmed for today (2026-12-23); most recent dated figure is from 2026-12-14.",
+  "notes": "No new dated catalyst found after the 2026-11-10 baseline ($500M buyback authorization) through 2026-12-24. A $300.9M 'ENVA 2026-A' NetCredit consumer-loan securitization that some aggregators listed under December dates was confirmed to have actually priced/closed in mid-to-late August 2026 — NOT a new December catalyst. No evidence found of a previously-noted $400M senior notes offering having priced; status unconfirmed.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -642,20 +649,17 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
+      "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
       "shortInterest updated",
       "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

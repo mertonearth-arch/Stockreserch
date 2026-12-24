@@ -1,26 +1,27 @@
 {
   "ticker": "CYTK",
   "name": "Cytokinetics, Incorporated",
-  "sector": "Healthcare",
+  "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.758Z",
+  "lastResearched": "2026-12-24T21:34:16.855Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Heavy conflict across sources/dates: $7.02B (undated), $9.18B (as of 9/30), $8.88B (undated), $10.81B (~Aug 2026, stale) - no figure confirmed as current"
+      "value": 7160000000,
+      "asOf": "2026-12-22",
+      "source": "Estimated: 139.3M shares outstanding x $51.40",
+      "note": "conflicts with other sources showing $9-11B using different/stale share counts"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 139020000,
-      "asOf": "~2026-08",
-      "note": "stale; best available figure found"
+      "value": 139300000,
+      "asOf": "~2026-09-30"
     },
     "shortInterest": {
       "value": null,
@@ -29,27 +30,26 @@
     "cash": {
       "value": 1600000000,
       "asOf": "2026-09-30",
-      "note": "down from $1.7B at 6/30/26"
+      "source": "Q3 2026 financial results"
     },
     "debt": {
       "value": null
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-12-18"
+      "note": "negative earnings"
     },
     "eps": [
-      {
-        "period": "Q3 2025",
-        "value": -2.55,
-        "basis": "GAAP"
-      },
       {
         "period": "Q3 2026",
         "value": -1.37,
         "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2025",
+        "value": -2.55,
+        "basis": "GAAP",
+        "note": "inflated by a one-time $121.2M debt-conversion charge"
       }
     ],
     "revenue": [
@@ -60,23 +60,31 @@
       }
     ],
     "growth": {
-      "metric": "MYQORZO (aficamten) net product revenue, QoQ",
+      "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 76,
-      "note": "MYQORZO net product revenue $44.5M in Q3 2026, +76% vs Q2 2026; total Q3 2026 revenue ~$47.6M; YoY revenue comparison not meaningful - product only recently launched following Dec 2025 FDA approval"
+      "pct": 2405,
+      "note": "$47.6M total revenue vs $1.9M in Q3 2025 — prior-year base predates MYQORZO's commercial launch, not economically meaningful; MYQORZO net product revenue grew 76% sequentially ($25.3M Q2 2026 to $44.5M Q3 2026)"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "FY2025 Q4 results were reported 2026-02-24; same pattern suggests ~late Feb 2027"
+      "note": "no Q4/FY2026 date yet announced; prior-year pattern suggests ~late Feb 2027"
     }
   },
   "price": {
-    "last": 50.38,
-    "changePct": null,
-    "asOf": "2026-12-18"
+    "last": 51.4,
+    "changePct": 2.33,
+    "asOf": "2026-12-22",
+    "source": "Tradestie, intraday ~12:24pm ET, not a confirmed close"
   },
   "catalysts": [
+    {
+      "date": "2026-12-15",
+      "type": "other",
+      "headline": "Granted inducement stock options (74,448 shares, $49.94 strike) and 49,361 RSUs to 29 employees hired in Nov/Dec 2026, under Nasdaq Listing Rule 5635(c)(4)",
+      "impact": "routine/minor",
+      "source": "https://www.biospace.com/press-releases/cytokinetics-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-december-18-2026"
+    },
     {
       "date": "2026-12-08",
       "type": "contract",
@@ -278,8 +286,25 @@
     }
   ],
   "pendingFilings": [],
-  "notes": "Positive Phase 3 ACACIA-HCM (non-obstructive HCM) results presented at ESC Congress 2026 and published in NEJM; company plans a supplemental NDA submission in Q4 2026. FDA approval of aficamten for obstructive HCM occurred December 2025, outside the ~6-month catalyst window. Not an ETF/warrant/unit.",
+  "notes": "No major new catalyst beyond baseline's 2026-12-08 Medison global commercialization deal ($100M upfront + up to $485M milestones) was found. Company still guides to a Q4 2026 sNDA submission for aficamten in non-obstructive HCM; no confirmation the filing has actually been submitted yet.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -846,22 +871,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "1 new catalyst(s)",
       "pe updated",
       "eps updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
+      "cash updated"
     ],
     "tradingDay": true
   }

@@ -8,20 +8,20 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.087Z",
+  "lastResearched": "2026-12-24T21:34:16.857Z",
   "fundamentals": {
     "marketCap": {
-      "value": 24520000000,
-      "asOf": "2026-12-10",
-      "source": "Massive.com"
+      "value": 24510000000,
+      "asOf": "2026-12-18",
+      "source": "YCharts"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
       "value": 384790000,
-      "asOf": "2026-12-10",
-      "source": "Massive.com"
+      "asOf": "2026-12-18",
+      "source": "YCharts/aggregator snapshot"
     },
     "shortInterest": {
       "value": 3.7,
@@ -29,16 +29,19 @@
       "source": "Massive.com (14.08M shares short); Ortex reports 4.47% of free float as of 2026-10-21"
     },
     "cash": {
-      "value": null
+      "value": 171000000,
+      "asOf": "2026-09-30",
+      "source": "Q3 2026 10-Q, per Zacks coverage"
     },
     "debt": {
-      "value": null
+      "value": 39792000000,
+      "asOf": "2026-09-30",
+      "note": "Long-term debt ~$39.002B + short-term debt ~$790M per Q3 2026 10-Q coverage; one analysis estimates net debt (incl. other liabilities) at ~$41.4B"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Trailing GAAP P/E not independently confirmed; core EPS basis more relevant for this name",
-      "asOf": "2026-12-20"
+      "note": "Reported GAAP EPS bases are inconsistent across aggregators; no reliable single P/E established"
     },
     "eps": [
       {
@@ -80,9 +83,10 @@
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": -15
+      "metric": "operating cash flow YoY (9-month 2026)",
+      "period": "9M 2026",
+      "pct": 27.4,
+      "note": "$5.39B vs $4.23B in 9M 2025"
     },
     "nextEarnings": {
       "date": "2027-02-16",
@@ -91,8 +95,9 @@
   },
   "price": {
     "last": 63.7,
-    "changePct": null,
-    "asOf": "2026-12-20"
+    "changePct": 0.58,
+    "asOf": "2026-12-18",
+    "source": "YCharts"
   },
   "catalysts": [
     {
@@ -101,6 +106,20 @@
       "headline": "SCE Wildfire Recovery Compensation Program claim-submission deadline for Eaton Fire victims is 2026-12-31 (extended from Nov 30); about one week remains as of today",
       "impact": "Program has paid out $750M+; ~2,000 pending lawsuits (~30,000 plaintiffs) per April 2026 10-Q disclosure; company says it cannot yet estimate total exposure",
       "source": "https://dailyjournal.com/article/396509-edison-extends-eaton-fire-compensation-claims-deadline-to-dec-31"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "regulatory",
+      "headline": "New reporting indicates SCE's Wildfire Recovery Compensation Program has paid roughly $700 million to nearly 5,000 claimants since its October 2025 launch, with over 80% of offers accepted and about 2% declined; claim-submission deadline remains Dec 31, 2026 (unchanged)",
+      "impact": "Program continues to pay out ahead of the Dec 31 claim deadline; total ultimate liability still not quantified",
+      "source": "https://www.webull.com/news/15781664479718400"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "legal",
+      "headline": "Separate from the Dec 31 claim-submission deadline, reporting identifies Jan 7, 2027 as the deadline to file a lawsuit against SCE/Edison for Eaton Fire wrongful-death, personal-injury and emotional-distress claims; accepting a compensation-program offer requires releasing legal claims, while filing by the claims deadline preserves legal rights",
+      "impact": "Adds a distinct, newly-identified near-term legal deadline alongside the compensation-claim deadline",
+      "source": "https://uphelp.org/?p=37825"
     },
     {
       "date": "2026-11-30",
@@ -415,18 +434,29 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "Sources disagree widely and are mostly undated/stale; best recent anchor is ~$63.70 close around 2026-12-20, with a 52-week range of $51.10-$81.62 per Investing.com, vs Macroaxis's $60.62 on 2026-12-11 with a 52-week range of $50.27-$80.30."
-    },
-    {
-      "field": "nextEarnings",
-      "detail": "2027-02-16 date comes from third-party aggregator Bullstory, explicitly flagged as unverified; no company advisory found yet."
-    }
+    "Market cap: YCharts $24.51B (2026-12-18) vs Trade Ideas $24.3B (2026-12-10) vs prior-pass baseline $24.52B (2026-12-10) — different dates, not necessarily contradictory",
+    "Eaton Fire payout total: prior-pass baseline cites '$750M+ paid out' vs new reporting citing '$700 million paid to nearly 5,000 claimants' since Oct 2025 — unclear if different measurement dates/methodologies"
   ],
   "pendingFilings": [],
-  "notes": "Wildfire liability (Eaton Fire, Jan 2025) is the dominant overhang; company has not yet quantified total exposure.",
+  "notes": "No change to the underlying claim-submission deadline (2026-12-31) itself. Company still says it cannot estimate total wildfire liability exposure. Next earnings still expected ~2027-02-16, unconfirmed.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -1037,10 +1067,19 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

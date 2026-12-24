@@ -8,7 +8,7 @@
   "addedOn": "2026-10-30",
   "addedReason": "Q3 2026 earnings beat drove a ~23% premarket move on 2026-10-30 (day after the print); regular-session confirmation not independently verified this pass.",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.775Z",
+  "lastResearched": "2026-12-24T21:34:16.888Z",
   "fundamentals": {
     "revenue": [
       {
@@ -24,26 +24,19 @@
     ],
     "eps": [
       {
-        "period": "FY2024",
-        "value": 1.46,
-        "basis": "GAAP",
-        "note": "diluted EPS from continuing operations"
-      },
-      {
-        "period": "FY2025",
-        "value": 1.88,
-        "basis": "GAAP",
-        "note": "diluted EPS from continuing operations"
-      },
-      {
-        "period": "Q3 2026",
-        "value": 0.2,
-        "basis": "GAAP"
+        "period": "Q3 2025",
+        "value": 0.33,
+        "basis": "non-GAAP"
       },
       {
         "period": "Q3 2026",
         "value": 0.35,
         "basis": "non-GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 0.2,
+        "basis": "GAAP"
       }
     ],
     "growth": {
@@ -52,9 +45,9 @@
       "pct": 12
     },
     "sharesOutstanding": {
-      "value": 36890000,
-      "asOf": null,
-      "note": "sources ranged from 36.78M to 37.47M depending on snapshot date"
+      "value": 37600000,
+      "asOf": "2026-08",
+      "note": "approximate midpoint of conflicting sources"
     },
     "shortInterest": {
       "value": 3500000,
@@ -64,12 +57,12 @@
     "cash": {
       "value": 51400000,
       "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release"
+      "source": "OneSpan Q3 2026 earnings release"
     },
     "debt": {
-      "value": 5000000,
-      "asOf": "2026-06-30",
-      "source": "Q2 2026 10-Q (revolving credit facility balance)"
+      "value": 0,
+      "asOf": "2026-10-29",
+      "note": "$5M drawn on credit facility at Q3-end was repaid after quarter close"
     },
     "pe": {
       "trailing": 10.59,
@@ -82,9 +75,9 @@
       "confirmed": false
     },
     "marketCap": {
-      "value": 695400000,
-      "asOf": "2026-10-23",
-      "source": "unnamed aggregator snapshot"
+      "value": 909000000,
+      "asOf": "2026-12-15",
+      "source": "Calculated: $24.17 x ~37.6M shares outstanding"
     },
     "float": {
       "value": 36110000,
@@ -93,9 +86,9 @@
     }
   },
   "price": {
-    "last": 19.21,
-    "changePct": 5.1,
-    "asOf": "2026-10-23"
+    "last": 24.17,
+    "asOf": "2026-12-15",
+    "source": "Trefis"
   },
   "catalysts": [
     {
@@ -197,17 +190,27 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$19.21 (Oct 23, 2026) vs $13.67 (undated ~May 2026) vs $10.53 (Mar 4, 2026) vs $10.99 (Apr 7, 2026) - large run-up over 2026, no December 2026 quote found"
-    },
-    {
-      "field": "shortInterest",
-      "detail": "3.5M shares / 3.3 days to cover (late Oct 2026) vs 8.1% of float (Aug 2026) vs 10.7% short float (undated)"
-    }
+    "Shares outstanding ranges 36.78M to 38.23M to 37.61M across sources",
+    "Market cap figures across aggregators vary widely by snapshot date/price: $400.52M (Apr 2026), $695.4M (baseline, Oct 2026), $943.77M (Fool, publicly traded shares only) — reflects stale snapshots rather than a genuine conflict at a single date",
+    "Price: AAII reported $24.80 close on Dec 11, 2026 vs Trefis $24.17 as of Dec 15, 2026"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "eps updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -594,22 +597,15 @@
       "from": "daily"
     }
   ],
-  "notes": "No December 2026 price quote was found; the most recent confirmed price is from October 23, 2026, so treat current price/market cap as stale pending a live check.",
+  "notes": "No new dated catalyst found after the baseline's 2026-12-07 guidance-raise item, through 2026-12-24. The quarterly dividend ($0.13/share, payable Dec 4, 2026) predates the baseline catalyst window and is not new. P/E could not be established — omitted. Short interest not found.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
       "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
       "debt updated",
       "conflicts updated"

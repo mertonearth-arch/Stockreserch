@@ -1,73 +1,63 @@
 {
   "ticker": "FF",
   "name": "FutureFuel Corp.",
-  "sector": "Basic Materials / Industrials",
+  "sector": "Basic Materials - Specialty Chemicals/Biofuels",
   "theme": "Specialty Chemicals & Biofuels",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "down ~30% premarket after Q3 2026 results",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.089Z",
+  "lastResearched": "2026-12-24T21:34:16.862Z",
   "fundamentals": {
     "marketCap": {
-      "value": 137000000,
-      "asOf": "2026-11-10",
-      "note": "Calculated: ~43.86M shares outstanding x $3.12"
+      "value": 122800000,
+      "asOf": "2026-12-04",
+      "note": "Calculated: ~43.86M shares outstanding x $2.80 close"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
       "value": 43860000,
-      "asOf": null,
-      "note": "consistent ~43.8-43.9M across sources"
+      "asOf": "2026-12-04",
+      "source": "Fox Business / StockAnalysis"
     },
     "shortInterest": {
       "value": null
     },
     "cash": {
       "value": 21330000,
-      "asOf": "2026-09-30 (Q3 2026)",
-      "note": "conflicts: $34.37M at 2026-06-30, $22.37M at 2026-03-31"
+      "asOf": "2026-09-30",
+      "source": "Motley Fool, citing Q3 2026 results"
     },
     "debt": {
       "value": 309000,
-      "asOf": "2026-09-30 (Q3 2026)",
-      "note": "prior quarters showed ~$0 debt, so this appears to be a newly added small capital lease"
+      "asOf": "2026-09-30",
+      "source": "Motley Fool Q3 2026 data"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-10"
+      "note": "negative trailing earnings (Q3 2026 GAAP net loss); no forward EPS estimate found"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 0.35,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "FY2025",
-        "value": -1.13,
-        "basis": "GAAP diluted"
-      },
-      {
         "period": "Q3 2026",
         "value": -0.19,
-        "basis": "GAAP diluted"
+        "basis": "GAAP diluted; net loss of $8.4M, narrowed from -$9.2M net loss in Q3 2025"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
       "pct": 361.3,
-      "note": "off a depressed prior-year base (biofuels segment revenue was near-zero a year earlier); full-year FY2025 revenue had instead fallen ~61% YoY"
+      "note": "Revenue $104.7M vs $22.7M in Q3 2025; Biofuels segment revenue rose to $87.8M from $7.1M. Despite the surge, posted a $5.4M gross loss and $8.4M net loss, partly due to $8.7M of net derivative losses. Management guided Q4 2026 Adjusted EBITDA of ~$7M and expects positive full-year 2026 Adjusted EBITDA"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-03-15",
+      "confirmed": false,
+      "note": "Benzinga estimate for Q4 2026 earnings; updates the prior-pass baseline's null value"
     },
     "revenue": [
       {
@@ -78,9 +68,10 @@
     ]
   },
   "price": {
-    "last": 3.12,
-    "changePct": -38.5,
-    "asOf": "2026-11-10"
+    "last": 2.8,
+    "changePct": -13.8,
+    "asOf": "2026-12-04",
+    "source": "Benzinga"
   },
   "catalysts": [
     {
@@ -274,13 +265,31 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "Snapshots range from $2.84 (undated) to $5.79 (Aug 2026) to $3.28 (Jan 2026); market cap $139.7M to $253.97M depending on date"
-    }
+    "Price: Benzinga $2.80 close on 2026-12-04 vs AAII $2.960 as of 2026-12-03",
+    "Cash: Motley Fool Q3 2026 figure of $21.33M vs an earlier (~Aug 2026) Yahoo snapshot of $34.37M",
+    "A large historical price gap between a Fox Business snapshot of $5.51 (2026-10-23) and the ~$2.80-$3.12 range from early November onward is NOT a reverse-split anomaly — explained by a confirmed ~38-44% decline on/around Nov 10, 2026 following the Nov 9, 2026 Q3 earnings release (revenue beat but swing to larger-than-expected net loss/gross loss)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "move -13.8%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -705,12 +714,23 @@
       "from": "daily"
     }
   ],
-  "notes": "Small-cap biofuels/specialty-chemicals producer; results volatile and heavily influenced by biodiesel blending economics and derivative/hedging gains and losses.",
+  "notes": "No new catalyst found after the 2026-12-18 baseline (Q1 2027 dividend declaration of $0.01/share) through 2026-12-24. Confirmed via SEC 8-K search that the Q1 2027 dividend was declared 2026-12-14 (announced 2026-12-18). The Q4 2026 dividend of $0.01/share (declared 2026-08-31) was paid on schedule 2026-12-18.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "debt updated",
+      "move -13.8%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

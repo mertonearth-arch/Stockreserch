@@ -8,11 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.095Z",
+  "lastResearched": "2026-12-24T21:34:16.904Z",
   "fundamentals": {
     "marketCap": {
-      "value": 2710000,
-      "asOf": "2026-12-10"
+      "value": 2100000,
+      "asOf": "2026-12-14",
+      "source": "Computed (~2.96M post-split shares x $0.7101)"
     },
     "float": {
       "value": 2010000,
@@ -20,8 +21,9 @@
     },
     "sharesOutstanding": {
       "value": 2960000,
-      "asOf": "2026-10",
-      "note": "post 1-for-10 reverse split (effective 2026-06-17)"
+      "asOf": "2026-10-23",
+      "source": "Fox Business",
+      "note": "Post-reverse-split figure; see 2026-06-17 1-for-10 reverse split"
     },
     "shortInterest": {
       "value": 203990,
@@ -29,28 +31,31 @@
       "note": "~2.4 days to cover"
     },
     "cash": {
-      "value": null
+      "value": 28900000,
+      "asOf": "2026-09-30",
+      "source": "Company Q3 2026 earnings release"
     },
     "debt": {
-      "value": null
+      "value": 225400000,
+      "asOf": "2026-09-30",
+      "source": "Company Q3 2026 earnings release",
+      "note": "Term loan balance, down from $238.5M at 2025-12-31; separate $30.0M revolving credit facility remained undrawn"
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-12-18"
+      "note": "negative GAAP earnings (Q3 2026 GAAP net loss of ~$0.5M)"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -0.09,
-        "basis": "GAAP"
+        "period": "Q3 2026",
+        "value": 1.71,
+        "basis": "non-GAAP diluted"
       },
       {
-        "period": "Q3 2026",
-        "value": -0.67,
-        "basis": "GAAP",
-        "note": "diluted loss per share attributable to common shareholders"
+        "period": "Q3 2025",
+        "value": 2.97,
+        "basis": "non-GAAP diluted",
+        "note": "Comparability to post-split Q3 2026 EPS basis not independently confirmed"
       }
     ],
     "revenue": [
@@ -63,19 +68,21 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -6
+      "pct": -6,
+      "note": "Revenue $47.5M vs $50.5M in Q3 2025; FY2026 revenue guidance $190.1M-$193.1M; formal FY2027 guidance expected with full-year results in March 2027"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4/FY2026 report not yet scheduled; likely early 2027"
+      "note": "Q4/FY2026 report not yet scheduled; likely March 2027"
     },
     "REVERSE_SPLIT_NOTE": "Upland executed a 1-for-10 reverse stock split, effective 2026-06-17 (charter amendment filed 2026-06-03), to regain Nasdaq minimum-bid-price compliance. Pre-split share count was ~29.4M; post-split ~2.9M. All post-6/17/2026 share counts below are POST-split; pre-split figures seen on some aggregator pages are stale/non-comparable."
   },
   "price": {
-    "last": 0.8687,
+    "last": 0.7101,
     "changePct": null,
-    "asOf": "2026-12-10"
+    "asOf": "2026-12-14",
+    "source": "Benzinga"
   },
   "catalysts": [
     {
@@ -151,6 +158,13 @@
       "headline": "Upland Software reiterated its voluntary-delisting timeline: Form 25 expected to be filed with the SEC on/about 2026-12-18, last trading day on Nasdaq expected around 2026-12-24, delisting effective on/about 2026-12-28; company intends to seek OTCQB quotation under UPLD afterward and reserves the right to delay or withdraw the filing",
       "impact": null,
       "source": "https://finviz.com/news/431537/upland-software-announces-intent-to-voluntarily-delist-common-stock-from-nasdaq-and-intends-to-seek-quotation-on-the-otcqb-market"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "other",
+      "headline": "Announced intent to voluntarily delist common stock from Nasdaq under Nasdaq Listing Rule 5840(j) and Rule 12d2-2(c), and apply for OTCQB Venture Market quotation under 'UPLD'. Form 25 to be filed on/about 2026-12-18; last Nasdaq trading day expected on/about 2026-12-24 (today); delisting effective on/about 2026-12-28; Section 12(b) registration expected to terminate on/about 2027-03-18. Board cited listing/compliance costs and limited public float/liquidity. Nasdaq had notified the company it fell below the $15M minimum market value of publicly held shares requirement (compliance deadline 2027-01-27). Company does not intend to file a Form 15 and will continue SEC reporting",
+      "impact": "Loss of Nasdaq listing; migration to OTCQB; typically reduces institutional/analyst visibility and liquidity",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001505155/000150515526000089/pressreleasedecember82026-.htm"
     },
     {
       "date": "2026-12-08",
@@ -376,18 +390,31 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "market cap",
-      "detail": "$2.26M (12/18) vs $2.71M (12/10) vs $10.79M (undated) vs $12.42M (undated)"
-    },
-    {
-      "field": "Q3 2025 diluted EPS",
-      "detail": "-$0.09 (company release) vs -$0.90 (a Q3 2026 comparison article)"
-    }
+    "Price: some aggregator pages show $1.51 (one page explicitly dated 'Dec 24 2025' — last year, not applicable) vs Benzinga's $0.7101 dated 2026-12-14; the $1.51 figures appear stale/mismatched, not used",
+    "Shares outstanding/market cap vary enormously across sources (~2.96M shares/~$8-11M at some sites vs ~30.4M shares/~$119M at others) — resolved by the 2026-06-17 1-for-10 reverse stock split; older/unrefreshed pages appear to still be quoting pre-split share counts"
   ],
   "pendingFilings": [],
-  "notes": "FLAG: 1-for-10 reverse split effective 2026-06-17 - pre-split historical prices/share counts are not comparable. Company is voluntarily delisting from Nasdaq to OTCQB (expected ~late Dec 2026).",
+  "notes": "Baseline's oddly future-dated lastCatalyst (2027-03-18) is clarified: that date is simply the Section 12(b) registration-termination estimate cited WITHIN the single 2026-12-08 delisting announcement, not a separate later event. Could not confirm via SEC EDGAR whether the Form 25 was actually filed on/about 2026-12-18 or whether today (2026-12-24) was in fact the last Nasdaq trading day — these remain the company's stated plan as of 2026-12-08, with no subsequent confirming filing found.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -984,10 +1011,21 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

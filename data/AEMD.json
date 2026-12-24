@@ -1,33 +1,37 @@
 {
   "ticker": "AEMD",
   "name": "Aethlon Medical, Inc.",
-  "sector": "Healthcare",
+  "sector": "Health Care",
   "theme": "Biotech Catalyst",
   "themeLabel": "distressed",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.754Z",
+  "lastResearched": "2026-12-24T21:34:16.842Z",
   "fundamentals": {
     "marketCap": {
       "value": 9450000,
-      "asOf": "2026-12-10"
+      "asOf": "2026-12-10",
+      "source": "Motley Fool / consistent with prior pass baseline (9.45M as of 2026-12-10)"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Conflicting recent figures: 1,315,110 (2/11), 1,570,449 (3/31), ~2,371,000 (~2026-03)"
+      "value": 1604095,
+      "asOf": "2026-08-28",
+      "source": "Company release via massive.com, post pre-funded-warrant exercises; a 1-for-5 reverse split was also reported effective 2026-08-04"
     },
     "shortInterest": {
-      "value": null
+      "value": 75450,
+      "asOf": "2026-09-30",
+      "source": "massive.com (75.45K shares short, 1.0 days to cover) — reported as absolute shares, not %"
     },
     "cash": {
-      "value": 6487000,
-      "asOf": "2026-09-30",
-      "source": "Q2 FY2027 10-Q"
+      "value": 5501000,
+      "asOf": "2025 FY (approx. FY2025 year-end)",
+      "note": "Most recent figure found via Barchart balance-sheet table is stale (FY2025); no FY2027 Q2 (Sept 30, 2026) cash figure could be confirmed"
     },
     "debt": {
       "value": null
@@ -35,8 +39,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-12"
+      "note": "negative earnings; clinical-stage, pre-revenue"
     },
     "eps": [
       {
@@ -47,21 +50,21 @@
     ],
     "revenue": [],
     "growth": {
-      "metric": "operating expenses YoY (pre-revenue medtech; revenue not meaningful)",
-      "period": "Q2 FY2027",
-      "pct": 77,
-      "note": "Opex rose to ~$2.7M from ~$1.5M YoY, mainly merger-related professional fees and absence of a prior-year Australian R&D tax incentive"
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "pre-revenue clinical-stage medical device/biotech company; no meaningful revenue to compute growth"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Regular reporting cadence may be superseded by pending merger closing (~2027-02-01)"
+      "note": "Unchanged from baseline — regular reporting cadence may be superseded by pending North Immunology merger closing, expected Q1 2027 (~2027-02-01 per prior pass)"
     }
   },
   "price": {
-    "last": 5.95,
-    "changePct": 3.12,
-    "asOf": "2026-12-18"
+    "last": 5.88,
+    "changePct": -4.76,
+    "asOf": "2026-12-10",
+    "source": "Motley Fool (fool.com) quote page"
   },
   "catalysts": [
     {
@@ -83,6 +86,13 @@
       "type": "filing",
       "headline": "Aethlon filed Form S-4 for the North Immunology merger; special-meeting record date and shares-outstanding count still shown as placeholders in the draft",
       "source": "https://www.sec.gov/Archives/edgar/data/0000882291/000168316826009343/aethlon_s4.htm"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Aethlon Medical Reports Second Quarter Fiscal 2027 Results and Provides Corporate Update (quarter ended Sept 30, 2026)",
+      "impact": "Routine quarterly results and corporate/merger update; predates baseline's last-known catalyst (2026-12-03) so not a new post-baseline event",
+      "source": "https://www.prnewswire.com/news-releases/aethlon-medical-announces-fiscal-q3-2026-financial-results-and-corporate-update-302685564.html"
     },
     {
       "date": "2026-11-12",
@@ -143,6 +153,13 @@
       "headline": "Aethlon Medical annual stockholder meeting held (per DEF 14A filed 2026-09-01; unrelated to the North Immunology merger vote)",
       "impact": "Routine annual meeting",
       "source": null
+    },
+    {
+      "date": "2026-09-17",
+      "type": "M&A",
+      "headline": "Aethlon Medical and North Immunology Announce Merger, Concurrent $180 Million Private Placement; combined company to trade as North Immunology (ticker NRTX)",
+      "impact": "All-stock reverse merger; legacy AEMD holders ~4.75% of combined co.; deal subject to shareholder approval, SEC registration, Nasdaq clearance; expected to close Q1 2027; financing to fund NOR-101 (IL-13 x IL-18 bispecific, atopic dermatitis) into H2 2028",
+      "source": "https://www.cooley.com/news/coverage/2026/2026-09-17-aethlon-medical-and-north-immunology-announce-merger-concurrent-%24180-million-private-placement"
     },
     {
       "date": "2026-09-17",
@@ -268,14 +285,30 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "market cap",
-      "detail": "$9.45M (12/10) vs $9.02M (12/2) vs $3.13M (12/18, internally inconsistent with its own stated price/share count)"
-    }
+    "Market cap/price: Motley Fool shows $5.88 close and ~$9.45M market cap as of 2026-12-10 (matches baseline); Yahoo Finance (Canada) shows market cap $9.02M as of 2026-12-02; stockanalysis.com showed a price of $1.91 and market cap $3.00M around 2026-06-05 — the large gap vs later $5+ prices, combined with a reported 1-for-5 reverse split effective 2026-08-04 and conflicting share counts (massive.com: 1,604,095 shares as of 2026-08-28 vs older sources like stockanalysis.com showing ~14.46M shares), strongly suggests a reverse split occurred; exact pre/post-split ratio and resulting continuous price series could not be verified.",
+    "Shares outstanding: 1,604,095 (massive.com, as of 2026-08-28, post-warrant-exercise and post reverse split) vs ~14.46M (stockanalysis.com, stale/pre-split figure)."
   ],
   "pendingFilings": [],
-  "notes": "IMPORTANT: AEMD is pending an all-stock reverse merger with North Immunology (signed 2026-09-17, expected to close ~2027-02-01); post-close the ticker becomes NRTX. Share counts likely reflect a recent reverse split; an older stale figure of ~14.46M shares is not comparable to current counts in the 1.3-2.4M range.",
+  "notes": "No catalyst found dated after the baseline's last-known catalyst (2026-12-03, unexplained share decline) through 2026-12-24. The pending North Immunology reverse merger (announced 2026-09-17, expected to close Q1 2027) remains the dominant overhang/catalyst. No reliable price/market-cap data newer than 2026-12-10 could be found.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -835,21 +868,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
-      "eps updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
       "shortInterest updated",
       "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

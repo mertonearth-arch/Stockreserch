@@ -1,27 +1,30 @@
 {
   "ticker": "CRWV",
   "name": "CoreWeave, Inc.",
-  "sector": "Technology",
+  "sector": "Technology / AI Cloud Infrastructure",
   "theme": "AI Cloud Infrastructure",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover after Q3 2026 results reported to have topped estimates",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.758Z",
+  "lastResearched": "2026-12-24T21:34:16.854Z",
   "fundamentals": {
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "prior-quarter pattern suggests early-to-mid Feb 2027"
+      "note": "prior-quarter pattern suggests early-to-mid Feb 2027 (unchanged from baseline)"
     },
     "marketCap": {
-      "value": null,
-      "note": "Sources conflict heavily and most are dated Nov 2026, not December: $26.88B (11/24), $29.5B (11/13), ~$31.6B (post-earnings), $48-49B (undated). No reliable December figure found."
+      "value": 29260000000,
+      "asOf": "2026-12-18",
+      "source": "Estimated: ~527M shares outstanding x $55.51 close",
+      "note": "Highly uncertain — see conflicts"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Conflicting: 527M, 556.13M (11/13), and 458.9M Class A shares only per 10-Q cover - dual-class structure likely explains the spread"
+      "value": 527000000,
+      "asOf": "2026-08",
+      "note": "DefiLlama/companiesmarketcap figure; conflicts with 548.87M (Fool.com) and a stale 447.57M (TipRanks)"
     },
     "cash": {
       "value": null
@@ -33,15 +36,18 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings - Q3 2026 net loss $709M",
-      "asOf": "2026-11-10"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "Q2 2026",
-        "value": -1.14,
-        "basis": "GAAP (vs -1.41 est., beat)"
+        "period": "Q3 2026",
+        "value": -1.27,
+        "basis": "GAAP"
+      },
+      {
+        "period": "9M 2026",
+        "value": -3.8,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
@@ -54,8 +60,8 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 168,
-      "note": "Revenue $3.66B vs consensus $3.54B; backlog reached $132.5B; contracted power exceeded 4.6 GW"
+      "pct": 168.2,
+      "note": "$3.66B vs $1.365B in Q3 2025"
     },
     "float": {
       "value": null
@@ -67,11 +73,26 @@
     }
   },
   "price": {
-    "last": 56.47,
-    "changePct": null,
-    "asOf": "2026-12-20"
+    "last": 55.51,
+    "changePct": 7.56,
+    "asOf": "2026-12-18",
+    "source": "Cryptonomist, citing close vs prior close of $51.61"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "other",
+      "headline": "Removed from the Nasdaq-100 index in Nasdaq's annual December reconstitution (announced after close 2026-12-11, effective before the open 2026-12-21); Anthropic, GM, Hilton, Kimberly-Clark and Medline added in the same reshuffle. CoreWeave had joined the index only in the June 2026 quarterly change (~182 days), with shares reported 63.4% below its index-entry-day close",
+      "impact": "negative for passive-fund flows tied to the index; Nasdaq listing itself unaffected",
+      "source": "https://fourweekmba.com/ai-coreweave-exits-the-nasdaq-100-after-182-days-down-63/"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "other",
+      "headline": "Shares extended a post-financing rally, closing up 7.56% at $55.51 (Unusual Whales reports $55.63), roughly 40% above the Dec 14, 2026 close of $39.55 over four sessions",
+      "impact": "positive price reaction, following the $4.3B financing facility close (2026-12-14, already in baseline) and $3B equity offering (2026-12-07)",
+      "source": "https://247wallst.com/investing/2026/12/20/coreweave-stock-is-up-40-in-4-days-short-sellers-are-still-circling/"
+    },
     {
       "date": "2026-12-14",
       "type": "offering",
@@ -243,21 +264,28 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "post-Q3-earnings guidance direction",
-      "detail": "Guidance raised, stock +24.7% next session (multiple sources) vs a separate headline framing a stock slide after a guidance cut in the same general period"
-    },
-    {
-      "field": "share price (Nov-Dec 2026)",
-      "detail": "$48.73 (11/10), $60.77 (11/11, +24.7%), $53.13 (11/13), $43.75 (11/29), $56.47 (12/20)"
-    },
-    {
-      "field": "market cap",
-      "detail": "$26.88B (11/24) vs $29.5B (11/13) vs ~$31.6B (post-earnings) vs $48-49B (undated)"
-    }
+    "Market cap: sources range from ~$22B (Fool.com, publicly traded shares only at $39.51) to ~$50-60B (stockanalysis.com, undated), reflecting differing share-count bases",
+    "Dec 18 close: Cryptonomist/247wallst report $55.51; Unusual Whales reports $55.63"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -612,23 +640,19 @@
       "from": "daily"
     }
   ],
-  "notes": "Dual-class (Class A/Class B) share structure likely explains the share-count and market-cap discrepancies. Not an ETF/warrant/unit.",
+  "notes": "Baseline's $4.3B financing-facility catalyst (2026-12-14) is unchanged as the most recent major fundamental catalyst; Nasdaq-100 removal and the continued post-financing rally are new developments since then.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

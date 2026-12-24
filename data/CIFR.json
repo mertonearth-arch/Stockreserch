@@ -1,19 +1,20 @@
 {
   "ticker": "CIFR",
   "name": "Cipher Digital, Inc. (formerly Cipher Mining Inc.; renamed Feb 2026)",
-  "sector": "Technology",
+  "sector": "Technology / Bitcoin Mining & AI/HPC Infrastructure",
   "theme": "Crypto Treasury & Miners",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.086Z",
+  "lastResearched": "2026-12-24T21:34:16.852Z",
   "fundamentals": {
     "marketCap": {
       "value": 3088000000,
       "asOf": "2026-12-17",
-      "note": "aggregator snapshot (~$3.0-3.09B range); conflicts sharply with much higher mid-2026 figures - reflects the stock's decline over the year"
+      "source": "Aggregator snapshot (carried from prior pass)",
+      "note": "Conflicts sharply with a 2026-12-18 intraday figure of ~$1.97B — see conflicts"
     },
     "float": {
       "value": null
@@ -28,14 +29,14 @@
       "note": "~84.4M shares short, 1.8 days to cover"
     },
     "cash": {
-      "value": 724000000,
+      "value": 656000000,
       "asOf": "2026-09-30",
-      "note": "pro forma unrestricted cash, down from $832M prior quarter"
+      "source": "Benzinga citing Q3 2026 earnings release; up from $628.3M at 2025 year-end"
     },
     "debt": {
-      "value": null,
+      "value": 5447000000,
       "asOf": "2026-09-30",
-      "note": "Conflicting figures: parent convertible debt ~$2.2B (up from $1.47B); total debt ~$6.7B per one source; net debt ~$3.0B per another"
+      "source": "Benzinga (long-term borrowings, up from $2.712B)"
     },
     "pe": {
       "trailing": null,
@@ -60,21 +61,36 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -62.8,
-      "note": "Revenue fell from $71.7M (Q3 2025) to $26.7M (Q3 2026): $20.8M Bitcoin mining + $5.9M first-ever HPC leasing revenue"
+      "pct": -63,
+      "note": "Revenue fell ~63% YoY to $26.7M; GAAP net income actually positive at $31.6M, helped by a $127.2M non-cash warrant fair-value gain"
     },
     "nextEarnings": {
       "date": "2027-02-23",
       "confirmed": false,
-      "note": "aggregator estimate; one source alternatively suggests ~2027-03-02"
+      "note": "Aggregator estimate carried from prior pass; one source alternatively suggests ~2027-03-02"
     }
   },
   "price": {
-    "last": 7.44,
-    "changePct": 12.9,
-    "asOf": "2026-12-17"
+    "last": 7.82,
+    "changePct": null,
+    "asOf": "2026-12-18",
+    "source": "Aggregator intraday quote (a same-morning second source showed $7.915)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-17",
+      "type": "other",
+      "headline": "Cipher's Colchis and Stingray Texas sites each received final base-load grid classification from ERCOT/grid operator; Colchis initial power expected 2028, Stingray energization on track",
+      "impact": "Positive — shares rose 12.90% that day to $7.44 (from ~$6.59 prior close) per Kalkine",
+      "source": "https://investingnews.com/cipher-digital-achieves-key-milestones-across-texas-portfolio/"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "price_move",
+      "headline": "Shares fell roughly 10% (to ~$6.62 after-hours vs $7.38 prior close) with no specific company news identified as the cause",
+      "impact": "Negative price move, cause unclear/unconfirmed",
+      "source": "https://stockstotrade.com/news/cipher-digital-inc-cifr-news-2026-12-11/"
+    },
     {
       "date": "2026-11-10",
       "type": "earnings",
@@ -214,22 +230,29 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "shares outstanding",
-      "detail": "456.37M (11/16) vs 415.03M (late Sept) vs 409,049,197 (5/4, Q1 2026 10-Q cover)"
-    },
-    {
-      "field": "market cap (historical)",
-      "detail": "$3.0-3.09B in December 2026 vs $6.5B in June 2026 vs $9.1B as of 2026-07-31"
-    },
-    {
-      "field": "debt",
-      "detail": "Parent convertible debt ~$2.2B, total debt ~$6.7B vs net debt ~$3.0B incl. new $850M zero-coupon converts"
-    }
+    "Market cap: ~$3.09B (2026-12-17, prior pass) vs ~$1.97B implied by a separate 2026-12-18 intraday quote at $7.915/share — likely different share-count bases post the October 2026 $850M convertible-note deal and debt-for-equity exchange; not reconciled.",
+    "Price on 2026-12-18: one source showed $7.915 (+6.38%) at 10:14 AM ET while another showed $7.820 at 10:06 AM ET same morning.",
+    "Debt: $5.447B long-term borrowings at 2026-09-30 (Benzinga) vs Simply Wall St estimate of ~$6.7B total debt/~$3.0B net debt (undated); also a stale Yahoo/Weiss figure corresponding to the 2026-03-31 quarter, not Q3."
   ],
   "pendingFilings": [],
-  "notes": "Renamed from Cipher Mining Inc. to Cipher Digital, Inc. in February 2026. Not an ETF/warrant/unit - operating Bitcoin miner now also leasing HPC capacity.",
+  "notes": "The $850M zero-coupon convertible notes due 2032 (priced mid-October 2026) predates baseline cutoff (2026-11-10) and is not counted as new, but explains elevated debt/share-count uncertainty above. No trailing/forward P/E or EPS could be established despite positive Q3 GAAP net income (driven by non-cash warrant gain, not operations).",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -677,10 +700,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

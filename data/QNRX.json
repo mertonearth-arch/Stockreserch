@@ -8,11 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.777Z",
+  "lastResearched": "2026-12-24T21:34:16.892Z",
   "fundamentals": {
     "marketCap": {
       "value": 35100000,
-      "asOf": "2026-12-19"
+      "asOf": "2026-12-19",
+      "source": "Baseline figure; unchanged"
     },
     "float": {
       "value": null
@@ -26,7 +27,10 @@
       "value": null
     },
     "cash": {
-      "value": null
+      "value": 33000000,
+      "asOf": "2026-09-30",
+      "source": "Panabee aggregator summary of Q3 2026 results",
+      "note": "Breaks down to ~$10M cash + ~$23M investments; not independently confirmed against company's own release. Monthly cash burn cited at ~$1.5M"
     },
     "debt": {
       "value": null
@@ -40,29 +44,36 @@
       {
         "period": "FY2024",
         "value": -67.9,
-        "basis": "GAAP (basic, post reverse-split share count)"
+        "basis": "GAAP",
+        "note": "Per-share figure reflects a much smaller share count prior to 2025-2026 dilution/share-count changes"
       },
       {
         "period": "FY2025",
         "value": -14.7,
         "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.97,
+        "basis": "GAAP"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "net loss YoY (Q3, wider loss is unfavorable)",
-      "period": "Q3 2026",
-      "pct": 25.6
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "pre-revenue clinical-stage biotech"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Third-party trackers disagree: EarningsWhispers Feb 4, 2027; FXEmpire Mar 24, 2027. No company confirmation found"
     }
   },
   "price": {
     "last": 3.95,
-    "changePct": 0,
-    "asOf": "2026-12-19"
+    "asOf": "2026-12-19",
+    "source": "Aggregator snapshot, consistent with baseline's 2026-12-19 marketCap date"
   },
   "catalysts": [
     {
@@ -254,18 +265,27 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "$3.95, ~$35.1M (12/19) vs $17.03M (11/23) vs other undated quotes $0.29-$7.94 and caps $2.3M-$84M - likely mixing ADS count (~2M) vs ordinary share count (~70M, at 35:1 ratio)"
-    },
-    {
-      "field": "shortInterest % of float",
-      "detail": "6.3% vs 3.3% depending on source/date"
-    }
+    "Shares outstanding wildly inconsistent: ~588,000 (stale), ~52M (start of 2026), ~168M (as of 2026-09-30) — large per-share loss figures alongside large stated share counts suggests one or more reverse splits/ADS ratio changes or aggregator errors; declines to guess a ratio",
+    "Market cap at $3.95 does not reconcile with either the ~52M or ~168M share counts ($35.1M implies ~8.9M shares) — flagging rather than resolving"
   ],
   "pendingFilings": [],
-  "notes": "ADS structure (1 ADS = 35 ordinary shares, effective reverse split 1-for-35 on 2026-04-09) makes per-share/market-cap figures highly sensitive to which share count a source uses.",
+  "notes": "No new dated catalyst found after the baseline's Dec 8, 2026 QRX003 program update, through 2026-12-24. Given the severe share-count/EPS inconsistencies, all QNRX fundamentals should be treated with extra caution pending a direct check of SEC filings (not independently fetchable on this network).",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -818,21 +838,15 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
       "eps updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

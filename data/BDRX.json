@@ -1,61 +1,56 @@
 {
   "ticker": "BDRX",
   "name": "Biodexa Pharmaceuticals Plc",
-  "sector": "Healthcare",
+  "sector": "Health Care",
   "theme": "Biotech Catalyst",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "ADR spiked sharply (reported +76% to +104%, uncertain) on an ADR-ratio change aimed at Nasdaq compliance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.084Z",
+  "lastResearched": "2026-12-24T21:34:16.847Z",
   "fundamentals": {
     "marketCap": {
       "value": 1120000,
-      "asOf": "2026-11-17"
+      "asOf": "2026-11-17",
+      "source": "Baseline (Fool.com) — unchanged, no newer reliable figure found given reported 52-week range data appears erroneous"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 524239,
-      "asOf": "2026-11",
-      "note": "ADS count; each ADS currently represents 400 ordinary shares (post Oct. 2026 ratio change)"
+      "value": 61952308922,
+      "asOf": "2025-07",
+      "note": "Ordinary share count from July 2025 ADR ratio change disclosure; current ADR count depends on the then-effective ratio, which has changed multiple times since (most recently announced 2026-12-17, effective ~2027-01-06)"
     },
     "shortInterest": {
       "value": null
     },
-    "cash": {
-      "value": null,
-      "note": "Most recent located figure is GBP 4.03M as of 2025-06-30, now stale"
-    },
-    "debt": {
-      "value": null
-    },
+    "cash": null,
+    "debt": null,
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-17"
+      "note": "pre-revenue clinical-stage biotech; negative earnings"
     },
     "eps": [],
     "revenue": [],
     "growth": {
-      "metric": "net loss (GBP, clinical-stage, pre-revenue)",
-      "period": "FY2025",
+      "metric": "revenue YoY",
       "pct": null,
-      "note": "Net loss widened to GBP 6.38M in FY2025; prior-year figure not located for YoY comparison"
+      "note": "pre-revenue clinical-stage company; no revenue to compute growth"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "next full-year (FY2026) results likely ~Q1 2027"
+      "note": "Unchanged from baseline; next full-year (FY2026) results likely ~Q1 2027"
     }
   },
   "price": {
-    "last": 2.14,
-    "changePct": null,
-    "asOf": "2026-11-17"
+    "last": 3.16,
+    "changePct": 6.8,
+    "asOf": "2026-12-14",
+    "source": "RTTNews — note: same article also reported shares down 24.08% to $2.40 in subsequent overnight trading"
   },
   "catalysts": [
     {
@@ -75,6 +70,13 @@
     {
       "date": "2026-12-17",
       "type": "other",
+      "headline": "(Baseline, unchanged) Biodexa sets 1-for-40 ADR ratio change effective on or about 2027-01-06, to maintain Nasdaq $1.00 minimum-bid-price compliance — fourth ADR/share restructuring disclosed in 2026; ordinary shares unaffected",
+      "impact": "Technical/compliance action, not an operational catalyst",
+      "source": "https://webdisclosure.com/press-release/biodexa-sets-january-6-adr-ratio-change-after-multiple-2026-corporate-actions-Zys1j41HSGY"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "other",
       "headline": "Announced an ADR ratio change effective this date",
       "impact": "fourth ADR/share restructuring of 2026",
       "source": ""
@@ -85,6 +87,13 @@
       "headline": "Announced an ADR ratio change effective this date (1 ADR per 400 ordinary shares -> 1 per 16,000, i.e. a 1-for-40 reverse ADR split) aimed at regaining Nasdaq's $1.00 minimum-bid-price compliance. The large reported percentage move on Dec 18 is a mechanical/compliance artifact of this ratio change, not a reflection of new operating news.",
       "impact": "Reported +76% to +104% depending on source/timestamp; flagged as not fully reliable given the thin float and the mechanical nature of the ratio change",
       "source": "https://www.globenewswire.com/news-release/2026/12/17/3424091/0/en/adr-ratio-change.html"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "other",
+      "headline": "Biodexa reports FDA alignment on Phase 1 study design for MTX240 (gastrointestinal stromal tumor program); company expects to file an IND in 2027",
+      "impact": "Regulatory/clinical-pathway update for a pipeline asset",
+      "source": "https://www.rttnews.com/3723288/biodexa-bdrx-reports-fda-alignment-on-phase-1-study-design-for-mtx240-eyes-ind-filing-in-2027.aspx"
     },
     {
       "date": "2026-10-26",
@@ -102,17 +111,29 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/market cap",
-      "detail": "$2.14 close, $1.12M mcap (11/17) vs $0.460 (10/11)"
-    },
-    {
-      "field": "shares outstanding",
-      "detail": "524,239 ADSs (1 ADS = 400 ordinary shares, 11/26) vs 4.19M (undated) vs 50,506,308,922 ordinary shares / 5,050,630 ADSs (5/25)"
-    }
+    "Price/52-week range: RTTNews cites a 52-week range of $1.85-$288.80, almost certainly a data error from un-adjusted ADR-ratio-change distortion in the reported price series; same article's figures ($3.16 close, then -24.08% to $2.40 overnight) are inconsistent with the baseline market cap of $1.12M as of 2026-11-17.",
+    "Market cap: baseline $1.12M (2026-11-17) vs Yahoo Finance $1.54M (2026-07-22) vs Google Finance $1.83M (2026-07-16) vs Investing.com ~$2.26M-$2.87M (undated) — given multiple ADR ratio changes in 2026 (each equivalent to a reverse split for ADR holders), none of these figures can be reconciled without the exact ratio in effect on each date."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -155,12 +176,22 @@
       "from": "daily"
     }
   ],
-  "notes": "FLAG: BDRX (formerly Midatech Pharma) has undergone repeated ADR ratio changes in 2026 (~1-for-5 in April, a ~1-for-10,000 ordinary-share reorganization around mid-2026, 1-for-8 effective Oct. 26, and a further 1-for-40 scheduled for Jan. 6, 2027) plus multiple Nasdaq trading halts. Lead program is eRapa (oral rapamycin/sirolimus) in a registrational Phase 3 FAP trial initiated June 2025.",
+  "notes": "Biodexa has undergone at least four ADR ratio changes in 2026 (each equivalent to a reverse ADR split); price and market cap figures from different dates are not comparable without knowing the exact ratio in effect on each date; this pass could not establish a reliable current price or market cap as of 2026-12-24 and retains the baseline figure with conflicts flagged per instructions (flag, don't guess the ratio).",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

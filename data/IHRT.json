@@ -8,12 +8,12 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~29% premarket after a weaker Q3 2026 report",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.791Z",
+  "lastResearched": "2026-12-24T21:34:16.872Z",
   "fundamentals": {
     "marketCap": {
       "value": 53800000,
       "asOf": "2026-12-01",
-      "source": "massive.com"
+      "source": "massive.com (baseline figure, unchanged — no fresher reliable market-cap figure found)"
     },
     "float": {
       "value": 119910000,
@@ -31,17 +31,20 @@
       "source": "massive.com; equibles.com reported 6.4M (2026-10-05)"
     },
     "cash": {
-      "value": null
+      "value": 140000000,
+      "asOf": "2026-09-30",
+      "source": "iHeartMedia Q3 2026 earnings release (2026-11-09)"
     },
     "debt": {
-      "value": null,
-      "note": "Debt/EV ratio of 0.939 and Debt/EBITDA of 7.71 reported, but no absolute dollar figure found"
+      "value": 4920000000,
+      "asOf": "2026-09-30",
+      "source": "Kalkine, citing iHeartMedia Form 10-Q",
+      "note": "Long-term debt figure; a second source (Panabee) describes total debt near $5.0B/net debt ~$4.7B"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-12"
+      "note": "negative earnings"
     },
     "eps": [
       {
@@ -63,7 +66,7 @@
     "nextEarnings": {
       "date": "2027-03-02",
       "confirmed": false,
-      "note": "Inferred from prior-year reporting pattern"
+      "note": "Inferred from prior-year reporting pattern (unchanged from baseline)"
     },
     "revenue": [
       {
@@ -75,10 +78,18 @@
   },
   "price": {
     "last": 0.367,
-    "changePct": -3,
-    "asOf": "2026-12-18"
+    "changePct": -3.02,
+    "asOf": "2026-12-18",
+    "source": "AAII investingideas snapshot"
   },
   "catalysts": [
+    {
+      "date": "2026-12-01",
+      "type": "other",
+      "headline": "iHeartMedia named Deyton Deller as iHeartRadio's National Social and Digital Host",
+      "impact": "Minor personnel announcement; non-financial",
+      "source": "content.iheartmedia.com taxonomy/news feed"
+    },
     {
       "date": "2026-11-21",
       "type": "other",
@@ -221,21 +232,29 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "Sources disagree sharply: $0.34 (2026-12-03), $0.4032 (2026-12-01) then $0.367 (2026-12-18), $0.5972 (undated), $4.54 'Dec 16' (likely stale/erroneous), $6.33 (likely stale pre-crash figure)."
-    },
-    {
-      "field": "marketCap",
-      "detail": "Ranges from ~$50M to ~$92M across sources depending on price-date used."
-    },
-    {
-      "field": "sharesOutstanding/float",
-      "detail": "Fox Business: 154.79M shares / 119.91M float; stockanalysis.com: 155.18M shares / 141.52M float."
-    }
+    "Total available liquidity/debt: Kalkine reports long-term debt ~$4.92B at 2026-09-30; Panabee describes total debt near $5.0B with net debt ~$4.7B",
+    "Market cap: massive.com $53.8M (2026-12-01, baseline) vs Schwab $54.2M (undated)",
+    "Revenue figure for Q3 2026: company release/most sources show $1.03B (+3.3% YoY); one secondary aggregator figure of $997M (matching the prior-year number) appears to be an error",
+    "One Webull article claims the stock 'plunged more than 60%' on the earnings reaction day; could not be independently corroborated"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -527,20 +546,16 @@
       "from": "daily"
     }
   ],
-  "notes": "Stock collapsed roughly 90%+ over the trailing year amid a Q3 2026 earnings miss and steep guidance cut (2026-11-09/10); current sub-$1 price not confirmed to reflect a reverse split given the decline magnitude, but treat all price/market-cap figures as approximate pending a live quote check.",
+  "notes": "No major new catalyst found after baseline's 2026-11-21 lastCatalyst through 2026-12-24 beyond the minor 2026-12-01 personnel item above. iHeartMedia's Q3 2026 earnings (reported 2026-11-09) pre-date the baseline's cited lastCatalyst date. CEO Bob Pittman reportedly said advertiser spending pressure is expected to persist through the end of 2026, per secondary coverage not independently verified.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "1 new catalyst(s)",
       "pe updated",
-      "eps updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
       "debt updated",
       "conflicts updated"

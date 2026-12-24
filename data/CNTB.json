@@ -1,18 +1,18 @@
 {
   "ticker": "CNTB",
   "name": "Connect Biopharma Holdings Limited",
-  "sector": "Healthcare",
+  "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.757Z",
+  "lastResearched": "2026-12-24T21:34:16.854Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "Not published by any source found; share-count conflicts make a reliable calculation unsafe"
+      "note": "Unresolvable — price and share-count sources conflict heavily; baseline also left this null"
     },
     "float": {
       "value": null,
@@ -29,9 +29,10 @@
       "note": "3.61M shares short, 11.7 days to cover; conflicts with 3.9M shares/6.1% of float (10/27) and 2.06M shares/10.94% of float (undated)"
     },
     "cash": {
-      "value": 19493000,
+      "value": 19500000,
       "asOf": "2026-09-30",
-      "note": "Company flagged substantial doubt about going concern; conflicts with aggregator figures of $46.03M and ~$38.3M net cash (both undated); company-reported figure treated as primary"
+      "source": "Q3 2026 financial results",
+      "note": "down from ~$44.3M at 2025 year-end; company disclosed substantial doubt about its ability to continue as a going concern"
     },
     "debt": {
       "value": 693000,
@@ -39,9 +40,7 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-20"
+      "note": "negative earnings / clinical-stage, pre-commercial"
     },
     "eps": [
       {
@@ -64,13 +63,14 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "FY2025",
-      "pct": -99.75,
-      "note": "FY2025 revenue fell to $0.064M from $26.03M in FY2024 (a one-time licensing/collaboration payment did not recur); company is pre-commercial"
+      "period": "Q3 2026",
+      "pct": null,
+      "note": "pre-commercial clinical-stage biotech; only minor license/collaboration revenue ($736K in Q3 2026 vs $16K in Q3 2025)"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "no Q4/FY2026 report date found"
     }
   },
   "price": {
@@ -79,6 +79,20 @@
     "asOf": "2026-11-20"
   },
   "catalysts": [
+    {
+      "date": "2026-11-16",
+      "type": "earnings",
+      "headline": "Q3 2026 results: net loss $16.15M (vs $17.20M YoY); cash/investments $19.5M at Sept 30 (down from ~$44.3M at YE2025); company disclosed substantial doubt about ability to continue as a going concern; Seabreeze STAT Phase 2 COPD primary endpoint did not reach statistical significance, while asthma results showed significant lung-function improvement",
+      "impact": "negative — going-concern disclosure and COPD miss nuance the positive Sept 30 asthma data referenced in the prior pass",
+      "source": "https://biospace.com/press-releases/connect-biopharma-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "other",
+      "headline": "Received Nasdaq notice of noncompliance with the $1.00 minimum bid price requirement (30 consecutive business days below $1.00); 180 days (until 2027-05-11) to regain compliance",
+      "impact": "negative — delisting risk",
+      "source": "https://it.finance.yahoo.com/news/connect-biopharma-announces-receipt-nasdaq-100000167.html"
+    },
     {
       "date": "2026-11-06",
       "type": "other",
@@ -183,22 +197,28 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "share price",
-      "detail": "$1.235 on 9/30 (+24.57%) vs $0.6013 on 11/20 - roughly a 51% decline between these two dated points; this looks like an ordinary price decline, not a reverse split"
-    },
-    {
-      "field": "shares outstanding",
-      "detail": "56.52M vs 62.97M"
-    },
-    {
-      "field": "cash",
-      "detail": "$19.493M (9/30, company release, going concern doubt) vs $46.03M (undated) vs ~$38.3M net cash (undated)"
-    }
+    "Price: Yahoo Finance (AU) shows an undated previous close of $1.52; Fox Business shows $0.76 as of 2026-10-23; Benzinga shows $1.10 and $1.135 — none of these post-date the Nov 12 deficiency notice or Nov 16 going-concern disclosure, so no reliable December 2026 price found",
+    "Shares outstanding: estimates range from ~55.3M (TipRanks) to ~64.5M (Motley Fool)"
   ],
   "pendingFilings": [],
-  "notes": "Pre-commercial biotech with going-concern doubt disclosed as of Q3 2026. Not an ETF/warrant/unit.",
+  "notes": "Two material new catalysts found since baseline's 2026-11-06 lastCatalyst date: the Nov 12 Nasdaq minimum-bid deficiency notice and the Nov 16 Q3 2026 earnings release disclosing going-concern doubt and a COPD endpoint miss. No reliable current price or market cap could be established this pass.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -642,21 +662,16 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
-      "eps updated",
-      "revenue updated",
       "growth updated",
+      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

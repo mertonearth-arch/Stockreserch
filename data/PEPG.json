@@ -8,19 +8,21 @@
   "addedOn": "2026-11-11",
   "addedReason": "up ~122.9% premarket on positive mid-stage DMD trial data",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.093Z",
+  "lastResearched": "2026-12-24T21:34:16.891Z",
   "fundamentals": {
     "marketCap": {
       "value": 299000000,
-      "asOf": "2026-12-10"
+      "asOf": "2026-12-10",
+      "source": "Kalkine (baseline figure, unchanged)"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
       "value": 69300000,
-      "asOf": "2026-09-30",
-      "source": "Q3 2026 10-Q"
+      "asOf": "2026-06-30",
+      "source": "PepGen 8-K (filed 2026-08-06)",
+      "note": "Predates the Nov 2026 $125M offering (~25M new shares at $5.00); post-offering count likely ~94-98M but not confirmed"
     },
     "shortInterest": {
       "value": 3930000,
@@ -29,7 +31,8 @@
     "cash": {
       "value": 104800000,
       "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release"
+      "source": "PepGen Q3 2026 earnings release",
+      "note": "Predates the $125M public offering that closed on/about 2026-11-13; post-offering cash not independently confirmed"
     },
     "debt": {
       "value": null
@@ -37,8 +40,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "note": "negative earnings"
     },
     "eps": [
       {
@@ -58,20 +60,22 @@
       }
     ],
     "growth": {
-      "metric": "FREEDOM2 Phase 2 (10 mg/kg cohort) mean splicing correction",
-      "period": "November 2026 data cut",
-      "pct": 46.5
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "pre-revenue clinical-stage biotech"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-03-03",
+      "confirmed": false,
+      "note": "Unusual Whales estimate; company has not confirmed"
     },
     "revenue": []
   },
   "price": {
     "last": 4.32,
-    "changePct": 8.45,
-    "asOf": "2026-12-10"
+    "changePct": 0,
+    "asOf": "2026-12-10",
+    "source": "Kalkine"
   },
   "catalysts": [
     {
@@ -178,21 +182,27 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$4.42 (12/2, +1.6%) vs ~$4.32 close (12/10, +71% over trailing month) vs +8.45% gain on 12/10 with no identified news driver (described as technical trading)"
-    },
-    {
-      "field": "cash runway guidance",
-      "detail": "Secondary source says $104.8M cash funds operations into 2028; company's Q2 2026 release had guided runway into Q4 2027/2H 2027"
-    },
-    {
-      "field": "marketCap",
-      "detail": "$301.98M (intraday) vs $350.46M (dated 11/12) on same page"
-    }
+    "Baseline market cap ($299M at $4.32) implies ~69.2M shares, matching pre-offering June 30, 2026 count rather than reflecting the ~25-28.75M new shares issued in the November 2026 offering — the market cap figure is likely understated post-dilution; a recalculation using ~94.3M shares would put market cap closer to ~$407M, but this is an estimate, not a sourced figure",
+    "Price conflicts across sources/dates: ~$4.36 (-13.49%) Nov 12 vs $4.41 close Nov 30 vs $4.32 flat Dec 10 — all plausible given high volatility but not fully reconcilable"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -506,12 +516,20 @@
       "from": "daily"
     }
   ],
-  "notes": "Not an ETF/warrant/unit. No evidence of reverse split.",
+  "notes": "No new dated catalyst found after the baseline's Nov 13, 2026 offering-close item, through 2026-12-24. Cash figure of $104.8M is pre-offering; company's Q3 release reaffirmed cash runway into 2028 even before the subsequent $125M raise.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "sharesOutstanding updated",
+      "cash updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

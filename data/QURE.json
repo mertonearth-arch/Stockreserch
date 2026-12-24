@@ -1,26 +1,27 @@
 {
   "ticker": "QURE",
   "name": "uniQure N.V.",
-  "sector": "Healthcare",
+  "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "hype sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.778Z",
+  "lastResearched": "2026-12-24T21:34:16.892Z",
   "fundamentals": {
     "marketCap": {
       "value": 1360000000,
-      "asOf": "2026-11-20"
+      "asOf": "2026-11-20",
+      "source": "baseline (prior pass)"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
       "value": 70140000,
-      "asOf": "2026-11-20",
-      "note": "conflicts with 62,742,847 as of Aug 2026"
+      "asOf": "~2026-11 (Q3 2026 period)",
+      "source": "fool.com"
     },
     "shortInterest": {
       "value": 8510000,
@@ -30,7 +31,7 @@
     "cash": {
       "value": 768400000,
       "asOf": "2026-09-30",
-      "note": "company says this funds operations into 2030"
+      "source": "uniQure Q3 2026 earnings release"
     },
     "debt": {
       "value": null
@@ -38,23 +39,12 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -4.92,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -3.46,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.88,
+        "period": "TTM (~Nov 2026)",
+        "value": -3.55,
         "basis": "GAAP"
       }
     ],
@@ -73,17 +63,20 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 40.5
+      "pct": null,
+      "note": "Company is loss-making with minimal commercial revenue; a sourced YoY revenue figure was not found. Company guidance: cash funds operations into 2030"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Full-year 2026 results likely ~Feb 2027 based on prior-year cadence; no confirmed date found"
     }
   },
   "price": {
-    "last": 20.95,
-    "changePct": -0.48,
-    "asOf": "2026-12-11"
+    "last": 22,
+    "asOf": "2026-11-06",
+    "source": "fool.com",
+    "note": "No price dated closer to 2026-12-24 could be retrieved"
   },
   "catalysts": [
     {
@@ -309,18 +302,30 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "sharesOutstanding",
-      "detail": "70.14M (11/20) vs 62,742,847 (Aug 2026)"
-    },
-    {
-      "field": "price",
-      "detail": "$23.11 (12/4, -4.82%) vs $20.95 (12/11); separate note of a 12.12% single-day rally to ~$24.46 on 12/2 with no identified corporate catalyst"
-    }
+    "Market cap: baseline $1.36B (2026-11-20) vs Motley Fool $1.42B for the Q3 2026 period",
+    "Cash/debt: company Q3 2026 release reported $768.4M cash/investments vs a Motley Fool snapshot showing cash & short-term investments of $668.46M; Fool also shows two conflicting 'total debt' figures ($62.37M vs $564.44M)",
+    "EPS (TTM): Motley Fool -$3.55 vs a differently-dated Yahoo snapshot (~April 2026) of -$3.46"
   ],
   "pendingFilings": [],
-  "notes": "Stock fell sharply (~39% intraday) on 2026-09-29 following 48-month AMT-130 data, outside the strict 6-month window. Not an ETF/warrant/unit; no evidence of reverse split.",
+  "notes": "No new dated catalyst found after the 2026-12-14 baseline (Lancet Neurology publication of 36-month AMT-130 data) through 2026-12-24. A related press item appears to be the same disclosure cluster, not a distinct new event.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -830,22 +835,17 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

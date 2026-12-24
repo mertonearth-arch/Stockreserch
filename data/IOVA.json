@@ -1,18 +1,19 @@
 {
   "ticker": "IOVA",
   "name": "Iovance Biotherapeutics, Inc.",
-  "sector": "Healthcare (biotechnology)",
+  "sector": "Healthcare / Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.792Z",
+  "lastResearched": "2026-12-24T21:34:16.875Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Not cleanly determinable; conflicting share counts make a reliable current market cap uncertain"
+      "value": 2901000000,
+      "asOf": "2026-12-22",
+      "source": "twelvedata.com"
     },
     "float": {
       "value": 387990000,
@@ -20,45 +21,41 @@
       "note": "float may be understated relative to rising shares outstanding"
     },
     "sharesOutstanding": {
-      "value": 452970000,
-      "asOf": "2026-08",
-      "note": "Conflicts with an earlier spring-2026 figure of 446.50M and 411.96M; share count has been rising, consistent with dilutive financing"
+      "value": 411961607,
+      "asOf": "2026-10-30 (FINRA settlement-derived)",
+      "source": "equibles.com"
     },
     "shortInterest": {
-      "value": null,
-      "note": "~22.1% of float as of 2026-08-21 per one source; an earlier spring-2026 snapshot showed 114.71M shares short against a 387.99M float"
+      "value": 14.09,
+      "asOf": "2026-10-30",
+      "source": "equibles.com (pct of shares outstanding); massive.com shows ~65.19M shares short, 4.2 days to cover, same date"
     },
     "cash": {
-      "value": 303000000,
-      "asOf": "2025-12-31",
-      "source": "FY2025 earnings release; management states this funds operations into Q3 2027"
+      "value": 382300000,
+      "asOf": "2026-09-30",
+      "source": "aggregator citing Q3 2026 release"
     },
     "debt": {
-      "value": null
+      "value": 45210000,
+      "asOf": "2026-09-30",
+      "source": "twelvedata.com / aggregator balance-sheet data"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-12"
+      "note": "negative earnings (Q3 2026 net loss $22.3M, diluted EPS -$0.05)",
+      "asOf": "2026-11"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -1.28,
-        "basis": "GAAP",
-        "note": "sourced from secondary summary, not verified against 10-K"
-      },
-      {
-        "period": "FY2025",
-        "value": -1.09,
-        "basis": "GAAP",
-        "note": "sourced from secondary summary, not verified against 10-K"
+        "period": "Q3 2025",
+        "value": -0.25,
+        "basis": "GAAP diluted"
       },
       {
         "period": "Q3 2026",
         "value": -0.05,
-        "basis": "GAAP"
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
@@ -75,18 +72,21 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": 80
+      "period": "9M 2026",
+      "pct": 65.4,
+      "note": "9-month 2026 revenue $292.212M vs $176.731M in 9M 2025; Q3 2026 standalone revenue $121.47M, full-year 2026 product-revenue guidance reaffirmed at $410-420M"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Not yet announced; by prior-year pattern (reported 2026-02-24) FY2026/Q4 results would likely land late Feb 2027"
     }
   },
   "price": {
-    "last": 6.13,
-    "changePct": -1.92,
-    "asOf": "2026-12-18"
+    "last": 6.15,
+    "changePct": -1.91,
+    "asOf": "2026-12-22",
+    "source": "twelvedata.com (IOVA statistics page)"
   },
   "catalysts": [
     {
@@ -236,18 +236,32 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$13.62 (Oct 16, undated year) vs $10.33 (mid-2026) vs $6.13 (Dec 18, 2026, most recent) - stock has declined substantially since mid-2026 highs."
-    },
-    {
-      "field": "sharesOutstanding",
-      "detail": "July snapshot: 446.50M; April snapshot: 411.96M; August snapshot: 452.97M."
-    }
+    "Market cap: twelvedata.com $2.901B (2026-12-22) vs an earlier Motley Fool snapshot ~$3.15B (undated)",
+    "Shares outstanding: equibles.com 411,961,607 (late Oct 2026) vs MarketBeat 446.5M (2026-05-15)",
+    "Short interest: ~14.09% of shares outstanding (2026-10-30) vs MarketBeat 25.90% of public float (2026-05-15) — different bases and dates"
   ],
   "pendingFilings": [],
-  "notes": "FY2024/FY2025 annual EPS sourced from secondary reporting, not the primary 10-K/press release; lower confidence. Stock price dropped substantially from 2026 highs near $13-15 into the $6 range by December 2026.",
+  "notes": "No catalyst found dated after the baseline's 2026-12-18 inducement-grant item through 2026-12-24.",
   "history": [
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -717,17 +731,15 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
       "growth updated",
+      "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
       "shortInterest updated",
       "cash updated",
