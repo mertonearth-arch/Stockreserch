@@ -297,14 +297,28 @@ The dashboard panel "The AI loop and its contradictions" has two halves. Keep th
   re-read at every build) or cited (`date` plus `match`, a phrase from the headline of a
   catalyst on file).
 - **The simulation is a what-if model, not a forecast.** `lib/singularity.js` takes two observed
-  numbers, the chain's median revenue growth and the share of capex paid with outside money.
-  Everything else is an assumption, listed in `ASSUME` and shown in the panel. It writes nothing
-  back and must never influence a tier, a cadence or a research note. Do not quote its output
-  as research.
+  numbers, the chain's median revenue growth and the share of capex paid with outside money, and
+  one tension per contradiction. Everything else is an assumption, listed in `ASSUME` and shown in
+  the panel. It writes nothing back and must never influence a tier, a cadence or a research note.
+  Do not quote its output as research.
+
+**Tension is where the two meet.** It is how fresh the weaker side of a contradiction is: 1 for
+news from today, 0 once its facts have lapsed, averaged over the facts that side should have.
+A live figure counts from the first catalyst in the window that states it (`40% YoY`). So the
+file drives the simulation, and a file nobody updates drives it too: with every tension at 0
+nothing holds the loop back, and the panel shows a clear road to the horizon. That is the desk
+going blind, not the world getting calmer.
+
+**The contradictions are a population.** One that is papered over stays and hits harder. One that
+is resolved is gone, but opens `heirs` new ones of another kind, drawn blind. One of the five
+breaks makes the world wait and the other four are losses. Which one (`holder`, `ground` by
+default) is a casting choice, and it decides which contradiction holds the loop back. Never write
+that up as a finding about power or permits.
 
 The build enforces the desk's own rule: a cited fact is dropped, with an `ai-chain:` warning, if
-its catalyst is not on file or if any figure in its text is missing from that catalyst. A fact
-lapses after `maxAgeDays`, and a contradiction with no standing fact on one side shows as slack.
+its catalyst is not on file or if any figure in its text is missing from that catalyst. A source
+that says it was not independently verified is flagged in the panel. A fact lapses after
+`maxAgeDays`, and a contradiction with no standing fact on one side shows as slack.
 
 **Upkeep, PM pass only.** After `record`, when a newer catalyst says the same thing with fresher
 figures, point the fact at it: change `date`, `match` and `text` together. Leave a lapsed fact
@@ -312,7 +326,8 @@ alone if nothing newer supports it, because slack is a finding. Never word a fac
 its catalyst. If the sources conflict on it, set `disputes` to a word from the conflict's field.
 
 ```
-node bin/research.js simulate --phi 0.95 --resolve 0.25   # the numbers, in the terminal
+node bin/research.js simulate --phi 0.98 --resolve 0.25   # the numbers, in the terminal
+node bin/research.js simulate --heirs 0.5 --holder faith  # fewer heirs, another break to wait on
 node bin/research.js simulate --page loop.html            # the panel on a page of its own
 ```
 

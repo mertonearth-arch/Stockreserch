@@ -7,7 +7,7 @@
 //   node bin/research.js record <batch.json>
 //   node bin/research.js build
 //   node bin/research.js status
-//   node bin/research.js simulate [--phi 0.95] [--resolve 0.25] [--runs 1000] [--page out.html]
+//   node bin/research.js simulate [--phi 0.98] [--resolve 0.25] [--heirs 1] [--holder ground] [--runs 1000] [--page out.html]
 //
 // The split is deliberate: `due` and `record` are the only two touchpoints a
 // research pass needs. Everything about WHICH names get worked and how often
@@ -208,26 +208,29 @@ function cmdSimulate() {
 
   const phi = Number(flag('phi', AI.START.phi));
   const resolve = Number(flag('resolve', AI.START.resolve));
+  const heirs = Number(flag('heirs', AI.START.heirs));
+  const holder = String(flag('holder', AI.START.holder));
   const runs = Number(flag('runs', 1000));
-  if (!(phi >= 0) || !(resolve >= 0 && resolve <= 1) || !(runs >= 1)) {
-    console.error('usage: research.js simulate [--phi 0.2-1.2] [--resolve 0-1] [--runs n]');
+  if (!(phi >= 0) || !(resolve >= 0 && resolve <= 1) || !(heirs >= 0) || !(runs >= 1) || M.IDS.indexOf(holder) === -1) {
+    console.error('usage: research.js simulate [--phi 0.4-1.4] [--resolve 0-1] [--heirs 0-2] [--holder ' + M.IDS.join('|') + '] [--runs n]');
     process.exit(1);
   }
   const { read, opts } = AI.prepare(records, config, C.iso(new Date()));
   read.problems.forEach((p) => console.warn('ai-chain: ' + p));
-  const e = M.ensemble(Object.assign({ phi: phi, resolve: resolve }, opts), runs);
+  const at = Object.assign({ phi: phi, resolve: resolve, heirs: heirs, holder: holder }, opts);
+  const e = M.ensemble(at, runs);
   const pct = (x) => (100 * x).toFixed(0).padStart(4) + '%';
 
   console.log('WHAT-IF MODEL, NOT A FORECAST');
   console.log('observed: chain growth +' + opts.anchor.growthPct + '%/yr, ' + pct(opts.anchor.outsideShare).trim() + ' of capex from outside');
-  console.log('dials:    phi ' + phi + ', ' + pct(resolve).trim() + ' of breaks resolved, ' + e.n + ' histories\n');
+  console.log('dials:    phi ' + phi + ', ' + pct(resolve).trim() + ' of breaks resolved, ' + heirs + ' heirs each, the wait on ' + holder + ', ' + e.n + ' histories\n');
   const label = { horizon: 'pass the horizon', faster: 'still speeding up', slower: 'slower than today', broken: 'less compute than today' };
   M.OUTCOMES.forEach((o) => console.log(pct(e.shares[o]) + '  ' + label[o]));
   console.log('\nmedian year of crossing: ' + (e.medianHorizon === null ? 'none cross' : e.medianHorizon.toFixed(1)) +
     '   without contradictions: ' + (e.bare.outcome === 'horizon' ? e.bare.t.toFixed(1) : 'does not cross'));
-  console.log('median breaks per history: ' + e.medianBreaks + '\n');
-  const without = M.knockout(Object.assign({ phi: phi, resolve: resolve }, opts), runs);
-  read.items.forEach((i) => console.log('  ' + i.name.padEnd(24) + (i.open ? 'open ' : 'slack') +
+  console.log('median breaks per history: ' + e.medianBreaks + '   contradictions open at the end: ' + e.medianStanding + '\n');
+  const without = M.knockout(at, runs);
+  read.items.forEach((i) => console.log('  ' + i.name.padEnd(24) + 'tension ' + pct(i.tension) +
     '  first to break ' + pct(e.firstBreak[i.id]) + '   without it ' + pct(without[i.id].horizon) + ' pass'));
 }
 
