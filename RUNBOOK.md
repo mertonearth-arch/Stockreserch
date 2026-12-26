@@ -315,6 +315,10 @@ breaks makes the world wait and the other four are losses. Which one (`holder`, 
 default) is a casting choice, and it decides which contradiction holds the loop back. Never write
 that up as a finding about power or permits.
 
+**The eyes are finite.** Only a contradiction in view can be resolved. `eyes` is how many can be
+watched at once, `gaze` where they look first when there are too few, and `quicken` how much of
+the loop's speed-up they get too. They are dials, not a measure of this desk.
+
 The build enforces the desk's own rule: a cited fact is dropped, with an `ai-chain:` warning, if
 its catalyst is not on file or if any figure in its text is missing from that catalyst. A source
 that says it was not independently verified is flagged in the panel. A fact lapses after
@@ -328,6 +332,7 @@ its catalyst. If the sources conflict on it, set `disputes` to a word from the c
 ```
 node bin/research.js simulate --phi 0.98 --resolve 0.25   # the numbers, in the terminal
 node bin/research.js simulate --heirs 0.5 --holder faith  # fewer heirs, another break to wait on
+node bin/research.js simulate --heirs 1.5 --eyes 10 --gaze newest  # a growing crowd, ten eyes
 node bin/research.js simulate --page loop.html            # the panel on a page of its own
 ```
 
