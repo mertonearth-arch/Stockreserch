@@ -1,18 +1,18 @@
 {
   "ticker": "FTHM",
   "name": "Fathom Holdings Inc.",
-  "sector": "Real Estate (brokerage/technology platform)",
+  "sector": "Real Estate Services",
   "theme": "Distressed / Restructuring",
   "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.790Z",
+  "lastResearched": "2026-12-25T21:21:39.031Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "Not reliably computable post-delisting; last Nasdaq-era estimates ranged $19.3M-$32.5M in Apr 2026 at $0.59/share"
+      "note": "not reliably computable post-delisting, consistent with baseline"
     },
     "float": {
       "value": null
@@ -76,15 +76,31 @@
   "price": {
     "last": 0.01,
     "changePct": null,
-    "asOf": "2026-12"
+    "asOf": "2026-12-15",
+    "source": "Weiss Ratings (OTC PK quote); Motley Fool's OTC page separately showed a last close of $0.04 as of 2026-12-07",
+    "note": "off-exchange/OTC pricing; low reliability"
   },
   "catalysts": [
+    {
+      "date": "2026-12-24",
+      "type": "other",
+      "headline": "No confirmation found that the E4:9/mortgage-business sale has closed; targeted closing date (on or before 2026-12-30) had not yet arrived as of this pass, and no Form 25-NSE or OTC ticker-assignment filing was located to confirm formal delisting completion details beyond the 2026-12-07 trading suspension already in baseline",
+      "impact": "status update — deal and delisting formalities still pending/unconfirmed",
+      "source": "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
+    },
     {
       "date": "2026-12-15",
       "type": "delisting",
       "headline": "Fathom Holdings delisted from Nasdaq after two non-compliance notices in November 2026; trading suspended since 2026-12-07; stock reportedly trading off-exchange around $0.01-$0.0627; company reportedly pursuing sale of its mortgage business",
       "impact": "Severe negative - loss of exchange listing",
       "source": "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "M&A",
+      "headline": "Fathom agreed to sell all membership interests in E4:9 Holdings (parent of mortgage originator Encompass Lending Group) to KRMVJGPM Holdings for $2.95 million in cash; $100,000 deposit due by 2026-12-16; closing targeted on or before 2026-12-30, subject to a $2.5M net-worth target adjustment, interim profit/loss, debt deductions, and consents from E4:9's warehouse/correspondent lenders and certain Fathom debtholders; $295,000 escrow for post-closing adjustments",
+      "impact": "divests Fathom's mortgage-origination business as part of restructuring; the concrete deal behind baseline's vaguer 'pursuing sale' description",
+      "source": "https://www.panabee.com/news/fathom-agrees-to-sell-mortgage-origination-business-for-2-95-million"
     },
     {
       "date": "2026-12-07",
@@ -246,18 +262,32 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "Q3 2026 net loss",
-      "detail": "One aggregator summary states net loss of $21.8M; a separately-indexed Kalkine headline states a $218M net loss for the same quarter - both reported verbatim, could not reconcile."
-    },
-    {
-      "field": "current price",
-      "detail": "Real Estate News (2026-12-15) cites the stock 'trading off the exchange at just $0.01' after falling to $0.10 'last month'; no corroborating live quote found."
-    }
+    "OTC price: Weiss Ratings shows $0.01 (undated within the quote) vs Motley Fool $0.04 as of 2026-12-07 vs baseline's cited range of $0.01-$0.0627 — all consistent with a sub-penny/low-cent off-exchange market but not reconcilable to one figure"
   ],
   "pendingFilings": [],
-  "notes": "Formally delisted from Nasdaq December 2026; trading suspended since 2026-12-07. All fundamentals above predate or are clouded by this delisting event.",
+  "notes": "Company also previously disclosed (per its Dec 4, 2026 SEC filing, predating baseline) that it was considering a reverse stock split and an equity sale to address its initial Nasdaq delisting warning; no confirmation a split has been executed.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -706,24 +736,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

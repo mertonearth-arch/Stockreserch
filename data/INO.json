@@ -1,14 +1,14 @@
 {
   "ticker": "INO",
   "name": "Inovio Pharmaceuticals, Inc.",
-  "sector": "Healthcare (biotechnology)",
+  "sector": "Healthcare",
   "theme": "Biotech Catalyst",
   "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": "2026-11-06",
   "addedReason": "First-ever FDA product approval (VOCERYQ, accelerated approval) sent shares sharply higher this week off a 52-week-low base; surfaced in this pass's closing-movers sweep",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.792Z",
+  "lastResearched": "2026-12-25T21:21:39.062Z",
   "fundamentals": {
     "marketCap": {
       "value": 167500000,
@@ -23,35 +23,35 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-12"
+      "note": "negative earnings"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "No confirmed or estimated date found; unchanged from baseline"
     },
     "cash": {
       "value": 48400000,
       "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release; excludes ~$80.5M net proceeds from Nov 2026 offering and ~$10.9M from warrant exercises"
+      "source": "INOVIO Q3 2026 financial results release (2026-11-10)"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -3.95,
-        "basis": "GAAP"
+        "period": "Q3 2026",
+        "value": -0.5,
+        "basis": "GAAP basic/diluted"
       },
       {
-        "period": "FY2025",
-        "value": -1.81,
-        "basis": "GAAP"
+        "period": "Q3 2026",
+        "value": -0.23,
+        "basis": "normalized/non-GAAP"
       }
     ],
     "growth": {
-      "metric": "cash runway (pre-revenue)",
-      "period": "as of Q3 2026",
+      "metric": "revenue YoY",
+      "period": "Q3 2026",
       "pct": null,
-      "note": "Pre-revenue on VOCERYQ (commercial launch not until Q1 2027); company states cash supports operations into late Q4 2027 after Nov 2026 raise"
+      "note": "Pre-commercial; Q3 2026 revenue was only $0.30M. Commercial revenue from VOCERYQ is expected to begin in 2027"
     },
     "shortInterest": {
       "value": null,
@@ -70,10 +70,11 @@
     }
   },
   "price": {
-    "last": 1.22,
+    "last": 1.67,
     "changePct": null,
-    "asOf": "2026-11-06",
-    "note": "No price dated closer to 2026-12-23 was found"
+    "asOf": "2026-11-17",
+    "source": "Benzinga quote snapshot",
+    "note": "most recent reasonably-dated price found; no December 2026 quote could be confirmed"
   },
   "catalysts": [
     {
@@ -235,17 +236,35 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "Fox Business (Nov 6, 2026): price ~$1.22-1.45, market cap ~$167.5M vs a July 2026 snapshot: price ~$0.66-0.68, market cap ~$54-56M - predates Nov 2026 offering and FDA approval, likely stale."
-    },
-    {
-      "field": "float/short interest",
-      "detail": "19.34% of float (103.01M float) as of 2026-09-30 vs stale stockanalysis.com snapshot of 13.03% (82.57M float)"
-    }
+    "Shares outstanding: one snapshot shows 210,356,896 shares, another shows ~229M shares, undated and not reconciled",
+    "Cash runway: the 2026-11-10 Q3 2026 release states current cash supports operations into 'late fourth quarter of 2027' (inclusive of ~$80.5M net proceeds from a November 2026 offering), superseding an earlier (Q2 2026) statement tying runway only to late Q1 2027 contingent on approval — different points in time, not a true discrepancy, but recorded for context"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -511,25 +530,12 @@
       "from": "daily"
     }
   ],
-  "notes": "INO underwent a 1-for-12 reverse stock split effective January 2024 -- any historical price data from before then is NOT comparable without split-adjustment. Company is in early commercial-launch stage for its first approved product with heavy dilution risk given small cash balance.",
+  "notes": "No new dated catalyst found after baseline's 2026-11-30 lastCatalyst (FDA Orphan Drug Exclusivity for VOCERYQ) through 2026-12-24. Baseline's own lastCatalyst source was flagged as 'a correction; full text not verifiable' — that caveat still stands. FDA granted accelerated approval of VOCERYQ (INO-3107) on 2026-10-30, and Inovio priced a ~$75M public offering (closing ~2026-11-09) — both predate baseline window, included as background only. Market cap not updated given share-count conflict; baseline's $167.5M likely stale given the Nov 5 dilutive offering.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "3 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

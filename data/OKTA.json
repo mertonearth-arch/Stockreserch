@@ -1,19 +1,19 @@
 {
   "ticker": "OKTA",
   "name": "Okta, Inc.",
-  "sector": "Technology",
+  "sector": "Technology (Software/Security)",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.773Z",
+  "lastResearched": "2026-12-25T21:21:39.073Z",
   "fundamentals": {
     "marketCap": {
-      "value": 33471000000,
-      "asOf": "2026-12-14",
-      "source": "Value Research"
+      "value": 39500000000,
+      "asOf": "2026-12-18",
+      "source": "Derived: ~176-178M shares outstanding x $223.88 close; shares count a few months stale"
     },
     "float": {
       "value": null
@@ -46,29 +46,10 @@
     },
     "eps": [
       {
-        "period": "FY2025",
-        "value": 0.16,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": 2.81,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "FY2026",
-        "value": 1.31,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2026",
-        "value": 3.5,
-        "basis": "non-GAAP"
-      },
-      {
         "period": "Q3 FY2027",
         "value": 1.04,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP",
+        "note": "beat the ~$0.93 consensus estimate"
       }
     ],
     "revenue": [
@@ -86,7 +67,8 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
-      "pct": 12
+      "pct": 12,
+      "note": "total revenue $834M, +12% YoY; subscription revenue $819M, +13% YoY"
     },
     "nextEarnings": {
       "date": "2027-03-02",
@@ -94,11 +76,26 @@
     }
   },
   "price": {
-    "last": 196.33,
-    "changePct": null,
-    "asOf": "2026-12-14"
+    "last": 223.88,
+    "changePct": 5.22,
+    "asOf": "2026-12-18",
+    "source": "AAII, reporting a close of $223.88 vs prior close $212.77"
   },
   "catalysts": [
+    {
+      "date": "2026-12-17",
+      "type": "management",
+      "headline": "Okta named Padmanabhan 'Paddy' Srinivasan, CEO of DigitalOcean, to its board of directors, effective Dec 17, 2026",
+      "impact": "governance change",
+      "source": "https://finviz.com/news/435338/okta-names-paddy-srinivasan-to-board-of-directors"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "sector move",
+      "headline": "(Baseline catalyst, confirmed) Shares rose on a broader cybersecurity-sector rally tied to an NSA post-quantum-encryption advisory",
+      "impact": "sector-wide move, not Okta-specific",
+      "source": "https://unusualwhales.com/news/okta-stock-rises-biggest-gain-since-earnings-week-2026-12-08"
+    },
     {
       "date": "2026-12-08",
       "type": "sector move",
@@ -111,6 +108,13 @@
       "headline": "Shares rose amid a broader cybersecurity-sector rally tied to an NSA post-quantum-encryption advisory.",
       "impact": "+10.2% to ~$230",
       "source": "https://unusualwhales.com/news/okta-stock-rises-biggest-gain-since-earnings-week-2026-12-08"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Okta Q3 FY2027 (ended Oct 31, 2026) after close: revenue $834M (+12% YoY, beating $813-817M guide); non-GAAP EPS $1.04 (beat ~$0.93 est.); GAAP net income $121M; free cash flow $225M; subscription backlog topped $5B. Raised FY2027 revenue guidance to $3.241-3.245B. Q4 FY2027 guidance: revenue $837-841M, non-GAAP EPS $0.97-0.99 (below ~$1.03 estimate)",
+      "impact": "shares fell 8.5%-10% in the after-hours/next session on cautious Q4 EPS guidance despite the Q3 beat",
+      "source": "https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance"
     },
     {
       "date": "2026-12-01",
@@ -387,18 +391,35 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap/pe",
-      "detail": "Dec 8 2026: P/E 104.54, market cap $36.49B vs Dec 14 2026: P/E 115.3, market cap $33.47B vs undated: market cap $39.96B, trailing P/E 109.29"
-    },
-    {
-      "field": "shortInterest",
-      "detail": "~6.45M shares (~3.86% of shares out.) as of Aug 14, 2026 vs ~4.91M (undated) vs ~6.63M as of Mar 13, 2026"
-    }
+    "Price near Dec 22: a technical page shows $224.23 labeled Dec 22 2026 but last updated the evening of Dec 21, may reflect the Dec 21 session",
+    "Stock-reaction magnitude to the Dec 1 earnings differs: one report says shares fell 8.5%, another says 10%"
   ],
   "pendingFilings": [],
-  "notes": "Fiscal year ends January 31. Stock reported as up ~128% YTD in 2026 per one source, with a 52-week range of roughly $62.67-$244.61.",
+  "notes": "The Dec 1 Q3 FY2027 earnings print (which baseline had not captured, since baseline's lastCatalyst was the later Dec 8 sector-rally item) is now the dominant fundamental data point this pass. Float, short interest, cash, and debt were not established; omitted.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -1007,24 +1028,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.776Z",
+  "lastResearched": "2026-12-25T21:21:39.076Z",
   "fundamentals": {
     "marketCap": {
       "value": 23490000,
@@ -28,7 +28,8 @@
     "cash": {
       "value": 15200000,
       "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release"
+      "source": "PDS Biotech Q3 2026 earnings release",
+      "note": "Does not include ~$10.98M PIPE second-tranche milestone proceeds received 2026-12-16 or NantWorks warrant exercise proceeds; company cites total gross proceeds of ~$26.2M"
     },
     "debt": {
       "value": null
@@ -36,15 +37,9 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "note": "negative earnings"
     },
     "eps": [
-      {
-        "period": "FY2024",
-        "value": -1.03,
-        "basis": "GAAP"
-      },
       {
         "period": "FY2025",
         "value": -0.74,
@@ -58,21 +53,30 @@
     ],
     "revenue": [],
     "growth": {
-      "metric": "net loss YoY (Q3, narrower loss is favorable)",
-      "period": "Q3 2026",
-      "pct": -15.6
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "pre-revenue clinical-stage biotech"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-03-30",
+      "confirmed": false,
+      "note": "Inferred estimate based on prior-year pattern; no company-confirmed date found"
     }
   },
   "price": {
     "last": 0.42,
-    "changePct": null,
-    "asOf": "2026-12-18"
+    "changePct": -6.26,
+    "asOf": "2026-12-18",
+    "source": "Aggregator quote snapshot (4:00pm ET)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-16",
+      "type": "offering",
+      "headline": "PDS Biotech received ~$10.98M in second-tranche PIPE milestone closing proceeds, completing the PIPE financing; total gross proceeds (PIPE + NantWorks warrant exercise) reached approximately $26.2M, above the originally announced up-to-$22.3M PIPE size",
+      "impact": "Dilutive financing event / extends cash runway",
+      "source": "https://finviz.com/news/434130/pds-biotech-receives-1098-million-in-milestone-closing-proceeds-completing-pipe-financing-and-resulting-in-total-gross-proceeds-of-approximately-262-million"
+    },
     {
       "date": "2026-12-10",
       "type": "contract",
@@ -86,6 +90,13 @@
       "headline": "NantWorks exercised warrants for ~17.7M shares at $0.22/share, ~$3.9M gross proceeds (warrants from Sept 2026 private placement)",
       "impact": null,
       "source": "https://finviz.com/news/420006/pds-biotech-announces-exercise-of-warrants-by-nantworks-for-approximately-39-million-in-gross-proceeds"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "regulatory",
+      "headline": "PDS Biotech submitted a registrational Phase 3 protocol to the FDA for PDS0301 in metastatic colorectal cancer with liver metastases, satisfying the clinical milestone for the second tranche of its NantCapital-led PIPE financing",
+      "impact": "Pipeline/regulatory advancement; triggered financing milestone",
+      "source": "https://finviz.com/news/431723/pds-biotech-announces-submission-of-registrational-phase-3-protocol-for-pds0301-in-metastatic-colorectal-cancer-with-liver-metastases-to-fda"
     },
     {
       "date": "2026-12-09",
@@ -307,18 +318,38 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "$0.42, $23.49M market cap (12/18) vs $0.79 premarket, $95.39M market cap (11/23) vs $59.712M market cap (undated)"
-    },
-    {
-      "field": "cash timeline",
-      "detail": "Cash fell from $26.7M (12/31/25) to $21.7M (3/31/26) to $5.6M (6/30/26, going-concern doubt disclosed) then $15.2M (9/30/26) after PIPE financing"
-    }
+    "Market cap at the identical $0.42 Dec 18, 2026 close: one source computes ~$12M while another computes ~$23.5M — implies very different share-count assumptions",
+    "Price fell from ~$0.79 (Nov 23, 2026) to $0.42 (Dec 18, 2026), roughly a 47% decline over ~3.5 weeks; coincides with heavy dilution (NantWorks ~17.7M warrant shares exercised Dec 10, plus PIPE tranche closing Dec 16) rather than a reverse split",
+    "Shares outstanding unclear: Q3 2026 implies ~69M weighted-average shares, above a Barchart figure of ~55.8M for March 2026"
   ],
   "pendingFilings": [],
-  "notes": "Going-concern doubt disclosed in Q2 2026 10-Q due to low cash and ongoing losses; depends on additional financing. Not an ETF/warrant/unit. Wide market-cap disagreement across sources suggests possible data/share-count inconsistency.",
+  "notes": "Shares outstanding and float omitted (not reliably established amid ongoing dilution). Next-earnings date is an inference, not confirmed.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -848,23 +879,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "3 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

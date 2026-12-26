@@ -1,29 +1,33 @@
 {
   "ticker": "SANG",
   "name": "Sangoma Technologies Corporation",
-  "sector": "Technology",
+  "sector": "Enterprise Communications Software",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.781Z",
+  "lastResearched": "2026-12-25T21:21:39.082Z",
   "fundamentals": {
     "marketCap": {
-      "value": 155170000,
-      "asOf": "2026-12-10"
+      "value": 163800000,
+      "asOf": "2026-12-15",
+      "source": "calculated: ~33.3M shares outstanding x $4.92; baseline was $155.17M as of 2026-12-10"
     },
     "float": {
       "value": 24270000,
-      "asOf": "2026-12-10"
+      "source": "Fox Business quote page",
+      "note": "undated"
     },
     "sharesOutstanding": {
-      "value": 33520000,
-      "asOf": "2026-12-10"
+      "value": 33200000,
+      "note": "sources range 33.22M to 33.52M; figures appear several months stale"
     },
     "shortInterest": {
-      "value": null
+      "value": 116346,
+      "asOf": "2026-03-31",
+      "note": "share count, not percent; ~20.4 days to cover — stale, pre-dates go-private deal announcement"
     },
     "cash": {
       "value": null
@@ -33,9 +37,7 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings (GAAP); FY2027 guidance withheld due to pending acquisition",
-      "asOf": "2026-12-10"
+      "note": "negative earnings (TTM EPS approx -$0.19 per an August 2026 snapshot)"
     },
     "eps": [
       {
@@ -60,21 +62,29 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "FY2026",
-      "pct": null
+      "period": "FY2025",
+      "pct": -4.28,
+      "note": "StockAnalysis.com; most recent quarterly revenue prints (~$51M/quarter through FY26) roughly flat; fiscal-year-end labeling inconsistent across sources"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Company is not providing FY2027 guidance or further quarterly reports given pending acquisition/go-private transaction"
+      "note": "Company is not providing further quarterly reports/guidance given the pending go-private transaction"
     }
   },
   "price": {
-    "last": 4.68,
-    "changePct": -0.21,
-    "asOf": "2026-12-10"
+    "last": 4.92,
+    "asOf": "2026-12-15",
+    "source": "aggregator snapshot; Upstox showed $4.68 as of 2026-12-09, and a $4.98 after-hours print was noted 2026-12-21"
   },
   "catalysts": [
+    {
+      "date": "2026-12-11",
+      "type": "M&A",
+      "headline": "Ontario Superior Court of Justice (Commercial List) granted final order approving the plan of arrangement; Sangoma confirmed it has also received required regulatory approvals for the BRC Group Holdings go-private deal",
+      "impact": "Deal now expected to close in early January 2027 (bars closing before 2027-01-01, outside date 2027-01-22); terms US$4.925 cash + 0.04767 of a BRC common share per Sangoma share (~US$204M total; one source cites C$289M)",
+      "source": "https://kalkine.ca/news/technology/sangoma-technologies-corporation-tsxstc-secures-final-court-order-and-regulatory-approvals-for-brc-group-arrangement"
+    },
     {
       "date": "2026-12-11",
       "type": "other",
@@ -95,6 +105,13 @@
       "headline": "Ontario Superior Court of Justice reported to have issued its final order approving the statutory plan of arrangement for Sangoma's acquisition by BRC Group Holdings, following the Dec 8 shareholder vote (~99.98% in favour)",
       "impact": "If confirmed, clears the last major deal condition besides closing mechanics/remaining regulatory steps; closing still expected early 2027 (one source says early January 2027)",
       "source": "https://briefglance.com/articles/sangomas-204m-exit-highlights-the-squeeze-on-mid-tier-cloud-telecoms"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "M&A",
+      "headline": "Shareholders approved the plan of arrangement with 99.985% of votes cast in favor",
+      "impact": "Clears a key precondition to closing",
+      "source": "https://futurumgroup.com/insights/sangoma-goes-private-99985-vote-clears-path-to-204m-arrangement/"
     },
     {
       "date": "2026-12-08",
@@ -213,18 +230,39 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "deal value",
-      "detail": "~$204 million vs ~$289 million (different sources)"
-    },
-    {
-      "field": "price",
-      "detail": "$4.68 close (12/10) vs ~$4.98 (undated)"
-    }
+    "Price: $4.68 (2026-12-09) vs $4.92 (2026-12-15) vs $4.63 (2026-12-04/08) vs $4.98 after-hours (2026-12-21, not a regular close)",
+    "Shares outstanding: 33.22M vs 33.52M across different snapshots"
   ],
   "pendingFilings": [],
-  "notes": "SANG is subject to a pending go-private acquisition by BRC Group Holdings Inc., with Ontario Superior Court approval obtained 2026-12-11 and closing expected early January 2027. Not an ETF/warrant/unit. No evidence of a reverse split.",
+  "notes": "Deal is on track; no closing has actually occurred yet as of 2026-12-24 — expected close window is early January 2027, subject to the outside date of 2027-01-22. No financing condition attaches to the deal. Treat all pre-close financial fundamentals as stale/thinly traded given the pending take-private.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -624,24 +662,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "5 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

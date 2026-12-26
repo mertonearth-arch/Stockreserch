@@ -1,19 +1,19 @@
 {
   "ticker": "NVDA",
   "name": "NVIDIA Corporation",
-  "sector": "Technology",
+  "sector": "Technology (Semiconductors)",
   "theme": "AI Semiconductors",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.794Z",
+  "lastResearched": "2026-12-25T21:21:39.071Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3280000000000,
-      "asOf": "2026-12-18",
-      "note": "Derived from a $136.10 quote tagged 'Dec 18, 2026 9:52 AM EST'; may not match the $141.22 closing price exactly due to intraday movement"
+      "value": 3420000000000,
+      "asOf": "2026-12-21",
+      "source": "Derived: ~24.1-24.3B shares outstanding x $141.44 close; not a directly-sourced figure"
     },
     "float": {
       "value": 23180000000,
@@ -40,31 +40,22 @@
       "note": "Commercial paper program increased to $25B; no total debt balance found"
     },
     "pe": {
-      "trailing": 14.91,
-      "forward": 9.61,
-      "asOf": "2026-12",
-      "note": "undated snapshot; Trefis separately showed trailing P/E of 13.6 at its Dec 12, 2026 price of $128.285"
+      "trailing": null,
+      "forward": null,
+      "note": "trailing/forward EPS basis not established this pass"
     },
     "eps": [
       {
-        "period": "FY2026",
-        "value": 4.9,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2026",
-        "value": 4.77,
-        "basis": "non-GAAP"
-      },
-      {
         "period": "Q3 FY2027",
         "value": 2.7,
-        "basis": "GAAP"
+        "basis": "GAAP",
+        "note": "+108% YoY"
       },
       {
         "period": "Q3 FY2027",
         "value": 2.68,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP",
+        "note": "+111% YoY"
       }
     ],
     "revenue": [
@@ -77,7 +68,8 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
-      "pct": 103
+      "pct": 103,
+      "note": "Q3 FY2027 (reported Nov 17, 2026) revenue $115.8B, +103% YoY; Data Center revenue $107.6B, +110% YoY. Q4 FY2027 guidance: revenue $130.0B +/-3%, assuming no China Data Center compute revenue"
     },
     "nextEarnings": {
       "date": "2027-02-24",
@@ -85,11 +77,33 @@
     }
   },
   "price": {
-    "last": 141.22,
-    "changePct": 2.5,
-    "asOf": "2026-12-18"
+    "last": 141.44,
+    "changePct": 0.16,
+    "asOf": "2026-12-21",
+    "source": "heygotrade.com (NVDA stock news Dec 22, 2026 article, reporting the Dec 21 close)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "price_move",
+      "headline": "NVDA closed at $141.44, up 0.16%, its fourth consecutive session of gains, holding the rebound from the mid-December low",
+      "impact": "stabilization near $141, well above the Dec 14-15 lows but still well below the 52-week high ($243.37)",
+      "source": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-december-22-2026/"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "price_move",
+      "headline": "Selloff reversed sharply: NVDA closed at $141.22, up 2.50%, its third straight session of gains",
+      "impact": "+2.5% session, ~18% rebound from the Dec 15 low",
+      "source": "https://www.macrotrends.net/stocks/charts/NVDA/nvidia/stock-price-history/2026"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "price_move",
+      "headline": "AI-sector/tech selloff continued past the baseline's Dec 14 post-May-2025-low close: NVDA fell further, closing in the $119.18-$119.78 range on Dec 15, its lowest close since May 2025, while the Dow Jones turned negative for 2026 on the same session (-786.04 points)",
+      "impact": "deepened the post-May-2025 low noted in the baseline",
+      "source": "https://www.wealthprofessional.ca/investments/equity-markets/nvidia-sinks-below-its-may-2025-price-and-pulls-the-dow-into-the-red-for-2026/394265"
+    },
     {
       "date": "2026-12-14",
       "type": "price_move",
@@ -315,18 +329,36 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "Multiple inconsistent figures across Dec 2026: $136.10 (Dec 18, 9:52am), $141.22 (Dec 18 close), $123.62 (Dec 14), $119.18 (Dec 15, described as lowest close since May 2025, inconsistent with the Dec 14 figure being higher) - treat all as approximate until checked against a live quote."
-    },
-    {
-      "field": "trailing P/E",
-      "detail": "14.91 (undated) vs 13.6 at a $128.285 price (Dec 12, 2026) - different price points used."
-    }
+    "Dec 15, 2026 close: one source reports $119.18; another reports $119.78 for the same session (both 'lowest close since May 2025')",
+    "Shares outstanding used for market-cap derivation vary by source: ~24.286B vs ~24.106B vs ~24.3B"
   ],
   "pendingFilings": [],
-  "notes": "Major leadership disruption: CEO Jensen Huang resigned 2026-11-12 amid a personal-conduct/alleged-foreign-intelligence-recruitment scandal; Colette Kress (CFO) is interim CEO pending a permanent successor search. Stock has fallen roughly 40-50% from its 2026 record high per several sources. This is a volatile, fast-moving situation.",
+  "notes": "The AI-sector selloff did NOT continue through today — it deepened slightly further on Dec 15 to a fresh post-May-2025 low (~$119) and then reversed into a multi-session rally back to ~$141 by Dec 18-21. No confirmed close for Dec 22-24 (half-day) was found. Separately (predates the Dec 14 baseline catalyst, not reflected in baseline at all): NVIDIA announced a CEO transition on Nov 11-12, 2026 — Jensen Huang resigned as President/CEO/board member, CFO Colette Kress named interim CEO; one low-quality source claims a reinstatement of Huang but this could not be corroborated and is NOT treated as confirmed. Flagging this for the desk's awareness.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -840,23 +872,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

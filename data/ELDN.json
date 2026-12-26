@@ -1,19 +1,19 @@
 {
   "ticker": "ELDN",
   "name": "Eledon Pharmaceuticals, Inc.",
-  "sector": "Healthcare",
+  "sector": "Healthcare - Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "fell ~19-22% after-hours Dec 17 into Dec 18 trading on a proposed public offering, which priced today",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.745Z",
+  "lastResearched": "2026-12-25T21:21:39.031Z",
   "fundamentals": {
     "marketCap": {
-      "value": 136820000,
-      "asOf": "2026-12-08",
-      "source": "fool.com/quote/NASDAQ/ELDN"
+      "value": 98550000,
+      "asOf": "2026-12-21",
+      "source": "Massive.com"
     },
     "float": {
       "value": 80430000,
@@ -33,7 +33,7 @@
     "cash": {
       "value": 69700000,
       "asOf": "2026-09-30",
-      "note": "cash, cash equivalents and short-term investments; runway guided into Q2 2027; was $133.3M as of 2025-12-31 and $88.8M as of 2026-06-30"
+      "source": "Q3 2026 financial results (reported 2026-11-12); company says cash funds operations into Q2 2027 — predates the Dec 2026 $110M offering"
     },
     "debt": {
       "value": null,
@@ -47,27 +47,17 @@
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -0.66,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -0.52,
-        "basis": "GAAP"
-      },
-      {
         "period": "Q3 2026",
-        "value": -0.03,
-        "basis": "GAAP"
+        "value": -0.18,
+        "basis": "non-GAAP, per Earnings Whispers aggregator (not verified against press release); reported net loss was $3.9M after a $17M non-cash warrant-liability gain, vs ~$21.0M loss excluding that item"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "GAAP net loss YoY (pre-revenue biotech)",
+      "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -77.7,
-      "note": "net loss narrowed to $3.9M from $17.5M in Q3 2025, mainly non-cash warrant fair-value gains; core operating loss ex-warrant items was ~$21.7M"
+      "pct": null,
+      "note": "Pre-revenue clinical-stage biotech; no product revenue. R&D expense rose 19% YoY to $17.8M in Q3 2026"
     },
     "nextEarnings": {
       "date": "2027-03-18",
@@ -75,11 +65,19 @@
     }
   },
   "price": {
-    "last": 1.62,
-    "changePct": null,
-    "asOf": "2026-12-08"
+    "last": 1.21,
+    "changePct": -14.18,
+    "asOf": "2026-12-21",
+    "source": "Massive.com"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "offering",
+      "headline": "Follow-on to the Dec 17-18, 2026 pricing: the ~$110M underwritten offering (83.68M shares plus pre-funded warrants for 4.32M shares at $1.25 combined price, ~$104.4M net proceeds) was expected to close on or about Dec 21, 2026; shares continued falling to $1.21 (-14.18%) by that date, extending the post-pricing decline",
+      "impact": "Further share-price decline and dilution following the Dec 17-18 offering already captured in the prior pass",
+      "source": "https://www.rttnews.com/3724529/eledon-eldn-prices-110-mln-offering-breakthrough-t1d-commits-20-mln-for-tegoprubart-trial.aspx?type=bio"
+    },
     {
       "date": "2026-12-18",
       "type": "offering",
@@ -110,17 +108,36 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "sharesOutstanding",
-      "detail": "84.46M as of 2026-12-08 vs 81.26M as of 2026-10-23"
-    },
-    {
-      "field": "Q3 2026 EPS",
-      "detail": "-$0.03/sh per company press release (2026-11-12) vs -$0.18/sh per third-party aggregator (likely excludes non-cash warrant gain)"
-    }
+    "Price/market cap: Fool.com shows $1.79/share and $150.34M market cap (undated, likely pre-offering) vs Massive.com $1.21/share and $98.55M as of 2026-12-21 (post-offering) — use the dated, post-offering figure as current",
+    "Share count: one snapshot shows 77.19M shares outstanding with $310.30M market cap while Yahoo intraday shows 225.906M shares — appear to be from different, unreconciled pre- vs post-offering dates"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "cash updated",
+        "move -14.18%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -156,26 +173,12 @@
       "from": "daily"
     }
   ],
-  "notes": "Pre-revenue clinical-stage biotech; no reverse split evidence found.",
+  "notes": "Phase 3 LEGACY kidney-transplant trial still described as on track to start Q4 2026 per the Nov 12, 2026 Q3 report; no confirmation found it has formally initiated. Post-offering total shares outstanding could not be confirmed.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "3 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

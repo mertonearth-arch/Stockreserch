@@ -1,60 +1,57 @@
 {
   "ticker": "RBLX",
   "name": "Roblox Corporation",
-  "sector": "Technology",
+  "sector": "Communication Services",
   "theme": "Consumer Internet & Gaming Platforms",
   "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.083Z",
+  "lastResearched": "2026-12-25T21:21:39.079Z",
   "fundamentals": {
     "marketCap": {
       "value": 55700000000,
       "asOf": "2026-12-21",
-      "note": "derived estimate: ~715.8M shares x $77.78 close"
+      "source": "baseline (prior pass)",
+      "note": "derived estimate: ~715.8M shares x $77.78 close; see conflicts re: share count and price used"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 715800000,
-      "asOf": "2026-09-30"
+      "value": 755000000,
+      "asOf": "Q3 2026 (qtr ended 2026-09-30)",
+      "source": "Q3 2026 earnings-summary aggregators, fully-diluted count"
     },
     "shortInterest": {
       "value": null,
       "note": "stale - from a 2025 earnings-cycle snapshot (~2.43% of shares outstanding); no 2026 figure found"
     },
     "cash": {
-      "value": 3200000000,
-      "asOf": null
+      "value": 6238000000,
+      "asOf": "2026-09-30",
+      "source": "Roblox Q3 2026 earnings release (cash & investments, up from $5,548M at YE2025)"
     },
     "debt": {
-      "value": 1790000000,
-      "asOf": null,
-      "note": "conflicts with $1.91B from another source"
+      "value": 1009000000,
+      "asOf": "2026-09-30",
+      "source": "Roblox Q3 2026 earnings release (long-term debt, net; includes $1B of 3.875% notes due 2030)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-09-30"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -1.55,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -1.54,
-        "basis": "GAAP"
-      },
-      {
         "period": "Q3 2026",
         "value": -0.32,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2025",
+        "value": -0.37,
         "basis": "GAAP"
       }
     ],
@@ -77,21 +74,37 @@
     },
     "nextEarnings": {
       "date": "2027-02-01",
-      "confirmed": false
+      "confirmed": false,
+      "note": "Baseline lists 2027-02-01 (unconfirmed); a separate aggregator lists 2027-02-04 after market close"
     }
   },
   "price": {
-    "last": 77.78,
-    "changePct": 8.2,
-    "asOf": "2026-12-21"
+    "last": 76.9,
+    "changePct": 7.03,
+    "asOf": "2026-12-21",
+    "source": "tradingnews.com"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "other",
+      "headline": "RBLX extended its December rally, trading $76.90-$77.78 intraday (sources disagree) on the strongest holiday user engagement since 2019; Oppenheimer raised its price target to $84 from $55 (fact of target change reported same day)",
+      "impact": "Continuation of the baseline's December rally",
+      "source": "https://unusualwhales.com/news/roblox-stock-jumps-extends-rally-2026-12-21"
+    },
     {
       "date": "2026-12-21",
       "type": "other",
       "headline": "RBLX stock jumps 8.2% to $77.78 on strongest holiday user engagement since 2019; Oppenheimer raises price target to $84 from $55, reiterates Outperform",
       "impact": "Continuation of a sharp December rally",
       "source": "https://unusualwhales.com/news/roblox-stock-jumps-extends-rally-2026-12-21"
+    },
+    {
+      "date": "2026-12-19",
+      "type": "other",
+      "headline": "Roblox rose ~0.52% as a Formula E racing team launched a game on the platform",
+      "impact": "Minor platform content/advertising news",
+      "source": "https://journalarta.com/en/2026/12/19/roblox-rises-0-52-as-formula-e-team-launches-game-on-platform/"
     },
     {
       "date": "2026-12-14",
@@ -119,6 +132,13 @@
       "headline": "RBLX rose a further ~6.1% as the BofA AI-growth upgrade rally continued; Morgan Stanley also raised its price target citing AI-driven game creation and stronger engagement",
       "impact": "Extension of the Dec 7 BofA double-upgrade move already on file",
       "source": "https://finchannel.com/roblox-rises-on-two-upgrades-as-bookings-outlook-tests-bulls/144934/american-business-trends/2026/12/"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "other",
+      "headline": "A brokerage upgraded Roblox from Neutral to Buy and raised its price target to $80 (specific firm name not confirmed)",
+      "impact": "Analyst rating/target change fact, ahead of the Dec 21 rally",
+      "source": "https://www.tradingnews.com/news/roblox-stock-price-forecast-rblx-rips-7-to-76-90-on-holiday-user-surge-87-28-usd-high-in-sight"
     },
     {
       "date": "2026-12-07",
@@ -265,18 +285,40 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "marketCap/sharesOutstanding",
-      "detail": "EUR26.19B market cap, 715.70M shares (12/17, in EUR) vs $31.01B market cap, 715.80M shares (undated) vs $33.44B (undated, stale $46.72 price) - none align with the ~$77.78 Dec 21 price, so marketCap here is a derived estimate"
-    },
-    {
-      "field": "cash/debt",
-      "detail": "$3.20B cash / $1.79B debt vs $3.20B cash / $1.91B debt (same period, different sources)"
-    }
+    "Dec 21, 2026 closing price: unusualwhales.com reports $77.78 (+8.2%) vs tradingnews.com reports $76.90 (+7.03%)",
+    "Share count: baseline used ~715.8M shares; a separate aggregator cites ~755M fully diluted — not reconciled",
+    "Next earnings date: 2027-02-01 vs 2027-02-04 — neither confirmed by a Roblox press release"
   ],
   "pendingFilings": [],
-  "notes": "Not an ETF/warrant/unit. No evidence of reverse split. Next earnings date estimated based on commentary that Q4/FY2026 results are expected in February 2027.",
+  "notes": "No company press release or regulatory filing found dated 2026-12-22 through 2026-12-24. Dec 21 catalyst detail refines price/date precision rather than being new news.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -742,10 +784,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
     "quiet": true,
     "changes": [],
-    "tradingDay": true
+    "tradingDay": false
   }
 }

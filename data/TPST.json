@@ -8,11 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.782Z",
+  "lastResearched": "2026-12-25T21:21:39.086Z",
   "fundamentals": {
     "marketCap": {
-      "value": 11580000,
-      "asOf": "~2026-11/12"
+      "value": 4500000,
+      "asOf": "2026-12-11",
+      "source": "Computed (~16.89M shares outstanding x $0.2665) — approximate only; shares-outstanding figure itself is contested"
     },
     "float": {
       "value": null
@@ -26,47 +27,51 @@
       "value": null
     },
     "cash": {
-      "value": null
+      "value": 900000,
+      "asOf": "2026-09-30",
+      "source": "Company Q3 2026 financial results release",
+      "note": "Down from $7.7M at 2025-12-31; company discloses substantial doubt about ability to continue as a going concern — cash sufficient for less than 12 months. Nine-months-2026 operating cash burn was $12.4M"
     },
     "debt": {
       "value": null
     },
     "pe": {
       "trailing": null,
-      "forward": null,
       "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2023",
-        "value": -1.91,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2024",
-        "value": -1.5,
+        "period": "Q3 2026",
+        "value": -0.21,
         "basis": "GAAP"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "G&A expenses YoY (clinical-stage, pre-revenue)",
-      "period": "FY2025 vs FY2024",
-      "pct": 2.9,
-      "note": "G&A was $14.0M in FY2025 vs $13.6M in FY2024; full-year FY2025 net loss/EPS not found"
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "Pre-revenue, clinical-stage biotech; no product revenue disclosed"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4/FY2025 results were reported 2026-03-30; next report likely ~March 2027"
+      "note": "Q4/FY2025 results reported 2026-03-30; next report likely ~March 2027"
     }
   },
   "price": {
-    "last": 0.271,
-    "changePct": -2.87,
-    "asOf": "2026-11-25"
+    "last": 0.2665,
+    "changePct": null,
+    "asOf": "2026-12-11",
+    "source": "Yahoo Finance; no later dated print found through 2026-12-24"
   },
   "catalysts": [
+    {
+      "date": "2026-12-16",
+      "type": "clinical trial data",
+      "headline": "Reported updated interim Phase 1 data for two in vivo dual-targeting CAR-T programs: DELIVER-1 (TPST-4903, BCMA/GPRC5D) in relapsed/refractory multiple myeloma showed cytokine release syndrome limited to Grade 1 with no ICANS reported; initial RESTORE-1 data also presented for TPST-1617 (CD19/CD20) in B-cell malignancies",
+      "impact": "Incremental safety/efficacy update on pipeline CAR-T assets",
+      "source": "https://finviz.com/news/434132/tempest-therapeutics-reports-new-positive-clinical-data-for-two-phase-1-dual-targeting-in-vivo-car-t-programs-tpst-4903-in-multiple-myeloma-and-tpst-1617-in-b-cell-malignancies"
+    },
     {
       "date": "2026-12-12",
       "type": "contract",
@@ -176,18 +181,39 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$0.271 (11/25) vs ~$0.33 (undated) vs $0.52 (10/23); all-time low $0.2228 (11/24)"
-    },
-    {
-      "field": "marketCap",
-      "detail": "$11.58M (recent) vs $17.37M-$17.86M (Aug 2026) vs $31.14M (undated)"
-    }
+    "Market cap: baseline recorded $11.58M (~2026-11/12) vs this pass's ~$4.5M estimate (2026-12-11) — driven by a sharp real price decline from ~$0.52-0.83 (Sep-Oct 2026) to ~$0.22-0.27 (Nov-Dec 2026), consistent with going-concern disclosures and dilutive financing, not a data error",
+    "Shares outstanding reported inconsistently: 16.89M vs 16.54M vs 20.00M vs 15.98M",
+    "Response-rate figures for TPST-4903 differ across coverage near 2026-12-01: one item cites 7 of 12 evaluable patients responding (~58%); another describes responses in all 6 evaluable patients in what is described as a newer cohort — recorded verbatim rather than reconciled"
   ],
   "pendingFilings": [],
-  "notes": "Clinical-stage, pre-revenue oncology biotech; stock down roughly 95% over the trailing year, with heavy dilution risk flagged (Lincoln Park equity line, repeated small raises). Not an ETF/warrant/unit. No evidence of a reverse split.",
+  "notes": "Company also disclosed (pre-dating this window, ~Nov 20-30, 2026): a Nasdaq notice and a private placement financing (up to $7.5M if warrants fully exercised), alongside an equity line of credit with Lincoln Park Capital Fund of up to $50.0M (only ~$0.3M drawn through Q3). Going-concern language is explicit in the Q3 2026 filing.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -686,23 +712,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "3 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

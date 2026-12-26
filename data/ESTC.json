@@ -1,62 +1,69 @@
 {
   "ticker": "ESTC",
   "name": "Elastic N.V.",
-  "sector": "Technology",
+  "sector": "Technology - Software/Security",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.789Z",
+  "lastResearched": "2026-12-25T21:21:39.055Z",
   "fundamentals": {
     "marketCap": {
-      "value": 8700000000,
-      "asOf": "2026-10-23",
-      "source": "Yahoo Finance (conflicts with Fox Business $10.47B same-period figure)"
+      "value": 8560000000,
+      "asOf": "2026-12-03",
+      "source": "Motley Fool"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 103950000,
-      "asOf": "2026-10-23",
-      "source": "Yahoo Finance (Fox Business reports 105.98M same period)"
+      "value": 105700000,
+      "asOf": "2026-12-03",
+      "source": "Motley Fool"
     },
     "shortInterest": {
-      "value": null,
-      "asOf": "2026-12-21",
-      "source": "ShortSqueeze.com reports 4.51M shares short, 2.1 days to cover; percentage estimates elsewhere range ~4.6%-7.1% of float"
+      "value": 6.1,
+      "asOf": "2026-08-14",
+      "note": "Yahoo Finance: 6.34M shares short (~6.10% of shares outstanding); conflicts with StockAnalysis's undated 3.80M shares (~3.77%)"
     },
     "cash": {
-      "value": 1423000000,
-      "asOf": "2026-10-31",
-      "source": "Q2 FY2027 earnings release"
+      "value": 1372000000,
+      "asOf": "2026-04-30",
+      "note": "Cash & short-term investments per FY2026 annual balance sheet; cash-only (excl. ST investments) was ~$770.5M per Motley Fool"
     },
     "debt": {
-      "value": null
+      "value": 591560000,
+      "asOf": "2026-04-30",
+      "source": "StockAnalysis FY2026 annual balance sheet"
     },
     "pe": {
-      "trailing": 27.67,
-      "forward": null,
-      "note": "Trailing P/E disputed between sources (23.93 to 27.67)",
-      "asOf": "2026-10-23"
+      "trailing": 23.6,
+      "forward": 23.9,
+      "asOf": "2026-12-03",
+      "note": "Trailing based on FY2026 GAAP diluted EPS of $3.43, positive largely due to a one-time ~$435M income tax benefit (GAAP operating loss was actually -$33M that year); non-GAAP FY2026 EPS was $2.57 (implied trailing P/E ~31.5x). Forward P/E uses FY2027 non-GAAP guidance midpoint EPS ~$3.38"
     },
     "eps": [
       {
-        "period": "FY2026",
-        "value": 4.14,
-        "basis": "GAAP diluted (one source copy shows $3.43 for the same period - see conflicts)"
+        "period": "FY2026 (ended Apr 2026)",
+        "value": 3.43,
+        "basis": "GAAP (includes one-time ~$435M tax benefit)"
       },
       {
-        "period": "FY2026",
+        "period": "FY2026 (ended Apr 2026)",
         "value": 2.57,
-        "basis": "non-GAAP diluted"
+        "basis": "non-GAAP"
       },
       {
-        "period": "Q2 2027",
+        "period": "Q1 FY2027",
+        "value": 0.7,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "Q2 FY2027 (ended Oct 2026)",
         "value": 0.94,
-        "basis": "non-GAAP diluted"
+        "basis": "non-GAAP, beat $0.81 consensus"
       }
     ],
     "revenue": [
@@ -73,20 +80,30 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q2 2027",
-      "pct": 17
+      "period": "Q2 FY2027 (ended Oct 2026)",
+      "pct": 17,
+      "note": "Revenue ~$495.9M vs consensus $486.73M; FY2027 guidance raised to $2.000B-$2.008B revenue and $3.35-$3.41 non-GAAP EPS"
     },
     "nextEarnings": {
       "date": "2027-02-18",
-      "confirmed": false
+      "confirmed": false,
+      "note": "Q3 FY2027 report; consistent with prior-pass baseline date; not company-confirmed"
     }
   },
   "price": {
-    "last": 79.44,
-    "changePct": 3.65,
-    "asOf": "2026-12-19"
+    "last": 80.94,
+    "changePct": null,
+    "asOf": "2026-12-03",
+    "source": "Motley Fool"
   },
   "catalysts": [
+    {
+      "date": "2026-12-01",
+      "type": "partnership/product",
+      "headline": "Elastic and NVIDIA announced a validated reference architecture for running the NVIDIA Nemotron model family with Elastic Security in air-gapped/isolated environments, aimed at agentic SOC use cases; validated across 69 scenarios on a single NVIDIA HGX B200",
+      "impact": "Product/technology partnership extending Elastic Security's AI into air-gapped government/defense-style deployments; no disclosed financial terms",
+      "source": "https://finviz.com/news/428230/elastic-collaborates-with-nvidia-to-bring-agentic-security-operations-to-air-gapped-environments"
+    },
     {
       "date": "2026-11-20",
       "type": "analyst coverage",
@@ -205,18 +222,42 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "FY2026 GAAP diluted EPS",
-      "detail": "Business Wire release text says $4.14; a FinancialContent republication of the same release says $3.43 for the identical line item. Could not resolve which is correct."
-    },
-    {
-      "field": "price/marketCap",
-      "detail": "Price moved substantially across 2026: $58.98 (6/23), $61.24 (7/28), $88.12 (9/27), $102.43 (10/23), $83.01 (11/18), $76.11 (11/19 premarket post-earnings), $79.44 (12/19, third-party quote)."
-    }
+    "Price: Motley Fool $80.94 (2026-12-03) vs YCharts $83.28 (2026-11-24) vs Investing.com $84.28 (undated) vs PitchBook $97.28 (2026-10-30)",
+    "Market cap: $8.56B vs $8.821B vs $8.77B vs $10.2B vs prior-pass baseline $8.7B vs a separately-cited Fox Business $10.47B — underlying conflict carried over from prior pass, not resolved",
+    "Short interest: 6.10% of shares outstanding vs 3.77% — roughly 1.6x apart"
   ],
   "pendingFilings": [],
-  "notes": "Fiscal year ends April 30; 'FY2026' = year ended 2026-04-30, 'Q2 FY2027' = quarter ended 2026-10-31.",
+  "notes": "No sell-side rating changes found beyond the mixed reaction already captured in the 2026-11-20 baseline catalyst. The Dec 1 NVIDIA partnership is the only clearly-dated new item found through 2026-12-24.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -714,24 +755,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

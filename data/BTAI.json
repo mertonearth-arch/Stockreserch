@@ -1,18 +1,18 @@
 {
   "ticker": "BTAI",
-  "name": "BioXcel Therapeutics, Inc. (post-plan-confirmation entity renamed BX Liquidation, Inc.)",
-  "sector": "Healthcare",
+  "name": "BioXcel Therapeutics, Inc. (post-confirmation entity renamed BX Liquidation, Inc.; OTC ticker BTAIQ)",
+  "sector": "Health Care / Pharmaceuticals (in liquidation)",
   "theme": "Distressed / Restructuring",
   "themeLabel": "distressed",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.756Z",
+  "lastResearched": "2026-12-25T21:21:39.045Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "Equity cancelled with an estimated 0% recovery under the confirmed Chapter 11 plan; no post-confirmation market cap is meaningful."
+      "note": "Confirmed: all ~31,305,499 outstanding common shares and equity rights were cancelled under the effective Chapter 11 plan; no meaningful public equity market cap exists post-effectiveness. Trades (if at all) as BTAIQ on OTC, representing contingent liquidation-trust interests, not traditional equity."
     },
     "float": {
       "value": null
@@ -43,15 +43,14 @@
     "eps": [],
     "revenue": [],
     "growth": {
-      "metric": "liquidation estate value / equity claims recovery",
-      "period": "2026-10-31",
-      "pct": 0,
-      "note": "Estimated assets ~$24.1M vs. estimated liabilities ~$69M; confirmed plan estimates 0% recovery for common equity holders"
+      "metric": null,
+      "pct": null,
+      "note": "N/A — entity winding down, no operating metrics disclosed"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "N/A - company confirmed a Chapter 11 liquidation plan"
+      "note": "N/A — company is a liquidation trust; no future earnings reports expected"
     }
   },
   "price": {
@@ -61,6 +60,20 @@
     "note": "Common equity was cancelled under the confirmed liquidation plan; no reliable live quote found. Last dated OTC Pink (BTAIQ) print found was ~$0.04-0.05 in early/mid September 2026 (stale)."
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "other",
+      "headline": "Ticker changed/delisted to OTC as BTAIQ following plan effectiveness",
+      "impact": "Reflects transition from Nasdaq-listed equity to post-liquidation OTC designation",
+      "source": "https://www.tipranks.com/stocks/btaiq/stock-analysis"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "other",
+      "headline": "Delaware bankruptcy court's Chapter 11 liquidation plan became effective; all outstanding common shares and equity rights cancelled",
+      "impact": "FINRA UPC-97-2026 confirms the Plan became effective 12/17/2026; equity holders to receive pro rata share of remaining liquidation trust assets only after all senior claims are paid or reserved for — estimated 0% equity recovery per secondary sources",
+      "source": "https://www.finra.org/sites/default/files/2026-12/UPC-97-2026-BTAIQ.pdf"
+    },
     {
       "date": "2026-12-17",
       "type": "other",
@@ -317,11 +330,36 @@
     {
       "field": "recent share price",
       "detail": "~$0.04-0.05 on OTC Pink, early/mid-Sept 2026 vs $0.74-0.76 cited by an undated, unverifiable sidebar figure flagged as unreliable"
-    }
+    },
+    "BTAIQ OTC price (new data points beyond the already-flagged stale range): Zonebourse shows $0.004165 on 2026-12-17 (down 7.44% that day) vs a Schwab snapshot showing $0.01 as of 2026-12-11 — sources disagree with each other by >2x and neither is confirmed against a primary exchange feed."
   ],
   "pendingFilings": [],
-  "notes": "Not an ETF/warrant/unit - was an operating biopharma company, now a post-confirmation liquidating trust. No evidence of a reverse stock split; price collapse reflects the Chapter 11 filing and equity cancellation.",
+  "notes": "Confirms and extends prior pass's baseline (which reported plan confirmation on Dec 17): the plan is now EFFECTIVE, shares formally cancelled, ticker moved to OTC as BTAIQ. Drug assets (Igalmi) were sold to Teva for $57.5M cash plus up to $67.5M milestones (closed Oct 26, 2026); proceeds go to secured lenders. No price/fundamentals applicable going forward — candidate for retiring from active tracking given 0% estimated equity recovery.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -842,22 +880,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
       "conflicts updated"
     ],
-    "tradingDay": true
+    "tradingDay": false
   }
 }

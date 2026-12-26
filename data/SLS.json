@@ -1,25 +1,27 @@
 {
   "ticker": "SLS",
   "name": "SELLAS Life Sciences Group, Inc.",
-  "sector": "Healthcare",
+  "sector": "Biotechnology (Clinical-stage)",
   "theme": "Biotech Catalyst",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.094Z",
+  "lastResearched": "2026-12-25T21:21:39.034Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "No reliable current figure found; a page showing ~$1.5B was based on a stale $8.37 price and is not usable"
+      "value": 2100000000,
+      "asOf": "2026-12-23",
+      "source": "calculated: ~203.86M shares outstanding (Motley Fool, 2026-12-03) x $10.29; baseline had no usable figure"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Total post-offering share count not found; company sold 13,269,231 shares (incl. full greenshoe) at $13.00 closing 2026-11-20"
+      "value": 203860000,
+      "asOf": "2026-12-03",
+      "note": "sources disagree widely: Seeking Alpha showed 215.40M (2026-11-23) and Google Finance showed 186.03M (undated)"
     },
     "shortInterest": {
       "value": null
@@ -27,51 +29,38 @@
     "cash": {
       "value": 134700000,
       "asOf": "2026-09-30",
-      "source": "Q3 2026 10-Q"
+      "source": "Q3 2026 earnings release"
     },
     "debt": {
       "value": null
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-12"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -0.5,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -0.25,
-        "basis": "GAAP"
-      },
-      {
         "period": "Q3 2026",
         "value": -0.05,
-        "basis": "GAAP"
+        "basis": "GAAP (basic & diluted)"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "R&D expense YoY (pre-commercial biotech; revenue not meaningful)",
-      "period": "Q3 2026",
-      "pct": 66.7,
-      "note": "R&D was $7.0M in Q3 2026 vs $4.2M in Q3 2025"
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "pre-revenue clinical-stage biotech; no product revenue to report"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "FY2025 annual results were reported 2026-03-19; FY2026 annual results likely ~March 2027"
+      "note": "FY2025 annual results reported 2026-03-19; FY2026 annual results likely ~March 2027"
     }
   },
   "price": {
-    "last": 10.72,
-    "changePct": -6,
-    "asOf": "2026-12-16"
+    "last": 10.29,
+    "asOf": "2026-12-23",
+    "source": "macrotrends.net / stockinvest.us (both agree on this date's close)"
   },
   "catalysts": [
     {
@@ -101,6 +90,13 @@
       "headline": "Specific detail on insider sales tied to the Dec 2, 2026 equity-award vesting (refines the vaguer existing Dec-2 catalyst on file): CEO Angelos Stergiou sold 26,606 shares (~$510,250); CFO John Burns and Chief Development Officer Dragan Cicic sold a combined ~$717,000; three directors (Scheinberg, Varian, Van Nostrand) separately sold ~45,000 shares combined (~$338,000 of Scheinberg's cumulative Dec 3/4/10 sales) under pre-arranged 10b5-1 plans adopted May/June 2026, to cover tax withholding on vested restricted stock. CEO publicly characterized these as 'a standard, automatic withholding step under our equity plan rather than a discretionary sale.'",
       "impact": "Routine tax-withholding sales under pre-existing 10b5-1 plans, not discretionary",
       "source": "Defenseworld, Stocktwits (via WebSearch), dated 2026-12-14 through 2026-12-16"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "clinical trial data",
+      "headline": "SELLAS announced positive preliminary Phase 2 Group 4 data for SLS009 (tambiciclib) + azacitidine/venetoclax in newly diagnosed TP53-mutated AML: overall response rate 89% (8/9 evaluable) and CR+CRi 67% (6/9), vs 40% ORR/40% CR+CRi (4/10) for aza/ven alone; broader Group 4 (N=39) showed 75% ORR combo vs 63% ORR control",
+      "impact": "Stock fell on the news — reported declines range from -11% (to ~$14.69) to -19.6% (to ~$11.38) across different same-day reports, which disagree; shares continued drifting lower through the following week to $10.29 by 2026-12-23. Data will be presented at ASH 2026 (Abstract 5155); TP53 subgroup is small (9 vs 10 patients)",
+      "source": "https://www.rttnews.com/3723120/sellas-life-sciences-sls-reports-89-response-rate-with-sls009-combination-in-tp53-mutated-aml.aspx"
     },
     {
       "date": "2026-12-14",
@@ -148,6 +144,13 @@
       "headline": "CORRECTED/VERIFIED: SELLAS will present Phase 2 data on SLS009 (tambiciclib) in combination with azacitidine and venetoclax, in relapsed/refractory AML patients who previously failed venetoclax-based therapy, at the 68th American Society of Hematology (ASH) Annual Meeting, New Orleans, 2026-12-12 through 2026-12-15.",
       "impact": "Clarifies the prior pass's truncated catalyst note -- this is a different drug program (SLS009/tambiciclib) from the Phase 3 GPS trial above. Underlying Phase 2 data (per the 2026-11-04 announcement): overall response rate 34% across all doses (n=59); 54% ORR / 5.8-month median OS in the monocytic AML subgroup; 57% ORR / 8.8-month median OS in the TP53-mutated AML subgroup.",
       "source": "https://ir.sellaslifesciences.com/news/News-Details/2026/SELLAS-Life-Sciences-to-Present-Positive-Phase-2-Data-Demonstrating-Encouraging-Response-and-Survival-Outcomes-with-SLS009-Combination-in-High-Risk-AML-at-ASH-2026/default.aspx"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "investor conference (scheduled)",
+      "headline": "SELLAS announced it will present at the 45th Annual J.P. Morgan Healthcare Conference on 2027-01-13; CEO Angelos Stergiou to cover the galinpepimut-S (GPS) regulatory path and 2027 milestones",
+      "impact": "Confirms/updates the baseline's forward-looking item; company says it aims to file for U.S. approval of GPS in H1 2027, with possible U.S. launch late 2027/early 2028",
+      "source": "https://finviz.com/news/430662/sellas-life-sciences-to-present-at-the-45th-annual-jp-morgan-healthcare-conference"
     },
     {
       "date": "2026-12-02",
@@ -433,14 +436,40 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price on ~Dec 16, 2026",
-      "detail": "$10.72 close, -6% on the day, -39% from Dec 9 (one source) vs $10.53 close, -7.47% (another)"
-    }
+    "Same-day (2026-12-15) stock reaction to the SLS009 data reported inconsistently: one source says -11% to $14.69, another -19.6% to $11.38 — recorded verbatim rather than reconciled",
+    "Shares outstanding: 186.03M vs 203.86M vs 215.40M",
+    "Market cap: no reliable current figure in baseline; this pass's figure is a calculation only"
   ],
   "pendingFilings": [],
-  "notes": "Two distinct drug candidates: GPS/galinpepimut-S (AML vaccine, Phase 3 REGAL - positive Nov 17) and tambiciclib/SLS009 (CDK9 inhibitor, separate Phase 2 program - disappointing preliminary data triggered the mid-Dec selloff). Do not conflate the two.",
+  "notes": "The 2027-01-13 JPM conference item in the baseline is confirmed as scheduled (company press release 2026-12-07) but has NOT yet occurred. The more significant actual event since baseline is the 2026-12-14 SLS009 Group 4 AML data release, which triggered a sharp, still-declining share-price move into the 2026-12-24 pass (stock down from ~$16.56 on 2026-12-11 to $10.29 on 2026-12-23). Three directors disclosed plans to sell ~45,000 shares to cover taxes on stock awards vesting around 2026-12-02 (routine, not a formal catalyst).",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -999,10 +1028,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
     "quiet": true,
     "changes": [],
-    "tradingDay": true
+    "tradingDay": false
   }
 }

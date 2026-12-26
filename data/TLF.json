@@ -8,7 +8,7 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover on a reported Q3 2026 turnaround to profitability",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.797Z",
+  "lastResearched": "2026-12-25T21:21:39.086Z",
   "fundamentals": {
     "nextEarnings": {
       "date": "2027-02-22",
@@ -16,44 +16,38 @@
     },
     "marketCap": {
       "value": 17860000,
-      "asOf": "2026-12-04"
+      "asOf": "2026-12-04",
+      "source": "Carried from prior pass; no cleaner later figure found. Later-dated (~Oct 23 2026) aggregator snapshots show ~$19.09M market cap on ~8.19M shares, broadly consistent"
     },
     "sharesOutstanding": {
-      "value": 8072875,
-      "asOf": "2026-02-19",
-      "source": "FY2025 10-K cover page"
+      "value": 8190000,
+      "asOf": "2026-10-23",
+      "source": "Fox Business; other sources show 8.14M-8.54M"
     },
     "shortInterest": {
-      "value": null,
-      "note": "conflicting basis: 10,796 shares short (~0.13% of shares outstanding) vs ~2.1% of float with ~1.0 days to cover"
+      "value": 0.13,
+      "asOf": "undated (stockanalysis.com snapshot)",
+      "note": "~10,796 shares short, 0.13% of shares outstanding; exact as-of date not confirmed"
     },
     "cash": {
       "value": 5700000,
       "asOf": "2026-09-30",
-      "note": "down from $16.1M at 2025-12-31 (driven by a $6.0M Q1 special dividend, inventory purchases, new POS system, store capex)"
+      "source": "Company 8-K Q3 2026 earnings exhibit (SEC EDGAR)"
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "Investing.com shows a negative TTM EPS of -$0.205 (making trailing P/E null per rule); FY2025 full-year GAAP EPS was positive at $1.10 (boosted by a one-time $16.2M gain on headquarters sale) and Q3 2026 was positive ($0.06)",
-      "asOf": "undated"
+      "note": "Conflicting trailing-earnings data across sources — cannot establish a reliable trailing P/E",
+      "asOf": "2026-10/12 (mixed)"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 0.04,
-        "basis": "GAAP",
-        "note": "company press release figure; a separate source reported $0.09 for the same period"
-      },
-      {
-        "period": "FY2025",
-        "value": 1.1,
-        "basis": "GAAP",
-        "note": "includes a one-time $16.2M gain on sale of headquarters; underlying operations posted an operating loss of $1.0M"
-      },
-      {
         "period": "Q3 2026",
         "value": 0.06,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2025",
+        "value": -0.17,
         "basis": "GAAP"
       }
     ],
@@ -114,6 +108,13 @@
     {
       "date": "2026-11-10",
       "type": "earnings",
+      "headline": "Q3 2026 results: revenue $18.5M (+7.3% YoY from $17.3M); net income $0.5M vs net loss $1.4M in Q3 2025; GAAP EPS $0.06 vs -$0.17; gross margin 62.4% vs 58.9%; operating income $0.6M; adjusted EBITDA $0.9M; cash fell to $5.7M at 9/30/2026 from $16.1M at FY2025 year-end (driven by ~$6.0M Q1 dividends, higher inventory purchases, a new POS system, and store investments); store count expanded to 102 locations",
+      "impact": "Return to profitability after a prior-year quarterly loss",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000909724/000114036126043052/ef20085096_ex99-1.htm"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
       "headline": "Q3 2026 results: revenue $18.5M (+7.3% YoY, U.S. sales +8.6%); net income $0.5M / EPS $0.06, vs. a prior-year quarter most sources describe as a $1.4M net loss / -$0.17 EPS; gross margin rose to 62.4% from 58.9%; 102 stores operated, including a new Charleston, SC store opened in the quarter",
       "impact": "return to profitability after prior-year loss; shares reported up as much as 14.9% on the news in one source",
       "source": "https://finviz.com/news/420964/tandy-leather-factory-shares-rise-149-as-q3-revenue-grows-73-and-company-returns-to-profit"
@@ -161,25 +162,38 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "Q3 2025 (prior-year) comparison figures",
-      "detail": "Most coverage states a $1.4 million net loss (-$0.17/sh) for Q3 2025; a separate article describes the prior-year period as break-even; another earnings table lists prior-year actual EPS as -$0.07. Not reconciled."
-    },
-    {
-      "field": "FY2024 EPS",
-      "detail": "One source reported FY2024 EPS of $0.09; the company's own press release reportedly states $0.04"
-    },
-    {
-      "field": "price",
-      "detail": "$2.18 (12/4) vs $2.27 (10/23) vs $2.36 (mid-2026)"
-    },
-    {
-      "field": "trailing EPS/P/E",
-      "detail": "Investing.com's TTM EPS of -$0.205 conflicts with FY2025's reported +$1.10 GAAP EPS and Q3 2026's positive $0.06 EPS - likely reflects different trailing windows and the one-time nature of the FY2025 gain"
-    }
+    "Baseline flagged 'conflicting trade-press Q3 figures' — this appears RESOLVED for core financials: revenue, EPS and margins consistent across company's own 8-K exhibit and independent trade-press coverage. The only remaining inconsistency is how the stock's post-earnings move is framed (14.9% premarket pop vs 6.6% cumulative gain over the following month — different measurement windows, not a conflict on financials)",
+    "Shares outstanding reported inconsistently: 8,143,569 to 8.51M across sources",
+    "Trailing P/E conflicting: one Yahoo snapshot (Sept 2026) showed 2.18x; Investing.com showed 101.4x (TTM); Fox Business showed EPS -$0.20 with P/E 'N/A' — likely different TTM windows spanning the Q3 return to profitability"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -439,24 +453,12 @@
       "from": "daily"
     }
   ],
-  "notes": "Operating company (leather craft retailer), not an ETF/warrant/unit. No reverse split found - share count stable (~8.07M-8.51M) across 2025-2026 filings.",
+  "notes": "Core Q3 2026 print is now well-established and consistent; treat prior 'conflicting figures' flag as resolved for revenue/EPS/margins. No new catalyst found after the Q3 report through 2026-12-24.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

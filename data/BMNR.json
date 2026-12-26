@@ -1,31 +1,32 @@
 {
   "ticker": "BMNR",
   "name": "BitMine Immersion Technologies, Inc.",
-  "sector": "Financials",
+  "sector": "Financial Services / Digital Asset Treasury",
   "theme": "Crypto Treasury & Miners",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.085Z",
+  "lastResearched": "2026-12-25T21:21:39.045Z",
   "fundamentals": {
     "marketCap": {
-      "value": 8700000000,
-      "asOf": "2026-11-27",
-      "note": "stale relative to Dec. price moves given this stock's volatility"
+      "value": 7820000000,
+      "asOf": "2026-12-22",
+      "source": "Kalkine (consistent with ~626M shares outstanding)"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 626450000,
-      "asOf": "2026-11-27",
-      "note": "conflicts significantly with other dated filings"
+      "value": 626451021,
+      "asOf": "undated",
+      "source": "Fidelity"
     },
     "shortInterest": {
-      "value": null,
-      "note": "~7.08% of float per one undated snapshot (27.12M shares short); conflicts with a mid-2026 figure of 49.1M shares short / 8.16%"
+      "value": 7.08,
+      "asOf": "undated ('latest reporting period')",
+      "source": "Benzinga — 27.12M shares short, 7.08% of publicly available float"
     },
     "cash": {
       "value": 211000000,
@@ -33,12 +34,14 @@
       "note": "cash & marketable securities portion of total $9.8B crypto+cash holdings"
     },
     "debt": {
-      "value": null
+      "value": 1300000,
+      "asOf": "undated (most recent quarter)",
+      "source": "Motley Fool"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "EPS/earnings figures not located; company's results are dominated by mark-to-market ETH treasury gains/losses"
+      "note": "Not meaningful — GAAP earnings dominated by unrealized ETH/BTC mark-to-market swings; no reliable P/E found"
     },
     "eps": [],
     "revenue": [
@@ -49,21 +52,22 @@
       }
     ],
     "growth": {
-      "metric": "ETH treasury holdings growth",
-      "period": "~2026-08-10 to 2026-12-21",
-      "pct": 5.3,
-      "note": "Holdings grew from ~5.81M ETH (8/10) to 6.116M ETH (12/21), equal to ~5% of total ETH supply"
+      "metric": "total crypto + cash/marketable-securities holdings",
+      "period": "2026-12-07 to 2026-12-21",
+      "pct": 3.16,
+      "note": "Holdings rose from $9.5B (2026-12-07, ~6.10M ETH) to $9.8B (2026-12-21, 6.116M ETH, ~5% of total ETH supply, plus $211M cash/marketable securities)"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-01-12",
       "confirmed": false,
-      "note": "fiscal year ends Aug. 31; sources disagree on next report date"
+      "note": "Unusual Whales/TradersUnion estimate; fiscal year ends Aug 31, fiscal Q1 2027 covers Sep-Nov 2026"
     }
   },
   "price": {
-    "last": 12.67,
-    "changePct": null,
-    "asOf": "2026-12-18"
+    "last": 12.49,
+    "changePct": -1.89,
+    "asOf": "2026-12-22",
+    "source": "Kalkine"
   },
   "catalysts": [
     {
@@ -237,18 +241,39 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "shares outstanding",
-      "detail": "537,628,819 (2/28 10-Q cover) vs ~603,226,000 (5/31) vs 603,230,000 (7/15 settlement) vs 626,450,000 (11/27)"
-    },
-    {
-      "field": "stock price mid-to-late Dec 2026",
-      "detail": "$12.69, prev close $13.17 (12/4) vs $12.67, after-hours $13.10 +3.39% (12/18/19) vs $11.19 -5.49% (undated)"
-    }
+    "Shares outstanding: 626.45M (Fidelity/Motley Fool) vs 569.58M (Simply Wall St) vs 493.91M (Twelve Data) vs 455.36M (Equibles) — not reconciled.",
+    "Cash: $545.11M (Motley Fool) vs $340.29M (DeFiLlama) — not reconciled.",
+    "Short interest: 7.08%/27.12M shares (Benzinga) vs 27.42M shares (Twelve Data) vs a stale 20.96M shares as of 2026-03-13 (Equibles)."
   ],
   "pendingFilings": [],
-  "notes": "BMNR is an operating company (an Ethereum accumulation/staking strategy, having pivoted from Bitcoin mining) - fundamentals apply, but reported financials are dominated by ETH mark-to-market and rapid ATM-funded share issuance, which makes share count and market cap figures stale within days.",
+  "notes": "No new dated catalyst found after baseline (2026-12-21, ETH holdings reaching 6.116M tokens/$9.8B total) through 2026-12-24; an 8-K filed 2026-12-21 (same date) had contents not available in search. Russell 1000 inclusion is NOT new — effective June 2026, a 'Dec 9' mention appears to be a stale recap.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -729,10 +754,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
     "quiet": true,
     "changes": [],
-    "tradingDay": true
+    "tradingDay": false
   }
 }

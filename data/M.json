@@ -1,45 +1,41 @@
 {
   "ticker": "M",
   "name": "Macy's, Inc.",
-  "sector": "Consumer Discretionary",
+  "sector": "Consumer Discretionary / Retail",
   "theme": "Consumer Apparel & Retail",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "down ~13.4% on a sales/guidance miss amid tariff pressure",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.769Z",
+  "lastResearched": "2026-12-25T21:21:39.068Z",
   "fundamentals": {
     "marketCap": {
       "value": 5400000000,
       "asOf": "2026-12-03",
-      "source": "Trefis"
+      "source": "Trefis (baseline; no newer figure found)"
     },
     "sharesOutstanding": {
-      "value": 263040000,
-      "asOf": "recent",
-      "source": "GuruFocus"
+      "value": 261180000,
+      "asOf": "2026-11-06",
+      "source": "Fox Business quote page"
     },
     "pe": {
-      "trailing": null,
-      "forward": null,
-      "note": "trailing GAAP EPS is positive (FY2024 $2.07) but no sourced trailing/forward multiple found"
+      "trailing": 9.39,
+      "forward": 6.1,
+      "note": "Fox Business (Nov 6) gives trailing PE 9.39/EPS $2.83; stockanalysis.com (undated) gives trailing PE 409.25 and forward PE 6.10 — large trailing-PE discrepancy likely ttm vs adjusted EPS basis",
+      "asOf": "2026-11-06"
     },
     "eps": [
       {
-        "period": "FY2023",
-        "value": 0.16,
-        "basis": "GAAP"
+        "period": "TTM (as of 2026-11-06)",
+        "value": 2.83,
+        "basis": "unspecified/aggregator"
       },
       {
-        "period": "FY2024",
-        "value": 2.07,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 FY2026",
-        "value": -0.06,
-        "basis": "adjusted/non-GAAP"
+        "period": "TTM (as of 2026-09-15)",
+        "value": 2.74,
+        "basis": "unspecified/aggregator (Google Finance)"
       }
     ],
     "revenue": [
@@ -50,14 +46,15 @@
       }
     ],
     "growth": {
-      "metric": "comparable sales growth",
-      "period": "Q3 FY2026",
-      "pct": 1,
-      "note": "sixth consecutive quarter of comp sales growth; total net sales down 0.3% YoY even as comps rose"
+      "metric": "net sales YoY",
+      "period": "Q3 FY2026 (reported 2026-12-02)",
+      "pct": -0.3,
+      "note": "total revenue (incl. other revenue) +0.3%; comparable sales +1.0% (6th straight quarterly comp gain)"
     },
     "nextEarnings": {
       "date": "2027-03-18",
-      "confirmed": false
+      "confirmed": false,
+      "note": "unconfirmed; inferred from prior-year pattern (FY2025 Q4 report was held 2026-03-18); no FY2026 Q4 date announcement found"
     },
     "debt": {
       "value": null,
@@ -164,17 +161,37 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "sharesOutstanding",
-      "detail": "263.04M per GuruFocus vs 261.18M per massive.com vs 276.41M per StockAnalysis.com"
-    },
-    {
-      "field": "price",
-      "detail": "$20.94 on Dec 3 2026 vs $20.38 close Dec 4 2026 vs $19.54 through Dec 6 2026"
-    }
+    "Trailing P/E: Fox Business (2026-11-06) 9.39 (EPS $2.83) vs Google Finance (2026-09-15) 8.06 (EPS $2.74) vs stockanalysis.com (undated) 409.25 — not reconciled",
+    "Shares outstanding: Fox Business 261.18M vs stockanalysis.com 276.41M",
+    "Market cap: Fox Business implies ~$6.71B (2026-11-06) vs Google Finance ~$5.77B (2026-09-15) vs baseline Trefis $5.4B (2026-12-03) — none confirmed as of 2026-12-23/24"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -369,25 +386,12 @@
       "from": "daily"
     }
   ],
-  "notes": "Fiscal year convention: 'fiscal 2026' covers Feb 2026-Jan 2027; Q4/full-year results typically reported mid-March.",
+  "notes": "No M-specific catalyst dated after the baseline's 2026-12-15 dividend-record catalyst was found through 2026-12-24. The Dec 2, 2026 Q3 FY2026 earnings/guidance event (stock fell ~13-15% intraday on a cautious Q4 outlook despite a Q3 beat and third straight full-year guidance raise) pre-dates the baseline catalyst. Could not obtain a reliable live price/market cap as of 2026-12-23/24; all figures via WebSearch snippets only.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

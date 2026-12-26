@@ -1,19 +1,19 @@
 {
   "ticker": "SMMT",
   "name": "Summit Therapeutics Inc.",
-  "sector": "Healthcare",
+  "sector": "Biotechnology (Clinical-stage oncology)",
   "theme": "Biotech Catalyst",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.795Z",
+  "lastResearched": "2026-12-25T21:21:39.083Z",
   "fundamentals": {
     "marketCap": {
-      "value": 19160000000,
-      "asOf": "2026-12-11",
-      "note": "calculated: ~799.76M shares outstanding x $23.96 close"
+      "value": 18760000000,
+      "asOf": "2026-12-18",
+      "source": "calculated: ~799.76M shares outstanding (per baseline) x $23.45; baseline was $19.16B as of 2026-12-11 at $23.96"
     },
     "float": {
       "value": 154300000,
@@ -33,7 +33,7 @@
     "cash": {
       "value": 629800000,
       "asOf": "2026-09-30",
-      "note": "cash, cash equivalents and short-term investments, down from $690.7M at 6/30/26"
+      "source": "Summit Q3 2026 earnings release; down from $690.7M at 2026-06-30. Does not yet reflect AstraZeneca's $2.0B investment, which closed 2026-10-05"
     },
     "debt": {
       "value": 19980000,
@@ -41,32 +41,30 @@
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative earnings (pre-revenue biotech)",
-      "asOf": "2026-12-11"
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "FY2024",
+        "period": "Q3 2025",
         "value": -0.31,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -1.44,
         "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": -0.26,
         "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.2,
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "shares outstanding growth YoY (pre-revenue biotech; $0 product revenue in 2025 and Q3 2026)",
-      "period": "Q3 2026 vs Q3 2025",
-      "pct": 5.3
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "no commercial product revenue; Summit is a pre-revenue clinical-stage company"
     },
     "nextEarnings": {
       "date": "2027-02-23",
@@ -74,9 +72,10 @@
     }
   },
   "price": {
-    "last": 23.96,
-    "changePct": -3.27,
-    "asOf": "2026-12-11"
+    "last": 23.45,
+    "changePct": 0,
+    "asOf": "2026-12-18",
+    "source": "quantisnow.com; Morningstar separately showed $23.44 for 2026-12-17"
   },
   "catalysts": [
     {
@@ -327,14 +326,35 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "~$16.80 / $13.10B cap vs $11.987B cap vs $24.77 (12/10) and $25.14/$19.50B elsewhere; used most recently dated clean data point ($23.96, 12/11)"
-    }
+    "Price for mid/late December 2026 varies: $22.60 (2026-12-15) vs $23.00 (2026-12-14) vs $23.44 (2026-12-17) vs $23.45 (2026-12-18) — sequence directionally consistent but exact figures disagree across providers"
   ],
   "pendingFilings": [],
-  "notes": "Operating biotech, pre-revenue (no approved product revenue), not an ETF/warrant/unit. No reverse split found.",
+  "notes": "No new dated catalyst identified after the baseline's 2026-12-01 Citi Global Healthcare Conference commentary. A reported ~8% stock decline around 2026-12-07 could not be tied to any specific confirmed news event. For context (clearly predates the Dec 1 baseline window, NOT a new catalyst): earlier Phase 3 HARMONi-3 squamous-cohort topline data drove a large one-day rally reported variously as +64% to +92%; exact date could not be pinned down. FDA rejected Summit's BLA for ivonescimab in EGFR-mutated NSCLC on 2026-11-15 (pre-dates this window). Shares outstanding, float, short interest and debt not independently re-verified.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -782,23 +802,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "6 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

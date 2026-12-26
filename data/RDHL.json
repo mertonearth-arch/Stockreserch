@@ -1,19 +1,19 @@
 {
   "ticker": "RDHL",
   "name": "RedHill Biopharma Ltd.",
-  "sector": "Healthcare",
+  "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "rose ~25-31% on termination of equity-based financing facilities and an improved cash position",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.751Z",
+  "lastResearched": "2026-12-25T21:21:39.080Z",
   "fundamentals": {
     "cash": {
       "value": 10300000,
       "asOf": "2026-11-30",
-      "note": "preliminary cash figure; remaining equity financing facilities expected to terminate by 2026-12-17"
+      "source": "RedHill Biopharma press release, preliminary unaudited figure"
     },
     "marketCap": {
       "value": 4000000,
@@ -36,8 +36,7 @@
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-12-11"
+      "note": "negative earnings"
     },
     "eps": [],
     "revenue": [
@@ -53,19 +52,20 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "H1 2026",
-      "pct": -100
+      "pct": null,
+      "note": "RedHill acquired global/US commercialization rights to Ferring's Rebyota and Clenpiq in September 2026 (combined ~$37.5M in 2025 U.S. net sales under prior owner Ferring); a RedHill-reported quarterly revenue figure reflecting the newly acquired business was not found, so no YoY figure can be given yet"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "one aggregator lists an estimated ~2027-04-28 date (unconfirmed); company's reporting calendar has been irregular"
+      "note": "One aggregator lists an estimated ~2027-04-28 date (unconfirmed); unchanged from baseline"
     }
   },
   "price": {
-    "last": 0.4542,
-    "changePct": null,
-    "asOf": "2026-12-11"
+    "last": 0.4395,
+    "asOf": "2026-12-10",
+    "source": "Fox Business",
+    "note": "a separate, undated snippet references shares 'up 25.89%, trading at $0.5990'"
   },
   "catalysts": [
     {
@@ -112,13 +112,34 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "price $0.4542 / mcap ~$4.0M (12/11) vs price $0.4510 / mcap $3.55M (12/1) vs mcap ~$4.2M (12/4)"
-    }
+    "Shares outstanding: sources disagree sharply — ~3.33M, 1.77M, 6.08M, 5.19M, 8.89M, 2.29M, and an evidently erroneous ~50.9 billion. Not resolved; market cap omitted as a result",
+    "Price: Fox Business shows $0.4395 (2026-12-10) vs an undated snippet citing shares 'up 25.89%, trading at $0.5990'"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -154,26 +175,12 @@
       "from": "daily"
     }
   ],
-  "notes": "No reliable per-share EPS figures found (ADS:ordinary-share conversion and heavy dilution make this unusually hard to pin down). Treat all share-count and market-cap figures with caution.",
+  "notes": "No new dated catalyst found after the 2026-12-18 baseline (termination of all remaining equity-based financing facilities) through 2026-12-24. Underlying detail: RedHill issued termination notices for its Yorkville SEPA (effective ~2026-12-10) and its H.C. Wainwright ATM (effective ~2026-12-17), alongside a preliminary unaudited cash position of ~$10.3M as of 2026-11-30 — appears to be the same event cluster as baseline's 2026-12-18 entry, not distinct.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "5 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

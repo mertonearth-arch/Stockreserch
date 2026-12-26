@@ -1,14 +1,14 @@
 {
   "ticker": "SANM",
   "name": "Sanmina Corporation",
-  "sector": "Technology",
+  "sector": "Electronics Manufacturing Services",
   "theme": "Electronics Manufacturing & AI Infrastructure",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "up ~18.8% premarket after Q4 FY2026 beat and FY2027 guidance raise",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.094Z",
+  "lastResearched": "2026-12-25T21:21:39.083Z",
   "fundamentals": {
     "revenue": [
       {
@@ -24,13 +24,14 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q4 FY2026 (qtr ended 2026-10-03)",
-      "pct": 84
+      "period": "Q4 FY2026",
+      "pct": 79,
+      "note": "Q4 FY2026 revenue $3.86B; FY2026 full-year revenue $14.53B. FY2027 guidance: revenue $17.5B-$19.5B, non-GAAP diluted EPS $15.50-$17.50"
     },
     "marketCap": {
-      "value": 9640000000,
-      "asOf": "2026-12-16",
-      "note": "calculated: ~54.60M shares outstanding x $176.55 close"
+      "value": 9660000000,
+      "asOf": "2026-12-22",
+      "source": "calculated: ~54.60M shares outstanding (per baseline) x $176.96"
     },
     "float": {
       "value": 52730000,
@@ -47,48 +48,38 @@
     },
     "cash": {
       "value": 1680000000,
-      "asOf": "2026-11-10",
-      "note": "secondary source, low confidence"
+      "asOf": "2026-10-03",
+      "source": "Sanmina FY2026 Q4 earnings release"
     },
     "debt": {
-      "value": 2090000000,
-      "asOf": "2026-11-10",
-      "note": "secondary source, low confidence"
+      "value": 172000000,
+      "asOf": "2026-10-03",
+      "note": "short-term debt incl. current portion of long-term debt only; total/long-term debt figure not located"
     },
     "pe": {
-      "trailing": 25.8,
-      "forward": null,
-      "note": "computed from FY2026 GAAP diluted EPS ($6.85) and $176.55 price; other sites show divergent trailing P/Es (59.32, 20.3x, 34.6x) likely from stale price/EPS pairings",
-      "asOf": "2026-12-16"
+      "trailing": 25.84,
+      "forward": 10.73,
+      "asOf": "2026-12-22",
+      "note": "trailing calculated from GAAP FY2026 diluted EPS $6.85 at $176.96; forward calculated off company's own FY2027 non-GAAP EPS guidance midpoint ($16.50 of $15.50-$17.50). Non-GAAP-basis trailing P/E would be ~13.3x on FY2026 non-GAAP EPS of $13.28"
     },
     "eps": [
       {
-        "period": "FY2025",
-        "value": 4.46,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": 6.04,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "FY2026",
+        "period": "FY2026 (full year)",
         "value": 6.85,
         "basis": "GAAP"
       },
       {
-        "period": "FY2026",
+        "period": "FY2026 (full year)",
         "value": 13.28,
         "basis": "non-GAAP"
       },
       {
-        "period": "Q4 2026",
+        "period": "Q4 FY2026 (qtr ended 2026-10-03)",
         "value": 2.14,
         "basis": "GAAP"
       },
       {
-        "period": "Q4 2026",
+        "period": "Q4 FY2026 (qtr ended 2026-10-03)",
         "value": 4.43,
         "basis": "non-GAAP"
       }
@@ -99,9 +90,10 @@
     }
   },
   "price": {
-    "last": 176.55,
-    "changePct": 9.89,
-    "asOf": "2026-12-16"
+    "last": 176.96,
+    "changePct": -3.34,
+    "asOf": "2026-12-22",
+    "source": "gurufocus.com (GF Value article), close 4:00pm EST"
   },
   "catalysts": [
     {
@@ -182,21 +174,36 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$159.02 (12/11 close) vs $176.55 (12/16 close, +9.89%) vs ~$182.37 (12/17 intraday, +5.68%)"
-    },
-    {
-      "field": "marketCap",
-      "detail": "$13.50B vs $6.84B (undated, likely stale) vs implied ~$8B (Feb 2026); none reconciles cleanly with calculated $9.64B at the Dec 16 price"
-    },
-    {
-      "field": "52-week range",
-      "detail": "roughly $87.70-$288.68 reflects large genuine price swings tied to AI-infrastructure re-rating (ZT Systems integration), not a reverse split - none found"
-    }
+    "Price for 2026-12-16: baseline/kalkine.com cites a close of $176.55 (+9.89%); a separate aggregator shows $172.57 for the same date, implying a prior close of $160.66 — don't reconcile exactly",
+    "No source found explaining the 2026-12-16 +9.89% (or +7.06% on 2026-12-17) price moves; a WSJ report (2026-12-04) that OpenAI was running ~20% below its internal Q4 revenue target hit AI-supply-chain names broadly that week, but no source directly ties Sanmina's move to that report"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -536,12 +543,12 @@
       "from": "daily"
     }
   ],
-  "notes": "Operating company (contract electronics manufacturer), not an ETF/warrant/unit.",
+  "notes": "No new company-specific dated catalyst identified since the baseline's 2026-12-16 unexplained price spike. Shares round-tripped within the month: ~$160.66 -> $176.55/$172.57 (Dec 16) -> $184.76 (Dec 17) -> $183.08 (Dec 21) -> $176.96 (Dec 22), with no confirmed driver for the swings found. Next earnings 2027-02-01 is a market-data estimate, not company-confirmed.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
     "quiet": true,
     "changes": [],
-    "tradingDay": true
+    "tradingDay": false
   }
 }

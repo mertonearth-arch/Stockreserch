@@ -1,27 +1,26 @@
 {
   "ticker": "FICO",
   "name": "Fair Isaac Corporation",
-  "sector": "Technology / Analytics Software",
+  "sector": "Financial Services/Software",
   "theme": "Fintech & Consumer Credit",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.763Z",
+  "lastResearched": "2026-12-25T21:21:39.055Z",
   "fundamentals": {
     "marketCap": {
-      "value": 13750000000,
-      "asOf": "2026-12-09",
-      "note": "conflicts: mid-2026 figures of $24.99B-$27.96B before the price decline"
+      "value": 13130000000,
+      "asOf": "2026-12-22",
+      "source": "247wallst.com"
     },
     "float": {
       "value": null
     },
     "sharesOutstanding": {
-      "value": 21597000,
-      "asOf": "2026-06-30",
-      "source": "FICO 10-Q equity statement (down from 24,392,000 at 2024-09-30 due to large buyback/ASR program)"
+      "value": null,
+      "note": "conflicting figures: ~21.4M implied by Macroaxis/Trefis (Dec 11) vs 28.39M per Financial Content (Dec 15) vs 23.628M per companiesmarketcap.com (Jul 2026) — not reconciled, left null"
     },
     "shortInterest": {
       "value": null
@@ -37,31 +36,36 @@
       "note": "up from $2.66B at 2025-09-30 after a new term loan funded a $1.5B accelerated share repurchase"
     },
     "pe": {
-      "trailing": 17.71,
+      "trailing": null,
       "forward": null,
-      "note": "Trailing P/E dropped sharply with the share-price decline; mid-2026 readings (33.50 trailing) predate the crash and FY2027 guidance withdrawal",
-      "asOf": "2026-12-09"
+      "note": "EPS figures conflict across sources; declined to compute a potentially wrong multiple",
+      "asOf": "2026-12-22"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 20.45,
-        "basis": "GAAP diluted"
+        "period": "Q4 FY2025",
+        "value": 6.42,
+        "basis": "GAAP"
       },
       {
-        "period": "FY2025",
-        "value": 26.54,
-        "basis": "GAAP diluted"
+        "period": "Q4 FY2025",
+        "value": 7.74,
+        "basis": "non-GAAP"
       },
       {
         "period": "Q4 FY2026",
         "value": 8.12,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
       },
       {
         "period": "Q4 FY2026",
         "value": 11.1,
-        "basis": "non-GAAP diluted"
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "FY2026 (full year)",
+        "value": 42.99,
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
@@ -74,11 +78,12 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q4 FY2026",
-      "pct": 27.4
+      "pct": 27
     },
     "nextEarnings": {
       "date": "2027-01-27",
-      "confirmed": false
+      "confirmed": false,
+      "note": "matches prior pass estimate; no company confirmation found"
     },
     "guidanceFY2026": {
       "epsNonGAAP": 38.17,
@@ -87,11 +92,40 @@
     }
   },
   "price": {
-    "last": 643.17,
-    "changePct": null,
-    "asOf": "2026-12-09"
+    "last": 614.04,
+    "changePct": -3.02,
+    "asOf": "2026-12-22",
+    "source": "247wallst.com"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "other",
+      "headline": "247wallst: FICO shares closed at $614.04 (-3.02%), market cap ~$13.13B; stock described as having 'a worse year than it had in 2008' (down roughly two-thirds YTD vs S&P 500 +~4%)",
+      "impact": "continued severe underperformance; no single company-specific trigger identified",
+      "source": "https://247wallst.com/investing/2026/12/22/ouch-fico-stock-is-having-a-worse-year-than-it-had-in-2008/"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "regulatory",
+      "headline": "Fannie Mae issued Lender Letter LL-2026-11 updating credit-score/credit-reporting requirements for servicers, part of continued GSE/FHA expansion of VantageScore 4.0 as a FICO alternative",
+      "impact": "negative — erodes FICO's mortgage-scoring exclusivity",
+      "source": "https://singlefamily.fanniemae.com/media/document/pdf/lender-letter-ll-2026-11-updates-credit-reporting-requirements"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "other",
+      "headline": "Vouched's 'Know Your Agent' fraud-detection tools made available via FICO Marketplace",
+      "impact": "minor product/partnership news",
+      "source": "https://simplywall.st/stocks/us/software/nyse-fico/fair-isaac/news/fair-isaac-fico-valuation-check-after-strong-q4-earnings-bea"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "other",
+      "headline": "The Mortgage Collaborative publicly asked FICO to delay the Jan 1, 2027 effective date of its new mortgage credit-score pricing transition, citing bureau/lender tech readiness",
+      "impact": "negative — pricing/regulatory friction in core mortgage-scoring business",
+      "source": "https://nationalmortgageprofessional.com/news/lenders-urge-fico-delay-january-credit-score-pricing"
+    },
     {
       "date": "2026-11-20",
       "type": "other",
@@ -274,18 +308,39 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$643.17 (12/9) vs ~$610 (12/15) vs $677.75 (11/18); 52-week range $586.05-$1,858.91"
-    },
-    {
-      "field": "pe trailing",
-      "detail": "17.71 (Dec 2026, post-decline) vs 33.50-38.21 (mid-2026, pre-decline) - reflects the stock's sharp fall amid mortgage-pricing/regulatory headwinds"
-    }
+    "Price: 247wallst $614.04 close (2026-12-22) vs Google Finance $609.96 as of 2026-12-15 vs Kalkine $843.20 on 2026-12-16 — the $843.20 figure looks anomalous (~37% above other same-week quotes), no corporate action found to explain it",
+    "Shares outstanding: ~21.4M (Dec 11) vs 28.39M (Financial Content, Dec 15) vs 23.628M (Jul 2026)",
+    "Q4 FY2026 EPS: company release (GAAP $8.12/non-GAAP $11.10) vs a Zacks headline referencing EPS of $9.61 against a $9.20 consensus — inconsistent with company-reported figures; full-year FY2026 GAAP EPS cited as $36.32 by one aggregator could not be reconciled"
   ],
   "pendingFilings": [],
-  "notes": "Stock down roughly 60-65% from its 2025/early-2026 highs amid Senate/regulatory scrutiny of mortgage-score pricing and rising competition from VantageScore. Took on significant new debt in 2026 to fund an accelerated buyback even as it faces margin/pricing pressure.",
+  "notes": "No FICO earnings print since Nov 4, 2026 (Q4 FY2026), which predates baseline's Nov 20 lastCatalyst. Stock remains under pressure from GSE/FHA expansion of VantageScore 4.0 and FICO's own Jan 1, 2027 mortgage-score repricing transition, which lenders are asking to delay. No new earnings, M&A, or regulatory-decision catalyst found between 2026-11-20 and 2026-12-24.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -771,24 +826,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

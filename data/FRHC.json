@@ -8,12 +8,12 @@
   "addedOn": "2026-12-04",
   "addedReason": "One of the day's largest decliners per StockTitan's 2026-12-04 live recap (-25.98% as of ~1:00pm ET) after the company said new allegations against it are 'without merit'.",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.765Z",
+  "lastResearched": "2026-12-25T21:21:39.057Z",
   "fundamentals": {
     "marketCap": {
       "value": 8390000000,
-      "asOf": "2026-12-07",
-      "note": "Calculated: 61,292,581 shares x $136.86"
+      "asOf": "2026-12-15",
+      "note": "carried forward from baseline calculation; left roughly unchanged pending a reliable current quote"
     },
     "float": {
       "value": null
@@ -43,17 +43,17 @@
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 6.33,
+        "period": "Q1 FY2027 (qtr ended Jun 30 2026)",
+        "value": 0.52,
         "basis": "GAAP diluted"
       },
       {
-        "period": "FY2025",
-        "value": 1.4,
+        "period": "Q1 FY2026",
+        "value": 0.61,
         "basis": "GAAP diluted"
       },
       {
-        "period": "Q2 FY2027",
+        "period": "Q2 FY2027 (qtr ended Sep 30 2026)",
         "value": 0.76,
         "basis": "GAAP diluted"
       }
@@ -67,20 +67,29 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q2 FY2027",
+      "period": "Q2 FY2027 (qtr ended Sep 30 2026)",
       "pct": 81
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Q2 FY2027 results already reported ~2026-11-16; next report (Q3 FY2027) date not found"
     }
   },
   "price": {
-    "last": 136.86,
-    "changePct": 4.47,
-    "asOf": "2026-12-07"
+    "last": 131.88,
+    "changePct": null,
+    "asOf": "2026-12-15",
+    "source": "Benzinga (page date stamp ambiguous, treated as 2026-12-15)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-09",
+      "type": "other",
+      "headline": "CEO statement: Freedom Finance Europe operating as usual; no new regulatory restrictions imposed on operations as a result of the SEC lawsuit",
+      "impact": "management reassurance (matches/elaborates baseline's lastCatalyst entry)",
+      "source": "https://www.americanbanker.com/press-release/freedom-finance-europe-operates-as-usual-freedom-holding-corp-ceo-says"
+    },
     {
       "date": "2026-12-09",
       "type": "other",
@@ -93,6 +102,13 @@
       "type": "management",
       "headline": "CEO Timur Turlov issued a statement reaffirming Freedom Holding's commitment to its Nasdaq listing, addressing market speculation about a possible voluntary delisting following the SEC complaint",
       "source": "https://www.insidermonkey.com/news/press-releases/freedom-holding-corp-ceo-timur-turlov-reaffirms-commitment-to-nasdaq-listing-1875955/"
+    },
+    {
+      "date": "2026-12-08",
+      "type": "other",
+      "headline": "CEO Timur Turlov publicly reaffirmed commitment to the company's Nasdaq listing",
+      "impact": "management reassurance amid lawsuit fallout",
+      "source": "https://finviz.com/news/431486/freedom-holding-corp-ceo-timur-turlov-reaffirms-commitment-to-nasdaq-listing"
     },
     {
       "date": "2026-12-07",
@@ -109,6 +125,13 @@
     {
       "date": "2026-12-04",
       "type": "regulatory",
+      "headline": "SEC filed a civil fraud lawsuit against Freedom Holding Corp. and CEO Timur Turlov in the SDNY, alleging the company misled investors about its overseas brokerage operations, financial condition, and handling of US securities for customers; shares fell roughly 25-30% intraday, with one source estimating over $3B of market cap lost",
+      "impact": "severe negative — litigation risk",
+      "source": "https://www.morningstar.com/news/globe-newswire/9890536/freedom-holding-corp-rejects-sec-allegations-and-will-defend-its-position-in-court"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "regulatory",
       "headline": "SEC filed a civil fraud complaint against Freedom Holding Corp. and CEO Timur Turlov in SDNY (No. 26-CV-10652), alleging the firm misled investors and owes customers approximately $4 billion in undelivered US shares",
       "impact": "-25.98%",
       "source": "WebSearch synthesis of SEC/legal coverage"
@@ -118,6 +141,13 @@
       "type": "other",
       "headline": "Shares fell as much as -25.98% intraday after Freedom Holding said new allegations against it 'lack merit' and that it expects to prevail in court; the specific nature/source of the new allegations could not be independently confirmed beyond a secondary aggregator summary. Company has a history of short-seller reports (Hindenburg, 2023) and prior DOJ/SEC inquiry disclosures.",
       "source": "StockTitan (\"Stock Market Today Live, December 4, 2026\") via WebSearch aggregation"
+    },
+    {
+      "date": "2026-12",
+      "type": "legal",
+      "headline": "Law firm Wolf Popper LLP announced an investigation on behalf of Freedom Holding Corp. investors into potential securities claims (exact date within December not confirmed)",
+      "impact": "negative — signals potential follow-on shareholder litigation",
+      "source": "https://chambers.com/articles/wolf-popper-llp-announces-investigation-on-behalf-of-freedom-holding-corp-investors"
     },
     {
       "date": "2026-11-16",
@@ -134,17 +164,35 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$136.86 (12/7) vs $131.01 (12/4) vs ~$162-176 (Sept-Oct 2026) - down substantially since early fall 2026"
-    },
-    {
-      "field": "pe trailing",
-      "detail": "64.01 vs 71.87 as of Sept-Oct 2026; not recomputed for the December decline"
-    }
+    "Stock price: Dec 4 figures cluster around $131-137 (post-lawsuit crash) vs Upstox showing $178.46 on Dec 10 and Tradersunion showing $178.65 on Dec 12 vs Benzinga showing $131.88 at a 'Dec 15' close — a ~35% swing is internally inconsistent across sources; no corporate action found to explain it, flagged rather than resolved",
+    "Market cap: Benzinga $8.37B, Financialcontent $7.80B, Public.com $11.43B (Dec 10), StockAnalysis $12.07B — wide dispersion"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -276,26 +324,12 @@
       "from": "daily"
     }
   ],
-  "notes": "Fiscal year ends March 31. Nasdaq-listed Kazakhstan-based financial holding company (brokerage, banking, insurance). Subject of a 2023 Hindenburg Research short report (disputed by company), outside the ~6-month catalyst window.",
+  "notes": "Baseline's lastCatalyst (CEO statement, 2026-12-09) was the tail end of a much larger story: the SEC filed a civil fraud suit against FRHC and CEO Turlov on 2026-12-04, which the baseline did not capture explicitly. Given uncertainty in current price/market cap sources, treat all FRHC price/cap figures here as low-confidence pending a clean live quote.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

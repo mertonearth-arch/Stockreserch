@@ -1,19 +1,19 @@
 {
   "ticker": "SAIC",
   "name": "Science Applications International Corporation",
-  "sector": "Technology",
+  "sector": "Government IT / Defense Services",
   "theme": "Government IT & Defense Services",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.794Z",
+  "lastResearched": "2026-12-25T21:21:39.081Z",
   "fundamentals": {
     "marketCap": {
-      "value": 7120000000,
-      "asOf": "2026-12-07",
-      "source": "massive.com"
+      "value": 6420000000,
+      "asOf": "2026-12-22",
+      "source": "calculated: ~42.6M shares (implied from baseline $7.12B/$167.00) x $150.65; Yahoo Finance key-statistics page separately showed $5.30B market cap (undated)"
     },
     "float": {
       "value": null
@@ -36,21 +36,16 @@
       "note": "Principal amount per Q3 FY2027 10-Q summary; was $2,501M at 2026-01-30"
     },
     "pe": {
-      "trailing": 17.57,
-      "forward": 14.72,
-      "asOf": "2026-12-07",
-      "note": "other sources show trailing 16.41-16.6, reflecting different price dates"
+      "trailing": 16.34,
+      "forward": null,
+      "asOf": "2026-12-22",
+      "source": "fullratio.com, TTM GAAP EPS $9.22"
     },
     "eps": [
       {
-        "period": "FY2026",
-        "value": 7.7,
+        "period": "Q3 FY2026",
+        "value": 1.69,
         "basis": "GAAP"
-      },
-      {
-        "period": "FY2026",
-        "value": 10.75,
-        "basis": "non-GAAP (adjusted)"
       },
       {
         "period": "Q3 FY2027",
@@ -60,7 +55,12 @@
       {
         "period": "Q3 FY2027",
         "value": 3.07,
-        "basis": "non-GAAP (adjusted)"
+        "basis": "non-GAAP adjusted"
+      },
+      {
+        "period": "TTM ending Oct 2026",
+        "value": 9.22,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
@@ -78,13 +78,13 @@
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "FY2026 Q4/full-year results were reported 2026-03-16, implying similar March 2027 timing"
+      "note": "FY2026 Q4/full-year reported 2026-03-16; FY2027 Q4 likely ~March 2027. No confirmed date found"
     }
   },
   "price": {
-    "last": 167,
-    "changePct": -1.57,
-    "asOf": "2026-12-07"
+    "last": 150.65,
+    "asOf": "2026-12-22",
+    "source": "fullratio.com (TTM P/E calc page); GuruFocus showed $152.44 on 2026-12-18 and $149.03 on 2026-12-15"
   },
   "catalysts": [
     {
@@ -265,18 +265,35 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap/PE",
-      "detail": "massive.com: $167.00, $7.12B market cap, P/E 17.57 (Dec 7, 2026) vs Value Research Online: $168.65, ~$5.961B market cap, P/E 16.6 (Dec 4, 2026) - market-cap figures differ by $1.1B+ despite similar share prices, implying different share-count assumptions."
-    },
-    {
-      "field": "debt",
-      "detail": "Q3 FY2027 principal debt of $2,490M vs a separate aggregator figure of ~$2,675M (appears to include lease liabilities) for an earlier May 2026 period."
-    }
+    "Price/P/E: fullratio.com $150.65/P/E 16.34 (2026-12-22, TTM EPS $9.22) vs GuruFocus $152.44 (2026-12-18) vs GuruFocus $149.03 (2026-12-15) vs Yahoo Finance trailing P/E 14.75 (undated) vs Investing.com TTM P/E 15.83 vs Macrotrends P/E 8.53 (stale, 2026-06-18) vs Public.com P/E 11.73 (stale, 2026-03-13)",
+    "Market cap: calculated ~$6.42B vs Yahoo Finance key-statistics page $5.30B (undated)"
   ],
   "pendingFilings": [],
-  "notes": "Shares outstanding and float were not located in any search result. FY2027 guidance was raised twice in 2026, following a cut in Feb 2026 preliminary release.",
+  "notes": "No new dated catalyst found after the 2026-12-03 Q3 FY2027 earnings beat/raised guidance already captured in baseline. GuruFocus flagged unexplained swings mid-December (+12.8% on 2026-12-03 earnings day, -4.4% to $149.03 on 2026-12-15, +4.5% to $152.44 on 2026-12-18) with no company-specific driver identified. CFO transition (Ken Crews succeeding prior CFO) reported to formally take effect 2026-12-07, but no clean source URL found to cite as standalone catalyst. Next-earnings date, float, shares outstanding, short interest, cash and debt remain unestablished — left null/omitted.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -805,24 +822,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "1 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

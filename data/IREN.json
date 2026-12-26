@@ -1,19 +1,20 @@
 {
   "ticker": "IREN",
   "name": "IREN Limited",
-  "sector": "Technology",
+  "sector": "Technology / AI Cloud Infrastructure (transitioning from Bitcoin mining)",
   "theme": "Crypto Treasury & Miners",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T21:16:05.090Z",
+  "lastResearched": "2026-12-25T21:21:39.065Z",
   "fundamentals": {
     "marketCap": {
       "value": 6140000000,
-      "asOf": "2026-12-08 (approx)",
-      "source": "massive.com"
+      "asOf": "2026-12-08 (approx, carried from baseline)",
+      "source": "massive.com",
+      "note": "Not re-confirmed this pass; price has moved from the 2026-12-14 52-week low (~$11.33) up to $14.18 (2026-12-18) and back down to ~$12.49 intraday (2026-12-22)"
     },
     "float": {
       "value": 344480000,
@@ -31,17 +32,20 @@
       "source": "Chartmill / FINRA"
     },
     "cash": {
-      "value": null,
-      "note": "Unverified third-party summary gave cash $5,778M but company's own release frames funding as '$9 billion of cash and committed GPU financing and prepayments' which blends cash, undrawn facilities and prepayments - not reported as a clean figure"
+      "value": 3520000000,
+      "asOf": "2026-09-30",
+      "source": "sec-api.io analysis of Q1 FY2027 10-Q"
     },
     "debt": {
-      "value": null,
-      "note": "Same reason as cash above - not reliably separable from blended funding figure"
+      "value": 9900000000,
+      "asOf": "2026-09-30",
+      "source": "sec-api.io analysis of Q1 FY2027 10-Q"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings: FY26 net loss of $702.6M and Q1 FY27 net loss of $263M"
+      "note": "Q4 FY26 adjusted EPS was -$0.74 (loss); negative earnings",
+      "asOf": "2026"
     },
     "eps": [],
     "revenue": [
@@ -58,22 +62,38 @@
       }
     ],
     "growth": {
-      "metric": "AI Cloud revenue",
-      "period": "Q1 FY2027",
+      "metric": "AI Cloud revenue YoY",
+      "period": "Q1 FY2027 (qtr ended 2026-09-30)",
       "pct": null,
-      "note": "AI Cloud revenue rose to $200M in Q1 FY27 from $128.8M for all of FY26"
+      "note": "Company described AI Cloud revenue as having 'nearly tripled' YoY to $200M in Q1 FY2027; total quarterly revenue rose 66% sequentially (QoQ) to $228M. Exact prior-year AI Cloud revenue not confirmed"
     },
     "nextEarnings": {
       "date": "2027-02-04",
-      "confirmed": false
+      "confirmed": false,
+      "note": "Unchanged from baseline"
     }
   },
   "price": {
-    "last": 12.46,
-    "changePct": -9.4,
-    "asOf": "2026-12-11"
+    "last": 14.18,
+    "changePct": 7.51,
+    "asOf": "2026-12-18",
+    "source": "247wallst.com / aktiencheck.de (confirmed close); a less-certain intraday reading of ~$12.49 was reported for 2026-12-22 by Tradestie"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "regulatory/contract",
+      "headline": "IREN confirmed 3.2GW of Texas data-center projects included in ERCOT's 'Batch Zero' Base Load designation (Sweetwater 1&2, Childress, and a new 0.6GW Roscoe project; an additional 0.15GW excluded for an administrative reason)",
+      "impact": "Shares closed +7.51% at $14.18",
+      "source": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-confirms-32gw-texas-projects-included-ercot-batch-zero-base"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "contract",
+      "headline": "IREN brought its first managed-services AI cloud capacity online at its Mackenzie (BC) data center, its first managed Kubernetes deployment, using Nvidia B300 GPUs",
+      "impact": "Shares rose ~7.5% that session",
+      "source": "https://blockspace.media/insight/iren-mackenzie-managed-ai-cloud/"
+    },
     {
       "date": "2026-12-14",
       "type": "price action",
@@ -382,8 +402,33 @@
     }
   ],
   "pendingFilings": [],
-  "notes": "52-week range $11.34-$70.71 reflects a large 2026 boom-bust swing in AI/crypto infrastructure sentiment, not a reverse split. $9.7B multi-year Microsoft AI compute contract is the central thesis driver.",
+  "notes": "Baseline's 2026-12-14 52-week-low decline was followed by a partial reversal driven by the two dated catalysts above, taking the stock to a confirmed $14.18 close on 2026-12-18 (+7.51%). More recent (2026-12-22) intraday chatter put the stock back down near $12.49, not a confirmed close, no new negative catalyst identified — likely broader AI-infrastructure/neocloud sector volatility. Company has also stated it aims to largely complete its exit from Bitcoin mining by 2026-12-31.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "debt updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -985,10 +1030,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
     "quiet": true,
     "changes": [],
-    "tradingDay": true
+    "tradingDay": false
   }
 }

@@ -1,19 +1,19 @@
 {
   "ticker": "MRVL",
   "name": "Marvell Technology, Inc.",
-  "sector": "Technology (semiconductors)",
+  "sector": "Technology / Semiconductors",
   "theme": "AI Semiconductors",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.750Z",
+  "lastResearched": "2026-12-25T21:21:39.068Z",
   "fundamentals": {
     "marketCap": {
-      "value": 136000000000,
-      "asOf": "2026-12-16",
-      "source": "Google Finance"
+      "value": 146800000000,
+      "asOf": "2026-12-17",
+      "source": "Trefis"
     },
     "float": {
       "value": 748165359,
@@ -22,13 +22,13 @@
     },
     "sharesOutstanding": {
       "value": 876900000,
-      "asOf": "~late 2026",
-      "source": "fool.com"
+      "asOf": "unknown (stale snapshot, likely mid-2026)",
+      "source": "Google Finance"
     },
     "shortInterest": {
-      "value": 2.8,
-      "asOf": "2026-10-15",
-      "note": "% of shares outstanding; conflicts with 4.56% of float as of 2026-06-30 - different float basis/dates"
+      "value": 2.26,
+      "asOf": "stale/undated",
+      "source": "stockanalysis.com (19.54M shares short)"
     },
     "cash": {
       "value": 3900000000,
@@ -41,31 +41,21 @@
       "note": "total debt; implies net debt ~$1.4B"
     },
     "pe": {
-      "trailing": 98,
+      "trailing": null,
       "forward": null,
-      "note": "trailing figure as of 2026-12-16; an older reading (2026-11-11) showed trailing P/E 46.49 using an annual EPS basis - not reconciled",
-      "asOf": "2026-12-16"
+      "note": "Stale snapshots gave forward PE ~59.52 (Yahoo, ~Aug 28) and ~25.49 (stockanalysis.com, tied to a March 2025 earnings date) — both too stale to report as current; trailing PE not established",
+      "asOf": "stale"
     },
     "eps": [
       {
-        "period": "FY2026 (ended 2026-01-31)",
-        "value": 3.07,
-        "basis": "GAAP"
+        "period": "ttm (stale snapshot)",
+        "value": 2.97,
+        "basis": "diluted, Yahoo Finance"
       },
       {
-        "period": "FY2026 (ended 2026-01-31)",
-        "value": 2.84,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "Q3 FY2027",
-        "value": 0.75,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 FY2027",
+        "period": "fiscal Q3 2027 (reported 2026-12-01)",
         "value": 1.11,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP, beat $1.10 consensus"
       }
     ],
     "revenue": [
@@ -82,21 +72,37 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027",
-      "pct": 52
+      "period": "fiscal Q3 2027 (quarter reported 2026-12-01)",
+      "pct": 52.1,
+      "note": "revenue $3.16B vs $2.07B a year earlier; company raised FY2028 revenue outlook to above $22B"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "fiscal Q4 2027 report expected around March 2027"
+      "note": "fiscal Q4 FY2027 report expected around March 2027 (unchanged from baseline)"
     }
   },
   "price": {
-    "last": 155.18,
-    "changePct": 4,
-    "asOf": "2026-12-16"
+    "last": 175.005,
+    "changePct": null,
+    "asOf": "2026-12-18 15:56 EST",
+    "source": "Benzinga"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "other",
+      "headline": "Marvell shares fell after the US House voted 331-0 (following unanimous Senate passage) to send the Export Controls Modernization Act of 2026 (S.6088) to President Trump; the Philadelphia Semiconductor Index fell ~4.6% the same session. Pending Lumentum acquisition terms unchanged.",
+      "impact": "Reported declines range from -7.6% (close $161.53 from $174.90 prior close) to intraday readings as deep as -9.64% ($158.04); sources disagree on the exact figure",
+      "source": "https://www.tikr.com/blog/marvell-sinks-9-as-congress-sends-trump-the-strongest-package-of-export-controls"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "sector rally / macro",
+      "headline": "MRVL rose further amid a broad, second-day semiconductor sector rally ahead of Micron's Dec 17 earnings; cited drivers include reports that China signaled President Trump was willing to allow more advanced-chip exports, and a Bloomberg report that Anthropic was in talks to raise ~$17B partly to buy Nvidia chips — no MRVL-specific company news found for this date",
+      "impact": "positive; additional sourced context for the baseline's own 2026-12-17 catalyst entry (closed +11.02% to $176.69), not an independent new event",
+      "source": "https://www.tikr.com/blog/marvell-soars-7-as-chip-rally-extends-into-second-day-before-micron-earnings"
+    },
     {
       "date": "2026-12-17",
       "type": "other",
@@ -457,18 +463,44 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "trailing P/E",
-      "detail": "98.00 as of 2026-12-16 vs 46.49 as of 2026-11-11"
-    },
-    {
-      "field": "shortInterest",
-      "detail": "2.80% of shares outstanding as of 2026-10-15 vs 4.56% of float as of 2026-06-30"
-    }
+    "Dec 17 2026 closing price/move: baseline cites +11.02% to $176.69; Trefis cites $163.15 with market cap $146.8B; TradingKey cites a 9.26% gain; TIKR cites ~7% — not reconciled",
+    "Dec 18 2026: Benzinga shows $175.005 as of 3:56pm EST, implying a decline from the disputed Dec 17 level(s) — not reconciled",
+    "No MRVL-specific news found for Dec 19-24, 2026",
+    "Dec 22, 2026 decline figures disagree across sources: one reports a confirmed close of $161.53 (-7.64% from $174.90 prior close); another reports an intraday reading of -9.64% to $158.04 at 12:16pm ET; a third headline says \"slides more than 9%\" — no single reconciled closing price found."
   ],
   "pendingFilings": [],
-  "notes": "PM pass 2026-12-18: a materially new, well-corroborated price event -- MRVL closed +11.02% to $176.69 on Dec 17, 2026, continuing a two-day semiconductor-sector rally (SOX +5.99% Dec 16) tied to an Apple-Micron memory deal, an Anthropic-Nvidia financing report, and chip-export-easing hopes; no Marvell-specific catalyst identified. The Dec 16 move-size conflict is now better explained (weight of evidence favors $159.15/+6.70% over the on-file $154.77/+3.76%) but not fully resolved. No Lumentum-deal update found. No confirmed Dec 18 close yet.",
+  "notes": "No new MRVL-specific catalyst found dated after the baseline's 2026-12-17 entry through 2026-12-24; the Dec 1, 2026 fiscal Q3 FY2027 earnings print and the Nov 2, 2026 ~$115B Lumentum all-stock acquisition announcement both pre-date the baseline catalyst.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -1098,24 +1130,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
+      "1 new catalyst(s)",
       "conflicts updated"
     ],
-    "tradingDay": true
+    "tradingDay": false
   }
 }

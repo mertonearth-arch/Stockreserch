@@ -1,19 +1,19 @@
 {
   "ticker": "JBHT",
   "name": "J.B. Hunt Transport Services, Inc.",
-  "sector": "Industrials (transportation & logistics)",
+  "sector": "Industrials",
   "theme": "Transportation & Logistics",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.793Z",
+  "lastResearched": "2026-12-25T21:21:39.066Z",
   "fundamentals": {
     "marketCap": {
       "value": 22270000000,
       "asOf": "2026-12-03",
-      "source": "Motley Fool"
+      "source": "Motley Fool (carried from baseline; not re-confirmed this pass)"
     },
     "float": {
       "value": null
@@ -33,31 +33,21 @@
     },
     "debt": {
       "value": 1120000000,
-      "asOf": "Q3 2026",
-      "note": "Other sources show $1.15B (Q2 2026) and $1.4B (Jun 30 2026) - likely different definitions/dates",
-      "source": "Motley Fool"
+      "asOf": "2026-09-30",
+      "source": "company Q3 2026 earnings release (total debt, down from $1.60B a year earlier)"
     },
     "pe": {
-      "trailing": 33.6,
-      "forward": null,
-      "note": "Trailing based on TTM EPS of $7.11",
-      "asOf": "2026-12-03"
+      "trailing": 36.92,
+      "forward": 26.07,
+      "note": "Conflicting readings found across sources",
+      "asOf": "2026-12-09",
+      "source": "stockanalysis.com"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 5.56,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": 6.12,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": 1.82,
-        "basis": "GAAP"
+        "period": "TTM through Q3 2026",
+        "value": 7.1,
+        "basis": "GAAP diluted (TTM)"
       }
     ],
     "revenue": [
@@ -70,17 +60,20 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 20
+      "pct": 20,
+      "note": "UNVERIFIED — a single secondary aggregator (Minichart) cited Q3 2026 revenue of $3.68B (+20% YoY) and EPS of $1.82; could not confirm against company's own release"
     },
     "nextEarnings": {
       "date": "2027-01-15",
-      "confirmed": false
+      "confirmed": false,
+      "note": "unchanged from baseline; consistent with mid-January reporting pattern but unconfirmed for 2027"
     }
   },
   "price": {
-    "last": 238.93,
-    "changePct": null,
-    "asOf": "2026-12-03"
+    "last": 221.88,
+    "changePct": -0.7,
+    "asOf": "2026-12-11",
+    "source": "Macroaxis"
   },
   "catalysts": [
     {
@@ -317,18 +310,39 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$238.93 then $237.04 (Dec 3, 2026) vs $227.92 (Nov 25, 2026) vs older snapshots near $288 (mid-2026) appear stale."
-    },
-    {
-      "field": "debt",
-      "detail": "$1.12B (Q3 2026) vs $1.15B (Q2 2026) vs $1.4B (Jun 30 2026) - likely methodology/date differences."
-    }
+    "Trailing P/E: ~33.4 (Yahoo, Oct 16) vs ~36.92 (stockanalysis.com, pre-Q3) vs ~32.56 non-GAAP (Seeking Alpha, March) vs ~40.59 (Public.com, May)",
+    "Forward P/E: ~23.9 (Yahoo) vs ~26.07 (stockanalysis.com, Dec 9) vs ~31.01 (earlier snapshot) vs ~27.80 non-GAAP (Seeking Alpha)",
+    "Market cap: ~$21.2-21.25B (Yahoo/Google, undated) vs ~$25.40B (Yahoo key-stats, as of 2026-06-30) vs baseline $22.27B (2026-12-03)",
+    "Q3 2026 EPS: implies ~$7/share TTM range; a secondary aggregator separately cites $1.82 for the quarter"
   ],
   "pendingFilings": [],
-  "notes": "Stock down roughly 14% from mid-September 2026 highs through the October earnings date. 52-week range roughly $130-$300 depending on source.",
+  "notes": "No company-issued catalyst found dated after the baseline's 2026-12-02 Goldman Sachs conference appearance. J.B. Hunt has publicly urged the STB to reject the Union Pacific-Norfolk Southern rail merger (date not pinned down). Some secondary commentary on analyst list additions not confirmed with exact dates.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -799,23 +813,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "1 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

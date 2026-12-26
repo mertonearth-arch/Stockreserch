@@ -1,56 +1,36 @@
 {
   "ticker": "OOMA",
   "name": "Ooma, Inc.",
-  "sector": "Technology",
+  "sector": "Technology (Communications/Software)",
   "theme": "Enterprise Software & Security",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "up ~13.0% on better-than-expected quarterly results and raised FY27 guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.773Z",
+  "lastResearched": "2026-12-25T21:21:39.074Z",
   "fundamentals": {
     "marketCap": {
-      "value": 599000000,
-      "asOf": "2026-11-20",
-      "note": "derived range; one source showed $466.44M at $16.90 (Nov 20), another showed $599.92M at $21.95 (undated)"
+      "value": 690000000,
+      "asOf": "2026-12-21",
+      "source": "Derived: ~27.5-27.8M shares outstanding x $24.89"
     },
     "sharesOutstanding": {
-      "value": 27600000,
-      "asOf": "2026-08-28",
-      "source": "10-Q"
+      "value": 27800000,
+      "asOf": "undated (recent 2026 snapshot)",
+      "source": "Motley Fool quote page"
     },
     "pe": {
-      "trailing": 43.6,
+      "trailing": 53.4,
       "forward": null,
-      "note": "Trailing P/E varied widely across sources: 43.60, 46.0x, 162.38 (stale ~May 2026)",
-      "asOf": "2026-11-20"
+      "note": "Motley Fool TTM figure (EPS $0.47); conflicts with Fox Business showing trailing P/E 51.21 on EPS $0.40"
     },
     "eps": [
       {
-        "period": "FY2025",
-        "value": -0.26,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": 0.66,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "FY2026",
-        "value": 0.23,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2026",
-        "value": 1.04,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "Q3 FY2027",
-        "value": 0.36,
-        "basis": "unclear - GAAP vs non-GAAP not confirmed by source"
+        "period": "TTM (undated 2026 snapshot)",
+        "value": 0.47,
+        "basis": "GAAP",
+        "note": "per Motley Fool; Fox Business shows $0.40 for a similarly undated snapshot"
       }
     ],
     "revenue": [
@@ -66,9 +46,10 @@
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "subscription & services revenue YoY",
       "period": "Q3 FY2027",
-      "pct": 27
+      "pct": 25.6,
+      "note": "subscription & services revenue $77.9M vs $62.0M in Q3 FY2026 (90% of total revenue); Adjusted EBITDA $12.6M vs $8.6M YoY. Reported Dec 1, 2026"
     },
     "nextEarnings": {
       "date": "2027-03-02",
@@ -96,11 +77,26 @@
     }
   },
   "price": {
-    "last": 21.58,
+    "last": 24.89,
     "changePct": null,
-    "asOf": "2026-12-10"
+    "asOf": "2026-12-21",
+    "source": "Motley Fool quote page"
   },
   "catalysts": [
+    {
+      "date": "2026-12-17",
+      "type": "insider selling",
+      "headline": "CEO Eric Stang sold 65,602 shares on Dec 17, 2026 at an average price of $23.87, part of a Form 4-reported set of three sales totaling 121,910 shares executed between Dec 17-21, 2026 under a Rule 10b5-1 trading plan",
+      "impact": "routine 10b5-1 plan-based insider selling, not discretionary",
+      "source": "https://www.marketbeat.com/instant-alerts/insider-insider-selling-ooma-nyse-ooma-ceo-sells-65602-shares-of-stock-2026-12-21/"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "other",
+      "headline": "Oppenheimer initiated equity-research coverage of OOMA (same day as the baseline's investor-conference catalyst)",
+      "impact": "new analyst coverage initiation",
+      "source": "Aggregated via WebSearch (marketbeat.com/instant-alerts coverage of Ooma analyst actions)"
+    },
     {
       "date": "2026-12-10",
       "type": "event",
@@ -163,17 +159,36 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "$16.90 (Nov 20, 2026) vs $21.58 (Dec 10, 2026) vs $19.91 (Oct 30, 2026) vs $21.95 (undated) - notably different levels across close dates"
-    },
-    {
-      "field": "marketCap",
-      "detail": "$466.44M (Nov 20) vs $550M (Oct 30) vs $599.92M (undated)"
-    }
+    "Most recent officially time-stamped close found is $21.95 on Dec 11, 2026; the higher $24.89 figure for Dec 21, 2026 comes from an undated-capture Motley Fool snapshot and could not be independently corroborated",
+    "Trailing P/E and TTM EPS conflict across sources: $53.40/$0.47 vs $51.21/$0.40; older snapshots show P/E 67.12 and 84.06 reflecting a rising share price over the year"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -340,26 +355,12 @@
       "from": "daily"
     }
   ],
-  "notes": "27% YoY revenue growth is notably higher than Ooma's historical single-digit-to-low-double-digit growth rate, driven substantially by the FluentStream and Phone.com acquisitions.",
+  "notes": "No earnings-magnitude catalyst found strictly after the Dec 10 baseline event beyond routine insider-selling and an analyst-coverage initiation; the Q3 FY2027 earnings beat itself was reported Dec 1, 2026 (before the baseline's Dec 10 catalyst). Cash, debt, float, and short interest not established; omitted.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

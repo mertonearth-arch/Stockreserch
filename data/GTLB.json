@@ -8,28 +8,18 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~15.6% on a Q3 FY2026 earnings beat and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.766Z",
+  "lastResearched": "2026-12-25T21:21:39.060Z",
   "fundamentals": {
     "eps": [
       {
-        "period": "FY2025",
-        "value": -0.04,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2026",
-        "value": -0.34,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 FY2027",
-        "value": -0.12,
-        "basis": "GAAP"
+        "period": "Q3 FY2026",
+        "value": 0.25,
+        "basis": "non-GAAP diluted"
       },
       {
         "period": "Q3 FY2027",
         "value": 0.24,
-        "basis": "non-GAAP"
+        "basis": "non-GAAP diluted"
       }
     ],
     "revenue": [
@@ -47,22 +37,23 @@
     "marketCap": {
       "value": 8550000000,
       "asOf": "2026-12-18",
-      "source": "Motley Fool (publicly traded shares only)"
+      "source": "Motley Fool (publicly traded shares only) — unchanged from baseline"
     },
     "sharesOutstanding": {
-      "value": 166620000,
-      "asOf": "recent, undated",
-      "source": "StockAnalysis.com"
+      "value": 169948000,
+      "asOf": "2026-08",
+      "source": "companiesmarketcap.com",
+      "note": "Likely stale; GitLab repurchased ~3.1M shares during Q3 FY2027 (quarter ended 2026-10-31), which would reduce this somewhat"
     },
     "pe": {
       "trailing": null,
-      "forward": 65.06,
-      "note": "negative earnings (GAAP TTM EPS -$0.38); forward PE figure is undated",
-      "asOf": "2026-12-18 / undated"
+      "forward": null,
+      "note": "Not independently established this pass"
     },
     "nextEarnings": {
       "date": "2027-03-02",
-      "confirmed": false
+      "confirmed": false,
+      "note": "Unconfirmed; inferred from prior-year pattern (FY2026 Q4 results reported 2026-03-03)"
     },
     "float": {
       "value": 117640000,
@@ -87,10 +78,18 @@
   },
   "price": {
     "last": 51.44,
-    "changePct": null,
-    "asOf": "2026-12-18"
+    "changePct": 3.75,
+    "asOf": "2026-12-18",
+    "source": "AAII investingideas snapshot"
   },
   "catalysts": [
+    {
+      "date": "2026-12-17",
+      "type": "product",
+      "headline": "GitLab released version 19.7, described as helping teams reduce risk as AI agents work across every step of software delivery",
+      "impact": "Product/feature update; no financial figures disclosed",
+      "source": "https://www.morningstar.com/news/business-wire/20261217299777/gitlab-197-helps-teams-reduce-risk-as-agents-work-across-every-step-of-software-delivery"
+    },
     {
       "date": "2026-12-05",
       "type": "analyst coverage",
@@ -144,6 +143,20 @@
     {
       "date": "2026-12-01",
       "type": "earnings",
+      "headline": "GitLab Q3 FY2027 (ended 2026-10-31): revenue $293.6M, +20.2% YoY, ~4.1% above guidance midpoint; non-GAAP diluted EPS $0.24 (vs $0.25 prior-year); GAAP operating margin -14%, non-GAAP operating margin 14.8%; raised full-year FY2027 revenue guidance to $1,156-$1,158M and non-GAAP diluted EPS guidance to $0.90-$0.91; Q4 FY2027 revenue guided to $312-$314M; stock rose ~22.5% after-hours",
+      "impact": "Beat-and-raise quarter; net ARR grew 56% YoY per CEO Bill Staples",
+      "source": "https://finviz.com/news/428815/gitlab-reports-third-quarter-fiscal-year-2027-financial-results"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "other",
+      "headline": "GitLab 8-K: Erin Brewer appointed Class II director effective 2026-12-01, replacing Karen Blasing, who stepped down from the Board and Audit Committee",
+      "impact": "Board governance change",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001653482/000162828026076476/gitlab-ex99120261031fy27.htm"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
       "headline": "GitLab reports Q3 FY2027 revenue of $293.6M, up 20.2% YoY (4.1% above guidance); non-GAAP EPS $0.24-$0.26 depending on source; raises full-year revenue guidance to $1.156B-$1.158B and non-GAAP EPS guidance to $0.90-$0.91; net ARR growth accelerated to 56% YoY",
       "impact": "earnings beat and raised guidance",
       "source": "https://about.gitlab.com/press/releases/"
@@ -157,21 +170,37 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "Q3 FY2027 non-GAAP EPS",
-      "detail": "$0.24 diluted per company release vs $0.26 adjusted per Motley Fool vs 24 cents per Benzinga (beat 20-cent consensus)"
-    },
-    {
-      "field": "marketCap",
-      "detail": "$8.55B per Motley Fool as of 2026-12-18 vs $9.47B per StockAnalysis.com, undated"
-    },
-    {
-      "field": "price",
-      "detail": "$51.44 close Dec 18 2026 vs $54.76 Oct 9 2026 vs $36.48 Aug 4 2026"
-    }
+    "Price around 2026-12-20/21: AAII shows $51.44 as of 2026-12-18, while an Eulerpool snapshot shows a last close of $49.58 alongside a note of a -5.65% move around 2026-12-20/21 — not reconciled",
+    "Q3 FY2027 non-GAAP EPS: most sources report $0.24 diluted; Motley Fool's coverage cites $0.26 (likely basic, not diluted)",
+    "Revenue consensus estimate: Benzinga cites $282.35M, Motley Fool cites $282.8M"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -369,25 +398,12 @@
       "from": "daily"
     }
   ],
-  "notes": "Fiscal year ends Jan 31. No evidence of reverse split; prior-year prices are lower due to broad 2026 rally/pullback, not a split.",
+  "notes": "Baseline's lastCatalyst (Wall Street Zen upgrade, 2026-12-05) post-dates the Q3 FY2027 earnings release (2026-12-01) that it apparently was not built around; included above for completeness even though it technically pre-dates baseline's cited catalyst date. Short interest could not be established this pass.",
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "2 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }

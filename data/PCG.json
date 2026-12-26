@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.775Z",
+  "lastResearched": "2026-12-25T21:21:39.075Z",
   "fundamentals": {
     "marketCap": {
-      "value": 31560000000,
-      "asOf": "2026-12-10",
-      "source": "Investing.com"
+      "value": 35420000000,
+      "asOf": "2026-12-14",
+      "source": "markets.financialcontent.com (implies ~2.46B shares)"
     },
     "float": {
       "value": 1945730000,
@@ -38,22 +38,12 @@
       "note": "up from $53.57B at 2024-12-31"
     },
     "pe": {
-      "trailing": 10.6,
+      "trailing": null,
       "forward": null,
-      "note": "Positive earnings; trailing P/E varies by source (9.6-10.6x)",
-      "asOf": "2026-12-10"
+      "note": "GAAP TTM EPS not established; company guides on non-GAAP 'Core' EPS only ($1.64-$1.66 FY2026, $1.78-$1.82 FY2027 guidance)",
+      "asOf": "2026-12-14"
     },
     "eps": [
-      {
-        "period": "FY2024",
-        "value": 1.15,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": 1.18,
-        "basis": "GAAP"
-      },
       {
         "period": "Q3 2026",
         "value": 0.34,
@@ -62,7 +52,12 @@
       {
         "period": "Q3 2026",
         "value": 0.41,
-        "basis": "non-GAAP core"
+        "basis": "non-GAAP (Core)"
+      },
+      {
+        "period": "Q3 2025",
+        "value": 0.37,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
@@ -73,9 +68,10 @@
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "Core (non-GAAP) EPS YoY",
       "period": "Q3 2026",
-      "pct": -0.99
+      "pct": -18,
+      "note": "Core EPS of $0.41 missed the $0.42 consensus and was down 18.0% YoY; GAAP revenue YoY not established"
     },
     "nextEarnings": {
       "date": "2027-02-11",
@@ -83,11 +79,32 @@
     }
   },
   "price": {
-    "last": 14.43,
-    "changePct": 6.2,
-    "asOf": "2026-12-14"
+    "last": 14.38,
+    "asOf": "2026-12-14",
+    "source": "markets.financialcontent.com (newsok) delayed quote, 2:56pm EST Dec 14, 2026"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "operations",
+      "headline": "PG&E opened its Emergency Operations Center and pre-positioned crews ahead of \"king tides\" and a storm system bringing moderate-to-heavy rain/snow across the north and central service area from Christmas Eve through Christmas Day, with gusts of 30-40+ mph",
+      "impact": "Operational/storm-readiness disclosure; potential outage/safety risk flagged for Dec 24-25",
+      "source": "PG&E newsroom (pge.com/en/newsroom/currents/safety)"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "guidance",
+      "headline": "PG&E began sending follow-up letters to customers about delayed projects as part of a plan to defer roughly $2 billion of planned 2027 capital investment (company says it still plans ~$11.4B of 2027 capex)",
+      "impact": "Capital spending deferral tied to cost/bill management; incremental detail beyond the Sept 2026 $2B capex-cut announcement already on file",
+      "source": "PG&E newsroom"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "other",
+      "headline": "PG&E announced it completed 400 miles of undergrounding power lines in high fire-threat districts in 2026, its largest single-year total ever, bringing cumulative undergrounding since 2021 to 1,625 miles; plans 307 more miles in 2027",
+      "impact": "Operational/wildfire-mitigation milestone, not a direct financial catalyst",
+      "source": "https://finviz.com/news/433829/pge-completes-400-miles-of-undergrounding-in-2026-largest-yearly-total-ever"
+    },
     {
       "date": "2026-12-14",
       "type": "other",
@@ -296,22 +313,39 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price",
-      "detail": "Investing.com $14.33 (12/10) vs financialcontent $13.79 (12/11) vs $14.38 (+5.81%, 12/14) vs Trefis $14.43 (+6.2% close, 12/14)"
-    },
-    {
-      "field": "marketCap/sharesOutstanding",
-      "detail": "~$31.56B on ~2.20B shares vs ~$33.95B on 2.46B shares (12/11)"
-    },
-    {
-      "field": "float",
-      "detail": "~1.9457B vs ~2.19B (both undated)"
-    }
+    "Dec 14, 2026 closing price: financialcontent shows $14.38 (+5.81%) and Trefis cites a $14.43 close (+6.2%, best single-day gain in a year), while Gate.com separately shows a Dec 14 close of $13.58 down 3% — disagree on both direction and level",
+    "Market cap Dec 9, 2026: Robinhood showed $31.49B at $14.28 vs financialcontent's $35.42B at $14.38 on Dec 14 — implies differing share-count assumptions",
+    "The specific news driving the Dec 14 ~6% rally (baseline's 'other' catalyst) was still not identified"
   ],
   "pendingFilings": [],
-  "notes": "Wildfire liability reserve held at $1.325 billion, before available insurance/Wildfire Fund recovery. Not an ETF/warrant/unit; no evidence of recent reverse split.",
+  "notes": "No confirmed next-earnings date change; Feb 11, 2027 (baseline) remains unconfirmed estimate. Energy Safety's approval of PG&E's 2026-2028 Wildfire Mitigation Base Plan was dated 2026-02-05 (not December), excluded as not new.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -820,24 +854,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
+      "2 new catalyst(s)"
     ],
-    "tradingDay": true
+    "tradingDay": false
   }
 }

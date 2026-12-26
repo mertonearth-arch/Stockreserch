@@ -1,19 +1,19 @@
 {
   "ticker": "BIAF",
   "name": "bioAffinity Technologies, Inc.",
-  "sector": "Healthcare",
+  "sector": "Health Care / Diagnostics",
   "theme": "Biotech Catalyst",
   "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-23T15:18:45.787Z",
+  "lastResearched": "2026-12-25T21:21:39.043Z",
   "fundamentals": {
     "marketCap": {
       "value": 3680000,
       "asOf": "2026-12-04",
-      "source": "Motley Fool"
+      "source": "Motley Fool (carried from prior pass; no newer reliable figure found)"
     },
     "float": {
       "value": null
@@ -27,8 +27,9 @@
       "value": null
     },
     "cash": {
-      "value": null,
-      "note": "Not found in available sources; company disclosed 'substantial doubt about its ability to continue as a going concern' per Zacks coverage of Q3 2026 results"
+      "value": 2600000,
+      "asOf": "2026-09-30",
+      "source": "Kalkine citing Q3 2026 earnings release; reflects an $8.0M private placement completed August 2026"
     },
     "debt": {
       "value": null
@@ -48,15 +49,15 @@
       }
     ],
     "growth": {
-      "metric": "CyPath Lung test unit volume growth",
-      "period": "9M 2026 vs 9M 2025",
-      "pct": 109,
-      "note": "Total tests delivered rose 109% YoY (1,620 vs 775); testing revenue for first nine months of 2026 rose 79% YoY to ~$1.1M; ordering physicians up 89% YoY in Q3 2026"
+      "metric": "total revenue YoY",
+      "period": "Q3 2026",
+      "pct": -25.9,
+      "note": "Zacks reports total/lab-segment revenue of ~$1.1M vs ~$1.4M a year earlier, down 25.9% YoY. Conflicts with company's own framing — see conflicts."
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "No Q4/FY2026 earnings date found in search results"
+      "note": "No Q4/FY2026 earnings date found"
     }
   },
   "price": {
@@ -308,18 +309,35 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/sharesOutstanding",
-      "detail": "Highly inconsistent across sources, likely reflecting two reverse splits (1-for-30 effective 2025-09-19, then 1-for-15 effective 2026-08-24): prices seen range from $0.41 (2026-08-19) to $2.02-$2.91 (various Dec 2026 snapshots) to $8.26 (undated); shares outstanding reported variously as ~0.45M (Fintel, Oct 2026), ~1.82M (Fool, Dec 4 2026), ~1.17M-8.10M (various undated snapshots), and 4.49M (one source, no clear date)."
-    },
-    {
-      "field": "marketCap",
-      "detail": "$3.68M (Fool, Dec 4 2026) vs $1.41M (Fintel, Oct 2026) -- not reconciled."
-    }
+    "Revenue framing: Zacks reports total quarterly revenue down 25.9% YoY to ~$1.1M for Q3 2026, while the company's own release emphasizes CyPath Lung testing revenue up 79% for the first nine months of 2026 — different metrics/periods, not reconciled.",
+    "Market cap/shares outstanding span a very wide range ($1.4M-$12.4M; shares 592K-1.8M) explained in part by two reverse splits (1-for-30 effective 2025-09-19, 1-for-15 effective 2026-08-24) plus an August 2026 private placement; exact current share count not established."
   ],
   "pendingFilings": [],
-  "notes": "Flag: current price reflects at least one, likely two, recent reverse stock splits (1-for-30 effective 2025-09-19 and 1-for-15 effective 2026-08-24) -- do not compare to pre-split historical prices without adjustment. Company disclosed going-concern doubt in Q3 2026 results.",
+  "notes": "No new dated catalyst found after baseline (2026-12-04, ~10% post-earnings decline) through 2026-12-24. A Canadian IP Office patent allowance announced 2026-12-01 predates the baseline cutoff, not counted as new. Company continues to disclose going-concern doubt; no forward revenue/earnings guidance given.",
   "history": [
+    {
+      "date": "2026-12-25",
+      "run": "pm",
+      "quiet": true,
+      "changes": [],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "Christmas Day"
+    },
+    {
+      "date": "2026-12-24",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-23",
       "run": "pm",
@@ -813,24 +831,10 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-23",
+    "date": "2026-12-25",
     "run": "pm",
-    "quiet": false,
-    "changes": [
-      "4 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
-      "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "conflicts updated"
-    ],
-    "tradingDay": true
+    "quiet": true,
+    "changes": [],
+    "tradingDay": false
   }
 }
