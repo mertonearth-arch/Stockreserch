@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-25T21:21:39.046Z",
+  "lastResearched": "2026-12-28T21:23:14.753Z",
   "fundamentals": {
     "marketCap": {
       "value": 3088000000,
@@ -71,12 +71,19 @@
     }
   },
   "price": {
-    "last": 7.82,
+    "last": 6.9,
     "changePct": null,
-    "asOf": "2026-12-18",
-    "source": "Aggregator intraday quote (a same-morning second source showed $7.915)"
+    "asOf": "2026-12-23",
+    "source": "Macrotrends historical price table"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "price_move",
+      "headline": "CIFR fell roughly 5.4% to approximately $6.96; coverage attributed the weakness partly to broader bitcoin-price declines weighing on the company's legacy mining segment rather than any company-specific news",
+      "impact": "Extends the post-12/17 rally's reversal",
+      "source": "https://kalkine.ca/news/artificial-intelligence/what-is-pulling-cipher-digital-nasdaqcifr-down-537-days-after-its-texas-power-approvals"
+    },
     {
       "date": "2026-12-17",
       "type": "other",
@@ -230,13 +237,22 @@
     }
   ],
   "conflicts": [
-    "Market cap: ~$3.09B (2026-12-17, prior pass) vs ~$1.97B implied by a separate 2026-12-18 intraday quote at $7.915/share — likely different share-count bases post the October 2026 $850M convertible-note deal and debt-for-equity exchange; not reconciled.",
-    "Price on 2026-12-18: one source showed $7.915 (+6.38%) at 10:14 AM ET while another showed $7.820 at 10:06 AM ET same morning.",
-    "Debt: $5.447B long-term borrowings at 2026-09-30 (Benzinga) vs Simply Wall St estimate of ~$6.7B total debt/~$3.0B net debt (undated); also a stale Yahoo/Weiss figure corresponding to the 2026-03-31 quarter, not Q3."
+    "Price: $6.90 close on 2026-12-23 (Macrotrends) is well below the baseline's 2026-12-18 intraday quotes of $7.82-$7.915 and the 2026-12-17 close of $7.44 — a real multi-day decline, not reconciled to a single cause beyond general bitcoin-price weakness."
   ],
   "pendingFilings": [],
-  "notes": "The $850M zero-coupon convertible notes due 2032 (priced mid-October 2026) predates baseline cutoff (2026-11-10) and is not counted as new, but explains elevated debt/share-count uncertainty above. No trailing/forward P/E or EPS could be established despite positive Q3 GAAP net income (driven by non-cash warrant gain, not operations).",
+  "notes": "Price continues sliding from the mid-December ERCOT-approval rally high; no new company-specific catalyst (earnings, contract, filing) found 2026-12-25 through 2026-12-28.",
   "history": [
+    {
+      "date": "2026-12-28",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-25",
       "run": "pm",
@@ -709,10 +725,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": false
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "conflicts updated"
+    ],
+    "tradingDay": true
   }
 }

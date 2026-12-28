@@ -8,7 +8,7 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover on a Q3 2026 earnings beat and raised FY2026 revenue outlook",
   "quietRuns": 0,
-  "lastResearched": "2026-12-25T21:21:39.056Z",
+  "lastResearched": "2026-12-28T21:23:14.766Z",
   "fundamentals": {
     "nextEarnings": {
       "date": "2027-03",
@@ -79,12 +79,18 @@
     }
   },
   "price": {
-    "last": 8.7,
-    "changePct": null,
-    "asOf": "2026-12-18",
-    "source": "Motley Fool quote page"
+    "last": 7.76,
+    "changePct": -8.12,
+    "asOf": "2026-12-23",
+    "source": "Kalkine"
   },
   "catalysts": [
+    {
+      "date": "2026-12-23",
+      "type": "price_move",
+      "headline": "Fossil Group shares fell about 8.12% to roughly $7.76; coverage reported no company announcement tied to the move, against an S&P 500 up ~0.4% that day",
+      "source": "https://kalkine.com/news/consumer/fossil-group-nasdaqfosl-stock-trading-down-8-today-even-after-a-raised-2026-outlook-and-a-return-to-quarterly-profit"
+    },
     {
       "date": "2026-12-16",
       "type": "other",
@@ -340,17 +346,22 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "price/marketCap",
-      "detail": "$8.70, cap $520.32M (12/18) vs $7.22, cap $426.98M (Oct 2026) vs cap $346.55M (6/30 basis)"
-    },
-    {
-      "field": "Q3 2026 EPS",
-      "detail": "One source reports $0.19 EPS; another lists $0.23 non-GAAP - basis not fully reconciled"
-    }
+    "Price: $8.70 (12/18) vs $7.76 (12/23, -8.12% that session, no stated cause) — a genuine subsequent decline, not a data conflict, but no corporate catalyst was found to explain it."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-28",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "move -8.12%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-25",
       "run": "pm",
@@ -787,12 +798,16 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated catalyst found after baseline's 2026-12-16 investor-conference appearance, through 2026-12-24. For context (predates baseline, not new): Fossil named Ludovic Manzon as GM EMEA effective 2026-12-02; Q3 2026 results (reported 2026-11-10) showed a swing to GAAP profitability ($11.7M net income/$0.19 diluted EPS vs a $39.9M prior-year loss) and raised FY2026 net sales guidance to $980M-$990M from $955M-$975M.",
+  "notes": "No company-specific news found explaining the 2026-12-23 drop. No earnings or filing catalyst found 2026-12-24 through 2026-12-28; next scheduled report remains FY2026 results, estimated March 2027, unconfirmed.",
   "lastPass": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": false
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "move -8.12%",
+      "conflicts updated"
+    ],
+    "tradingDay": true
   }
 }

@@ -8,7 +8,7 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~14.3% on upbeat Q3 results and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-25T21:21:39.040Z",
+  "lastResearched": "2026-12-28T21:23:14.745Z",
   "fundamentals": {
     "marketCap": {
       "value": 2180000000,
@@ -74,12 +74,19 @@
     }
   },
   "price": {
-    "last": 9.65,
+    "last": 7.39,
     "changePct": null,
-    "asOf": "~2026-11-24 to 2026-12-13 range",
-    "source": "Multiple conflicting snapshots — see conflicts; no reliable single price as of 2026-12-24 could be confirmed"
+    "asOf": "2026-12-23",
+    "source": "MarketBeat, reporting trading around the CFO's Form 4 disclosure that week; not independently cross-confirmed against a second source"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "insider_sale",
+      "headline": "CFO Aziz Megji sold 46,363 shares of Class A common stock (~$344,000 at ~$7.4231/share) under the company's sell-to-cover policy to satisfy tax withholding on vesting RSUs; Form 4 filed 2026-12-23; post-sale direct holdings 680,358 shares. Routine, non-discretionary sale.",
+      "impact": "Shares were trading around $7.39-$7.42 that week, continuing the decline from the 2026-12-11 macro-driven selloff already on file",
+      "source": "https://www.stocktitan.net/sec-filings/ASAN/form-4-asana-inc-insider-trading-activity-edd26c3f8921.html"
+    },
     {
       "date": "2026-12-11",
       "type": "price_move",
@@ -128,12 +135,23 @@
     }
   ],
   "conflicts": [
-    "Price/market cap: snapshots range widely by date — Massive.com shows $9.27 / $2.12B as of 2026-11-24; MarketBeat describes a ~7% drop on 2026-12-11 to approximately $7.77 — not reconciled; no single confirmed price as of 2026-12-24.",
-    "Q3 FY2027 EPS/revenue: StockStory reports EPS $0.09 and revenue $219.3M; Quiver Quantitative reports EPS $0.07; Simply Wall St reports revenue ~$201M and basic EPS ~-$0.29 — not reconciled.",
-    "Cash/debt: stockanalysis.com shows cash $424.64M / debt $209.94M; Equibles shows net cash of $159.2M — not reconciled."
+    "Price/market cap: snapshots range widely by date — $9.27 / $2.12B as of 2026-11-24; ~$7.77 on 2026-12-11 (~7% drop); ~$7.39 the week of 2026-12-21-23 — not reconciled to a single confirmed closing-price series.",
+    "Q3 FY2027 EPS/revenue: one source reports EPS $0.09 and revenue $219.3M; another reports EPS $0.07; a third reports revenue ~$201M and basic EPS ~-$0.29 — not reconciled.",
+    "Cash/debt: one source shows cash $424.64M / debt $209.94M; another shows net cash of $159.2M — not reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-28",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-25",
       "run": "pm",
@@ -291,12 +309,15 @@
       "from": "daily"
     }
   ],
-  "notes": "New dated catalyst found vs baseline: a ~7-8% single-day decline on 2026-12-11 attributed to a broad growth-stock/macro selloff, not company-specific news. No reliable updated price or market cap as of 2026-12-24 could be established; baseline figures retained with conflicts flagged.",
+  "notes": "New dated catalyst found since the 2026-12-24 pass: a routine CFO sell-to-cover insider sale (2026-12-21, disclosed 2026-12-23), not discretionary and not tied to any new company news. Price continues to track lower than baseline; no single reconciled closing-price series exists for this name.",
   "lastPass": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": false
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "conflicts updated"
+    ],
+    "tradingDay": true
   }
 }

@@ -8,7 +8,7 @@
   "addedOn": "2026-12-04",
   "addedReason": "One of the day's largest decliners per StockTitan's 2026-12-04 live recap (-25.98% as of ~1:00pm ET) after the company said new allegations against it are 'without merit'.",
   "quietRuns": 0,
-  "lastResearched": "2026-12-25T21:21:39.057Z",
+  "lastResearched": "2026-12-28T21:23:14.766Z",
   "fundamentals": {
     "marketCap": {
       "value": 8390000000,
@@ -77,12 +77,24 @@
     }
   },
   "price": {
-    "last": 131.88,
+    "last": 192.87,
     "changePct": null,
-    "asOf": "2026-12-15",
-    "source": "Benzinga (page date stamp ambiguous, treated as 2026-12-15)"
+    "asOf": "2026-12-24",
+    "source": "aggregated quote page snapshot (unverified against a second primary source)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "price_move",
+      "headline": "Shares closed at $193.30, the second-highest close in company history",
+      "source": "https://www.webdisclosure.com/press-release/freedom-holding-corp-shares-hit-a-record-high-reaching-200-for-the-first-time-uUpdnyyKEuq"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "price_move",
+      "headline": "Freedom Holding shares closed at an all-time high of $196.67, surpassing the prior closing record of $190.14 (set Aug 2025) on 2026-12-17, and touched $200 intraday for the first time",
+      "source": "https://www.webdisclosure.com/press-release/freedom-holding-corp-shares-hit-a-record-high-reaching-200-for-the-first-time-uUpdnyyKEuq"
+    },
     {
       "date": "2026-12-09",
       "type": "other",
@@ -164,11 +176,21 @@
     }
   ],
   "conflicts": [
-    "Stock price: Dec 4 figures cluster around $131-137 (post-lawsuit crash) vs Upstox showing $178.46 on Dec 10 and Tradersunion showing $178.65 on Dec 12 vs Benzinga showing $131.88 at a 'Dec 15' close — a ~35% swing is internally inconsistent across sources; no corporate action found to explain it, flagged rather than resolved",
-    "Market cap: Benzinga $8.37B, Financialcontent $7.80B, Public.com $11.43B (Dec 10), StockAnalysis $12.07B — wide dispersion"
+    "Price trajectory Dec 15-24: baseline recorded a low-confidence $131.88 (Dec 15) amid a post-SEC-lawsuit crash, while press-release-style sources report the stock recovering to a record $196.67 close on 12/18, $193.30 on 12/21, and $192.87 on 12/24 — a roughly 45-50% swing within about a week. The record-high claim rests mainly on wire-service-style press releases not independently corroborated against a major outlet or exchange data in this pass; CEO Turlov reportedly attributed part of the rally to short-covering."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-28",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-25",
       "run": "pm",
@@ -324,12 +346,15 @@
       "from": "daily"
     }
   ],
-  "notes": "Baseline's lastCatalyst (CEO statement, 2026-12-09) was the tail end of a much larger story: the SEC filed a civil fraud suit against FRHC and CEO Turlov on 2026-12-04, which the baseline did not capture explicitly. Given uncertainty in current price/market cap sources, treat all FRHC price/cap figures here as low-confidence pending a clean live quote.",
+  "notes": "No confirmation found of any Nasdaq delisting action. The SEC civil fraud suit (filed 2026-12-04) and company's rebuttal remain the dominant storyline; Wolf Popper LLP separately announced it is investigating potential shareholder claims (undated). Given the unresolved price conflict above, treat all FRHC price/cap figures as low-confidence pending a clean, corroborated quote.",
   "lastPass": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": false
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "conflicts updated"
+    ],
+    "tradingDay": true
   }
 }

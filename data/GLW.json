@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-25T21:21:39.058Z",
+  "lastResearched": "2026-12-28T21:23:14.767Z",
   "fundamentals": {
     "marketCap": {
       "value": 91280000000,
@@ -81,13 +81,18 @@
     }
   },
   "price": {
-    "last": 88.83,
-    "changePct": -7.96,
-    "asOf": "2026-12-11",
-    "source": "Seeking Alpha ('Corning slides after six-session rally')",
-    "note": "most recent reasonably-dated price point found; no reliable Dec 22-24 quote located"
+    "last": 105.31,
+    "changePct": -4.89,
+    "asOf": "2026-12-22",
+    "source": "Admiral Markets (intraday snapshot, ~10:40am ET, vs prior close of $110.73; not an official close)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "price_move",
+      "headline": "Corning traded down ~4.9% intraday to ~$105.31 amid a broader AI-hardware sentiment rout also hitting Nvidia; stock described as down ~64% from its 2026-06-30 high",
+      "source": "https://admiralmarkets.com/education/articles/shares/corning-stock"
+    },
     {
       "date": "2026-12-17",
       "type": "other",
@@ -122,6 +127,12 @@
       "headline": "Stock fell 5.72% amid a newly announced domestic manufacturing expansion (three new plants), which raises projected 2026 capital expenditures to roughly $2.0 billion",
       "impact": "-5.72%",
       "source": "https://www.tradingkey.com/news/market-movers/262335759-market-movers-glw-20261204"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "governance",
+      "headline": "Corning appointed Daniel L. Eggers to its board of directors and to the audit and finance committees, effective 2026-12-01",
+      "source": "https://simplywall.st/stock/NYSE/GLW"
     },
     {
       "date": "2026-12-01",
@@ -247,13 +258,22 @@
     }
   ],
   "conflicts": [
-    "Market cap: baseline $102.31B (2026-11-06) vs aggregator $91.28B (undated, paired with ~$94.38 price) vs stale Yahoo snapshot $190.24B (2026-06-26, discarded as unreliable)",
-    "Price: Seeking Alpha $88.83 (~Dec 11-12) vs TwelveData $88.11 (Dec 15) vs TradingKey's +6.48% Dec 16 and MarketBeat's +6% Dec 17, which if applied sequentially from ~$88 would imply ~$99-100 by Dec 17, not independently confirmed",
-    "Next earnings date: baseline 2027-01-27 vs Investing.com's 2027-02-03 — neither explicitly confirmed by Corning IR"
+    "Price 2026-12-22: intraday $105.31 (-4.89%) is a snapshot, not a confirmed close; no reliable 2026-12-23 through 2026-12-28 closing price was located, so current price/market cap remain unresolved (carried over from prior pass's data-quality gap)."
   ],
   "pendingFilings": [],
-  "notes": "December 2026 saw unusually large single-day swings (+8.1% Dec 1, -7% Dec 9, +6.48% Dec 16, +6% Dec 17) attributed to AI-infrastructure demand optimism, Fed rate action, and sector-wide profit-taking/rebound — no single new company-specific fundamental catalyst found between baseline's 2026-12-07 entry and 2026-12-24. Could not establish a confident current price or market cap given conflicting data above; treat as a data-quality gap for GLW.",
+  "notes": "December's large single-day swings continue to track AI-infrastructure sentiment rather than a new Corning-specific fundamental catalyst. The board appointment (Eggers, eff. 12/1) is newly logged here. Could not establish a confident current price or market cap for GLW this pass either.",
   "history": [
+    {
+      "date": "2026-12-28",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-25",
       "run": "pm",
@@ -702,10 +722,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": false
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "conflicts updated"
+    ],
+    "tradingDay": true
   }
 }

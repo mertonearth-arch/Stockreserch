@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-25T21:21:39.085Z",
+  "lastResearched": "2026-12-28T21:23:14.791Z",
   "fundamentals": {
     "marketCap": {
       "value": 36170000000,
@@ -70,12 +70,19 @@
     }
   },
   "price": {
-    "last": 225.77,
-    "changePct": 6.78,
-    "asOf": "2026-12-11",
-    "source": "Aggregated delayed quote (FinancialContent/Fox Business feeds) — no cleaner quote found between 2026-12-12 and 2026-12-24"
+    "last": 223.92,
+    "changePct": -8.3,
+    "asOf": "2026-12-22",
+    "source": "aggregated WebSearch summary of multiple outlets; other outlets show -8.48% intraday to $223.60 and -8.7%, see conflicts"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "sector selloff",
+      "headline": "Teradyne fell ~8.3% (sources range -8.3% to -8.7%) to a close of $223.92, part of a broad semiconductor-equipment-sector selloff (sub-industry median -7.1%) after the US House voted 331-0 to send export-control legislation (incl. the MATCH Act) to the President that would tighten restrictions on sale/servicing of semiconductor equipment in China; analysts flagged China exposure as a key risk for chip-test-equipment makers, though final rules on whether test equipment is covered were not yet set",
+      "impact": "-8.3% single-session move; qualifies as an >=8% cadence-reset trigger",
+      "source": "https://www.tradingkey.com/news/market-movers/262358301-market-movers-ter-20261222"
+    },
     {
       "date": "2026-12-07",
       "type": "other",
@@ -182,11 +189,23 @@
     }
   ],
   "conflicts": [
-    "Trailing/forward P/E not established: sources disagree sharply by date — Yahoo (6/30/2026 data) showed trailing P/E 46.51x/forward 26.04x; Benzinga (Sept 26, 2026) showed trailing 53.26x; Simply Wall St showed trailing 88.2x and forward ~47x. Not reconciled, pe field omitted"
+    "2026-12-22 move magnitude: -8.3% to a $223.92 close vs -8.48% intraday to $223.60 vs -8.7% per a third aggregator -- not reconciled to one figure."
   ],
   "pendingFilings": [],
-  "notes": "No new material catalyst found after baseline's 2026-12-07 entry through 2026-12-24. On 2026-12-04 (before baseline) TER and other AI/chip-equipment names fell on a WSJ report that OpenAI was tracking ~20% below its internal Q4 revenue target; Teradyne reportedly fell >7% intraday that day. TER paid its regular $0.13/share quarterly dividend on 2026-12-16 — routine, not flagged. Q3 2026 results (Oct 27, already known pre-baseline): revenue $1,306M (+70% YoY), GAAP EPS $2.17; Q4 2026 guidance revenue $1,250-1,350M, GAAP EPS $1.88-2.18, non-GAAP EPS $1.95-2.25.",
+  "notes": "Prior pe/eps/fundamentals snapshot left unchanged this pass -- no new EPS, revenue, or guidance print found; next earnings still estimated ~2027-01-26/27, unconfirmed by the company.",
   "history": [
+    {
+      "date": "2026-12-28",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "move -8.3%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-25",
       "run": "pm",
@@ -662,10 +681,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-25",
+    "date": "2026-12-28",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": false
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "move -8.3%",
+      "conflicts updated"
+    ],
+    "tradingDay": true
   }
 }
