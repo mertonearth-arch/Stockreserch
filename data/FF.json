@@ -8,70 +8,75 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~30% premarket after Q3 2026 results",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.729Z",
+  "lastResearched": "2026-12-29T21:36:00.073Z",
   "fundamentals": {
     "marketCap": {
-      "value": 122800000,
-      "asOf": "2026-12-04",
-      "note": "Calculated: ~43.86M shares outstanding x $2.80 close"
+      "value": 243880000,
+      "asOf": "2026-10-23",
+      "source": "Fox Business"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
       "value": 43860000,
-      "asOf": "2026-12-04",
-      "source": "Fox Business / StockAnalysis"
+      "asOf": null,
+      "source": "Yahoo Finance (via WebSearch)"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 21330000,
-      "asOf": "2026-09-30",
-      "source": "Motley Fool, citing Q3 2026 results"
+      "value": null,
+      "note": "not found"
     },
     "debt": {
-      "value": 309000,
-      "asOf": "2026-09-30",
-      "source": "Motley Fool Q3 2026 data"
+      "value": null,
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative trailing earnings (Q3 2026 GAAP net loss); no forward EPS estimate found"
+      "note": "negative earnings - trailing EPS reported as -$1.19"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": -0.19,
-        "basis": "GAAP diluted; net loss of $8.4M, narrowed from -$9.2M net loss in Q3 2025"
+        "period": "Q1 2026",
+        "value": -0.47,
+        "basis": "GAAP"
+      },
+      {
+        "period": "TTM (as of ~Oct 2026)",
+        "value": -1.19,
+        "basis": "GAAP"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": 361.3,
-      "note": "Revenue $104.7M vs $22.7M in Q3 2025; Biofuels segment revenue rose to $87.8M from $7.1M. Despite the surge, posted a $5.4M gross loss and $8.4M net loss, partly due to $8.7M of net derivative losses. Management guided Q4 2026 Adjusted EBITDA of ~$7M and expects positive full-year 2026 Adjusted EBITDA"
+      "period": "Q1 2026",
+      "pct": null,
+      "note": "quarterly revenue of $31.95M disclosed but YoY comparison not found"
     },
     "nextEarnings": {
-      "date": "2027-03-15",
+      "date": null,
       "confirmed": false,
-      "note": "Benzinga estimate for Q4 2026 earnings; updates the prior-pass baseline's null value"
+      "note": "a Nov 9, 2026 estimate was found but has already passed without a confirmed report surfacing in search"
     },
     "revenue": [
       {
-        "period": "Q3 2026",
-        "value": 104700000,
-        "yoy": 361.3
+        "period": "Q1 2026",
+        "value": 31950000,
+        "yoy": null
       }
     ]
   },
   "price": {
-    "last": 2.8,
-    "changePct": -13.8,
-    "asOf": "2026-12-04",
-    "source": "Benzinga"
+    "last": 5.51,
+    "changePct": null,
+    "asOf": "2026-10-23",
+    "source": "Fox Business quote (via WebSearch); no more recent dated quote found"
   },
   "catalysts": [
     {
@@ -265,12 +270,31 @@
     }
   ],
   "conflicts": [
-    "Price: Benzinga $2.80 close on 2026-12-04 vs AAII $2.960 as of 2026-12-03",
-    "Cash: Motley Fool Q3 2026 figure of $21.33M vs an earlier (~Aug 2026) Yahoo snapshot of $34.37M",
-    "A large historical price gap between a Fox Business snapshot of $5.51 (2026-10-23) and the ~$2.80-$3.12 range from early November onward is NOT a reverse-split anomaly — explained by a confirmed ~38-44% decline on/around Nov 10, 2026 following the Nov 9, 2026 Q3 earnings release (revenue beat but swing to larger-than-expected net loss/gross loss)"
+    "Market cap: $253.97M vs $243.88M (Oct 23) vs $248.71M (Oct 30) across near-contemporaneous snapshots"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -731,12 +755,25 @@
       "from": "daily"
     }
   ],
-  "notes": "No new catalyst found after the 2026-12-18 baseline (Q1 2027 $0.01/share dividend declaration). No price data found past Dec 11-26; existing conflicts (Benzinga $2.80 vs AAII $2.960 on nearby dates; cash $21.33M vs $34.37M) remain unresolved. Nothing new.",
+  "notes": "Ticker 'FF' is ambiguous - also used informally for Faraday Future entities (FFAI/FFR), which are unrelated EV/robotics companies and were excluded. This record covers FutureFuel Corp. (NYSE: FF), matching the given 'Specialty Chemicals & Biofuels' theme. No clearly dated catalyst headlines found in the last 6 months; data may be stale (most recent figures are from October 2026).",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

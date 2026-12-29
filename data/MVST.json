@@ -8,36 +8,34 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.736Z",
+  "lastResearched": "2026-12-29T21:36:00.077Z",
   "fundamentals": {
     "marketCap": {
-      "value": 101250000,
-      "asOf": "2026-12-23",
-      "source": "YCharts"
+      "value": 96280000,
+      "asOf": "2026-12-18",
+      "note": "derived from ~385.11M shares at $0.25"
     },
     "float": {
       "value": null,
-      "note": "not reliably found"
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 300520000,
+      "value": 385110000,
       "asOf": "2026-12-18",
-      "note": "conflicts with 10-Q figure of 384,534,486 shares as of 2026-08-03 and another source showing ~332M"
+      "note": "conflicts with an older figure of ~300.52M (and a much older, likely stale, ~130M)"
     },
     "shortInterest": {
-      "value": 9.41,
-      "asOf": null,
-      "note": "9.41% of float per one source (date unclear); an older reading showed 14.59%"
+      "value": 19740000,
+      "asOf": "2026-11-13",
+      "note": "~9.41% of float per Fintel; conflicts with a separate StockAnalysis figure of ~29.94M which appears to be an older snapshot"
     },
     "cash": {
       "value": 124400000,
-      "asOf": "2026-09-30",
-      "source": "Microvast Q3 2026 press release (2026-11-09), down from $169.2M at 2025-12-31"
+      "asOf": "2026-09-30"
     },
     "debt": {
-      "value": 196000000,
-      "asOf": "2026-10-31",
-      "note": "debt due within 12 months per one earnings summary; includes a $41.7M bond maturing January 2027 and ~$104M short-term bank borrowings reported at mid-2026 - figures not fully reconciled"
+      "value": null,
+      "note": "not disclosed"
     },
     "pe": {
       "trailing": null,
@@ -46,32 +44,32 @@
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": 0,
+        "period": "FY2024",
+        "value": -0.61,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.09,
         "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
-        "value": -0.2,
-        "basis": "GAAP"
+        "value": null,
+        "note": "specific EPS figure for Q3 2026 not found; report was released 2026-11-09"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": -62.8,
-      "note": "Q3 2026 revenue $45.8M, down 62.8% YoY; gross margin 5.2%; GAAP net loss $76.8M"
+      "period": "FY2025",
+      "pct": 12.6
     },
     "nextEarnings": {
-      "date": "2027-02-08",
-      "confirmed": false
+      "date": null,
+      "confirmed": false,
+      "note": "FY2025 results were reported March 16, 2026; FY2026 results likely similarly timed in March 2027, unconfirmed"
     },
     "revenue": [
-      {
-        "period": "Q3 2026",
-        "value": 45800000,
-        "yoy": -62.8
-      },
       {
         "period": "FY2025",
         "value": 427500000,
@@ -80,10 +78,10 @@
     ]
   },
   "price": {
-    "last": 0.2633,
-    "changePct": 2.41,
-    "asOf": "2026-12-23",
-    "source": "YCharts"
+    "last": 0.25,
+    "changePct": null,
+    "asOf": "2026-12-18",
+    "source": "WebSearch aggregation (financialcontent/equibles quote pages)"
   },
   "catalysts": [
     {
@@ -133,6 +131,13 @@
       "headline": "MVST closed at $0.2518, down 17.98% on the session, with after-hours trading at $0.2629; largely unwound a December rally from the Nov 24 52-week low of $0.2001 to an intraday high of $0.5151 on Dec 3",
       "impact": "-17.98%",
       "source": "Yahoo Finance via WebSearch"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Q3 2026 results reported; cash position of $124.4M as of September 30, 2026",
+      "impact": "liquidity update",
+      "source": "WebSearch summary citing ir.microvast.com release"
     },
     {
       "date": "2026-11-09",
@@ -211,6 +216,20 @@
       "source": "https://benzinga.com/trading-ideas/movers/26/11/63080101/why-sanmina-shares-are-trading-higher-by-around-19-here-are-20-stocks-moving-premarket"
     },
     {
+      "date": "2026-09-21",
+      "type": "legal",
+      "headline": "Kaplan Fox securities class action lead-plaintiff deadline",
+      "impact": "legal/litigation risk",
+      "source": "WebSearch summary"
+    },
+    {
+      "date": "2026-08-26",
+      "type": "regulatory/compliance",
+      "headline": "Received written notice from Nasdaq that average closing bid price was below the $1.00 minimum",
+      "impact": "compliance risk; possible reverse split or delisting risk ahead",
+      "source": "WebSearch summary"
+    },
+    {
       "date": "2026-08-26",
       "type": "regulatory",
       "headline": "Nasdaq minimum-bid-price deficiency notice: common stock closed below $1.00 for 30 consecutive trading days (Rule 5450(a)(1)); no immediate delisting impact, stock carries a non-compliance indicator on Nasdaq.com.",
@@ -234,17 +253,46 @@
     {
       "date": "2026-03-16",
       "type": "earnings",
+      "headline": "FY2025 results: record revenue of $427.5M (+12.6% YoY vs $379.8M in FY2024); net loss narrowed to $29.2M (-$0.09/sh) from $195.5M (-$0.61/sh); non-GAAP adjusted net profit of $13.0M vs. a non-GAAP adjusted net loss of $84.6M in FY2024; Q4 2025 included a $32.5M inventory impairment that cut gross margin to 28.6%",
+      "impact": "narrower loss / first non-GAAP profitable year",
+      "source": "https://www.globenewswire.com/news-release/2026/03/16/3256778/0/en/Microvast-Reports-2025-Financial-Results.html"
+    },
+    {
+      "date": "2026-03-16",
+      "type": "earnings",
       "headline": "FY2025 results: record revenue $427.5M (+12.6% YoY); GAAP EPS -$0.09 vs -$0.61 FY2024; gross margin fell to 28.6% on $32.5M inventory impairment",
       "impact": "mixed",
       "source": "https://www.globenewswire.com/news-release/2026/03/16/3256778/0/en/Microvast-Reports-2025-Financial-Results.html"
     }
   ],
   "conflicts": [
-    "Price/market cap: financialcontent.com showed $0.2500 at the 2026-12-18 close (matching baseline's $75.13M cap); Benzinga showed $0.2675 as of 2026-12-18 7:54pm EST (after-hours); YCharts shows $0.2633 (+2.41%) at the 2026-12-23 close with a $101.25M market cap — none agree and span different times/dates",
-    "Shares outstanding: implied ~380M from Q3 2026 GAAP net loss divided by loss-per-share; separate sources cited 300.52M and 130M — not reconciled"
+    "Shares outstanding: 385.11M (Dec 18, 2026) vs 300.52M (another source, undated) vs ~130M (older/likely stale figure)",
+    "Price: $0.25 (Dec 18) vs $0.2819 (Dec 1) vs $0.434 (Dec 4) - not internally consistent chronologically, suggesting at least one snapshot is mistimed or stale",
+    "Short interest: ~19.74M shares (Fintel, Nov 13 2026) vs ~29.94M (StockAnalysis, appears to be an older snapshot)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -692,12 +740,25 @@
       "from": "daily"
     }
   ],
-  "notes": "No new MVST-specific dated catalyst found after the baseline's 2026-12-23 price snapshot through 2026-12-28. The 2027-01-31 Microvast Power Systems $41.7M convertible-bond maturity (disclosed with going-concern doubt) remains the key forward catalyst. Existing share-count and cash/debt conflicts remain unresolved. Nothing new.",
+  "notes": "Stock trades below Nasdaq's $1.00 minimum bid threshold (deficiency notice received Aug 26, 2026); a reverse split is plausible given this but was NOT confirmed in any source found - flagged per instructions rather than assumed.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

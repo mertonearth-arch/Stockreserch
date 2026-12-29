@@ -7,60 +7,68 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.793Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.142Z",
   "fundamentals": {
     "marketCap": {
-      "value": 10223000,
-      "asOf": "2026-12-04",
-      "source": "Yahoo Finance"
+      "value": null,
+      "note": "not reliably computable given share-count conflicts"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "sharesOutstanding": {
-      "value": 12020000,
-      "asOf": "~mid-2026",
-      "note": "other sources show 11.02M-12.6M shares outstanding"
+      "value": null,
+      "note": "Google Finance showed 12.58M (appears stale); a 2026-11-17 filing references a ratio of 5 ordinary shares per ADS, but total ADS count was not found"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not found; company restructured existing bank facilities (Bankinter, CaixaBank, BBVA) into ~EUR4.87M of long-term financing in Feb 2026"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "H1 2026 net income was positive (~EUR65,647) but no per-share EPS figure found"
+      "note": "profitability status unclear from sources found; no EPS figure located"
     },
     "eps": [],
     "revenue": [
       {
+        "period": "FY2025",
+        "value": 23460000,
+        "yoy": 107
+      },
+      {
         "period": "H1 2026",
         "value": 17200000,
-        "yoy": 173
+        "yoy": 180,
+        "note": "preliminary, unaudited figures per company release"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "FY2025",
-      "pct": 107,
-      "note": "From a company release dated 2026-05-18 (pre-dates this pass's catalyst window). A separate 2026-03-30 release had projected 130%-140% FY2025 growth"
+      "period": "H1 2026 (preliminary)",
+      "pct": 180
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "H1 2026 figures released were explicitly preliminary/unaudited"
     }
   },
   "price": {
-    "last": 0.7684,
-    "changePct": -1.54,
-    "asOf": "2026-12-04",
-    "source": "Yahoo Finance; no later dated print found through 2026-12-24"
+    "last": 0.91,
+    "changePct": null,
+    "asOf": "~Nov-Dec 2026 (exact date unconfirmed)",
+    "source": "Fidelity quote snapshot, undated; consistent with Nasdaq's notice that ADS closed below $1.00 through at least 2026-11-19"
   },
   "catalysts": [
     {
@@ -78,11 +86,25 @@
       "source": "https://www.streetinsider.com/Corporate+News/Turbo+Energy+shareholders+approve+acquisition+of+IM2+and+Greentech/27476077.html ; https://www.manilatimes.net/2026/12/15/tmt-newswire/globenewswire/turbo-energy-shareholders-approve-acquisition-to-expand-its-integrated-solar-storage-and-energy-management-platform/2490578"
     },
     {
+      "date": "2026-11-24",
+      "type": "regulatory",
+      "headline": "Disclosed a Nasdaq notice (dated 2026-11-20) of non-compliance with the $1.00 minimum bid price requirement, after ADSs closed below $1 for 30 consecutive business days (Oct 9 - Nov 19, 2026); company has a 180-day cure period to 2027-05-19 and says it may pursue a reverse split if needed in a second compliance period",
+      "impact": "listing compliance risk disclosed",
+      "source": "https://www.quiverquant.com/news/Turbo+Energy+S.A.+Receives+Nasdaq+Notice+of+Non-Compliance+with+Listing+Requirements"
+    },
+    {
       "date": "2026-11-20",
       "type": "other",
       "headline": "Turbo Energy receives Nasdaq notification of minimum bid price deficiency",
       "impact": "no immediate effect on listing; company may use a reverse stock split to cure if needed",
       "source": "https://finviz.com/news/426767/turbo-energy-receives-nasdaq-notification-regarding-minimum-bid-price-deficiency"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "corporate",
+      "headline": "Announced a proposed acquisition to expand its integrated solar, storage, and energy management platform",
+      "impact": "n/a",
+      "source": "https://greenstocknews.com/news/nasdaq/turb/turbo-energy-announces-proposed-acquisition-to-expand-its-integrated-solar-storage-and-energy-management-platform"
     },
     {
       "date": "2026-11-17",
@@ -165,6 +187,13 @@
     },
     {
       "date": "2026-07-27",
+      "type": "earnings",
+      "headline": "Reported preliminary, unaudited H1 2026 revenue of $17.2M, +180% YoY",
+      "impact": "n/a",
+      "source": "https://www.barchart.com/story/news/4165364/turbo-energy-reports-record-preliminary-first-half-2026-results-with-180-revenue-growth-and-positive-operating-income"
+    },
+    {
+      "date": "2026-07-27",
       "type": "earnings (preliminary)",
       "headline": "Preliminary H1 2026 results announced with a 180% revenue growth figure and slightly different profit figures than the September final release",
       "source": "https://finviz.com/news/396453/turbo-energy-delivers-record-first-half-2026-revenue-and-swings-to-positive-operating-income"
@@ -210,15 +239,43 @@
       "type": "business update",
       "headline": "Expansion into defense/energy-security applications; deployed AI-driven energy storage in international military operations; partnered with Hithium to integrate AI-driven battery storage software across Europe and Latin America",
       "source": "MarketBeat"
+    },
+    {
+      "date": "2026-01-12",
+      "type": "regulatory",
+      "headline": "Received an earlier Nasdaq notice for non-compliance with the minimum stockholders' equity requirement, later regained",
+      "impact": "compliance regained",
+      "source": "https://finviz.com/news/279379/turbo-energy-receives-nasdaq-notice-regarding-minimum-stockholders-equity-requirement"
     }
   ],
   "conflicts": [
-    "52-week price range reported inconsistently: one shows $0.57-$6.50, another shows a 52-week high of $20.45 — a >3x discrepancy not explained by any news found. Could reflect different snapshot dates spanning a large decline, a data/feed error, or an unreported reverse split. Not resolved; flagging rather than guessing a ratio",
-    "Market cap: baseline flagged reported figures of $13M-$19M as tied to stale/conflicting prices; this pass finds ~$10.2M (2026-12-04), lower than that range — not reconciled given the price-range inconsistency noted above"
+    "Price/52-week range figures are inconsistent across sources (0.57-20.45 vs 0.4999-6.50 vs a $3.47 intraday print on 2026-03-06); combined with the Nasdaq sub-$1.00 notice, suggests a sharp organic decline through 2026 rather than a confirmed reverse split - no split announcement or ratio was found, so none should be assumed",
+    "Shares outstanding/ADS ratio unclear: a 2026-11-17 filing references 5 ordinary shares per ADS, but the total ADS count was not found"
   ],
   "pendingFilings": [],
-  "notes": "Routine re-check: no new dated catalyst found since the 2026-12-15 shareholder approval (IM2 Energia Solar / Greentech Solutions acquisition from majority holder Umbrella Global Energy) already on file; that deal's completion (targeted January 2027) had not been reported as closed as of this pass. No update found on the Nasdaq minimum-bid-price deficiency (notice dated 2026-11-20).",
+  "notes": "Small-cap Spanish energy-storage/backup-power company trading via ADS. Currently non-compliant with Nasdaq's $1.00 minimum bid price rule (180-day cure period to 2027-05-19). No confirmed stock price as of 2026-12-29 was found.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -680,10 +737,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

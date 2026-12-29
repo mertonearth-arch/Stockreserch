@@ -7,80 +7,78 @@
   "tier": "daily",
   "addedOn": "2026-12-04",
   "addedReason": "Reported Q3 FY2027 results after close 2026-12-03; one of the day's top gainers in StockTitan's 2026-12-04 live recap (+16.59% intraday) on ARR growth and a new buyback authorization.",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.788Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.136Z",
   "fundamentals": {
     "marketCap": {
-      "value": 10220000000,
-      "asOf": "2026-12-09",
-      "source": "baseline (prior pass)"
+      "value": 11990000000,
+      "asOf": "2026-12-24",
+      "source": "CoinGlass (342.18M shares x $34.57)"
     },
     "float": {
-      "value": null
+      "value": 310800000,
+      "note": "stockanalysis.com snapshot, exact date unclear"
     },
     "sharesOutstanding": {
-      "value": 318340000,
-      "asOf": "2026-12-09"
+      "value": 342180000,
+      "asOf": "2026-12-24",
+      "note": "other sources show 330M-348M depending on date"
     },
     "shortInterest": {
-      "value": null
+      "value": 18230000,
+      "note": "~5.9% of float per stockanalysis.com; Equibles showed ~20.3M shares as of 2026-03-13 (older)"
     },
     "cash": {
-      "value": 1637200000,
-      "asOf": "~2026-10-31 (Q3 FY2027 quarter end)",
-      "source": "earnings-summary aggregator: cash, cash equivalents and short-term investments",
-      "note": "a separate aggregator reports $1.95B for the same period"
+      "value": 655000000,
+      "asOf": "~2026-10 (most recent quarter found)"
     },
     "debt": {
-      "value": 1440000000,
-      "asOf": "2026-12 (convertible notes issuance)",
-      "source": "earnings coverage of $1.44B convertible notes due 2031 (capped calls cost $151M)"
+      "value": 0,
+      "asOf": "~2026-10",
+      "note": "earlier 2025 snapshot showed ~$20M debt, since cleared per sources"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "GAAP net loss (trailing null, per rule). Non-GAAP FY2027 guidance EPS $0.32-0.38 implies a rough ~91-108x multiple at $34.57, but this is not a published analyst consensus forward P/E, so left null",
+      "asOf": "2026-12-24"
     },
     "eps": [
       {
-        "period": "Q3 FY2027 (qtr ended 2026-10-31)",
-        "value": -0.12,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 FY2026",
-        "value": -0.18,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 FY2027 (qtr ended 2026-10-31)",
-        "value": 0.11,
+        "period": "Q4 FY2026",
+        "value": 0.07,
         "basis": "non-GAAP"
+      },
+      {
+        "period": "Q3 FY2027",
+        "value": 0.07,
+        "basis": "non-GAAP",
+        "note": "beat consensus of $0.05"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 FY2027",
-        "value": 314700000,
+        "period": "FY2026",
+        "value": 1001300000,
         "yoy": 22
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027 (qtr ended 2026-10-31)",
+      "period": "FY2026",
       "pct": 22
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4 FY2027 estimated early March 2027; sources disagree between 2027-03-04 and 2027-03-10 (unchanged from baseline)"
+      "note": "Q4 FY2027 report likely ~March 2027; not officially confirmed"
     }
   },
   "price": {
-    "last": 31.07,
-    "changePct": -2.66,
-    "asOf": "2026-12-11",
-    "source": "macroaxis.com (matches baseline catalyst)"
+    "last": 34.57,
+    "changePct": 0.73,
+    "asOf": "2026-12-24",
+    "source": "CoinGlass/SaaSRise aggregated quote (no confirmed 2026-12-29 close found)"
   },
   "catalysts": [
     {
@@ -95,6 +93,20 @@
       "type": "price action",
       "headline": "Shares fell 2.66% to ~$31.07; no company-specific news identified as the cause",
       "source": "Macroaxis"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "earnings",
+      "headline": "Shares jumped ~16% to $30.84 after fiscal Q3 FY2027 beat-and-raise report; non-GAAP EPS $0.07 vs $0.05 est; CEO cites AI agents as a 'crystallizing moment'",
+      "impact": "stock +16%",
+      "source": "https://stocktwits.com/news-articles/markets/equity/sentinel-one-stock-eyes-feb-2024-high-after-q3-beat-ceo-says-firm-on-track-for-record-net-new-arr-in-fy-27/cN54w7aR9rv"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "guidance/analyst",
+      "headline": "Price target raises following earnings: Jefferies to $35 (from $30, Buy); Wells Fargo to $28 (from $22); DA Davidson to $27 (from $20)",
+      "impact": "positive sentiment",
+      "source": "https://pro.thestreet.com/trade-ideas/new-sentinelone-price-target-as-cybersecurity-names-soar"
     },
     {
       "date": "2026-12-04",
@@ -164,11 +176,33 @@
     }
   ],
   "conflicts": [
-    "Cash & investments (Q3 FY2027): one aggregator reports $1,637.2M vs another $1.95B",
-    "Price: baseline/macroaxis.com $31.07 (-2.66%) on 2026-12-11 vs an undated Yahoo snapshot showing $25.40 (+0.36%) — the Yahoo figure carries no date and looks pre-earnings; excluded"
+    "Market cap: ~$11.99B (close $34.57 on 2026-12-24) vs ~$10.22B (close $32.11 on 2026-12-09) vs ~$7.8B (stockanalysis.com, undated/likely stale)",
+    "Shares outstanding: 342.18M (CoinGlass) vs 348.05M (stockanalysis.com) vs ~330-334M (older/different dates)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -331,11 +365,25 @@
     }
   ],
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   },
-  "notes": "Routine 3-day cadence re-check. No new dated catalyst found beyond the existing baseline (Dec 3, 2026 Q3 FY2027 earnings beat/raise/buyback) through 2026-12-24."
+  "notes": "No confirmed price for 2026-12-29 was found; most recent reliable dated close located is 2026-12-24. Fiscal year ends Jan 31."
 }

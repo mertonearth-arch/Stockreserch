@@ -8,72 +8,75 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.791Z",
+  "lastResearched": "2026-12-29T21:36:00.080Z",
   "fundamentals": {
     "marketCap": {
-      "value": 36170000000,
-      "asOf": "2026-12-11",
-      "source": "Aggregated quote feed"
+      "value": 38330000000,
+      "asOf": "2026-12-18",
+      "note": "derived: $245.48 price x 156.13M shares outstanding (2026-11-09 share count); see conflicts for other reported figures"
     },
     "float": {
-      "value": 156110000,
-      "asOf": "undated"
+      "value": null,
+      "note": "not disclosed in sources checked"
     },
     "sharesOutstanding": {
-      "value": 160200000,
-      "asOf": "2026-12-11"
+      "value": 156130000,
+      "asOf": "2026-11-09"
     },
     "shortInterest": {
-      "value": 8629094,
-      "asOf": "2026-09-30",
-      "note": "5.52% of shares outstanding; broadly consistent with ~8.0M shares / 5.1% of float as of 8/19"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 460700000,
-      "asOf": "2026-09-27",
-      "note": "vs $293.8M at 2025-12-31"
+      "value": null,
+      "note": "not found this pass"
     },
     "debt": {
-      "value": 10000000,
-      "asOf": "2026-09-27",
-      "note": "down sharply from $200M short-term debt reported at 2025-12-31; secondary aggregator figure, not independently confirmed against the filed 10-Q"
+      "value": null,
+      "note": "not found this pass"
     },
     "pe": {
       "trailing": 24.42,
-      "forward": 34.18,
-      "note": "other recent dated reads: 27.0 at ~$221.81 (12/7); 23.5 at $235.60 (12/4)",
-      "asOf": "2026-12-07"
+      "forward": 25.9,
+      "note": "Trailing from Nov 9, 2026 snapshot (diluted EPS $4.22 trailing); forward derived from $245.48 price / $9.49 current-FY consensus EPS. Multiple conflicting trailing P/E reads exist (52x, 88x, 90x) from other dates/bases",
+      "asOf": "2026-11-09"
     },
     "eps": [
       {
+        "period": "Q4 2025",
+        "value": 1.8,
+        "basis": "non-GAAP (beat $1.36 est.)"
+      },
+      {
         "period": "Q3 2026",
-        "value": 2.17,
-        "basis": "GAAP"
+        "value": 2.29,
+        "basis": "non-GAAP",
+        "note": "conflicting GAAP diluted EPS of $2.17 also reported for the same quarter"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1305900000,
-        "yoy": 70
+        "value": 1306000000,
+        "yoy": 69.8
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 70
+      "pct": 69.8
     },
     "nextEarnings": {
-      "date": "2027-01-26",
+      "date": "2027-01-27",
       "confirmed": false,
-      "note": "Estimate (Earnings Whispers); Walnut Invest lists 2027-01-27 instead; company has not issued a confirmed date yet"
+      "note": "estimated from prior-year reporting pattern; not confirmed"
     }
   },
   "price": {
-    "last": 223.92,
-    "changePct": -8.3,
-    "asOf": "2026-12-22",
-    "source": "aggregated WebSearch summary of multiple outlets; other outlets show -8.48% intraday to $223.60 and -8.7%, see conflicts"
+    "last": 245.48,
+    "changePct": -3.81,
+    "asOf": "2026-12-18",
+    "source": "Nasdaq quote snapshot via web search aggregation"
   },
   "catalysts": [
     {
@@ -82,6 +85,20 @@
       "headline": "Teradyne fell ~8.3% (sources range -8.3% to -8.7%) to a close of $223.92, part of a broad semiconductor-equipment-sector selloff (sub-industry median -7.1%) after the US House voted 331-0 to send export-control legislation (incl. the MATCH Act) to the President that would tighten restrictions on sale/servicing of semiconductor equipment in China; analysts flagged China exposure as a key risk for chip-test-equipment makers, though final rules on whether test equipment is covered were not yet set",
       "impact": "-8.3% single-session move; qualifies as an >=8% cadence-reset trigger",
       "source": "https://www.tradingkey.com/news/market-movers/262358301-market-movers-ter-20261222"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "price action",
+      "headline": "Shares fell 3.81% to $245.48",
+      "impact": "Reason not identified in available sources",
+      "source": "Market data snapshot via web search aggregation"
+    },
+    {
+      "date": "2026-12-11",
+      "type": "price action",
+      "headline": "Shares rose ~6.8%-7.5% intraday; no specific company news identified",
+      "impact": "Market/sector-driven move",
+      "source": "https://www.trefis.com/stock/ter/articles/634665/why-did-teradyne-stock-rise/2026-12-14"
     },
     {
       "date": "2026-12-07",
@@ -115,6 +132,13 @@
       "type": "dividend",
       "headline": "Declared a quarterly cash dividend of $0.13/share, payable 2026-12-16 to shareholders of record 2026-11-23",
       "source": "https://www.marketbeat.com/instant-alerts/price-teradyne-nasdaq-ter-shares-climb-127-still-a-buy-2026-11-09/"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $1.306B (+69.8% YoY vs $769M Q3'25), beat $1.27B consensus; AI demand >60% of revenue per CEO; Q4 2026 guidance: revenue $1.25B-$1.35B, non-GAAP EPS $1.95-$2.25",
+      "impact": "Strong beat-and-raise driven by AI chip test demand",
+      "source": "https://www.sec.gov/Archives/edgar/data/0000097210/000119312526434981/ter-ex99_1.htm"
     },
     {
       "date": "2026-10-27",
@@ -189,11 +213,35 @@
     }
   ],
   "conflicts": [
-    "2026-12-22 move magnitude: -8.3% to a $223.92 close vs -8.48% intraday to $223.60 vs -8.7% per a third aggregator -- not reconciled to one figure."
+    "Market cap reads vary widely by date: $21.55B (stale, Jan 2025), $59.37B and $62.62B (~Sept 2026), ~$33B-$38B (Nov-Dec 2026). A 52-week range as wide as $151.66-$487.91 suggests the stock pulled back sharply from a mid-2026 high into December",
+    "Trailing P/E conflicts: 24.42 (Nov 9) vs 52.16 (undated) vs 87.65-90.68 (stale 2025 reads)",
+    "Q3 2026 EPS reported as both $2.29 non-GAAP and $2.17 GAAP diluted by different trackers"
   ],
   "pendingFilings": [],
-  "notes": "Prior pe/eps/fundamentals snapshot left unchanged this pass -- no new EPS, revenue, or guidance print found; next earnings still estimated ~2027-01-26/27, unconfirmed by the company.",
+  "notes": "Cash and debt not established in this pass. Price action and valuation figures show unusually wide dispersion across sources/dates; treat Nov-Dec 2026 snapshots as most reliable.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -681,12 +729,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
-      "move -8.3%",
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

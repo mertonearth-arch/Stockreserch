@@ -8,15 +8,16 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.735Z",
+  "lastResearched": "2026-12-29T21:36:00.120Z",
   "fundamentals": {
     "marketCap": {
-      "value": 97940000000,
-      "asOf": "2026-12-17",
-      "source": "247wallst.com"
+      "value": 101350000000,
+      "asOf": "2026-12-24",
+      "source": "YCharts"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed in sources found"
     },
     "sharesOutstanding": {
       "value": 404000000,
@@ -24,62 +25,70 @@
       "source": "roic.ai"
     },
     "shortInterest": {
-      "value": 17.8,
-      "asOf": "undated",
-      "note": "% of float per Barchart/BofA, described as highest of any S&P 500 stock; FINRA Nov 13 2026 settlement figure shows 32.86M shares short, 3.1 days to cover; an older figure shows 21.44M (6.22% of float)",
-      "source": "Barchart / FINRA"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 5170000000,
+      "value": 8000000000,
       "asOf": "2026-09-30",
-      "source": "roic.ai / Motley Fool"
+      "note": "cash, cash equivalents and investments (Motley Fool)"
     },
     "debt": {
       "value": 4230000000,
       "asOf": "2026-09-30",
-      "source": "roic.ai (Motley Fool shows $4.18B)"
+      "source": "roic.ai"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative trailing earnings (ttm EPS figures negative despite a profitable Q3 2026); no forward PE available",
-      "asOf": "2026-12-10"
+      "note": "trailing EPS basis mixed GAAP profit/loss quarters; no reliable forward consensus found",
+      "asOf": "2026-12-24"
     },
     "eps": [
       {
-        "period": "TTM (as of ~2026-12)",
-        "value": -6.91,
-        "basis": "aggregator, roic.ai"
+        "period": "FY2024",
+        "value": -9.28,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -7.26,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": 0.38,
-        "basis": "GAAP diluted (reported 2026-11-06)"
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1313000000,
-        "yoy": 29
+        "value": 1310000000,
+        "yoy": 29.2
+      },
+      {
+        "period": "FY2025",
+        "value": 1940000000,
+        "yoy": -40.1
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 29.2,
-      "note": "revenue ~$1.31B, driven by higher international COVID-19 vaccine sales; FY2026 revenue growth guidance raised to 15%-25% from prior 'up to 10%'"
+      "pct": 29.2
     },
     "nextEarnings": {
       "date": "2027-02-12",
-      "confirmed": false
+      "confirmed": false,
+      "note": "third-party estimate (Arincen); Moderna has not confirmed"
     }
   },
   "price": {
     "last": 250.86,
-    "changePct": -0.5,
+    "changePct": null,
     "asOf": "2026-12-24",
-    "source": "FinanceFeeds, citing TradingView data (single source, not independently corroborated this pass)"
+    "source": "YCharts (via web search synthesis)"
   },
   "catalysts": [
     {
@@ -129,6 +138,13 @@
       "headline": "Moderna Analyst Day",
       "impact": "Event occurred the day before this report; specific content/outcome of the Analyst Day could not be confirmed in this pass.",
       "source": "unconfirmed; mentioned in passing by Mitrade coverage"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "earnings",
+      "headline": "Q3 2026: revenue $1.31B (+29% YoY) beat consensus; GAAP EPS +$0.38 vs -$0.51 prior year; raised FY2026 revenue growth guidance to 15-25%",
+      "impact": "shares surged 8.6% to $262.13 post-release",
+      "source": "https://finance.yahoo.com/news/moderna-mrna-reports-q3-earnings-033002750.html"
     },
     {
       "date": "2026-11-06",
@@ -283,15 +299,34 @@
     }
   ],
   "conflicts": [
-    "Trailing EPS: roic.ai -6.91 vs investing.com -7.25 vs stockanalysis.com -12.33 (all undated/ttm)",
-    "Shares outstanding: roic.ai 404.00M vs stockanalysis.com 382.88M vs Motley Fool 396.79M",
-    "Market cap/price trajectory: fundlibrary.com shows a 2026-12-15 close of $218.63 (-3.76%), financialcontent.com shows $238.70 on 2026-12-10, then 247wallst.com reports $242.05 on 2026-12-17 — directionally consistent but no single source confirms the full daily sequence",
-    "YTD gain cited variably as ~721%, ~733%, and ~755% across different dated articles",
-    "A low-reliability aggregator (fourweekmba.com) reports MRNA down ~2.8% to ~$242 on 2026-12-23 from a ~$249 close on 2026-12-22, citing CNBC price data; could not be corroborated by a second source."
+    "Market cap: $77.80B as of 2026-09-30 (pre-earnings) vs $101.35B as of 2026-12-24 (post-rally) — different dates, not a true conflict but large swing",
+    "Shares outstanding: 404.00M (roic.ai, 2026-09-30) vs 396.79M (Motley Fool, undated)",
+    "Cash: $8.0B total cash+investments (Fool) vs $5.17B cash & equivalents alone (roic.ai) — different scope, not necessarily conflicting"
   ],
   "pendingFilings": [],
-  "notes": "Newer price point found (2026-12-24 close $250.86, -0.50% that day) from a single aggregator citing TradingView; not corroborated by a second source. No new MRNA-specific dated catalyst found between the 2026-12-17 bladder-cancer trial news already on file and 2026-12-28.",
+  "notes": "Price/market cap as of Dec 24, 2026 close; no Dec 29 close found in available sources.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -842,10 +877,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

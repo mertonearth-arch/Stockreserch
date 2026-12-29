@@ -1,71 +1,92 @@
 {
   "ticker": "BTAI",
-  "name": "BioXcel Therapeutics, Inc. (post-confirmation entity renamed BX Liquidation, Inc.; OTC ticker BTAIQ)",
+  "name": "BX Liquidation, Inc. (formerly BioXcel Therapeutics, Inc.)",
   "sector": "Health Care / Pharmaceuticals (in liquidation)",
-  "theme": "Distressed / Restructuring",
+  "theme": "Distressed / Restructuring — equity cancelled in Chapter 11, not an ongoing operating company for equity-holder purposes",
   "themeLabel": "distressed",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.752Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.091Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "Confirmed: all ~31,305,499 outstanding common shares and equity rights were cancelled under the effective Chapter 11 plan; no meaningful public equity market cap exists post-effectiveness. Trades (if at all) as BTAIQ on OTC, representing contingent liquidation-trust interests, not traditional equity."
+      "note": "equity cancelled effective 2026-12-17 per Chapter 11 Plan; no longer a meaningful figure"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "n/a post-cancellation"
     },
     "sharesOutstanding": {
-      "value": 31305499,
-      "asOf": "2026-12-11",
-      "note": "all shares cancelled upon plan effectiveness"
+      "value": 31300000,
+      "asOf": "pre-cancellation",
+      "note": "BX Liquidation cancelled 31.3 million shares per 8-K"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not meaningful post-cancellation"
     },
     "cash": {
-      "value": 24100000,
-      "asOf": "2026-10-31",
-      "note": "unaudited monthly operating report estimate"
+      "value": null,
+      "note": "not disclosed; liquidation trust assets to be distributed per plan"
     },
     "debt": {
-      "value": 69000000,
-      "asOf": "2026-10-31",
-      "note": "unaudited liabilities estimate; original petition (8/27) estimated liabilities of $100M-$500M against assets of $10M-$50M"
+      "value": null,
+      "note": "not disclosed; resolved through Chapter 11 plan"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Not meaningful - company in Chapter 11 liquidation, common equity cancelled"
+      "note": "n/a - company liquidating, equity cancelled"
     },
     "eps": [],
     "revenue": [],
     "growth": {
       "metric": null,
       "pct": null,
-      "note": "N/A — entity winding down, no operating metrics disclosed"
+      "note": "pre-liquidation; not a going operating concern for equity holders"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "N/A — company is a liquidation trust; no future earnings reports expected"
+      "note": "company liquidating; no further earnings expected"
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
+    "last": 0.0042,
+    "changePct": -7.44,
     "asOf": "2026-12-17",
-    "note": "Common equity was cancelled under the confirmed liquidation plan; no reliable live quote found. Last dated OTC Pink (BTAIQ) print found was ~$0.04-0.05 in early/mid September 2026 (stale)."
+    "source": "Zonebourse (last trade before cancellation); note OTC ticker BTAIQ"
   },
   "catalysts": [
+    {
+      "date": null,
+      "type": "bankruptcy",
+      "headline": "BX Liquidation cancels 31.3 million shares, estimates 0% equity recovery",
+      "impact": "confirms equity holders recover nothing",
+      "source": "https://www.panabee.com/news/bx-liquidation-cancels-31-3-million-shares-estimates-0-equity-recovery"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "legal/bankruptcy",
+      "headline": "FINRA Uniform Practice Advisory (UPC-97-2026) confirms BX Liquidation, Inc. (formerly BioXcel Therapeutics) Chapter 11 Plan became effective 2026-12-17; all interests (equity) deemed cancelled, extinguished and discharged; holders entitled only to pro rata liquidation trust assets",
+      "impact": "equity value effectively zero; trading in BTAIQ should cease",
+      "source": "https://www.finra.org/sites/default/files/2026-12/UPC-97-2026-BTAIQ.pdf"
+    },
     {
       "date": "2026-12-18",
       "type": "other",
       "headline": "Ticker changed/delisted to OTC as BTAIQ following plan effectiveness",
       "impact": "Reflects transition from Nasdaq-listed equity to post-liquidation OTC designation",
       "source": "https://www.tipranks.com/stocks/btaiq/stock-analysis"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "price",
+      "headline": "Last recorded trade ~$0.0042, down 7.44% on the day",
+      "impact": "final pre-cancellation quote",
+      "source": "Zonebourse"
     },
     {
       "date": "2026-12-17",
@@ -227,6 +248,13 @@
     {
       "date": "2026-09-08",
       "type": "listing",
+      "headline": "Nasdaq suspended trading of BTAI; shares moved to OTC under symbol BTAIQ",
+      "impact": "delisting from Nasdaq ahead of bankruptcy resolution",
+      "source": null
+    },
+    {
+      "date": "2026-09-08",
+      "type": "listing",
       "headline": "Nasdaq halted BTAI trading and moved listing to OTC Pink Market; company did not contest the move",
       "source": "https://www.miaxglobal.com/alert/2025/02/06/miax-exchange-group-options-markets-delisting-bioxcel-therapeutics-inc-btai"
     },
@@ -319,23 +347,31 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "intraday decline on filing day",
-      "detail": "-73.33% to $0.19 vs -62% (both reported)"
-    },
-    {
-      "field": "estimated liabilities",
-      "detail": "$100M-$500M per original petition vs ~$69M per later unaudited report"
-    },
-    {
-      "field": "recent share price",
-      "detail": "~$0.04-0.05 on OTC Pink, early/mid-Sept 2026 vs $0.74-0.76 cited by an undated, unverifiable sidebar figure flagged as unreliable"
-    },
-    "BTAIQ OTC price (new data points beyond the already-flagged stale range): Zonebourse shows $0.004165 on 2026-12-17 (down 7.44% that day) vs a Schwab snapshot showing $0.01 as of 2026-12-11 — sources disagree with each other by >2x and neither is confirmed against a primary exchange feed."
+    "Several quote aggregators (Schwab, Benzinga, Fidelity) may still carry stale BTAIQ quotes after the 2026-12-17 cancellation date; these should not be treated as live prices."
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day re-check: no new dated development found beyond the 2026-12-17/18 plan-effectiveness and OTC-ticker-change catalysts already on file. Entity remains in wind-down as a liquidation trust; nothing new this pass.",
+  "notes": "IMPORTANT: Per the Chapter 11 Plan effective 2026-12-17, all BTAI/BTAIQ equity interests were cancelled, extinguished and discharged; the company (renamed BX Liquidation, Inc.) is winding down and equity holders are estimated to receive ~0% recovery. This ticker should likely be removed from the watchlist or flagged as a dead/cancelled equity rather than tracked as a normal distressed name going forward.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -888,10 +924,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

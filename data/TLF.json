@@ -7,51 +7,44 @@
   "tier": "daily",
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover on a reported Q3 2026 turnaround to profitability",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.792Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.141Z",
   "fundamentals": {
     "nextEarnings": {
-      "date": "2027-02-22",
-      "confirmed": false
+      "date": "2027-03-03",
+      "confirmed": false,
+      "note": "a separate estimate showed 2027-02-24 - neither company-confirmed"
     },
     "marketCap": {
-      "value": 17860000,
-      "asOf": "2026-12-04",
-      "source": "Carried from prior pass; no cleaner later figure found. Later-dated (~Oct 23 2026) aggregator snapshots show ~$19.09M market cap on ~8.19M shares, broadly consistent"
+      "value": null,
+      "note": "price x shares outstanding would imply ~$17-18M but not independently confirmed"
     },
     "sharesOutstanding": {
-      "value": 8190000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business; other sources show 8.14M-8.54M"
+      "value": 8143569,
+      "asOf": "~2026-12",
+      "note": "a separate page showed 8,192,075 and GuruFocus ~8.19M"
     },
     "shortInterest": {
-      "value": 0.13,
-      "asOf": "undated (stockanalysis.com snapshot)",
-      "note": "~10,796 shares short, 0.13% of shares outstanding; exact as-of date not confirmed"
+      "value": 23245,
+      "asOf": "2026-04-30",
+      "note": "stale (~8 months old), ~0.3% of shares outstanding at that time"
     },
     "cash": {
       "value": 5700000,
-      "asOf": "2026-09-30",
-      "source": "Company 8-K Q3 2026 earnings exhibit (SEC EDGAR)"
+      "asOf": "2026-09-30"
     },
     "pe": {
       "trailing": null,
-      "note": "Conflicting trailing-earnings data across sources — cannot establish a reliable trailing P/E",
-      "asOf": "2026-10/12 (mixed)"
+      "forward": null,
+      "note": "insufficient data for TTM EPS"
     },
-    "eps": [
-      {
-        "period": "Q3 2026",
-        "value": 0.06,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2025",
-        "value": -0.17,
-        "basis": "GAAP"
-      }
-    ],
+    "eps": [],
     "revenue": [
+      {
+        "period": "Q1 2026",
+        "value": 19700000,
+        "yoy": 3.2
+      },
       {
         "period": "Q3 2026",
         "value": 18500000,
@@ -65,16 +58,18 @@
     },
     "float": {
       "value": null,
-      "note": "estimates conflict widely (4.22M, 7.55M, 8.06M shares) with no reliable single figure or consistent date"
+      "note": "not disclosed separately from shares outstanding"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not found"
     }
   },
   "price": {
     "last": 2.18,
     "changePct": null,
-    "asOf": "2026-12-04"
+    "asOf": "2026-12-04",
+    "source": "Motley Fool; a separate source showed $2.19 as of 2026-12-09"
   },
   "catalysts": [
     {
@@ -104,6 +99,13 @@
       "headline": "Tandy Leather reported a sharp turnaround in third-quarter (2026) profitability, per aggregator coverage; specific figures not independently located this session (Q3 2025 a year earlier had shown a $1.4M net loss)",
       "impact": "+10.7% premarket",
       "source": "https://investing.com/news/stock-market-news/premarket-movers-coreweave-nvidia-rally-fossil-tandy-leather-jump-5018694"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026 (ended Sept 30): revenue $18.5M (+7.3% YoY), gross margin 62.4%, net income $0.5M vs net loss $1.4M a year earlier; cash $5.7M at quarter-end; shares +6.6% post-report; company flagged tariff refunds as nonrecurring, creating uncertainty about margin sustainability",
+      "impact": "stock +6.6%",
+      "source": "https://www.nasdaq.com/articles/tlf-stock-7-it-posts-q2-earnings-pricing-gains"
     },
     {
       "date": "2026-11-10",
@@ -159,15 +161,49 @@
       "headline": "Q3 2026 results (quarter ended 2026-09-30): revenue $18.5M (+7.3% YoY from $17.3M); net income $0.5M vs net loss $1.4M a year earlier; EPS $0.06 vs $(0.17); operating income $0.6M; adjusted EBITDA $0.9M; gross margin 62.4% (up from 58.9%); cash fell to $5.7M from $16.1M at 12/31/25, mainly reflecting a $6.0M dividend paid in Q1 2026 plus inventory/store investment",
       "impact": "Swing to profitability after a year-ago loss",
       "source": "https://www.sec.gov/Archives/edgar/data/0000909724/000114036126043052/ef20085096_ex99-1.htm"
+    },
+    {
+      "date": "2026-08-11",
+      "type": "earnings",
+      "headline": "Q2 2026: gross margin rose to 64.8% from 59.5%; shares +7.4% post-report; management flagged China/Brazil tariff risk",
+      "impact": "stock +7.4%",
+      "source": "https://finviz.com/news/380860/tandy-leather-factory-reports-second-quarter-2026-results"
+    },
+    {
+      "date": "2026-05",
+      "type": "earnings",
+      "headline": "Q1 2026: revenue $19.7M (+3.2% YoY), net income $0.2M vs $11.6M a year earlier (prior-year figure included a one-time HQ-sale gain); shares -3.3% post-report",
+      "impact": "stock -3.3%",
+      "source": "https://www.barchart.com/story/news/1857794/tandy-leather-factory-reports-first-quarter-2026-results"
     }
   ],
   "conflicts": [
-    "Baseline flagged 'conflicting trade-press Q3 figures' — this appears RESOLVED for core financials: revenue, EPS and margins consistent across company's own 8-K exhibit and independent trade-press coverage. The only remaining inconsistency is how the stock's post-earnings move is framed (14.9% premarket pop vs 6.6% cumulative gain over the following month — different measurement windows, not a conflict on financials)",
-    "Shares outstanding reported inconsistently: 8,143,569 to 8.51M across sources",
-    "Trailing P/E conflicting: one Yahoo snapshot (Sept 2026) showed 2.18x; Investing.com showed 101.4x (TTM); Fox Business showed EPS -$0.20 with P/E 'N/A' — likely different TTM windows spanning the Q3 return to profitability"
+    "Next earnings date: 2027-03-03 vs 2027-02-24 - neither company-confirmed",
+    "Shares outstanding: 8,143,569 vs 8,192,075 vs ~8.19M vs 8.51M (appears stale)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -461,12 +497,25 @@
       "from": "daily"
     }
   ],
-  "notes": "Routine re-check: no new dated catalyst found since the Q3 2026 earnings cycle already on file (last dated item 2026-12-08). Nothing material changed over 2026-12-26 to 2026-12-28.",
+  "notes": "Micro-cap, thinly traded. Cash declined during 2026 due to dividends and tax payments tied to the 2025 headquarters sale.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

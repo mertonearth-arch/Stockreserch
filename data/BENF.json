@@ -7,70 +7,122 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.746Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.087Z",
   "fundamentals": {
     "marketCap": {
-      "value": 11860000,
-      "asOf": "2026-10-23",
-      "source": "YCharts (carried from prior pass; no reliable newer figure confirmed)"
+      "value": 9650000,
+      "asOf": "2026-12-18",
+      "source": "quote aggregator"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed in sources found"
     },
     "sharesOutstanding": {
-      "value": 19180000,
-      "asOf": "undated",
-      "source": "Motley Fool (undated snapshot)"
+      "value": null,
+      "note": "not directly found; implied ~15.6M from mkt cap/price, not a sourced figure"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": null
+      "value": 7500000,
+      "asOf": "2026-09-30",
+      "note": "up from $2.5M at prior fiscal year-end; one source (panabee/minichart)"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not disclosed; ~$130M disputed ex-CEO-linked obligation and HCLP litigation overhang referenced in filings"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026"
+      "note": "negative earnings"
     },
     "eps": [
       {
+        "period": "Q1 FY2027",
+        "value": null,
+        "basis": "GAAP",
+        "note": "net loss $6.8M, per-share not disclosed in sources found"
+      },
+      {
         "period": "Q2 FY2027 (qtr ended 2026-09-30)",
         "value": -1.49,
-        "basis": "GAAP, attributable to common Class A shareholders"
+        "basis": "GAAP",
+        "note": "loss attributable to common Class A shareholders of $22.1M"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q2 FY2027",
+        "value": -25300000,
+        "yoy": null,
+        "note": "GAAP revenue line was negative $25.3M, reflecting fair-value remeasurements typical of this trust-finance structure, not a conventional sales figure"
+      }
+    ],
     "growth": {
-      "metric": "GAAP revenue YoY",
-      "period": "Q2 FY2027",
+      "metric": "revenue YoY",
       "pct": null,
-      "note": "GAAP revenue was -$25.3M vs -$2.8M a year earlier (fair-value/NAV-driven negative revenue from consolidated trust investments); not a standard YoY growth percentage"
+      "note": "revenue line is a fair-value remeasurement, not comparable YoY; company is not a conventional operating/sales business"
     },
     "nextEarnings": {
       "date": "2027-02-16",
-      "confirmed": false,
-      "note": "Motley Fool aggregator estimate for fiscal Q3 2027; no company-confirmed date found"
+      "confirmed": false
     }
   },
   "price": {
-    "last": 0.64,
+    "last": 0.62,
     "changePct": null,
-    "asOf": "2026-12-17",
-    "source": "Tickeron — low-confidence aggregator"
+    "asOf": "2026-12-18",
+    "source": "Benzinga-style quote aggregator (via WebSearch), implies mkt cap ~$9.65M"
   },
   "catalysts": [
+    {
+      "date": null,
+      "type": "financing",
+      "headline": "$8.75M GP Primary Capital Transaction and separate $7.44M AI Fund deal, both with Quartus, framed as boosting tangible book value",
+      "impact": "balance sheet support",
+      "source": null,
+      "note": "exact date not found, reported early December 2026"
+    },
+    {
+      "date": null,
+      "type": "legal",
+      "headline": "Court approval to pursue HCLP debt cancellation and $211M recovery tied to former CEO dispute",
+      "impact": "potential balance-sheet relief if successful",
+      "source": "https://finviz.com/news/426677/beneficient-secures-court-approval-to-pursue-hclp-debt-cancellation-and-211-million-recovery",
+      "note": "exact date truncated in source"
+    },
+    {
+      "date": "2027-01-11",
+      "type": "legal",
+      "headline": "Sentencing date scheduled related to ~$130M ex-CEO-linked disputed debt matter",
+      "impact": "key overhang to watch",
+      "source": null
+    },
+    {
+      "date": "2026-12-18",
+      "type": "regulatory/other",
+      "headline": "FINRA/quote data shows BENF trading near $0.62, mkt cap ~$9.65M",
+      "impact": "price deteriorated sharply from mid-2026 levels",
+      "source": null
+    },
     {
       "date": "2026-12-07",
       "type": "contract",
       "headline": "Closed a $7.44 million AI fund deal with Quartus, receiving convertible preferred stock in return",
       "impact": "not established — low-confidence single-aggregator source, not a primary release; needs verification against a GlobeNewswire/8-K filing",
       "source": "https://www.minichart.com.sg/?p=4295028736"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "earnings",
+      "headline": "Beneficient reports Q2 fiscal 2027 results: net loss $22.1M ($1.49/share), operating loss $17.3M, opex down 6.9%",
+      "impact": "widening loss vs Q1 FY2027 ($6.8M loss)",
+      "source": "https://www.morningstar.com/news/globe-newswire/9878913/beneficient-reports-second-quarter-fiscal-2027-results"
     },
     {
       "date": "2026-11-16",
@@ -289,12 +341,34 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: inconsistent across sources/dates — ~$45-50M (Jul 2026, price ~$3.42, shares 14.49M) vs ~$17.26M (undated, price $0.90, shares 19.18M) vs $11.86M (2026-10-23, prior pass baseline) vs implied ~$12.3M using Tickeron's $0.64 (2026-12-17). Decline consistent with dilutive financing (Quartus stock-for-capital deals) but not confirmed as a reverse split.",
-    "Shares outstanding: 14.49M (~Jul 2026) vs 18.98-19.18M (more recent-looking)."
+    "Market cap: Yahoo $49.65M (2026-07-10) vs Robinhood $46.46M (2026-07-13) vs Motley Fool $17.26M (last close $0.92, 2026-11-24) vs quote aggregator $9.65M (price $0.62, 2026-12-18). Large divergence likely reflects a steep price decline through H2 2026 plus possible share-count/reverse-split effects; not averaged.",
+    "A 1-for-8 reverse stock split took effect December 2025 per some stale pages; current share count not independently confirmed."
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found since the 2026-12-24 pass. Re-confirmed via fresh search that Bradley Heppner's criminal sentencing remains scheduled for 2027-01-11 (per the 2026-10-28 company update already on file); no indication of a further delay or that the hearing has occurred. No price newer than 2026-12-18 (~$0.62, consistent with the on-file $0.64 as of 2026-12-17) found.",
+  "notes": "Highly illiquid micro-cap trust-finance vehicle with ongoing litigation (ex-CEO Heppner/HCLP matters) and going-concern-type overhangs. Fundamentals data very sparse/stale across sources; treat all figures as low-confidence.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -801,10 +875,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "5 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

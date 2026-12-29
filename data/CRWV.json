@@ -8,46 +8,53 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover after Q3 2026 results reported to have topped estimates",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.756Z",
+  "lastResearched": "2026-12-29T21:36:00.098Z",
   "fundamentals": {
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "prior-quarter pattern suggests early-to-mid Feb 2027 (unchanged from baseline)"
+      "note": "no confirmed date found; Q3 2026 results were reported 2026-11-10"
     },
     "marketCap": {
-      "value": 29260000000,
-      "asOf": "2026-12-18",
-      "source": "Estimated: ~527M shares outstanding x $55.51 close",
-      "note": "Highly uncertain — see conflicts"
+      "value": 32100000000,
+      "asOf": "2026-12-24",
+      "source": "Milkroad"
     },
     "sharesOutstanding": {
-      "value": 527000000,
-      "asOf": "2026-08",
-      "note": "DefiLlama/companiesmarketcap figure; conflicts with 548.87M (Fool.com) and a stale 447.57M (TipRanks)"
+      "value": null,
+      "note": "conflicting figures found (521M-549M, see conflicts); no single reliable current figure"
     },
     "cash": {
-      "value": null
+      "value": null,
+      "note": "not found in sources searched"
     },
     "debt": {
-      "value": 46900000000,
-      "asOf": "~Q3 2026",
-      "note": "Also raised ~$4.2B via upsized convertible senior notes, set up an ATM for up to 35M shares, and closed a separate $4.3B investment-grade financing facility on 2026-12-14"
+      "value": 4300000000,
+      "asOf": "2026-12",
+      "note": "new loan secured by Meta-dedicated compute chips, >$8B in lender orders, early December 2026"
     },
     "pe": {
       "trailing": null,
+      "forward": null,
       "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": -1.27,
+        "period": "FY2024",
+        "value": -4.3,
         "basis": "GAAP"
       },
       {
-        "period": "9M 2026",
-        "value": -3.8,
-        "basis": "GAAP"
+        "period": "FY2025",
+        "value": -2.81,
+        "basis": "GAAP",
+        "note": "diluted; basic was -$2.75; net loss ~$1.17B on $5.13B revenue; missed -$2.58 estimate"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -1.27,
+        "basis": "GAAP",
+        "note": "net loss $709M"
       }
     ],
     "revenue": [
@@ -55,28 +62,33 @@
         "period": "Q3 2026",
         "value": 3660000000,
         "yoy": 168
+      },
+      {
+        "period": "FY2025",
+        "value": 5130000000,
+        "yoy": null
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 168.2,
-      "note": "$3.66B vs $1.365B in Q3 2025"
+      "pct": 168,
+      "note": "record quarterly revenue of $3.66B; revenue backlog reached $132.5B, up from $104B three months earlier; FY2026 revenue guidance raised to $13.0-$13.3B"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "shortInterest": {
-      "value": 13.34,
-      "asOf": "2026-11-13",
-      "note": "74,211,562 shares short at the 10/30 settlement, up 35% from 54,939,326 on 9/15"
+      "value": null,
+      "note": "not found"
     }
   },
   "price": {
-    "last": 56.56,
-    "changePct": null,
+    "last": 57.05,
+    "changePct": 2.35,
     "asOf": "2026-12-24",
-    "source": "secondary aggregator coverage of a shortened Christmas Eve session (previous close $55.74); not an independently confirmed official closing print"
+    "source": "Milkroad"
   },
   "catalysts": [
     {
@@ -84,6 +96,13 @@
       "type": "price_move",
       "headline": "Shares continued higher in a shortened Christmas Eve session, trading as high as $58.08 before easing to around $56.56 (prior close $55.74); stock still down ~22% for 2026 overall as of this week",
       "source": "https://financefeeds.com/coreweave-stock-rises-2-4-to-57-after-wednesdays-6-6-jump-as-ai-cloud-rebound-continues/"
+    },
+    {
+      "date": "2026-12-23",
+      "type": "price action",
+      "headline": "Shares jumped 6.6% to $55.74, a 20-session high, during the week CoreWeave left the Nasdaq-100 index",
+      "impact": "index removal despite price rebound",
+      "source": "https://journalarta.com/en/2026/12/24/coreweave-crwv-jumps-6-6-to-a-20-session-high-in-the-week-it-left-the-nasdaq-100/"
     },
     {
       "date": "2026-12-23",
@@ -121,10 +140,24 @@
     },
     {
       "date": "2026-12-07",
+      "type": "offering",
+      "headline": "Shares fell ~4.6% to $45.73 after a $3 billion equity offering",
+      "impact": "dilution concern",
+      "source": null
+    },
+    {
+      "date": "2026-12-07",
       "type": "financing/price move",
       "headline": "CRWV shares fell ~5% following a reported $3 billion equity offering",
       "impact": "Dilution concern; stock down ~5% same day",
       "source": "https://www.rttnews.com/companies/47042/coreweave-inc-crwv"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "price action",
+      "headline": "Stock fell ~12.2% after WSJ reported customer OpenAI is trailing its internal sales targets",
+      "impact": "customer-concentration concern weighed on shares",
+      "source": "https://koalagains.com/daily-top-movers/top-losers/details/e4f44b27-53c2-465b-967e-7f1a73abe4d4"
     },
     {
       "date": "2026-12-04",
@@ -135,10 +168,25 @@
     },
     {
       "date": "2026-12-01",
+      "type": "financing",
+      "headline": "$4.3 billion loan secured by compute chips dedicated to Meta Platforms; credit deal drew >$8B in lender orders",
+      "impact": "financing to support AI infrastructure buildout",
+      "source": null,
+      "note": "exact date approximate, early December"
+    },
+    {
+      "date": "2026-12-01",
       "type": "financing/price move",
       "headline": "Shares rose ~6.4% to $51.03 amid a reported $4.3B Meta-backed GPU financing loan (Morgan Stanley/MUFG underwriting), with lenders reportedly placing over $8B in orders",
       "impact": "Positive financing-driven rally",
       "source": "https://www.trefis.com/stock/crwv/articles/630113/what-sent-coreweave-stock-higher/2026-12-01"
+    },
+    {
+      "date": "2026-12",
+      "type": "index",
+      "headline": "CoreWeave removed from the Nasdaq-100 index",
+      "impact": "passive-fund selling pressure cited as a factor in December volatility",
+      "source": "https://journalarta.com/en/2026/12/24/coreweave-crwv-jumps-6-6-to-a-20-session-high-in-the-week-it-left-the-nasdaq-100/"
     },
     {
       "date": "2026-11-30",
@@ -186,6 +234,13 @@
       "headline": "CoreWeave closed at $60.77, +$12.04 (+24.71%), its best day since June 2025, as the market digested strong Q3 2026 results and management's 'sold out through 2027' commentary",
       "impact": "+24.71%",
       "source": "https://www.webull.com/news/15910894375388160"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026: record revenue $3.66B (+168% YoY), beat on seven key metrics; GAAP net loss $709M (-$1.27/share); backlog $132.5B; raised FY2026 revenue guidance to $13.0-$13.3B and capex guidance to $37-$39B",
+      "impact": "strong growth but widening losses and heavy capex",
+      "source": "https://pulse2.com/coreweave-record-q3-revenue-reaches-3-66-billion-as-backlog-grows-to-132-5-billion/"
     },
     {
       "date": "2026-11-10",
@@ -277,11 +332,33 @@
     }
   ],
   "conflicts": [
-    "Market cap: sources range from ~$22B (Fool.com, publicly traded shares only at $39.51) to ~$50-60B (stockanalysis.com, undated), reflecting differing share-count bases",
-    "Dec 18 close: Cryptonomist/247wallst report $55.51; Unusual Whales reports $55.63"
+    "Shares outstanding/market cap varied widely across sources: StockAnalysis ~521.25M shares/$50.63B mkt cap; SimplyWall St ~525.69M shares/$61.6B; CompaniesMarketCap ~527M shares (Aug 2026); DefiLlama ~527M basic shares/$32.7B; Fool.com 548.87M shares/$21.69B (publicly traded shares only); Milkroad $32.1B mkt cap as of 2026-12-24 (used as most recent, but underlying share count not stated). Not reconciled - may partly reflect multiple share classes (Class A/B/C) counted differently.",
+    "52-week range cited as $37.40-$138.25 (SimplyWall St) implying a ~47% one-year decline, consistent with a volatile 2026 for the stock."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "6 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -672,13 +749,25 @@
       "from": "daily"
     }
   ],
-  "notes": "No new company-specific catalyst (contract, filing, guidance) beyond the already-on-file 12/21 Nasdaq-100 removal and 12/14 financing close; the rally since then is sector/sentiment-driven per available coverage. No confirmed official closing price found past 12/18 as of this pass.",
+  "notes": "High-growth AI/GPU cloud infrastructure provider; December 2026 marked by index removal from Nasdaq-100, OpenAI customer-concentration headlines, a large equity offering, and a major Meta-linked financing deal - a volatile month overall.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)"
+      "6 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

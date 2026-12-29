@@ -7,64 +7,66 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.792Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.141Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4500000,
-      "asOf": "2026-12-11",
-      "source": "Computed (~16.89M shares outstanding x $0.2665) — approximate only; shares-outstanding figure itself is contested"
+      "value": null,
+      "note": "not reliably computed given conflicting shares-outstanding figures"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "sharesOutstanding": {
-      "value": 14806997,
-      "asOf": "2026-05-08",
-      "note": "share count has likely increased since due to ongoing dilutive raises (Lincoln Park facility, registered direct offerings)"
+      "value": null,
+      "note": "sources range 14.81M-20.00M depending on source/date; no single authoritative figure"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
       "value": 900000,
       "asOf": "2026-09-30",
-      "source": "Company Q3 2026 financial results release",
-      "note": "Down from $7.7M at 2025-12-31; company discloses substantial doubt about ability to continue as a going concern — cash sufficient for less than 12 months. Nine-months-2026 operating cash burn was $12.4M"
+      "note": "down from $7.7M at 2025-12-31; company disclosed going-concern doubt, cash sufficient for less than 12 months"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "one unverified source cited ~$7M of debt; not confirmed"
     },
     "pe": {
       "trailing": null,
-      "note": "negative earnings"
+      "forward": null,
+      "note": "negative earnings; pre-profit clinical-stage biotech"
     },
-    "eps": [
-      {
-        "period": "Q3 2026",
-        "value": -0.21,
-        "basis": "GAAP"
-      }
-    ],
+    "eps": [],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "operating cash burn (9-month, 2026)",
       "pct": null,
-      "note": "Pre-revenue, clinical-stage biotech; no product revenue disclosed"
+      "note": "cash used in operating activities was $12.4M for the nine months ended 2026-09-30; pre-revenue, so no revenue growth metric applies"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4/FY2025 results reported 2026-03-30; next report likely ~March 2027"
+      "note": "sources conflict - one estimate of Nov 5, 2026 (already passed) and another of Mar 29, 2027"
     }
   },
   "price": {
     "last": 0.2665,
     "changePct": null,
     "asOf": "2026-12-11",
-    "source": "Yahoo Finance; no later dated print found through 2026-12-24"
+    "source": "Yahoo Finance"
   },
   "catalysts": [
+    {
+      "date": "2027-01-08",
+      "type": "corporate (upcoming)",
+      "headline": "Charter amendment shareholder vote adjourned to Jan 8, 2027 after failing to secure sufficient support at the original meeting",
+      "impact": "pending vote",
+      "source": "https://quartr.com/events/tempest-therapeutics-inc-tpst-q3-2026_F9OrzWFs"
+    },
     {
       "date": "2026-12-16",
       "type": "clinical trial data",
@@ -85,6 +87,13 @@
       "headline": "Tempest Therapeutics secured an option to license a clinical-stage in vivo CAR-T platform (terms not disclosed in available sources)",
       "impact": null,
       "source": "search snippet only; no primary URL captured — verify on next pass"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "clinical",
+      "headline": "Reported positive initial Phase 1 DELIVER-1 data for CAR-T candidate TPST-4903 in multiple myeloma: responses in all 6 evaluable patients in a new cohort, ~58% response rate cited; shares rose on the news",
+      "impact": "stock up on news",
+      "source": "https://www.rttnews.com/companies/44845/tempest-therapeutics-inc-tpst"
     },
     {
       "date": "2026-12-01",
@@ -147,6 +156,13 @@
       "source": "https://www.stocktitan.net/news/TPST/tempest-secures-exclusive-option-to-license-clinical-stage-cd7-8p2zwnthuuqo.html"
     },
     {
+      "date": "2026-09",
+      "type": "corporate/licensing",
+      "headline": "Received an option to license a CD7-targeted in vivo CAR-T platform; shares reportedly surged ~64% on the news",
+      "impact": "stock reportedly +64%",
+      "source": "search synthesis"
+    },
+    {
       "date": "2026-08-13",
       "type": "offering",
       "headline": "Tempest enters purchase agreement with Lincoln Park Capital Fund for up to $25M (expandable to $50M) in stock sales",
@@ -168,6 +184,13 @@
       "source": "SEC 8-K exhibit: https://www.sec.gov/Archives/edgar/data/0001544227/000119312526349374/tpst-ex99_1.htm"
     },
     {
+      "date": "2026-08",
+      "type": "financing",
+      "headline": "Entered a Lincoln Park Capital purchase agreement giving the right (not obligation) to sell up to $25.0M of common stock, increasing to $50.0M under certain conditions",
+      "impact": "equity line established",
+      "source": "https://www.rttnews.com/companies/44845/tempest-therapeutics-inc-tpst"
+    },
+    {
       "date": "2026-03-30",
       "type": "earnings",
       "headline": "Tempest FY2025: net loss $26.3M (-$6.33/share) vs $41.8M (-$19.50/share) FY2024",
@@ -181,13 +204,33 @@
     }
   ],
   "conflicts": [
-    "Market cap: baseline recorded $11.58M (~2026-11/12) vs this pass's ~$4.5M estimate (2026-12-11) — driven by a sharp real price decline from ~$0.52-0.83 (Sep-Oct 2026) to ~$0.22-0.27 (Nov-Dec 2026), consistent with going-concern disclosures and dilutive financing, not a data error",
-    "Shares outstanding reported inconsistently: 16.89M vs 16.54M vs 20.00M vs 15.98M",
-    "Response-rate figures for TPST-4903 differ across coverage near 2026-12-01: one item cites 7 of 12 evaluable patients responding (~58%); another describes responses in all 6 evaluable patients in what is described as a newer cohort — recorded verbatim rather than reconciled"
+    "Share price: $0.2665 (Dec 11) vs $0.28 (undated) vs much higher figures ($1.05, $2.28, $0.79) from sources with unclear or older dates",
+    "Shares outstanding: ranges from 14.81M to 20.00M depending on source"
   ],
   "pendingFilings": [],
-  "notes": "Routine re-check: no new dated catalyst found since the 2026-12-16 CAR-T interim-data update already on file. A May 2026 warrant-exercise/private-placement falls outside the ~6-month lookback window and is old context, not new. Company's going-concern/cash-runway disclosure from the Nov 13, 2026 Q3 report remains the most recent financial fact; no new financing event found.",
+  "notes": "Going-concern doubt disclosed by the company; cash of ~$0.9M as of 2026-09-30 against $12.4M of nine-month operating burn represents a significant near-term financing risk.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -720,10 +763,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

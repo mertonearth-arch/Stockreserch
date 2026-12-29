@@ -7,78 +7,59 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.767Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.108Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "not reliably computable post-delisting, consistent with baseline"
+      "value": 21560000,
+      "asOf": "2026-09-06",
+      "source": "Benzinga (pre-delisting; now stale given subsequent price collapse)"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 34110000,
-      "asOf": "2026-04",
-      "source": "Google Finance (approximate, pre-delisting)"
+      "value": 33790000,
+      "asOf": "2026-06-30",
+      "source": "YCharts"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found; likely not meaningful now that stock trades OTC at pennies"
     },
     "cash": {
-      "value": null
+      "value": null,
+      "note": "not found this pass"
     },
     "debt": {
       "value": null,
-      "note": "Company disclosed a debt payment default in a post-close filing around its December 2026 delisting"
+      "note": "8-K disclosed a payment default on secured convertible notes (Dec 4, 2026); no dollar amount found this pass"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-03-30"
+      "note": "negative earnings / distressed — not meaningful"
     },
-    "eps": [
-      {
-        "period": "FY2024",
-        "value": -1.07,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -0.72,
-        "basis": "GAAP"
-      }
-    ],
-    "revenue": [
-      {
-        "period": "FY2025",
-        "value": 420500000,
-        "yoy": 25.4
-      },
-      {
-        "period": "Q3 2026",
-        "value": 88600000,
-        "yoy": -23.1
-      }
-    ],
+    "eps": [],
+    "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": -23.1
+      "metric": "not established",
+      "period": null,
+      "pct": null,
+      "note": "distressed micro-cap; no current growth figure found"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Status uncertain following Nasdaq delisting"
+      "note": "no date found; company in active restructuring"
     }
   },
   "price": {
     "last": 0.01,
     "changePct": null,
-    "asOf": "2026-12-15",
-    "source": "Weiss Ratings (OTC PK quote); Motley Fool's OTC page separately showed a last close of $0.04 as of 2026-12-07",
-    "note": "off-exchange/OTC pricing; low reliability"
+    "asOf": "2026-12-15 (post-delisting, OTC)",
+    "source": "realestatenews.com via WebSearch"
   },
   "catalysts": [
     {
@@ -91,9 +72,30 @@
     {
       "date": "2026-12-15",
       "type": "delisting",
+      "headline": "Fathom Holdings removed from Nasdaq after falling out of compliance; trading suspended since Dec 7, now trades OTC at ~$0.01-0.05",
+      "impact": "delisted",
+      "source": "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "delisting",
       "headline": "Fathom Holdings delisted from Nasdaq after two non-compliance notices in November 2026; trading suspended since 2026-12-07; stock reportedly trading off-exchange around $0.01-$0.0627; company reportedly pursuing sale of its mortgage business",
       "impact": "Severe negative - loss of exchange listing",
       "source": "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "asset sale",
+      "headline": "Agreed to sell mortgage origination business to KRMVJGPM Holdings for $2.95M cash, targeting close on/before Dec 30, 2026",
+      "impact": "divestiture to raise cash",
+      "source": "https://www.panabee.com/news/fathom-agrees-to-sell-mortgage-origination-business-for-2-95-million"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "price move",
+      "headline": "Stock fell 14.29% in a single session",
+      "impact": "continued decline pre-delisting",
+      "source": "macroaxis.com (via WebSearch)"
     },
     {
       "date": "2026-12-09",
@@ -108,6 +110,13 @@
       "headline": "Trading suspended following a post-close filing disclosing a debt payment default and a Nasdaq delisting determination",
       "impact": "Suspension preceding formal delisting",
       "source": "https://tickeron.com/blogs/why-is-fathom-holdings-fthm-stock-down-22-39-today-56878/"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "default/regulatory",
+      "headline": "8-K disclosed payment default on secured convertible notes, Nasdaq Staff Delisting Determination, and for-cause termination of a subsidiary president; reverse split 'contemplated' but not executed",
+      "impact": "severe financial distress",
+      "source": "WebSearch summary of 8-K coverage"
     },
     {
       "date": "2026-11-17",
@@ -262,11 +271,34 @@
     }
   ],
   "conflicts": [
-    "OTC price: Weiss Ratings shows $0.01 (undated within the quote) vs Motley Fool $0.04 as of 2026-12-07 vs baseline's cited range of $0.01-$0.0627 — all consistent with a sub-penny/low-cent off-exchange market but not reconcilable to one figure"
+    "Price near delisting conflicting: fell to $0.10 'last month' per Real Estate News, MarketChameleon showed $0.05 (Dec 10), Motley Fool showed last close $0.04 (Dec 7), Real Estate News said now trading OTC at $0.01 — all low-single-cent figures, recorded as-is without averaging",
+    "A reverse split (reportedly 1-for-20) was claimed by one low-confidence source (ad-hoc-news.de) with internally inconsistent dating (April 2025 vs 2026); NOT corroborated elsewhere — treat as unconfirmed, not fact"
   ],
   "pendingFilings": [],
-  "notes": "No confirmation found that the mortgage-business sale to KRMVJGPM Holdings has closed as of 2026-12-28; targeted closing (on or before 2026-12-30) had still not arrived, and the deal can extend up to 30 days if a required consent/approval is outstanding. No Form 25-NSE or OTC ticker-assignment filing located confirming formal delisting completion. No change from prior pass's assessment.",
+  "notes": "Theme 'Distressed / Restructuring' remains correct and is now more apt than ever: Nasdaq delisting (effective ~Dec 15, 2026), note payment default, and active divestiture of the mortgage business. Fundamentals largely not meaningful/available for a company in this state.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -744,10 +776,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

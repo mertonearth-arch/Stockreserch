@@ -8,78 +8,84 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~14.3% on upbeat Q3 results and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.745Z",
+  "lastResearched": "2026-12-29T21:36:00.086Z",
   "fundamentals": {
     "marketCap": {
-      "value": 2180000000,
-      "asOf": "2026-11-30",
-      "source": "Baseline (Motley Fool), unchanged — no newer reliable figure found"
+      "value": 1720000000,
+      "asOf": "2026-12-24"
     },
     "sharesOutstanding": {
-      "value": 229000000,
-      "asOf": "2026-08-28",
-      "source": "10-Q cover: 159,441,754 Class A + 69,528,363 Class B = ~229M total; stockanalysis.com separately shows 230.51M"
+      "value": null,
+      "note": "precise outstanding-share count not found; only a diluted weighted-average of ~244M used for Q4 FY27 EPS guidance was found, which is not the same metric"
     },
     "shortInterest": {
-      "value": 28600000,
-      "asOf": "2026-08-21",
-      "source": "Equibles.com: 28.6M shares short, 12.4% of float, 4.7 days to cover (falling trend)"
+      "value": null,
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "negative GAAP earnings (Q3 FY2027 GAAP net loss $33.2M / -$0.14 per share); non-GAAP EPS positive"
+      "forward": 19.6,
+      "note": "Trailing: negative earnings (GAAP). Forward derived from non-GAAP FY27 EPS guidance midpoint $0.38 against the $7.43 price.",
+      "asOf": "2026-12-24"
     },
     "eps": [
       {
-        "period": "Q3 FY2026 (year ago comp)",
-        "value": 0.07,
-        "basis": "Non-GAAP"
+        "period": "Q3 FY2027 (qtr ended 2026-10-31)",
+        "value": 0.09,
+        "basis": "non-GAAP",
+        "note": "vs $0.07 YoY, beat $0.08 estimate"
       },
       {
-        "period": "Q3 FY2027 (ended 2026-10-31)",
-        "value": 0.09,
-        "basis": "Non-GAAP diluted"
+        "period": "Q3 FY2027",
+        "value": -0.14,
+        "basis": "GAAP",
+        "note": "vs -$0.29 YoY"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 2027",
+        "period": "Q3 FY2027",
         "value": 219300000,
         "yoy": 9
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027 (ended 2026-10-31)",
-      "pct": 9.1
+      "period": "Q3 FY2027",
+      "pct": 9
     },
     "nextEarnings": {
-      "date": "2027-03-02",
+      "date": null,
       "confirmed": false,
-      "note": "Unchanged from baseline; third-party estimate, not company-confirmed"
+      "note": "Q4 FY2027 results likely ~March 2027, unconfirmed"
     },
     "float": {
       "value": null,
-      "note": "sources gave short interest as % of float but not an absolute float share count"
+      "note": "not disclosed"
     },
     "cash": {
-      "value": 424640000,
-      "asOf": "undated stockanalysis.com snapshot",
-      "note": "debt figure of $209.94M from same source; Equibles separately shows net cash of $159.2M — see conflicts"
+      "value": null,
+      "note": "not found this pass"
     },
     "debt": {
-      "value": 209940000,
-      "asOf": "undated stockanalysis.com snapshot"
+      "value": null,
+      "note": "not found this pass"
     }
   },
   "price": {
-    "last": 7.39,
+    "last": 7.43,
     "changePct": null,
-    "asOf": "2026-12-23",
-    "source": "MarketBeat, reporting trading around the CFO's Form 4 disclosure that week; not independently cross-confirmed against a second source"
+    "asOf": "2026-12-24",
+    "source": "Seeking Alpha"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "insider activity",
+      "headline": "CFO Aziz Megji sold 46,363 shares at ~$7.42, reportedly for tax withholding on equity awards",
+      "impact": "Routine insider sale per disclosed rationale",
+      "source": "https://marketbeat.com/instant-alerts/insider-asana-nyse-asan-cfo-sells-46363-shares-of-stock-2026-12-23/"
+    },
     {
       "date": "2026-12-21",
       "type": "insider_sale",
@@ -89,10 +95,24 @@
     },
     {
       "date": "2026-12-11",
+      "type": "price action",
+      "headline": "Shares fell ~8.26%",
+      "impact": "Specific cause not identified in available sources",
+      "source": "https://www.macroaxis.com/in-the-news/ASAN"
+    },
+    {
+      "date": "2026-12-11",
       "type": "price_move",
       "headline": "Asana shares fell approximately 7-8.3% (sources vary) amid a broad growth/tech-stock selloff tied to inflation (Nov 2026 CPI +3.7% YoY), rising rate expectations, and AI-financing jitters",
       "impact": "Macro-driven decline, not company-specific; new dated event after baseline's last-known catalyst (2026-12-02)",
       "source": "https://www.marketbeat.com/instant-alerts/price-asana-nyse-asan-stock-falls-7-should-you-sell-2026-12-11/"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "analyst action",
+      "headline": "Jefferies, Citigroup, and Piper Sandler raised price targets post-earnings (Jefferies to $10 hold; Citigroup to $13 buy; Piper Sandler to $10 neutral)",
+      "impact": "Mixed sell-side sentiment",
+      "source": "https://www.proactiveinvestors.com/companies/news/1102851/asana-shares-look-fully-valued-despite-improving-ai-momentum-ubs-says-1102851.html"
     },
     {
       "date": "2026-12-02",
@@ -105,6 +125,13 @@
       "type": "earnings",
       "headline": "Asana rises to $11.00 after upbeat Q3 results and raised guidance",
       "source": "https://www.benzinga.com/trading-ideas/movers/26/12/63794090/donaldson-gitlab-asana-ooma-and-other-big-stocks-moving-higher-on-wednesday"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results (qtr ended 2026-10-31): revenue $219.3M (+9% YoY, above guidance high end); non-GAAP EPS $0.09 (beat $0.08 est.); GAAP net loss $33.2M, diluted EPS -$0.14 (vs -$0.29 YoY); non-GAAP operating margin up ~230bps YoY; raised FY27 revenue guidance to $862M-$864M; guided Q4 FY27 non-GAAP EPS $0.09-$0.10",
+      "impact": "Beat-and-raise quarter driven by AI product adoption and upmarket momentum, though headline growth is decelerating",
+      "source": "https://www.morningstar.com/news/business-wire/20261130559057/asana-announces-third-quarter-fiscal-2027-results"
     },
     {
       "date": "2026-12-01",
@@ -135,12 +162,33 @@
     }
   ],
   "conflicts": [
-    "Price/market cap: snapshots range widely by date — $9.27 / $2.12B as of 2026-11-24; ~$7.77 on 2026-12-11 (~7% drop); ~$7.39 the week of 2026-12-21-23 — not reconciled to a single confirmed closing-price series.",
-    "Q3 FY2027 EPS/revenue: one source reports EPS $0.09 and revenue $219.3M; another reports EPS $0.07; a third reports revenue ~$201M and basic EPS ~-$0.29 — not reconciled.",
-    "Cash/debt: one source shows cash $424.64M / debt $209.94M; another shows net cash of $159.2M — not reconciled."
+    "Q3 FY2027 revenue reported as $219.3M 'in line with expectations' by one source vs ~$201M 'below estimates' by another - not reconciled",
+    "Market cap reads vary by date: ~$2.56B (Nov 9) vs $1.72B (Dec 24), consistent with the stock's sharp December decline from ~$10.59 to ~$7.43"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -309,13 +357,24 @@
       "from": "daily"
     }
   ],
-  "notes": "New dated catalyst found since the 2026-12-24 pass: a routine CFO sell-to-cover insider sale (2026-12-21, disclosed 2026-12-23), not discretionary and not tied to any new company news. Price continues to track lower than baseline; no single reconciled closing-price series exists for this name.",
+  "notes": "52-week range $5.38-$14.05 (Dec 24). No Dec 29 price confirmed.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

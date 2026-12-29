@@ -7,73 +7,99 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.754Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.095Z",
   "fundamentals": {
     "marketCap": {
-      "value": 2220000000,
-      "asOf": "2026-12-11",
-      "source": "Estimated: ~78.49M shares outstanding x $28.34 close; consistent with baseline's $2.19B as of 2026-12-10"
+      "value": 2126000000,
+      "asOf": "2026-12-22",
+      "note": "estimated: ~75.45M shares (66.5M at 2025-12-31 year-end + 8.95M shares issued in Dec 2026 offering) x $28.18 close; not a directly sourced figure"
     },
     "float": {
-      "value": 75940000,
-      "asOf": "2026-12-10"
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 78492072,
-      "note": "Equibles figure, undated — unclear if fully reflects Dec 10-11 offering settlement"
+      "value": 66500000,
+      "asOf": "2025-12-31",
+      "note": "pre-dates the December 2026 8.95M-share offering"
     },
     "shortInterest": {
-      "value": 9.1,
-      "asOf": "2026-04-30",
-      "note": "stale — pre-dates Dec 2026 offering; a separate undated Benzinga sentiment page shows 16.6% of float, unreconciled"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 650320000,
-      "asOf": "2026-09-30",
-      "note": "cash & short-term investments"
+      "value": 518600000,
+      "asOf": "2025-12-31",
+      "note": "company states this funds operations through 2027; plus ~$250.6M gross raised in Dec 2026 offering"
     },
     "debt": {
-      "value": 9870000,
-      "asOf": "2026-09-30"
+      "value": null,
+      "note": "not disclosed"
     },
     "pe": {
       "trailing": null,
+      "forward": null,
       "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "TTM (~Sept 2026)",
-        "value": -4.35,
+        "period": "FY2024",
+        "value": -2.45,
         "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -3.9,
+        "basis": "GAAP",
+        "note": "net loss $258.8M"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.96,
+        "basis": "GAAP",
+        "note": "beat estimate of -$1.01"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 2026",
-        "value": 0,
-        "yoy": null
+        "period": "FY2025",
+        "value": 1500000,
+        "yoy": -78.6
+      },
+      {
+        "period": "9M 2026",
+        "value": 37000,
+        "yoy": null,
+        "note": "vs $1.424M in 9M 2025"
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": null,
-      "pct": null,
-      "note": "clinical-stage biotech; lead candidate barzolvolimab not yet FDA-approved, no meaningful commercial product revenue"
+      "metric": "R&D expense YoY",
+      "period": "FY2025",
+      "pct": 49.8,
+      "note": "R&D rose to $245.1M from $163.6M; used in place of revenue since company is pre-commercial"
     },
     "nextEarnings": {
-      "date": "2027-02-24",
+      "date": null,
       "confirmed": false,
-      "note": "aggregator-projected, not company-confirmed"
+      "note": "Q4/FY2026 report expected ~Feb 2027 based on prior-year pattern, not confirmed"
     }
   },
   "price": {
-    "last": 28.34,
-    "changePct": 0.78,
-    "asOf": "2026-12-11",
-    "source": "Benzinga"
+    "last": 28.18,
+    "changePct": -1.64,
+    "asOf": "2026-12-22",
+    "source": "MarketScreener"
   },
   "catalysts": [
+    {
+      "date": "2026-12-15",
+      "type": "management",
+      "headline": "Celldex announces appointment of Robert Mecca as CFO, effective 2027-01-04",
+      "impact": "leadership transition",
+      "source": "https://www.quiverquant.com/news/Celldex+Names+Robert+Mecca+Chief+Financial+Officer%2C+Effective+January+4%2C+2027"
+    },
     {
       "date": "2026-12-15",
       "type": "other",
@@ -90,9 +116,23 @@
     {
       "date": "2026-12-10",
       "type": "offering",
+      "headline": "Celldex priced underwritten offering of 8,950,000 shares at $28.00/share; gross proceeds ~$250.6M, expected to close 2026-12-11; proceeds to support potential barzolvolimab launch and R&D",
+      "impact": "dilution but strengthens balance sheet ahead of planned 2027 BLA filing",
+      "source": "https://investingnews.com/celldex-announces-pricing-of-250-million-underwritten-offering-of-common-stock/"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "offering",
       "headline": "Celldex priced an underwritten offering of 8,950,000 shares of common stock at $28.00/share (~$250.6M gross proceeds) to support a potential launch of barzolvolimab",
       "impact": "Dilutive financing event; stock was $28.34 as of 2026-12-11 4:04pm ET",
       "source": "https://investingnews.com/celldex-announces-pricing-of-250-million-underwritten-offering-of-common-stock/"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Q3 2026: net loss $75.6M (-$0.96/share), beat -$1.01 estimate; announced Phase 3 EMBARQ-CSU1/CSU2 barzolvolimab trials in chronic spontaneous urticaria met primary and key secondary endpoints at Week 12, supporting planned 2027 BLA filing; discontinued Phase 2 prurigo nodularis study",
+      "impact": "positive pivotal data supports commercial pivot",
+      "source": "https://www.panabee.com/news/celldex-therapeutics-earnings-q3-2026"
     },
     {
       "date": "2026-11-05",
@@ -220,12 +260,33 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: undated aggregator snapshots show $37-38/share and $2.3B-$3.0B market cap vs dated Dec 10-11, 2026 closes of $28.12-$28.34 immediately after the $28.00/share Dec 10 offering priced — the higher undated figures appear stale/pre-offering",
-    "Shares outstanding: Equibles lists 78,492,072 (undated) vs a stale Benzinga short-interest table using 56,190,428 (late-2025 vintage)"
+    "Market cap figure is an estimate derived from combining a 2025-year-end share count with the December 2026 offering size and a December 22 close; no single source published a current market cap directly."
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day re-check: no new dated catalyst found beyond the 2026-12-15 CFO-appointment announcement already on file through 2026-12-28. Nothing new this pass.",
+  "notes": "Clinical-stage biotech with no meaningful product revenue; recent positive Phase 3 urticaria data and large equity raise are the dominant recent catalysts.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -617,10 +678,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

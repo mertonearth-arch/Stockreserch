@@ -8,76 +8,89 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.741Z",
+  "lastResearched": "2026-12-29T21:36:00.082Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3580000000,
-      "asOf": "2026-12-21",
-      "source": "Calculated: $28.03 close x 127.52M shares (Motley Fool share count); baseline $5.06B (12/14) no longer applies after the 12/21 selloff",
-      "note": "derived figure, not directly reported by a single source for this date"
+      "value": 5060000000,
+      "asOf": "2026-09-30",
+      "note": "computed off publicly traded shares; conflicting mid-2026 reading of ~$4.00B also found"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed separately"
     },
     "sharesOutstanding": {
       "value": 127520000,
-      "asOf": "2026-12-14",
-      "source": "Motley Fool (fool.com/quote/nasdaq/viking-therapeutics-inc/vktx)"
+      "asOf": "2026-09-30",
+      "note": "conflicting mid-2026 reading of 116.65M also found"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
       "value": 960000000,
       "asOf": "2026-09-30",
-      "source": "Company Q3 2026 press release (cash, cash equivalents and short-term investments, boosted by a September 2026 common stock + convertible note raise)"
+      "note": "cash, cash equivalents, and short-term investments"
     },
     "debt": {
-      "value": null,
-      "note": "Company closed concurrent upsized common stock and convertible senior notes offerings in Q3 2026; specific debt balance not disclosed in sources found"
+      "value": 250600000,
+      "asOf": "2026-09-30",
+      "note": "approximate; raised via convertible notes offering Sept 2026"
     },
     "pe": {
       "trailing": null,
-      "note": "negative earnings"
+      "forward": null,
+      "note": "negative earnings",
+      "asOf": "2026-12-22"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -0.81,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -1.55,
+        "period": "TTM (through ~Q3 2026)",
+        "value": -5.41,
         "basis": "GAAP"
       }
     ],
     "revenue": [],
     "growth": {
       "metric": "revenue",
-      "period": "9M 2026",
+      "period": null,
       "pct": null,
-      "note": "Pre-revenue clinical-stage company; zero product revenue reported for the nine months ended 2026-09-30"
+      "note": "pre-revenue; all products (VK2735 oral and injectable) in clinical development, zero revenue for the nine months ended 2026-09-30"
     },
     "nextEarnings": {
-      "date": "2027-02-09",
+      "date": null,
       "confirmed": false,
-      "note": "Chartmill/data-provider estimate (after market close); no company press release confirming the date found as of 2026-12-24. Pattern: FY2025 results were announced in early Feb and reported 2026-02-11."
+      "note": "not found this pass"
     }
   },
   "price": {
-    "last": 28.03,
-    "changePct": -27.72,
-    "asOf": "2026-12-21",
-    "source": "journalarta.com citing market data; corroborated by Unusual Whales premarket print of $32.88 (-15.2%) at 7:42am ET same day, implying a prior Friday close near $38.8"
+    "last": 38.78,
+    "changePct": null,
+    "asOf": "2026-12-22",
+    "source": "Simply Wall St"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "competitive/market",
+      "headline": "Shares fell ~27.7%-28% (close ~$28.03) after AbbVie announced it licensed competing obesity-drug assets from Chinese biotech Raynovent instead of pursuing Viking, cooling takeover speculation",
+      "impact": "Large single-day decline; no Viking-specific company news or SEC filing identified behind the move",
+      "source": "https://www.proactiveinvestors.com/companies/news/1103908/viking-therapeutics-plunges-21-as-abbvie-obesity-deal-dents-takeover-hopes-1103908.html"
+    },
     {
       "date": "2026-12-21",
       "type": "competitor_deal",
       "headline": "VKTX shares fell ~25-28% (sources vary: ~24.9% to 27.72%) after AbbVie announced a licensing deal for Guangdong Raynovent Biotech's obesity drug RAY1225 ($150M upfront, up to $2.05B in milestones plus royalties) -- not a Viking-specific event, but removes AbbVie as a speculated acquirer of Viking amid unconfirmed takeover rumors built on corporate-jet flight-tracking speculation",
       "impact": "negative; William Blair said the deal likely takes one of the most prominent potential Viking buyers out of the running; analysts do not expect any acquisition before Viking's Phase 3 VK2735 (obesity) data, now expected 2H 2027",
       "source": "https://www.tikr.com/blog/viking-therapeutics-sinks-26-as-abbvies-2-2-billion-obesity-deal-dents-takeover-hopes"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "price action",
+      "headline": "Shares rose ~16% on a day the S&P 500 fell ~3%",
+      "impact": "Reason not fully specified in available sources",
+      "source": "https://www.trefis.com/stock/vktx/articles2/634191/why-is-viking-therapeutics-stock-going-up/2026-12-11"
     },
     {
       "date": "2026-12-10",
@@ -233,6 +246,13 @@
     },
     {
       "date": "2026-10-14",
+      "type": "clinical trial",
+      "headline": "Initiated Phase 3 SUNRISE program for oral VK2735 in obesity",
+      "impact": "Pipeline advancement for the oral formulation",
+      "source": "https://finviz.com/news/402267/viking-therapeutics-announces-initiation-of-vk2735-oral-phase-3-clinical-program-in-patients-with-obesity"
+    },
+    {
+      "date": "2026-10-14",
       "type": "other",
       "headline": "Initiated SUNRISE-1 and SUNRISE-2, two Phase 3 studies of oral VK2735 in adults with obesity (with and without type 2 diabetes); randomized, double-blind, placebo-controlled, 68-week once-daily oral dosing",
       "impact": null,
@@ -244,6 +264,13 @@
       "headline": "Initiated Part 2 of an oral maintenance dosing study of VK2735 in obesity (oral tablet regimens plus additional subcutaneous regimens), following positive top-line Part 1 results",
       "impact": null,
       "source": "https://finviz.com/news/399093/viking-therapeutics-announces-initiation-of-vk2735-oral-maintenance-dosing-clinical-trial-in-patients-with-obesity"
+    },
+    {
+      "date": "2026-09-24",
+      "type": "offering",
+      "headline": "Shares fell ~15% after an upsized $483M equity and convertible notes offering priced",
+      "impact": "Dilutive financing; bolstered cash position to $960M by Sept 30",
+      "source": "https://www.aol.com/finance/heres-why-viking-therapeutics-bounced-165916461.html"
     },
     {
       "date": "2026-09-22",
@@ -296,13 +323,34 @@
     }
   ],
   "conflicts": [
-    "Dec 21 drop magnitude: ~24.9% (one source) vs 27.72% (journalarta.com) vs ~28% (Stocktwits, 'wiping out $1.37 billion in market value') -- not reconciled to a single figure.",
-    "Shares outstanding: Motley Fool/Fox Business cite 127.52M (consistent across Nov 6 and Dec 14 snapshots) vs StockAnalysis/Google Finance citing ~116.1-116.65M (undated) -- not reconciled; used the higher, more recently-dated figure for market cap calc.",
-    "Next-earnings consensus EPS estimate itself conflicts across sources (Earnings Whispers -$1.00 vs 24/7 Wall St -$1.06) for the already-reported Q3 2026 print."
+    "Market cap ($4.0B-$5.06B) and shares outstanding (116.65M-127.52M) differ by snapshot date, likely reflecting dilution from the September 2026 offering",
+    "Price readings conflict: $28.03 close (Dec 21) vs $38.78 close (Dec 22) vs $32.88 premarket (Dec 21) - if both Dec 21 and Dec 22 closes are accurate, that implies an additional ~38% one-day rebound not corroborated by any catalyst found; flagged rather than asserted",
+    "No Dec 29, 2026 price or news was found despite a 'large move today' expectation - most recent confirmed large move is the Dec 21 AbbVie-related plunge"
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst or price newer than 2026-12-21 found since the 2026-12-24 pass. A second source independently corroborates the already-recorded move mechanics: a 2026-12-18 close of $38.78 falling to approximately $28 on 2026-12-21, consistent with the on-file -27.72% figure and the AbbVie/Raynovent licensing-deal explanation already recorded. No change made to price or the existing conflicts list.",
+  "notes": "Could not confirm the specific Dec 29, 2026 move referenced in the research due list; most recent dated price is Dec 22 ($38.78). Recommend a live-terminal check for same-day confirmation.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -854,10 +902,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

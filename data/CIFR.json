@@ -1,6 +1,6 @@
 {
   "ticker": "CIFR",
-  "name": "Cipher Digital, Inc. (formerly Cipher Mining Inc.; renamed Feb 2026)",
+  "name": "Cipher Mining Inc. (recently operating/reported as \"Cipher Digital Inc.\")",
   "sector": "Technology / Bitcoin Mining & AI/HPC Infrastructure",
   "theme": "Crypto Treasury & Miners",
   "themeLabel": "established",
@@ -8,47 +8,57 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.753Z",
+  "lastResearched": "2026-12-29T21:36:00.093Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3088000000,
+      "value": 1840000000,
       "asOf": "2026-12-17",
-      "source": "Aggregator snapshot (carried from prior pass)",
-      "note": "Conflicts sharply with a 2026-12-18 intraday figure of ~$1.97B — see conflicts"
+      "source": "Financialcontent (consistent with 248.94M shares x $7.405)"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 456370000,
-      "asOf": "2026-11-16"
+      "value": 248940000,
+      "asOf": "2026-12-17",
+      "source": "Financialcontent"
     },
     "shortInterest": {
-      "value": 18.5,
-      "asOf": "2026-11-16",
-      "note": "~84.4M shares short, 1.8 days to cover"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 656000000,
-      "asOf": "2026-09-30",
-      "source": "Benzinga citing Q3 2026 earnings release; up from $628.3M at 2025 year-end"
+      "value": null,
+      "note": "not found in sources searched"
     },
     "debt": {
-      "value": 5447000000,
-      "asOf": "2026-09-30",
-      "source": "Benzinga (long-term borrowings, up from $2.712B)"
+      "value": 850000000,
+      "asOf": "2026-12",
+      "note": "~$850M convertible notes offering reported in December 2026, raised dilution concerns; exact pricing date not confirmed"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Trailing EPS reported as negative (-$2.67 TTM); Q3 2026 GAAP net income was positive ($31.6M) due to a $127.2M noncash warrant fair-value gain",
-      "asOf": "2026-12-10"
+      "note": "negative earnings"
     },
     "eps": [
       {
+        "period": "FY2024",
+        "value": -0.14,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -2.15,
+        "basis": "GAAP",
+        "note": "net loss $822.24M; source is secondary (MarketScreener), primary release not opened"
+      },
+      {
         "period": "Q3 2026",
-        "value": 0.08,
-        "basis": "GAAP (heavily aided by noncash warrant fair-value gains)"
+        "value": -0.22,
+        "basis": "GAAP",
+        "note": "diluted loss per share; see conflicts - one source instead reports GAAP net income of $0.08/share driven by a $127.2M non-cash warrant fair-value gain"
       }
     ],
     "revenue": [
@@ -61,20 +71,20 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -63,
-      "note": "Revenue fell ~63% YoY to $26.7M; GAAP net income actually positive at $31.6M, helped by a $127.2M non-cash warrant fair-value gain"
+      "pct": -62.8,
+      "note": "mining revenue declined; partially offset by new HPC leasing revenue ($5.9M) beginning at Black Pearl site"
     },
     "nextEarnings": {
       "date": "2027-02-23",
-      "confirmed": false,
-      "note": "Aggregator estimate carried from prior pass; one source alternatively suggests ~2027-03-02"
+      "confirmed": false
     }
   },
   "price": {
-    "last": 6.9,
-    "changePct": null,
-    "asOf": "2026-12-23",
-    "source": "Macrotrends historical price table"
+    "last": 7.405,
+    "changePct": 12.37,
+    "asOf": "2026-12-17",
+    "source": "Financialcontent delayed quote, 1:30pm ET",
+    "note": "intraday delayed quote, not a confirmed close; most recent figure found"
   },
   "catalysts": [
     {
@@ -92,11 +102,26 @@
       "source": "https://investingnews.com/cipher-digital-achieves-key-milestones-across-texas-portfolio/"
     },
     {
+      "date": "2026-12-15",
+      "type": "price action",
+      "headline": "Shares fell ~2% to ~$6.28 amid sector-wide bitcoin miner selloff, no company-specific news",
+      "impact": "sector-driven move",
+      "source": "https://www.macroaxis.com/in-the-news/CIFR"
+    },
+    {
       "date": "2026-12-11",
       "type": "price_move",
       "headline": "Shares fell roughly 10% (to ~$6.62 after-hours vs $7.38 prior close) with no specific company news identified as the cause",
       "impact": "Negative price move, cause unclear/unconfirmed",
       "source": "https://stockstotrade.com/news/cipher-digital-inc-cifr-news-2026-12-11/"
+    },
+    {
+      "date": "2026-12",
+      "type": "offering",
+      "headline": "~$850 million convertible notes offering raised dilution concerns amid broader data-center financing cost worries",
+      "impact": "stock reported down ~26% over the week in some aggregator headlines",
+      "source": "https://finance.yahoo.com/quote/CIFRW/",
+      "note": "exact pricing date not confirmed from sources"
     },
     {
       "date": "2026-11-10",
@@ -131,6 +156,13 @@
       "headline": "CIFR shares rose 18.4%, rebounding after having lost 47.5% over the prior month into Nov 3, outpacing a 0.4% gain for the S&P 500",
       "impact": "Partial recovery following the earnings-day selloff",
       "source": "https://www.trefis.com/stock/cifr/articles/622641/what-is-behind-the-move-in-cipher-digital-stock/2026-11-04"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "earnings",
+      "headline": "Q3 2026: revenue $26.7M (-62.8% YoY), missed $38.5M estimate; diluted loss $0.22/share, in line to better than consensus (-$0.31); adjusted EBITDA loss $10.0M vs $40.8M income Q3 2025; contracted revenue reaches $16.6B across three sites (~$9.1B at Barber Lake); first HPC lease revenue booked at Black Pearl",
+      "impact": "revenue miss but AI/HPC pivot progressing",
+      "source": "https://www.nasdaq.com/articles/cipher-mining-q3-earnings-beat-estimates-revenues-y-y-shares-fall"
     },
     {
       "date": "2026-11-02",
@@ -237,11 +269,35 @@
     }
   ],
   "conflicts": [
-    "Price: $6.90 close on 2026-12-23 (Macrotrends) is well below the baseline's 2026-12-18 intraday quotes of $7.82-$7.915 and the 2026-12-17 close of $7.44 — a real multi-day decline, not reconciled to a single cause beyond general bitcoin-price weakness."
+    "Shares outstanding/market cap: Financialcontent 248.94M shares/$1.84B (2026-12-17, internally consistent with price) vs Motley Fool 456.37M shares/$3.21B (2026-12-02, also internally consistent at its quoted price) vs Google Finance 409.05M shares/$9.42B (date unclear, likely stale from when stock traded much higher, 52wk range cited as $3.29-$28.62). Large share-count divergence not reconciled - may reflect warrant/convert dilution following the ~$850M convertible notes deal or differing as-of dates.",
+    "Q3 2026 EPS: most sources report a GAAP diluted loss of $0.22/share; one source (Earnings Whispers) instead shows GAAP net income of $31.6M ($0.08/share basic) driven by a $127.2M non-cash warrant fair-value gain. Both figures recorded, not reconciled.",
+    "Company name referenced inconsistently as 'Cipher Mining Inc.' and 'Cipher Digital Inc.' across sources in Dec 2026 - possible rebrand not fully confirmed."
   ],
   "pendingFilings": [],
-  "notes": "Price continues sliding from the mid-December ERCOT-approval rally high; no new company-specific catalyst (earnings, contract, filing) found 2026-12-25 through 2026-12-28.",
+  "notes": "Bitcoin miner pivoting into HPC/AI data-center leasing (Barber Lake, Black Pearl sites); high share-count/market-cap uncertainty across sources as of this pass.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 12.37%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -725,11 +781,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move 12.37%",
       "conflicts updated"
     ],
     "tradingDay": true

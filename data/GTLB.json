@@ -7,80 +7,89 @@
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "up ~15.6% on a Q3 FY2026 earnings beat and raised guidance",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.769Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.112Z",
   "fundamentals": {
     "eps": [
       {
-        "period": "Q3 FY2026",
-        "value": 0.25,
+        "period": "FY2026 (ended 2026-01-31)",
+        "value": 0.96,
         "basis": "non-GAAP diluted"
       },
       {
-        "period": "Q3 FY2027",
-        "value": 0.24,
+        "period": "Q4 FY2026",
+        "value": 0.3,
         "basis": "non-GAAP diluted"
+      },
+      {
+        "period": "Q2 FY2027 (ended 2026-07-31)",
+        "value": 0.24,
+        "basis": "non-GAAP (beat $0.18 est.)"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 FY2027",
-        "value": 293600000,
-        "yoy": 20.2
+        "period": "FY2026",
+        "value": 955200000,
+        "yoy": 26
+      },
+      {
+        "period": "Q2 FY2027",
+        "value": 286250000,
+        "yoy": null
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027",
-      "pct": 20.2
+      "period": "FY2026",
+      "pct": 26
     },
     "marketCap": {
-      "value": 8550000000,
-      "asOf": "2026-12-18",
-      "source": "Motley Fool (publicly traded shares only) — unchanged from baseline"
+      "value": 8930000000,
+      "asOf": "2026-12-08",
+      "source": "Google Finance snapshot (price $53.95)"
     },
     "sharesOutstanding": {
-      "value": 169948000,
-      "asOf": "2026-08",
-      "source": "companiesmarketcap.com",
-      "note": "Likely stale; GitLab repurchased ~3.1M shares during Q3 FY2027 (quarter ended 2026-10-31), which would reduce this somewhat"
+      "value": 166600000,
+      "asOf": "2026-Q4 (undated snapshot)",
+      "note": "conflicting reading, see conflicts"
     },
     "pe": {
       "trailing": null,
-      "forward": null,
-      "note": "Not independently established this pass"
+      "forward": 65.06,
+      "note": "earnings near breakeven; trailing multiples wildly inconsistent across sources (485.56 vs -135.44) so not usable",
+      "asOf": "2026-12"
     },
     "nextEarnings": {
-      "date": "2027-03-02",
+      "date": "2027-03-03",
       "confirmed": false,
-      "note": "Unconfirmed; inferred from prior-year pattern (FY2026 Q4 results reported 2026-03-03)"
+      "note": "estimated by analogy to prior-year Q4/FY report date (2026-03-03); not company-confirmed"
     },
     "float": {
-      "value": 117640000,
-      "asOf": "2025 (stale)",
-      "source": "StockAnalysis.com"
+      "value": 138690000,
+      "asOf": "2026-Q4 (undated snapshot)",
+      "source": "stockanalysis.com"
     },
     "shortInterest": {
-      "value": 9.81,
-      "asOf": "recent, undated (% of float); 8.17% of shares out",
-      "source": "StockAnalysis.com"
+      "value": 14210000,
+      "asOf": "2026-11-13",
+      "note": "5.1 days to cover per one source; stockanalysis.com separately lists 9.81% / 2.34 days to cover (undated) - conflicting"
     },
     "cash": {
-      "value": 1358000000,
-      "asOf": "2026-04-30 (stale vs. Oct-26 quarter end)",
-      "source": "StockAnalysis.com balance sheet"
+      "value": 1260000000,
+      "asOf": "2026-07-31",
+      "note": "cash, cash equivalents and short-term investments"
     },
     "debt": {
       "value": 0,
-      "asOf": "recent, undated",
-      "source": "multiple sources show effectively no debt"
+      "asOf": "2026-07-31"
     }
   },
   "price": {
-    "last": 51.44,
-    "changePct": 3.75,
-    "asOf": "2026-12-18",
-    "source": "AAII investingideas snapshot"
+    "last": 53.01,
+    "changePct": 0.47,
+    "asOf": "2026-12-24",
+    "source": "Yahoo Finance (via web search, intraday delayed quote); no confirmed 2026-12-29 print located"
   },
   "catalysts": [
     {
@@ -167,15 +176,45 @@
       "headline": "Q3 FY2027 results: revenue $293.6M (+20.2% YoY, 4.1% above guidance midpoint) vs ~$282M est.; non-GAAP EPS $0.24 vs $0.20 est.; non-GAAP operating margin 14.8%; operating cash flow $63.5M; net ARR growth reached 56%; 1,800+ customers now committed >$135M",
       "impact": "Shares rose as much as +15.6% to +22.7% depending on measurement point",
       "source": "https://grafa.com/en/news/united-states/gitlab-q3-fiscal-2027-revenue-rises-20-percent"
+    },
+    {
+      "date": "2026-03-03",
+      "type": "earnings",
+      "headline": "GitLab reports Q4/FY2026 results: revenue $955.2M (+26% YoY), non-GAAP EPS $0.96 FY; issues FY2027 guidance ($0.76-$0.80 EPS, $1.10-1.12B revenue) below consensus",
+      "impact": "Shares fell on weak forward guidance despite the Q4 beat",
+      "source": "https://about.gitlab.com/press/releases/2026-03-03-gitlab-reports-fourth-quarter-fiscal-year-2026-financial-results/"
     }
   ],
   "conflicts": [
-    "Price around 2026-12-20/21: AAII shows $51.44 as of 2026-12-18, while an Eulerpool snapshot shows a last close of $49.58 alongside a note of a -5.65% move around 2026-12-20/21 — not reconciled",
-    "Q3 FY2027 non-GAAP EPS: most sources report $0.24 diluted; Motley Fool's coverage cites $0.26 (likely basic, not diluted)",
-    "Revenue consensus estimate: Benzinga cites $282.35M, Motley Fool cites $282.8M"
+    "Market cap: ~$8.93B (Dec 8) vs ~$8.55B (publicly-traded-shares-only basis) vs ~$7.41B (older snapshot)",
+    "Shares outstanding: 166.60M vs 170.10M (different sources, undated)",
+    "Trailing P/E: 485.56 vs -135.44 across sources (neither usable; set to null per negative/near-zero-earnings rule)",
+    "Short interest days-to-cover: 5.1 days (Nov 13) vs 2.34 days (undated)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -406,12 +445,26 @@
       "from": "daily"
     }
   ],
-  "notes": "No material new dated catalyst found 2026-12-24 through 2026-12-28 beyond baseline's 12/17 v19.7 release and 12/5 Wall Street Zen upgrade. No reliable Dec 19-28 price point located to update the 12/18 $51.44 baseline figure; left unchanged.",
+  "notes": "No confirmed Dec 29 2026 closing price found; figures are a mix of Oct-Dec 2026 snapshots of varying reliability. FY2025 EPS comparison not located.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

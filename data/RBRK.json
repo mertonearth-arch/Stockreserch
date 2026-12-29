@@ -8,48 +8,52 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.737Z",
+  "lastResearched": "2026-12-29T21:36:00.135Z",
   "fundamentals": {
     "marketCap": {
-      "value": 30590000000,
-      "asOf": "2026-12-18",
-      "source": "derived estimate: ~233M weighted-average diluted shares x $131.25 close",
-      "note": "not a company-reported market cap; supersedes baseline's $25.97B (2026-10-31) given the large subsequent price move"
+      "value": null,
+      "note": "not found in sources reviewed this pass"
     },
     "float": {
-      "value": 148470000,
-      "asOf": "~2026-03 (stale)"
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 209160000,
-      "asOf": "2026-10-31"
+      "value": null,
+      "note": "not found in sources reviewed this pass"
     },
     "shortInterest": {
-      "value": 6.28,
-      "asOf": "~2026-03 (stale)",
-      "note": "12.70M shares short = 6.28% of shares out / 8.55% of float, 2.82 days to cover"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": null
+      "value": null,
+      "note": "not found in sources reviewed this pass"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not found in sources reviewed this pass"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative GAAP earnings; non-GAAP EPS positive but no consensus P/E found"
     },
     "eps": [
       {
-        "period": "Q3 FY2027 (qtr ended 2026-10-31)",
-        "value": -0.23,
+        "period": "Q3 FY2026 (qtr ended Oct 2025)",
+        "value": 0.1,
+        "basis": "non-GAAP"
+      },
+      {
+        "period": "Q3 FY2026 (qtr ended Oct 2025)",
+        "value": -0.32,
         "basis": "GAAP"
       },
       {
-        "period": "Q3 FY2026",
-        "value": -0.32,
-        "basis": "GAAP"
+        "period": "Q3 FY2027 (qtr ended Oct 2026)",
+        "value": 0.27,
+        "basis": "non-GAAP"
       }
     ],
     "revenue": [
@@ -61,20 +65,20 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027 (qtr ended 2026-10-31)",
+      "period": "Q3 FY2027 (qtr ended Oct 2026)",
       "pct": 32
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03",
       "confirmed": false,
-      "note": "Q4 FY2027 expected ~March 2027 (unchanged from baseline)"
+      "note": "fiscal Q4 FY2027 report estimated for March 2027 based on historical cadence; not confirmed"
     }
   },
   "price": {
-    "last": 141.25,
+    "last": 142.72,
     "changePct": null,
-    "asOf": "2026-12-23",
-    "source": "MarketXLS and SwingTradeBot historical-chart pages, which agree on this close"
+    "asOf": "2026-12-25",
+    "source": "Aggregated WebSearch result; conflicts with a separate $131.25 (+9.67%) reading dated 2026-12-18"
   },
   "catalysts": [
     {
@@ -83,6 +87,20 @@
       "headline": "Rubrik shares up 31.46% over five sessions (through the Dec 23 close), including a new 52-week closing high on Dec 24; one secondary source tentatively ties the move to the Dec 8, 2026 Rubrik Virtual Vault (RVV) product launch and a Wedbush note on recovery-spending demand, but flags volume below average and does not establish causation — unconfirmed, not established fact",
       "impact": "Partially addresses the prior pass's open question of what drove the price action after the 2026-12-18 jump already on file, but the causal link to Virtual Vault is unconfirmed",
       "source": "https://journalarta.com/en/2026/12/23/rubrik-gains-31-46-in-five-sessions-after-virtual-vault-launch/"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "price move",
+      "headline": "RBRK rose 6.2% in one day with no identified company-specific news",
+      "impact": "Unexplained move; cause unconfirmed",
+      "source": "https://www.trefis.com/stock/rbrk/articles2/633696/what-triggered-the-move-in-rubrik-stock/2026-12-10"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "price move",
+      "headline": "RBRK rose 9.67% to $131.25, part of a reported 43.5% rebound from a Dec 14 low",
+      "impact": "Recovery rally after the post-earnings selloff",
+      "source": "https://markets.financialcontent.com/am-news/quote?Symbol=NY%3ARBRK"
     },
     {
       "date": "2026-12-18",
@@ -146,6 +164,13 @@
       "type": "price action",
       "headline": "Shares fell 8.2% intraday to $112.56, the largest single-session drop since the Dec 1 post-earnings selloff",
       "source": "https://unusualwhales.com/news/rubrik-stock-falls-biggest-drop-since-earnings-2026-12-07"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "earnings",
+      "headline": "Rubrik fiscal Q3 FY2027 (qtr ended Oct 2026): revenue $461.5M (+32% YoY), non-GAAP EPS $0.27 (beat $0.08 consensus); guided Q4 FY2027 revenue $456-458M (below Q3) and raised full-year revenue guidance to $1.732-1.734B; shares nonetheless fell ~17% to $97.40 in pre-market trading on concerns over slower subscription ARR growth",
+      "impact": "Large post-earnings volatility: -13.6% (Dec1), +16.4% (Dec3), -8.5% (Dec9), then a multi-day rebound into Dec 18-25",
+      "source": "https://www.proactiveinvestors.com/companies/news/1102732/rubrik-shares-slide-17-as-slower-arr-growth-overshadows-earnings-beat-1102732.html"
     },
     {
       "date": "2026-12-03",
@@ -303,11 +328,33 @@
     }
   ],
   "conflicts": [
-    "52-week price range: financialcontent.com shows $42.25-$139.92 vs a Yahoo Finance Singapore snapshot (as of 2026-12-03, price ~$55) showing a range of $46.36-$103.00 — inconsistent, Yahoo figure looks stale, excluded"
+    "Price: $131.25 (Dec 18, +9.67%) vs $142.72 (Dec 25) - plausible continued rally but not cross-confirmed",
+    "Report date for the Q3 FY2027 earnings/selloff: some sources say after close Dec 4, others date the initial -13.6% drop to Dec 1 - not reconciled"
   ],
   "pendingFilings": [],
-  "notes": "Price updated from the 2026-12-18 $131.25 on file to a two-source-corroborated 2026-12-23 close of $141.25 (no single day's %-change given by either source, hence null). A Dec 24 new-52-week-high headline ($143.28 intraday high cited) was found but no confirmed Dec 24 closing price was located. Market cap/float/cash/debt not recomputed given the still-unresolved shares-outstanding basis already on file.",
+  "notes": "Theme fits (data security/backup enterprise software). Fiscal year ends Jan 31.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -941,11 +988,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

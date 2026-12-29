@@ -8,79 +8,68 @@
   "addedOn": "2026-12-04",
   "addedReason": "One of the day's largest decliners per StockTitan's 2026-12-04 live recap (-25.98% as of ~1:00pm ET) after the company said new allegations against it are 'without merit'.",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.766Z",
+  "lastResearched": "2026-12-29T21:36:00.108Z",
   "fundamentals": {
     "marketCap": {
-      "value": 8390000000,
-      "asOf": "2026-12-15",
-      "note": "carried forward from baseline calculation; left roughly unchanged pending a reliable current quote"
+      "value": null,
+      "note": "conflicting snapshots across the fall; see conflicts"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 61292581,
-      "asOf": "2026-05-28",
-      "source": "Freedom Holding FY2026 annual report cover page"
+      "value": null,
+      "note": "not established with confidence this pass"
     },
     "shortInterest": {
-      "value": 1100000,
-      "asOf": "2026-07-15",
-      "note": "~4.38 days to cover; conflicts: 989,188 shares (5.38% of float, 5/29) vs 935,840 shares (4/30)"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 966000000,
-      "asOf": "2026-03-31"
+      "value": null,
+      "note": "not found this pass"
     },
     "debt": {
       "value": null,
-      "note": "No conventional corporate-debt figure found; broker-dealer/bank balance sheet dominated by customer-related liabilities"
+      "note": "not found this pass"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 71.87,
       "forward": null,
-      "note": "Trailing P/E reported 64.01-71.87 across sources dated Sept-Oct 2026 (before subsequent price decline to ~$137); no verified current TTM EPS established"
+      "note": "from a Yahoo snapshot dated 2026-09-23; likely stale given the Dec 4 stock crash",
+      "asOf": "2026-09-23"
     },
     "eps": [
       {
-        "period": "Q1 FY2027 (qtr ended Jun 30 2026)",
-        "value": 0.52,
+        "period": "FQ3 2026 (quarter ended 12/31/25)",
+        "value": 1.25,
         "basis": "GAAP diluted"
       },
       {
-        "period": "Q1 FY2026",
-        "value": 0.61,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "Q2 FY2027 (qtr ended Sep 30 2026)",
-        "value": 0.76,
-        "basis": "GAAP diluted"
+        "period": "TTM (Sept 2026 snapshot)",
+        "value": 2.56,
+        "basis": "unclear"
       }
     ],
-    "revenue": [
-      {
-        "period": "Q2 FY2027",
-        "value": 910100000,
-        "yoy": 81
-      }
-    ],
+    "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q2 FY2027 (qtr ended Sep 30 2026)",
-      "pct": 81
+      "metric": "net income (FQ3 2026)",
+      "period": "FQ3 2026",
+      "pct": null,
+      "note": "net income $76.2M reported but no YoY comparison figure found"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q2 FY2027 results already reported ~2026-11-16; next report (Q3 FY2027) date not found"
+      "note": "no confirmed next report date found this pass"
     }
   },
   "price": {
-    "last": 192.87,
-    "changePct": null,
-    "asOf": "2026-12-24",
-    "source": "aggregated quote page snapshot (unverified against a second primary source)"
+    "last": 131.01,
+    "changePct": -25.4,
+    "asOf": "2026-12-04",
+    "source": "WebSearch summary of SEC-lawsuit coverage (Webull/Zerohedge/FinanceMagnates); later Dec data conflicting, see conflicts"
   },
   "catalysts": [
     {
@@ -135,6 +124,20 @@
       "source": "https://www.fxstreet.com/press-releases/freedom-holding-corp-rejects-sec-allegations-and-will-defend-its-position-in-court-202612070713"
     },
     {
+      "date": "2026-12-06",
+      "type": "company statement",
+      "headline": "Freedom Holding said it 'strongly disputes' the SEC allegations and intends to contest them in court; CEO Turlov called it 'not an existential threat'",
+      "impact": "company defense posture",
+      "source": "RTTNews via WebSearch"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "legal/regulatory",
+      "headline": "SEC sued Freedom Holding Corp and CEO Timur Turlov for fraud in SDNY, alleging the firm misled investors about its overseas brokerage business, finances, and whether it actually acquired U.S. securities for customers; complaint says Freedom owes brokerage customers almost $4B in U.S. shares (up from ~$400M in 2020)",
+      "impact": "severe — stock fell ~25.4% to $131.01 that day, >45% intraday at the premarket low, wiping out ~$2.8B in market value",
+      "source": "https://sec.gov/enforcement-litigation/litigation-releases/lr-26699"
+    },
+    {
       "date": "2026-12-04",
       "type": "regulatory",
       "headline": "SEC filed a civil fraud lawsuit against Freedom Holding Corp. and CEO Timur Turlov in the SDNY, alleging the company misled investors about its overseas brokerage operations, financial condition, and handling of US securities for customers; shares fell roughly 25-30% intraday, with one source estimating over $3B of market cap lost",
@@ -176,10 +179,34 @@
     }
   ],
   "conflicts": [
-    "Price trajectory Dec 15-24: baseline recorded a low-confidence $131.88 (Dec 15) amid a post-SEC-lawsuit crash, while press-release-style sources report the stock recovering to a record $196.67 close on 12/18, $193.30 on 12/21, and $192.87 on 12/24 — a roughly 45-50% swing within about a week. The record-high claim rests mainly on wire-service-style press releases not independently corroborated against a major outlet or exchange data in this pass; CEO Turlov reportedly attributed part of the rally to short-covering."
+    "Price badly conflicting post-lawsuit: $131.01 (Dec 4/5, post-crash per multiple outlets) vs YCharts $192.87 (Dec 24) vs Financial Content $136.86 (Dec 7) vs RTTNews $153.16 (date unclear) vs TradingView undated $131.01 vs Kraken undated premarket $109.95 (-37.64%)",
+    "Market cap: YCharts $12.30B vs Yahoo-implied ~$11.05B (Sept 23, pre-lawsuit) — not reconciled"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move -25.4%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -346,13 +373,25 @@
       "from": "daily"
     }
   ],
-  "notes": "No confirmation found of any Nasdaq delisting action. The SEC civil fraud suit (filed 2026-12-04) and company's rebuttal remain the dominant storyline; Wolf Popper LLP separately announced it is investigating potential shareholder claims (undated). Given the unresolved price conflict above, treat all FRHC price/cap figures as low-confidence pending a clean, corroborated quote.",
+  "notes": "Dominant story this pass is the Dec 4, 2026 SEC fraud suit against the company and CEO (echoes 2023 Hindenburg Research short report allegations). Price data is unusually unreliable/conflicting post-lawsuit across sources — treat any single figure with caution and re-verify from a live quote before publishing.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
       "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move -25.4%",
       "conflicts updated"
     ],
     "tradingDay": true

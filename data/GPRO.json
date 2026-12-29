@@ -7,81 +7,83 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.769Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.111Z",
   "fundamentals": {
     "marketCap": {
-      "value": 86500000,
-      "asOf": "2026-12-18",
-      "note": "Unchanged from baseline calculation (~188M shares x $0.46); could not confidently recompute — see conflicts on share count"
+      "value": 193520000,
+      "asOf": "Q2 2026 (Motley Fool, calculated on publicly traded shares only)",
+      "source": "Motley Fool via WebSearch"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed separately from shares outstanding"
     },
     "sharesOutstanding": {
-      "value": 188000000,
-      "asOf": "2026-12-10",
-      "note": "conflicts: ~206.36M (undated) vs ~157.55M (2025, outdated)"
+      "value": 214690000,
+      "asOf": "Q2 2026",
+      "source": "Motley Fool"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 33500000,
-      "asOf": "2026-09-30",
-      "source": "GoPro Q3 2026 earnings release (reported 2026-11-16)"
+      "value": 27270000,
+      "asOf": "Q2 2026",
+      "source": "Motley Fool"
     },
     "debt": {
-      "value": null,
-      "note": "No absolute debt figure found; total debt/equity ~254.58%, cash-to-debt ratio of 0.32"
+      "value": 86050000,
+      "asOf": "Q2 2026",
+      "source": "Motley Fool"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings / going-concern warning issued"
     },
-    "eps": [
-      {
-        "period": "Q3 2025",
-        "value": -0.17,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.44,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.24,
-        "basis": "non-GAAP"
-      }
-    ],
+    "eps": [],
     "revenue": [
       {
-        "period": "Q3 2026",
-        "value": 96200000,
-        "yoy": -41
+        "period": "Q2 2026",
+        "value": null,
+        "yoy": -31,
+        "note": "one headline cites a 31% YoY revenue decline for a 'Q2' reference; exact dollar figures not confirmed this pass"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 2026",
-      "pct": -41
+      "period": "Q2 2026 (approx.)",
+      "pct": -31
     },
     "nextEarnings": {
-      "date": "2027-03-05",
+      "date": null,
       "confirmed": false,
-      "note": "Per baseline estimate; GoPro stated after Q3 2026 results that it will not hold an earnings call or provide guidance while the Starman Optical merger is pending, so this date is uncertain"
+      "note": "company is focused on a merger vote rather than normal earnings cadence; no date found"
     }
   },
   "price": {
-    "last": 0.459,
-    "changePct": -0.3,
-    "asOf": "2026-12-18",
-    "source": "AAII investingideas snapshot, corroborated by Wedbush quote page showing last trade $0.4594 same day"
+    "last": 0.71,
+    "changePct": 56,
+    "asOf": "2026-12-24",
+    "source": "WebSearch summary of Nasdaq-notice coverage (rose 56% intraday to $0.73, closed $0.71)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-24",
+      "type": "price move / activist",
+      "headline": "Stock rose 56% to $0.73 intraday, closed $0.71, following a stake disclosure by a shareholder requesting a board seat",
+      "impact": "sharp rally on activist news",
+      "source": "WebSearch summary"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "regulatory/delisting",
+      "headline": "8-K: Nasdaq minimum-bid-price deficiency notice — GPRO Class A common stock below $1.00 for 30 consecutive business days; company has 180 days to regain compliance (must trade ≥$1 for 10 consecutive business days); GoPro says notice has 'no immediate effect' on listing",
+      "impact": "delisting risk, compounds merger timeline pressure",
+      "source": "https://www.stocktitan.net/sec-filings/GPRO/8-k-go-pro-inc-reports-material-event-9c3209c54e4b.html"
+    },
     {
       "date": "2026-12-21",
       "type": "regulatory",
@@ -167,6 +169,13 @@
       "headline": "GoPro delayed its Q3 2026 10-Q, citing an incomplete financial close and incomplete valuation of its financing arrangements; posted preliminary unaudited Q3 figures instead (revenue ~$96M vs $163M a year earlier; gross margin ~12.7% vs 35.1% YoY; opex ~$60M vs $73M YoY) and disclosed substantial doubt about its ability to continue as a going concern over the next 12 months while seeking lender waivers",
       "impact": "If lender waivers are not obtained, noncompliance could allow termination of the pending Starman Optical merger agreement (announced 2026-09-01)",
       "source": "https://bicycleretailer.com/industry-news/2026/11/10/gopros-q3-earnings-report-delayed"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "M&A",
+      "headline": "Merger Agreement with Starman Optical/Action Acquisition LLC amended, extending End Date to March 31, 2027; shareholder vote set for January 4, 2027 (online, 11:30am PT) on the merger (holders get $1.14 cash + 0.1 new share per share) and an accompanying 1-for-2 to 1-for-15 reverse split",
+      "impact": "pending go-private/majority-sale transaction; Action Acquisition would own ~90% post-close",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001500435/000162828026075498/a2026preliminaryproxystate.htm"
     },
     {
       "date": "2026-11-06",
@@ -342,13 +351,35 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: baseline's $86.5M market-cap calc implies ~188M shares (2026-12-18) vs stockanalysis.com float 118.24M/shares outstanding 133.47M (undated, appears earlier-2026/pre-dilution)",
-    "Merger closing timeline: original outside closing date of 2026-12-31 referenced; multiple secondary sources describe this as extended to 2027-03-31, but exact amendment date not independently confirmed",
-    "Debt: one source cites total debt ~$174.66M (appears stale/pre-merger-context) while the merger press release says ~$92M of debt will be retired at closing"
+    "Market cap/share-price snapshots badly conflicting across the year: $193.52M mkt cap (Q2 2026, Fool) vs $170.98M (Q1 2026, Fool, at $0.91) vs $112.12M (Yahoo, 3/31/26) — different methodologies and dates, not reconciled",
+    "The buyer's (Midtown Equities-backed) financing commitment reportedly ends Dec 31, 2026, four days before the Jan 4, 2027 shareholder vote, with an extension to March 31, 2027 'agreed to be sought' but not confirmed by a filing in this pass — deal completion risk is real and unresolved"
   ],
   "pendingFilings": [],
-  "notes": "No material new dated catalyst found 2026-12-24 through 2026-12-28 beyond what baseline already captured (Nasdaq minimum-bid-price notice 12/15, further warning reported 12/21). The special stockholder meeting to vote on the Starman Optical merger, reverse split, and related proposals remains scheduled for 2027-01-04; GoPro leadership reportedly holds ~55.6% of voting power. No new price/fundamentals data point found for this window.",
+  "notes": "As instructed, checked Nasdaq delisting news: confirmed an active bid-price deficiency notice (Dec 21, 2026 8-K) layered on top of a pending go-private merger vote (Jan 4, 2027) and reported going-concern-level liquidity issues. This is a highly distressed, event-driven situation; price/share-count figures should be treated as rough until re-verified live.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 56%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -954,10 +985,25 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move 56%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

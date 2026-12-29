@@ -7,37 +7,38 @@
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "fell ~31.6% premarket Dec 18 on a J&J-sponsored trial timeline delay",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.776Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.122Z",
   "fundamentals": {
     "marketCap": {
-      "value": 1560000000,
-      "asOf": "2026-11-13",
-      "note": "conflicts sharply with other undated readings of ~$311.74M and ~$2.09B - likely driven by differing/ambiguous share-count or ADS-vs-ordinary-share basis across sources"
+      "value": 1600000000,
+      "asOf": "2026-12",
+      "source": "stockanalysis.com (approx.)"
     },
     "float": {
       "value": 31140000,
-      "asOf": null,
-      "note": "paired with a 48.39M shares-outstanding reading; not independently dated"
+      "asOf": "undated",
+      "source": "stockanalysis.com"
     },
     "sharesOutstanding": {
       "value": 48390000,
-      "asOf": "unknown",
-      "source": "stockanalysis.com (TipRanks shows 50,619,583; Motley Fool shows 50.95M)"
+      "asOf": "undated",
+      "source": "stockanalysis.com"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 11234,
+      "asOf": "undated (prior month 25474)",
+      "note": "negligible, ~0.02% of shares outstanding",
+      "source": "stockanalysis.com"
     },
     "cash": {
       "value": 110900000,
       "asOf": "2026-06-30",
-      "source": "Nanobiotix company release (EUR, not USD); up from EUR52.8M at 2025-12-31 after a ~EUR86M May 2026 raise; funds operations into 2029"
+      "note": "EUR 110.9M; prior FY2025 year-end cash was EUR 52.8M"
     },
     "debt": {
-      "value": 112000000,
-      "asOf": null,
-      "note": "~$112M total debt per one aggregator snapshot, undated"
+      "value": null,
+      "note": "not disclosed in sources found"
     },
     "pe": {
       "trailing": null,
@@ -46,35 +47,68 @@
     },
     "eps": [
       {
+        "period": "FY2024",
+        "value": -1.44,
+        "basis": "EUR, GAAP (IFRS)"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.5,
+        "basis": "EUR, GAAP (IFRS)"
+      },
+      {
         "period": "H1 2026",
-        "value": -0.7,
-        "basis": "GAAP, EUR (net loss widened to EUR34.3M)"
+        "value": -0.96,
+        "basis": "EUR, net loss per share"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "FY2025",
+        "value": 32600000,
+        "yoy": null,
+        "note": "EUR; prior year FY2024 revenue was negative €7.19M (accounting adjustment), so YoY % not meaningful"
+      }
+    ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "cash runway",
+      "period": "as of FY2025 report",
       "pct": null,
-      "note": "clinical-stage/pre-commercial biotech; no material recurring product revenue disclosed"
+      "note": "company states cash runway extends into early 2028, contingent on receipt of remaining $21M HealthCare Royalty installment"
     },
     "nextEarnings": {
-      "date": "2027-03-31",
+      "date": null,
       "confirmed": false,
-      "note": "unchanged from baseline; Motley Fool shows an estimated date of 2027-03-30"
+      "note": "FY2026 results likely late March 2027 (FY2025 reported 2026-03-31) but not confirmed"
     }
   },
   "price": {
-    "last": 30.66,
-    "changePct": null,
-    "asOf": "2026-11-13"
+    "last": 31.125,
+    "changePct": 4.13,
+    "asOf": "2026-12-14",
+    "source": "AAII"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "milestone/payment",
+      "headline": "Second $21M tranche triggered under Healthcare Royalty strategic royalty monetization agreement after NANORAY-312 and CONVERGE clinical conditions met",
+      "impact": "cash inflow",
+      "source": "https://www.morningstar.com/news/globe-newswire/9899583/nanobiotix-to-receive-21-million-second-tranche-under-strategic-royalty-monetization-agreement-with-healthcare-royalty"
+    },
     {
       "date": "2026-12-21",
       "type": "financing",
       "headline": "Nanobiotix will receive a $21 million second tranche under its strategic royalty monetization agreement with HealthCare Royalty, triggered by clinical milestone conditions tied to NANORAY-312 and CONVERGE (JNJ-1900/NBTXR3); non-dilutive, bringing total financing under the agreement to $71M. Filed as a Form 6-K exhibit.",
       "impact": "Non-dilutive cash inflow; does not change the already-captured Dec 18 news that J&J pushed the NANORAY-312 Phase 3 primary completion to Q4 2028",
       "source": "https://www.globenewswire.com/news-release/2026/12/21/3424870/0/en/nanobiotix-to-receive-21-million-second-tranche-under-strategic-royalty-monetization-agreement-with-healthcare-royalty.html"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "regulatory/guidance",
+      "headline": "Operational update on J&J-partnered JNJ-1900 (NBTXR3) program signaled delayed timelines: CONVERGE analysis now projected H1 2027, NANORAY-312 primary completion now ~Q4 2028 (vs earlier expectations)",
+      "impact": "one source (tikr.com) headlined a 38% one-day stock drop; could not independently confirm the magnitude from a primary source",
+      "source": "https://www.tikr.com/blog/nanobiotix-sinks-38-as-jj-run-phase-3-slips-to-2028-pushing-back-a-key-validation"
     },
     {
       "date": "2026-12-18",
@@ -96,6 +130,13 @@
       "headline": "J&J (which sponsors/controls the NANORAY-312 trial of JNJ-1900/NBTXR3, a radio-enhancer partnered program) pushed the estimated primary completion date out to Q4 2028 from a previously guided 1H2027 interim-readout window -- a disappointing delay.",
       "impact": "-31.6% premarket",
       "source": "https://www.benzinga.com/trading-ideas/movers/26/12/64284941/12-health-care-stocks-moving-friday-s-pre-market-session"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "regulatory",
+      "headline": "FDA granted Johnson & Johnson Fast Track designation for JNJ-1900 with chemoradiotherapy + consolidation durvalumab in locally advanced, unresectable stage IIB/III lung cancer",
+      "impact": "regulatory positive",
+      "source": "https://mfn.se/all/a/nanobiotix/nanobiotix-provides-operational-update-and-next-steps-for-the-jnj-1900-nbtxr3-development-program-df0e8ef1"
     },
     {
       "date": "2026-12-02",
@@ -127,13 +168,33 @@
     }
   ],
   "conflicts": [
-    "Market cap, pre-drop: Motley Fool ~$1.48B on $29.13 (2026-12-10); Tickertape ~$1.45B on $30.15 (2026-11-06); investing.com ~$1.52B on $29.89 (undated) — roughly agree with each other but conflict with baseline's three-way split ($1.56B vs ~$311.74M and ~$2.09B)",
-    "No confirmed post-drop closing price found. Last confirmed pre-drop price was $31.125 at the 2026-12-14 close. A naive 38% reduction would imply ~$18-19 but this is NOT a reported figure — flagged as unverified estimate, not fact",
-    "EPS basis: Motley Fool TTM -$1.27 vs Benzinga H1 2026 non-GAAP -$0.82 vs GAAP H1 2026 -EUR0.70 per share — different currencies/bases",
-    "Shares outstanding: 48.39M vs 50,619,583 vs 50.95M"
+    "Market cap estimates range widely: $1.0B (Yahoo, 2026-01-30) to $2.0B (CompaniesMarketCap) to $1.48B (Motley Fool) to $1.60B (stockanalysis) — different dates/share counts",
+    "Dec 18 stock-drop magnitude: tikr.com headline claims 38% one-day decline; this could not be corroborated by a primary company release or a second independent source",
+    "Cash runway: one source (RTTNews, based on earlier guidance) says runway through early 2028; a later Kalkine piece says runway into 2029 — treated as unreconciled"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -204,12 +265,25 @@
       "from": "daily"
     }
   ],
-  "notes": "Routine 3-day re-check: no new dated catalyst found beyond the $21M HealthCare Royalty tranche already on file (2026-12-21). No confirmed post-Dec-18-drop closing price located this pass either; price remains unestablished. No Dec 22-28 NBTX-specific news found.",
+  "notes": "French biotech (ADR on Nasdaq); most recent confirmed price point is Dec 14, 2026 — predates the Dec 18 timeline-delay news and Dec 21 royalty payment, so current price likely differs materially. EPS/financials reported in EUR per company's IFRS filings.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -8,59 +8,54 @@
   "addedOn": "2026-12-18",
   "addedReason": "fell ~19-22% after-hours Dec 17 into Dec 18 trading on a proposed public offering, which priced today",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.727Z",
+  "lastResearched": "2026-12-29T21:36:00.070Z",
   "fundamentals": {
     "marketCap": {
-      "value": 98550000,
-      "asOf": "2026-12-21",
-      "source": "Massive.com"
+      "value": null,
+      "note": "not found; shares outstanding not confirmed"
     },
     "float": {
-      "value": 80430000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business"
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 84460000,
-      "asOf": "2026-12-08",
-      "source": "fool.com"
+      "value": null,
+      "note": "not found in search"
     },
     "shortInterest": {
       "value": null,
-      "asOf": "2026-11-13",
-      "note": "9.1M shares short, 12.3 days to cover reported; % of float not directly sourced, left null rather than computed"
+      "note": "not found"
     },
     "cash": {
       "value": 69700000,
       "asOf": "2026-09-30",
-      "source": "Q3 2026 financial results (reported 2026-11-12); company says cash funds operations into Q2 2027 — predates the Dec 2026 $110M offering"
+      "note": "plus a subsequent ~$110M gross underwritten offering priced 2026-12-18"
     },
     "debt": {
       "value": null,
-      "note": "not disclosed in sources reviewed"
+      "note": "not disclosed"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-11-12"
+      "note": "negative earnings / pre-revenue clinical-stage biotech"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": -0.18,
-        "basis": "non-GAAP, per Earnings Whispers aggregator (not verified against press release); reported net loss was $3.9M after a $17M non-cash warrant-liability gain, vs ~$21.0M loss excluding that item"
+        "period": "Q2 2026",
+        "value": -0.27,
+        "basis": "GAAP basic"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "Q3 2026",
+      "metric": "revenue",
+      "period": null,
       "pct": null,
-      "note": "Pre-revenue clinical-stage biotech; no product revenue. R&D expense rose 19% YoY to $17.8M in Q3 2026"
+      "note": "pre-revenue clinical-stage biotech"
     },
     "nextEarnings": {
-      "date": "2027-03-18",
+      "date": null,
       "confirmed": false
     }
   },
@@ -68,7 +63,7 @@
     "last": 1.21,
     "changePct": -14.18,
     "asOf": "2026-12-21",
-    "source": "Massive.com"
+    "source": "WebSearch aggregation (RTT News / quote aggregators)"
   },
   "catalysts": [
     {
@@ -77,6 +72,13 @@
       "headline": "Follow-on to the Dec 17-18, 2026 pricing: the ~$110M underwritten offering (83.68M shares plus pre-funded warrants for 4.32M shares at $1.25 combined price, ~$104.4M net proceeds) was expected to close on or about Dec 21, 2026; shares continued falling to $1.21 (-14.18%) by that date, extending the post-pricing decline",
       "impact": "Further share-price decline and dilution following the Dec 17-18 offering already captured in the prior pass",
       "source": "https://www.rttnews.com/3724529/eledon-eldn-prices-110-mln-offering-breakthrough-t1d-commits-20-mln-for-tegoprubart-trial.aspx?type=bio"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "offering",
+      "headline": "Priced underwritten offering for approximately $110M in gross proceeds, closing expected ~Dec 21",
+      "impact": "dilutive; stock fell ~14% on Dec 21 trading session",
+      "source": "https://www.rttnews.com/3724365/"
     },
     {
       "date": "2026-12-18",
@@ -95,9 +97,23 @@
     {
       "date": "2026-11-12",
       "type": "earnings",
+      "headline": "Q3 2026 results: cash and short-term investments $69.7M with runway into Q2 2027; global Phase 3 LEGACY trial of tegoprubart in kidney transplantation on track to initiate Q4 2026; FDA cleared IND for registrational islet-cell transplantation study; FDA granted Fast Track designation for kidney transplant rejection prevention",
+      "impact": "pipeline progress; financing risk flagged",
+      "source": "WebSearch summary of Q3 2026 release"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
       "headline": "Q3 2026 results: net loss narrows to $3.9M ($0.03/sh GAAP); cash runway into Q2 2027; Phase 3 LEGACY kidney transplant trial on track to start Q4 2026",
       "impact": "mixed - narrower loss but cash runway questioned relative to Phase 3 cost",
       "source": "https://biospace.com/press-releases/eledon-pharmaceuticals-reports-third-quarter-2026-financial-results-and-recent-business-highlights"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "earnings",
+      "headline": "Q2 2026 results: net loss of $31.6M, or $0.27 per basic share",
+      "impact": "in line with clinical-stage burn",
+      "source": "WebSearch summary of Q2 2026 release"
     },
     {
       "date": "2026-08-13",
@@ -112,14 +128,49 @@
       "headline": "FY2025 results: net loss widens to $45.6M ($0.52/sh) from $36.2M ($0.66/sh) in FY2024; cash $133.3M",
       "impact": "neutral/mixed",
       "source": "https://www.barchart.com/story/news/866172/eledon-pharmaceuticals-reports-fourth-quarter-and-full-year-2025-operating-and-financial-results"
+    },
+    {
+      "date": "2026-03-01",
+      "type": "regulatory",
+      "headline": "FDA granted Orphan Drug designation to tegoprubart for prevention of allograft rejection in liver transplantation (exact date within March 2026 not confirmed)",
+      "impact": "positive regulatory",
+      "source": "WebSearch summary"
+    },
+    {
+      "date": "2026-01-01",
+      "type": "offering",
+      "headline": "Completed $57.5M underwritten public offering of common stock and pre-funded warrants (exact January 2026 date not confirmed)",
+      "impact": "dilutive financing",
+      "source": "WebSearch summary"
     }
   ],
   "conflicts": [
-    "Market cap/price: baseline flagged Fool.com $1.79/$150.34M (undated, likely pre-offering) vs Massive.com $1.21/$98.55M as of 2026-12-21 (post-offering) — still unresolved; no newer figure found this pass.",
-    "Share count: 77.19M vs 225.906M (Yahoo intraday) — appear to be from different, unreconciled pre- vs post-offering dates; still unresolved."
+    "Price swung from $1.98 (Dec 1) to $1.745 (Dec 14, +7.06%) to $1.21 (Dec 21, -14.18%) within December 2026, largely tied to the mid-December offering"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move -14.18%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -191,13 +242,24 @@
       "from": "daily"
     }
   ],
-  "notes": "New fact this pass: Guggenheim ATM termination (2026-12-17), sourced only from a secondary aggregator (Panabee) — no primary 8-K located. The same aggregator's headline also references '16 of 16' patients reaching insulin independence in Eledon's investigator-initiated islet-transplant study of tegoprubart at UChicago Medicine, undated and uncorroborated — excluded as a catalyst for lack of a confirmed date.",
+  "notes": "Next earnings date not found/estimated; likely Q4/FY2026 report in Feb-March 2027 based on typical cadence, but unconfirmed. Market cap and shares outstanding could not be established.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
+      "5 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move -14.18%",
       "conflicts updated"
     ],
     "tradingDay": true

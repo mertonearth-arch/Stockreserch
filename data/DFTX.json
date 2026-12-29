@@ -1,6 +1,6 @@
 {
   "ticker": "DFTX",
-  "name": "Definium Therapeutics, Inc. (formerly Mind Medicine (MindMed) Inc.)",
+  "name": "Definium Therapeutics, Inc.",
   "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "story stock",
@@ -8,62 +8,70 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.726Z",
+  "lastResearched": "2026-12-29T21:36:00.069Z",
   "fundamentals": {
     "marketCap": {
       "value": 4720000000,
-      "asOf": "2026-12-18",
-      "source": "Motley Fool, calculated from publicly traded shares only"
+      "asOf": "2026-08",
+      "note": "approximate; see conflicts for range across sources/dates"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 132743260,
-      "asOf": "unspecified",
-      "note": "conflicts with 109.07M per an earlier/stale snapshot"
+      "value": 110680000,
+      "asOf": "2026-06-30",
+      "source": "DefiLlama",
+      "note": "conflicts with FY2025 weighted-average share count of ~89M used for EPS"
     },
     "shortInterest": {
       "value": null,
-      "note": "Conflicting: 14.37M shares / 6.3 days to cover as of 11/30 vs 11.4M shares / 7.2 days at the 11/13 settlement"
+      "note": "not found"
     },
     "cash": {
-      "value": 1050000000,
-      "asOf": "2026-09-30",
-      "note": "unchanged from baseline"
+      "value": null,
+      "note": "a low-reliability source cited a cash runway into 2H 2027, but no dollar figure confirmed"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "pe": {
       "trailing": null,
-      "note": "negative earnings / pre-revenue"
+      "forward": null,
+      "note": "negative earnings / no reported revenue"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": -0.46,
-        "basis": "GAAP diluted",
-        "note": "beat -$0.55 consensus by 16.4%; partly driven by a noncash warrant-valuation gain"
+        "period": "FY2025",
+        "value": -2.06,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "Q4 2025 (approx)",
+        "value": -0.5,
+        "basis": "GAAP",
+        "note": "reporting date for this quarterly figure is unclear in sources found"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "revenue",
       "period": null,
       "pct": null,
-      "note": "pre-revenue clinical-stage company; no product revenue"
+      "note": "pre-revenue clinical-stage biotech; no product revenue reported"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "company has guided to an NDA filing for DT120 ODT in H1 2027"
+      "confirmed": false
     }
   },
   "price": {
     "last": 34.5,
+    "changePct": null,
     "asOf": "2026-12-18",
-    "source": "Motley Fool"
+    "source": "Motley Fool quote snapshot (via WebSearch)"
   },
   "catalysts": [
     {
@@ -268,11 +276,33 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: Motley Fool shows $34.50/share and $4.72B as of 2026-12-18; Google Finance shows ~$25.09/share and $2.70B; TheStreet Pro shows $44.46/share and $5.57B — no single figure clearly authoritative"
+    "Market cap ranges from ~$4.4B to ~$5.2B depending on source/date",
+    "Shares outstanding: ~110.68M (Q2 2026, DefiLlama) vs ~89M FY2025 weighted-average (stockanalysis) vs ~85.9M (Sept 2025 quarter)",
+    "Price rose from roughly $18 (March 2026) to ~$34-37 (Oct-Dec 2026) - appears to be a genuine rally tied to trial news (one source cites +190% YTD at one point) rather than a split, but not independently confirmed"
   ],
   "pendingFilings": [],
-  "notes": "No new clinical, regulatory, or earnings catalyst found beyond the baseline's Nov 9, 2026 Q3 results and the scheduled Jan 11, 2027 JPM Healthcare Conference appearance. Existing market cap/price conflicts (Motley Fool $34.50/$4.72B vs Google Finance ~$25.09/$2.70B vs TheStreet Pro $44.46/$5.57B) remain unresolved; no newer figure located. Nothing new.",
+  "notes": "Search results for DFTX were unusually thin and dominated by low-quality aggregator/spam sites with inconsistent dates; could not establish any clearly dated, verifiable catalyst headline in the last 6 months, or a confirmed next-earnings date. Treat all DFTX figures as low-confidence pending direct SEC filing or IR-page confirmation.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -710,10 +740,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -7,91 +7,87 @@
   "tier": "daily",
   "addedOn": "2026-12-04",
   "addedReason": "Reported Q3 FY2027 results after close 2026-12-03; one of the day's top gainers in StockTitan's 2026-12-04 live recap (+16.15% intraday).",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.759Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.102Z",
   "fundamentals": {
     "marketCap": {
-      "value": 14850000000,
-      "asOf": "2026-12-18",
-      "source": "Robinhood"
+      "value": 16300000000,
+      "asOf": "2026-12-09",
+      "source": "Investing.com"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 195000000,
-      "note": "approximate — company guided to 193-196M diluted shares for FY2027"
+      "value": 190940000,
+      "asOf": "2026 (undated snapshot)",
+      "note": "Google Finance figure; Barchart separately showed 194.43M - see conflicts"
     },
     "shortInterest": {
-      "value": 6.41,
-      "asOf": "2026-10-15",
-      "source": "chartmill.com (% of float)"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 971800000,
-      "asOf": "2026-10-31",
-      "note": "cash, cash equivalents and investments at Q3 FY2027 quarter-end"
+      "value": null,
+      "note": "not found in sources searched"
     },
     "debt": {
       "value": null,
-      "note": "not confirmed in sources reviewed"
+      "note": "not found in sources searched"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 42.29,
       "forward": null,
-      "note": "insufficient data to build a reliable TTM GAAP EPS or forward consensus EPS figure"
+      "note": "TTM P/E per undated Yahoo snapshot (EPS TTM $1.56); treat as approximate",
+      "asOf": "undated 2026 snapshot"
     },
     "eps": [
       {
-        "period": "FY2025 (ended Jan 2025)",
-        "value": 5.08,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "FY2026 (ended Jan 2026)",
+        "period": "FY2026 (ended 2026-01-31)",
         "value": 1.48,
-        "basis": "GAAP diluted"
+        "basis": "GAAP",
+        "note": "diluted; non-GAAP diluted EPS $3.84; prior year FY2025 GAAP $5.08 was inflated by a one-time tax valuation allowance release"
       },
       {
-        "period": "FY2026 (ended Jan 2026)",
-        "value": 3.84,
-        "basis": "non-GAAP diluted"
+        "period": "FY2025 (ended 2025-01-31)",
+        "value": 5.08,
+        "basis": "GAAP",
+        "note": "non-GAAP diluted EPS $3.55"
       },
       {
-        "period": "Q3 FY2027 (ended Oct 31 2026)",
+        "period": "Q3 FY2027 (ended 2026-10-31)",
         "value": 1.25,
-        "basis": "non-GAAP diluted",
-        "note": "aggregator-sourced, not directly confirmed against primary release"
+        "basis": "non-GAAP",
+        "note": "beat consensus $1.18; GAAP figure not separately found for this quarter"
       }
     ],
     "revenue": [
       {
         "period": "Q3 FY2027",
-        "value": 896900000,
-        "yoy": 9.6
-      },
-      {
-        "period": "FY2026",
-        "value": 3200000000,
-        "yoy": 8
+        "value": null,
+        "yoy": 9.6,
+        "note": "revenue grew ~9.6% YoY; absolute dollar figure not captured in sources found"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 FY2027",
       "pct": 9.6,
-      "note": "revenue $896.9M, reported 2026-12-03"
+      "note": "raised FY2027 revenue guidance to $3.513-$3.515B from $3.499-$3.507B; IAM (Intelligent Agreement Management) platform grew to 17.4% of total ARR (from 15.1% as of 2026-07-31)"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4 FY2027 report expected ~March 2027 (unchanged from baseline)"
+      "note": "Q4/FY2027 (fiscal year ends 2027-01-31) report expected ~March 2027 based on prior-year pattern (FY2026 Q4 was reported 2026-03-17); no official date/timing announcement found yet"
     }
   },
   "price": {
-    "last": 80.15,
-    "asOf": "2026-12-18",
-    "source": "Robinhood"
+    "last": 88.78,
+    "changePct": null,
+    "asOf": "2026-12-08",
+    "source": "Kalshi",
+    "note": "most recent dated figure found; 52-week high $93.29 set 2026-12-04, 52-week low $40.17 (2026-02-25)"
   },
   "catalysts": [
     {
@@ -116,10 +112,31 @@
     },
     {
       "date": "2026-12-04",
+      "type": "price action",
+      "headline": "Stock hit 52-week high of $93.29 following strong Q3 earnings reaction",
+      "impact": "post-earnings momentum",
+      "source": null
+    },
+    {
+      "date": "2026-12-04",
+      "type": "analyst",
+      "headline": "Multiple analysts raised price targets post-earnings: Citizens $83->$110; Jefferies $75->$85 (Hold); BofA raised target to $76 (kept Underperform); Wells Fargo kept Equal Weight",
+      "impact": "mixed sentiment despite target hikes",
+      "source": null
+    },
+    {
+      "date": "2026-12-04",
       "type": "price reaction",
       "headline": "Shares surged in the first full session after the Q3 FY2027 beat-and-raise, closing at $88.28 vs a $76.72 prior close",
       "impact": "+15.07% to $88.28",
       "source": "StockTwits/aggregator via WebSearch"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results reported after close: non-GAAP EPS $1.25 (beat $1.18 consensus), revenue +9.6% YoY, raised FY2027 revenue guidance to $3.513-$3.515B; IAM platform now 17.4% of total ARR; CEO framed DocuSign as 'agreement infrastructure for enterprise AI agents'",
+      "impact": "stock surged as much as ~17-19% intraday on the beat-and-raise",
+      "source": "https://finviz.com/news/430125/docusign-shares-rise-more-than-6-as-third-quarter-earnings-exceed-estimates-and-revenue-guidance-increases"
     },
     {
       "date": "2026-12-03",
@@ -155,11 +172,34 @@
     }
   ],
   "conflicts": [
-    "Price: Robinhood shows $80.15 as of 2026-12-18 with $14.85B market cap; Investing.com shows $78.68 with $14.57B; an undated Investing.com (UK) page shows $88.76 and $16.30B, closer to baseline's $16.5B as of 2026-12-04 — undated/early-December figures appear stale relative to Dec 18 readings",
-    "FY2025 vs FY2026 GAAP EPS of $5.08 vs $1.48 is a large YoY decline that appears driven by a one-time item rather than core operating deterioration; not independently confirmed"
+    "Shares outstanding: Google Finance 190.94M vs Barchart 194.43M - likely different as-of dates, not reconciled.",
+    "Stock reaction magnitude to Q3 earnings reported inconsistently across sources: some cite +17% or +19% one-day gain, while a later Zacks/Nasdaq piece said the stock had declined 4.9% since the Dec 4 release by the time of its writing - both plausibly true at different points but not reconciled to a single post-earnings return figure.",
+    "Market cap figures ranged from $9.257B to $12.597B to $16.3B across differently-dated 2026 snapshots, consistent with the stock's large rally during the year but not independently verified against the Dec 29 price."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -345,11 +385,25 @@
     }
   ],
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   },
-  "notes": "Routine 3-day re-check: no new dated catalyst found beyond the 2026-12-10 LegalTech award / 2026-12-08 analyst price-target wave already on file through 2026-12-28. Nothing new this pass."
+  "notes": "Strong Q3 FY2027 beat-and-raise driven by AI-agreement-infrastructure narrative (IAM platform) was the dominant catalyst this period; next earnings timing not yet officially announced by the company."
 }

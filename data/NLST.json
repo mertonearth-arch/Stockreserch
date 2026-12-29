@@ -7,43 +7,45 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.777Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.123Z",
   "fundamentals": {
     "marketCap": {
-      "value": 1420000000,
-      "asOf": "2026-12-17",
-      "source": "Upstox",
-      "note": "conflicts with baseline's $1.874B (Investing.com, 2026-12-16) taken one day earlier at a similar price — discrepancy appears to trace to differing shares-outstanding counts"
+      "value": null,
+      "note": "not established from sources found"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed in sources found"
     },
     "sharesOutstanding": {
-      "value": 388040000,
-      "asOf": "2026-12-16",
-      "source": "StockAnalysis.com"
+      "value": null,
+      "note": "not established from sources found"
     },
     "shortInterest": {
       "value": null,
-      "asOf": "2026-08-21",
-      "note": "Equibles showed ~36.4M shares short / 10.4% of float as of Aug 21, 2026; likely stale given subsequent Nasdaq uplisting and price moves"
+      "note": "not found"
     },
     "cash": {
       "value": 327700000,
       "asOf": "2026-09-26",
-      "source": "Q3 2026 10-Q"
+      "note": "cash, cash equivalents and restricted cash at end of Q3 2026"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not found in available sources"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "Q3 2026 net income was positive ($85.4M) but heavily distorted by a $43.98M tax benefit and one-time license fee recognition; no reliable normalized P/E found",
-      "asOf": "2026-11-10"
+      "note": "GAAP net income positive in Q3 2026 but driven by a one-time $43.98M tax benefit; not a representative run-rate for a P/E"
     },
     "eps": [
+      {
+        "period": "FY2024",
+        "value": -0.21,
+        "basis": "GAAP"
+      },
       {
         "period": "FY2025",
         "value": -0.09,
@@ -52,8 +54,7 @@
       {
         "period": "Q3 2026",
         "value": 0.22,
-        "basis": "GAAP",
-        "note": "net income of $85.4M included a $43.982M income tax benefit, not representative of recurring earnings"
+        "basis": "GAAP diluted (includes one-time $43.98M tax benefit)"
       }
     ],
     "revenue": [
@@ -61,31 +62,33 @@
         "period": "Q3 2026",
         "value": 105100000,
         "yoy": 149
-      },
-      {
-        "period": "FY2025",
-        "value": 188600000,
-        "yoy": 28.2
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 149,
-      "note": "Q3 2026 net sales rose 149% YoY to $105.1M, including initial Samsung license fees; reported Nov 10, 2026, predates this pass's new-catalyst window but is the latest disclosed growth figure"
+      "pct": 149
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "FY2026/Q4 results likely ~early March 2027 (FY2025 reported 2026-03-03), not yet confirmed"
     }
   },
   "price": {
     "last": 4.96,
     "changePct": null,
     "asOf": "2026-12-17",
-    "source": "Upstox, day range $4.83-$5.08"
+    "source": "Upstox"
   },
   "catalysts": [
+    {
+      "date": null,
+      "type": "licensing",
+      "headline": "Micron agreed to pay Netlist $30M per quarter from Q4 2026 through Q3 2031",
+      "impact": "recurring licensing revenue stream",
+      "source": "undated in search result"
+    },
     {
       "date": "2026-12-21",
       "type": "management",
@@ -106,6 +109,13 @@
       "headline": "Stock pulled back after the uplisting rally.",
       "impact": "-8.7% to ~$5.29",
       "source": "quartr.com / investing.com NLST pages"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "listing",
+      "headline": "Uplisted to Nasdaq Global Select Market after 8 years on OTCQB, trading under existing ticker NLST",
+      "impact": "stock saw biggest single-day gain since August on the news",
+      "source": "https://www.panabee.com/news/netlist-nasdaq-global-select-market-listing-set-for-dec-2"
     },
     {
       "date": "2026-12-02",
@@ -169,6 +179,13 @@
       "headline": "Netlist highlighted three proof-of-concept designs from its CXL NVvault memory family at Supercomputing 2026 (SC26), Nov 17-19, Chicago.",
       "impact": null,
       "source": null
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026: net sales $105.1M (+149% YoY); product sales $60.2M (+43%), license fees $44.9M; net income $85.4M/$0.22 diluted EPS incl. $43.98M tax benefit; EPS missed $0.60 consensus by 64.5%, revenue missed $308.6M consensus by 65.9%",
+      "impact": "large miss vs analyst expectations despite YoY growth",
+      "source": "https://www.morningstar.com/news/pr-newswire/20261110la94289/netlist-reports-third-quarter-2026-results"
     },
     {
       "date": "2026-11-10",
@@ -307,6 +324,13 @@
     },
     {
       "date": "2026-08-05",
+      "type": "litigation settlement",
+      "headline": "Netlist and Samsung signed 5-year patent cross-license, supply, and technology agreement, settling all pending litigation; Samsung Semiconductor to buy 10M Netlist shares for $1M",
+      "impact": "ended multi-venue patent dispute; stock saw biggest single-day gain in 5+ years",
+      "source": "https://stocktwits.com/news-articles/Markets/Equity/netlist-samsung-deal-sends-nlst-stock-to-biggest-one-day-gain-in-5-years/cZo4wNZRJe2"
+    },
+    {
+      "date": "2026-08-05",
       "type": "strategic partnership",
       "headline": "Netlist announced a five-year strategic alliance with Samsung Electronics",
       "impact": "cited by Roth Capital as supporting rationale for its subsequent price-target increase",
@@ -359,13 +383,34 @@
     }
   ],
   "conflicts": [
-    "Market cap: baseline Investing.com $1.874B (2026-12-16) vs Upstox $1.42B (2026-12-17) — one day apart at similar share prices, implying very different shares-outstanding assumptions",
-    "Shares outstanding across sources: StockAnalysis ~317.92M; Fidelity/Motley Fool ~388.04M; Google Finance/Equibles ~349.58M; a separate Google Finance listing ~333.32M; MarketBeat (stale) ~292.63M. Not resolved",
-    "Short interest: Massive.com reports 15.73M shares short as of 2026-11-13 vs Equibles (stale, Aug 2026) 36.4M shares/10.4% of float vs Benzinga 6.85% of float — left out of fundamentals given the spread"
+    "Price swung materially across December: $5.29 (12/3), $5.06 (12/9), $4.875 (12/7), $4.83 (12/16-17), $4.96 (12/17) — several sources differ by small amounts, likely intraday/delayed-quote discrepancies",
+    "Beginning Q4 2026, company expects combined quarterly licensing revenue (Samsung + Micron) of $73M, which is not yet reflected in Q3 2026 reported figures above"
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day re-check: no new dated catalyst found beyond the Dec 21 General Counsel/board appointment already on file. No signed SK hynix licensing agreement confirmed yet. No Dec 22-28 news located.",
+  "notes": "Ticker format changed context (OTCQB → Nasdaq Global Select, effective Dec 2, 2026) — this is a listing venue change only, not a share-structure change; no reverse split identified.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -944,10 +989,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

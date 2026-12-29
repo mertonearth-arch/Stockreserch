@@ -8,36 +8,34 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.786Z",
+  "lastResearched": "2026-12-29T21:36:00.133Z",
   "fundamentals": {
     "marketCap": {
-      "value": 2000000000,
+      "value": 1900000000,
       "asOf": "2026-12-10",
-      "source": "baseline (prior pass)",
-      "note": "baseline flagged a same-day conflicting read of ~$1.32B; not resolved this pass"
+      "source": "FoxBusiness"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 98317221,
-      "asOf": null,
-      "note": "conflicting figures 96.4M-101.9M across sources"
+      "value": 101920000,
+      "asOf": "2026-12-10",
+      "source": "FoxBusiness"
     },
     "shortInterest": {
-      "value": 9930000,
-      "asOf": "2026-03-13",
-      "note": "stale - most recent settlement-date figure found"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
       "value": 401000000,
       "asOf": "2026-09-30",
-      "source": "Ultragenyx Q3 2026 earnings release"
+      "note": "sourced from a secondary earnings-review aggregator, treat as approximate"
     },
     "debt": {
-      "value": 1190000000,
-      "asOf": "~Q3 2026",
-      "source": "Motley Fool balance-sheet snapshot (Long-Term Debt $1.11B + Short-Term Debt $80M)"
+      "value": null,
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
@@ -46,13 +44,8 @@
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -6.29,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -5.83,
+        "period": "Q3 2025",
+        "value": -1.81,
         "basis": "GAAP"
       },
       {
@@ -63,11 +56,6 @@
     ],
     "revenue": [
       {
-        "period": "FY2025",
-        "value": 673000000,
-        "yoy": 20
-      },
-      {
         "period": "Q3 2026",
         "value": 173000000,
         "yoy": 8.1
@@ -75,22 +63,29 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "FY2025",
-      "pct": 20
+      "period": "Q3 2026",
+      "pct": 8.1
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02",
       "confirmed": false,
-      "note": "FY2025 results reported 2026-02-12; FY2026 full-year results would be expected ~Feb 2027, unconfirmed"
+      "note": "estimated based on typical reporting cadence; not confirmed"
     }
   },
   "price": {
-    "last": 19.63,
-    "changePct": -3.26,
+    "last": 18.99,
+    "changePct": null,
     "asOf": "2026-12-10",
-    "source": "Fox Business"
+    "source": "FoxBusiness quote page (via WebSearch)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-07",
+      "type": "management change",
+      "headline": "Ultragenyx announced the retirement of founder/President/CEO Dr. Emil Kakkis, effective Dec 4, 2026; CFO Howard Horn named interim CEO while the board searches for a permanent successor; Kakkis remains an advisor and continues leading Amlogenyx (a preclinical Alzheimer's gene-therapy startup)",
+      "impact": "William Blair noted Ultragenyx 'lacks clinical catalysts to drive a value inflection over the next 12 months'; no confirmed stock-price reaction found",
+      "source": "https://www.morningstar.com/news/globe-newswire/9890767/ultragenyx-announces-retirement-of-president-and-ceo-dr-emil-kakkis"
+    },
     {
       "date": "2026-12-07",
       "type": "other",
@@ -123,6 +118,13 @@
       "type": "restructuring",
       "headline": "Ultragenyx announced a 20% workforce reduction alongside Q3 2026 results, part of a push toward reaffirmed 2027 profitability",
       "source": "https://globalgenes.org/raredaily/ultragenyx-to-cut-20-percent-of-workforce/"
+    },
+    {
+      "date": "2026-11-03",
+      "type": "earnings",
+      "headline": "Ultragenyx Q3 2026: revenue $173M (+8% YoY) vs $160M prior year; net loss narrowed to $118M ($1.16/share) from $180M ($1.81/share); operating loss $110M vs $171M; reaffirmed FY2026 revenue guidance $730-760M; announced a second 2026 restructuring cutting ~20% of staff to ~1,000 employees by year-end; reiterated goal of full-year GAAP profitability in 2027",
+      "impact": "Small EPS miss vs $1.15 consensus but cost cuts and reaffirmed guidance",
+      "source": "https://finviz.com/news/415052/ultragenyx-misses-on-revenue-but-gene-therapy-approvals-350-million-in-voucher-proceeds-and-deep-cuts-push-it-toward-profitability"
     },
     {
       "date": "2026-11-03",
@@ -377,16 +379,42 @@
       "type": "earnings",
       "headline": "Q2 2026 results: record quarterly revenue $214M; net loss $92M / $0.90 per share; FY2026 revenue guidance $730M-$760M",
       "sourceName": "ir.ultragenyx.com"
+    },
+    {
+      "date": "2026-08",
+      "type": "regulatory/monetization",
+      "headline": "FDA granted accelerated approval to GENGLYCOS for glycogen storage disease type Ia; Ultragenyx then sold a pair of FDA priority review vouchers gained from two approvals for a combined $413M",
+      "impact": "Non-dilutive cash infusion supporting the path to 2027 profitability",
+      "source": "https://globalgenes.org/raredaily/ultragenyx-founder-emil-kakkis-retires-as-ceo-howard-horn-named-interim-chief/"
     }
   ],
   "conflicts": [
-    "Market cap: baseline $2.0B vs a same-day conflicting figure of ~$1.32B — unresolved.",
-    "Cash: company-reported $401M vs a secondary snapshot showing total cash of $266.00M with a sub-line of $158.00M.",
-    "Dec 10, 2026 closing price: multiple sources disagree on the level despite agreeing on the -3.26% daily change — two sources show $18.99, another field shows $19.63 (same baseline reading already on file), and a separate source shows $18.62 as of Dec 8, 2026."
+    "Market cap/price: $1.90B @ $18.99 (Dec 10, FoxBusiness) vs an implied ~$18 from stockanalysis.com ($1.86B/101.6M shares, undated but near Nov 2026) vs much higher July 2026 figures ($26.90-$28.74, $2.65-$2.83B) - a real large decline over H2 2026, not a same-date conflict"
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day cadence re-check. No new dated catalyst found beyond the existing baseline (Dec 7, 2026 CEO retirement, confirmed) through 2026-12-24. Added one further price-level conflict for the Dec 10 close.",
+  "notes": "Theme fits (rare-disease biotech with recurring regulatory/clinical catalysts).",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -950,10 +978,21 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "3 new catalyst(s)",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

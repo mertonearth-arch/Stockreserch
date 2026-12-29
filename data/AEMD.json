@@ -7,64 +7,59 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.743Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.083Z",
   "fundamentals": {
     "marketCap": {
-      "value": 9450000,
-      "asOf": "2026-12-10",
-      "source": "Motley Fool / consistent with prior pass baseline (9.45M as of 2026-12-10)"
+      "value": null,
+      "note": "conflicting stale readings ($2.64M Feb 2026, $2.83M Apr 2026, $9.60M Oct 8 2026, $3.4M undated); none updated for the Sept 17 merger-announcement surge"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 1604095,
-      "asOf": "2026-08-28",
-      "source": "Company release via massive.com, post pre-funded-warrant exercises; a 1-for-5 reverse split was also reported effective 2026-08-04"
+      "value": null,
+      "note": "irreconcilable conflicting figures across sources (711,136; 761,211; 2,585,316 post 1-for-8 reverse split per FY2025 10-K; 14.46M per a 2025-dated page)"
     },
     "shortInterest": {
-      "value": 75450,
-      "asOf": "2026-09-30",
-      "source": "massive.com (75.45K shares short, 1.0 days to cover) — reported as absolute shares, not %"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 5501000,
-      "asOf": "2025 FY (approx. FY2025 year-end)",
-      "note": "Most recent figure found via Barchart balance-sheet table is stale (FY2025); no FY2027 Q2 (Sept 30, 2026) cash figure could be confirmed"
+      "value": 6487000,
+      "asOf": "2026-09-30"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not disclosed/not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings; clinical-stage, pre-revenue"
+      "note": "negative earnings",
+      "asOf": null
     },
-    "eps": [
-      {
-        "period": "Q2 FY2027 (ended 2026-09-30)",
-        "value": -2.6,
-        "basis": "GAAP"
-      }
-    ],
+    "eps": [],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "revenue",
+      "period": null,
       "pct": null,
-      "note": "pre-revenue clinical-stage medical device/biotech company; no meaningful revenue to compute growth"
+      "note": "pre-revenue; Hemopurifier is an investigational device still in clinical trials"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Unchanged from baseline — regular reporting cadence may be superseded by pending North Immunology merger closing, expected Q1 2027 (~2027-02-01 per prior pass)"
+      "note": "next report would be fiscal Q3 2027 (qtr ended 2026-12-31), expected ~Feb 2027, unconfirmed"
     }
   },
   "price": {
-    "last": 5.88,
-    "changePct": -4.76,
-    "asOf": "2026-12-10",
-    "source": "Motley Fool (fool.com) quote page"
+    "last": null,
+    "changePct": null,
+    "asOf": null,
+    "source": null,
+    "note": "No reliably dated current price found; conflicting undated/stale figures ($5.12, $6.15 as of Oct 8, $7.11 premarket on Sept 17 announcement day, $4.26 undated) could not be reconciled to a current date"
   },
   "catalysts": [
     {
@@ -86,6 +81,13 @@
       "type": "filing",
       "headline": "Aethlon filed Form S-4 for the North Immunology merger; special-meeting record date and shares-outstanding count still shown as placeholders in the draft",
       "source": "https://www.sec.gov/Archives/edgar/data/0000882291/000168316826009343/aethlon_s4.htm"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Fiscal Q2 2027 results (qtr ended 2026-09-30): cash $6.487M (vs $5.026M at 2026-03-31); opex $2.675M (+77.2% YoY) on merger-related professional fees; net loss $2.62M (vs $1.49M prior-year quarter); workforce reduction implemented near quarter-end",
+      "impact": "Costs rising sharply ahead of planned merger close",
+      "source": "https://finviz.com/news/422258/aethlon-medical-reports-second-quarter-fiscal-2027-results-and-provides-corporate-update"
     },
     {
       "date": "2026-11-12",
@@ -153,6 +155,13 @@
       "headline": "Aethlon Medical annual stockholder meeting held (per DEF 14A filed 2026-09-01; unrelated to the North Immunology merger vote)",
       "impact": "Routine annual meeting",
       "source": null
+    },
+    {
+      "date": "2026-09-17",
+      "type": "M&A",
+      "headline": "Announced all-stock merger with privately-held North Immunology, Inc. (bispecific antibody NOR-101 for atopic dermatitis) plus a concurrent, oversubscribed $180M private placement",
+      "impact": "Shares surged reportedly 385%-470% intraday/premarket; pre-merger AEMD holders to own ~4.75% of combined company; combined company expected to list on Nasdaq as 'North Immunology, Inc.' (ticker NRTX); AEMD holders also expected to receive a Contingent Value Right (CVR) tied to legacy Hemopurifier assets; deal targeted to close Q1 2027 subject to approvals",
+      "source": "https://www.cooley.com/news/coverage/2026/2026-09-17-aethlon-medical-and-north-immunology-announce-merger-concurrent-%24180-million-private-placement"
     },
     {
       "date": "2026-09-17",
@@ -285,12 +294,33 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: Motley Fool shows $5.88 close and ~$9.45M market cap as of 2026-12-10 (matches baseline); Yahoo Finance (Canada) shows market cap $9.02M as of 2026-12-02; stockanalysis.com showed a price of $1.91 and market cap $3.00M around 2026-06-05 — the large gap vs later $5+ prices, combined with a reported 1-for-5 reverse split effective 2026-08-04 and conflicting share counts (massive.com: 1,604,095 shares as of 2026-08-28 vs older sources like stockanalysis.com showing ~14.46M shares), strongly suggests a reverse split occurred; exact pre/post-split ratio and resulting continuous price series could not be verified.",
-    "Shares outstanding: 1,604,095 (massive.com, as of 2026-08-28, post-warrant-exercise and post reverse split) vs ~14.46M (stockanalysis.com, stale/pre-split figure)."
+    "Shares outstanding and market cap figures differ by orders of magnitude across sources (from ~711K to ~14.46M shares; market cap $2.64M-$9.60M), likely reflecting different reverse-split baselines and stale dates",
+    "No reliably dated current share price was found; figures found range $4.26-$7.11 across undated or pre-merger-surge snapshots"
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found since the 2026-12-24 pass. Additional detail surfaced on the pending North Immunology reverse merger (NOR-101 Phase 1a planned to start Q1 2027; financing intended to fund operations into H2 2028; closing still targeted Q1 2027) but these are elaborations of the already-recorded 2026-09-17 merger announcement, not new dated events. No price newer than 2026-12-10 found.",
+  "notes": "Theme kept as 'Biotech Catalyst' though AEMD is pending an all-stock reverse merger into North Immunology, Inc. (expected ticker NRTX), targeted to close Q1 2027. Legacy Hemopurifier oncology device program continues in parallel. Fundamentals here are unusually unreliable due to conflicting post-reverse-split share counts; recommend direct SEC filing lookup.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -885,10 +915,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

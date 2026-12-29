@@ -7,49 +7,67 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.779Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.126Z",
   "fundamentals": {
     "marketCap": {
-      "value": 39500000000,
-      "asOf": "2026-12-18",
-      "source": "Derived: ~176-178M shares outstanding x $223.88 close; shares count a few months stale"
+      "value": 36800000000,
+      "asOf": "undated (Motley Fool snapshot, ~$210 share price)",
+      "source": "Motley Fool"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed in sources found"
     },
     "sharesOutstanding": {
       "value": 174800000,
-      "asOf": "2026-08-24",
-      "source": "10-Q (Class A ~167.1M + Class B ~7.7M)"
+      "asOf": "undated",
+      "source": "Motley Fool"
     },
     "shortInterest": {
-      "value": 6450000,
-      "asOf": "2026-08-14",
-      "note": "~3.86% of shares outstanding, ~2.7 days to cover; an earlier snapshot from March 2026 showed ~6.63M shares short"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 2303000000,
-      "asOf": "2026-07-31",
-      "source": "10-Q (~$763M cash & equivalents + ~$1.54B short-term investments)"
+      "value": 2250000000,
+      "asOf": "undated",
+      "note": "cash and short-term investments per Motley Fool; a separate figure of $536M cash & equivalents (narrower definition) also cited"
     },
     "debt": {
-      "value": 350000000,
-      "asOf": "2026-04-30",
-      "source": "StockAnalysis (current portion of long-term debt)"
+      "value": 51000000,
+      "asOf": "undated",
+      "source": "Motley Fool"
     },
     "pe": {
-      "trailing": 115.3,
-      "forward": 52.8,
-      "note": "Trailing P/E figures varied widely across sources (104.5-126.4)",
-      "asOf": "2026-12-14"
+      "trailing": null,
+      "forward": null,
+      "note": "GAAP EPS positive (FY2026 $1.31 diluted) but trailing P/E not reliably computed given conflicting price snapshots"
     },
     "eps": [
       {
+        "period": "FY2025",
+        "value": 0.06,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2025",
+        "value": 2.81,
+        "basis": "non-GAAP diluted"
+      },
+      {
+        "period": "FY2026",
+        "value": 1.31,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2026",
+        "value": 3.5,
+        "basis": "non-GAAP diluted"
+      },
+      {
         "period": "Q3 FY2027",
         "value": 1.04,
-        "basis": "non-GAAP",
-        "note": "beat the ~$0.93 consensus estimate"
+        "basis": "non-GAAP (vs $0.93 est)"
       }
     ],
     "revenue": [
@@ -57,29 +75,25 @@
         "period": "Q3 FY2027",
         "value": 834000000,
         "yoy": 12
-      },
-      {
-        "period": "FY2026",
-        "value": 2919000000,
-        "yoy": 12
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027",
-      "pct": 12,
-      "note": "total revenue $834M, +12% YoY; subscription revenue $819M, +13% YoY"
+      "period": "Q3 FY2027 (qtr ended 2026-10-31)",
+      "pct": 12
     },
     "nextEarnings": {
-      "date": "2027-03-02",
-      "confirmed": false
+      "date": "2027-03-03",
+      "confirmed": false,
+      "note": "Motley Fool estimate for fiscal Q4 FY2027 (FY ends Jan 31); not company-confirmed"
     }
   },
   "price": {
-    "last": 223.88,
-    "changePct": 5.22,
-    "asOf": "2026-12-18",
-    "source": "AAII, reporting a close of $223.88 vs prior close $212.77"
+    "last": 189.83,
+    "changePct": -7.97,
+    "asOf": "2026-12-01",
+    "note": "after-hours price following Dec 1 earnings; no later confirmed price found",
+    "source": "web search synthesis"
   },
   "catalysts": [
     {
@@ -108,6 +122,20 @@
       "headline": "Shares rose amid a broader cybersecurity-sector rally tied to an NSA post-quantum-encryption advisory.",
       "impact": "+10.2% to ~$230",
       "source": "https://unusualwhales.com/news/okta-stock-rises-biggest-gain-since-earnings-week-2026-12-08"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "analyst",
+      "headline": "Jefferies raised price target to $250 from $240; Citi set $220 (Neutral)",
+      "impact": "mixed/positive target revisions despite guidance miss",
+      "source": "web search synthesis (Stocktwits)"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Q3 FY2027: revenue $834M (+12% YoY, beat $813-817M guide); non-GAAP EPS $1.04 (beat $0.93 est); customers with >$1M annual contracts up 21% to 630; AI-centric customers doubled; new products ~30% of Q3 bookings. FY2027 guidance: revenue $3,241-3,245M, non-GAAP EPS $3.98-$4.00",
+      "impact": "beat on Q3 but light Q4 guidance (non-GAAP EPS $0.97-$0.99 vs $1.03 est) sent shares down >8% after hours",
+      "source": "https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance"
     },
     {
       "date": "2026-12-01",
@@ -391,12 +419,34 @@
     }
   ],
   "conflicts": [
-    "Price near Dec 22: a technical page shows $224.23 labeled Dec 22 2026 but last updated the evening of Dec 21, may reflect the Dec 21 session",
-    "Stock-reaction magnitude to the Dec 1 earnings differs: one report says shares fell 8.5%, another says 10%"
+    "Share price: pre-earnings close ~$206 (12/1) vs after-hours $189.83 (-7.97%, 12/1) vs premarket $189.00/-8.38% or $194.26/-5.8% (12/2, two different sources) vs Motley Fool undated snapshot implying ~$210 — no confirmed late-December price found",
+    "Cash: $2.25B (cash + short-term investments, Fool) vs $536M (cash & equivalents only, same source, different line item) vs TipRanks $2.59B cash & marketable securities / $411M debt vs Fool's $51M debt — different scope and different source values"
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day re-check: no new dated catalyst found beyond the Dec 17 board appointment (Paddy Srinivasan) already on file. No Dec 18-28 news located.",
+  "notes": "Fiscal year ends Jan 31; 'Q3 FY2027' covers Aug-Oct 2026. No confirmed price after Dec 2, 2026 was found in available sources.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -1036,10 +1086,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

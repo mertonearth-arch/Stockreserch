@@ -7,59 +7,50 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.794Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.143Z",
   "fundamentals": {
     "marketCap": {
-      "value": 8340000000,
-      "asOf": "2026-12-17",
-      "source": "Motley Fool (calculated using publicly traded shares only)"
+      "value": null,
+      "note": "estimates ranged $5.01B-$8.3B across sources depending on share count/price used"
     },
     "float": {
-      "value": 64010000,
-      "asOf": "undated",
-      "note": "another source shows a stale 58.57M float"
+      "value": null,
+      "note": "not found"
     },
     "sharesOutstanding": {
-      "value": 65830000,
-      "asOf": "undated (likely post Aug-2026 offering)",
-      "note": "10-Q cover page showed 62,271,314 shares as of 4/29, before the Aug 2026 ~3.1M-share offering"
+      "value": 61311704,
+      "asOf": "2026-01-27",
+      "note": "from 10-Q cover page, the most authoritative figure found though dated; other aggregators range 50.89M-68.18M"
     },
     "shortInterest": {
-      "value": 23,
-      "asOf": "undated (Trefis snapshot)",
-      "note": "% of basic shares short; as-of date not confirmed, treat as indicative only"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 171700000,
-      "asOf": "2026-03-31",
-      "note": "$122.7M cash & equivalents + $49.0M short-term investments; predates the Aug 2026 $300M public offering"
+      "value": 148591000,
+      "asOf": "2025-12-31",
+      "note": "from 10-Q for the quarter ended Dec 31, 2025; roughly a year old, no more recent figure found"
     },
     "debt": {
-      "value": 82620000,
-      "asOf": "undated/stale"
+      "value": null,
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-12-11"
+      "note": "negative GAAP earnings (Q4 FY2026 loss of $0.32/share)"
     },
     "eps": [
       {
         "period": "Q4 FY2026",
         "value": -0.32,
-        "basis": "as reported by company"
-      },
-      {
-        "period": "Q3 FY2026",
-        "value": -0.56,
-        "basis": "as reported by company"
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
-        "period": "Q4 2026",
+        "period": "Q4 FY2026",
         "value": 126600000,
         "yoy": 28
       },
@@ -71,20 +62,20 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "FY2026 (ended 2026-09-30)",
-      "pct": 22,
-      "note": "Full-year revenue $459.4M vs $376.6M; Q4 FY2026 alone was $126.6M, +28% YoY and a beat of the company's own $123-124M guide"
+      "period": "FY2026",
+      "pct": 22
     },
     "nextEarnings": {
-      "date": "2027-02-02",
-      "confirmed": false
+      "date": null,
+      "confirmed": false,
+      "note": "Q1 FY2027 report expected ~Feb 2027; not confirmed"
     }
   },
   "price": {
-    "last": 122.3,
+    "last": 122.13,
     "changePct": null,
-    "asOf": "2026-12-17",
-    "source": "Motley Fool"
+    "asOf": "2026-12-24",
+    "source": "aggregated quote snapshot; see conflicts - a 2026-12-11 snapshot showed $98.44"
   },
   "catalysts": [
     {
@@ -128,6 +119,13 @@
       "headline": "Fiscal Q4 and full-year 2026 results (fiscal year ended 2026-09-30): Q4 revenue grew 28% YoY to $126.6 million per an SEC Form 8-K Exhibit 99.1 filing; FY2026 full-year revenue guidance had previously been raised to a $456M-$457M range; company had targeted adjusted EBITDA breakeven in fiscal Q4 and planned to issue FY2027 guidance with this release",
       "impact": "Key test of whether AI-driven drug-discovery order growth and a recovery in NGS segment growth materialized",
       "source": "https://www.sec.gov/Archives/edgar/data/0001581280/000158128026000053/twst-2026930xex991.htm"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Fiscal Q4/FY2026 results: Q4 revenue $126.6M (+28% YoY, beat $123.6M consensus by 2.5%); GAAP loss $0.32/share (wider than analyst estimates); FY2026 revenue $459.4M (+22% YoY, up from $376.6M in FY2025); guided FY2027 revenue to $550-560M (~21% growth) and Q1 FY2027 revenue to $130-132M; shares fell ~9% to ~$111.41 despite the revenue beat",
+      "impact": "stock -9%",
+      "source": "https://ng.investing.com/news/earnings/twist-bioscience-shares-drop-9-on-wider-than-expected-q4-loss-93CH-2210558"
     },
     {
       "date": "2026-11-12",
@@ -230,13 +228,34 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: baseline recorded $5.01B as of 2026-12-11; this pass found a $122.30 close dated 2026-12-17 implying a market cap of roughly $7.6-8.3B — a large (~50%+) apparent increase in about 6 days, with no catalyst found sufficient to explain it (only the routine JPM conference announcement). Flagging rather than asserting either figure as correct",
-    "Q4 FY2026 EPS: company reported a loss of $0.32/share; secondary coverage cites conflicting consensus estimates of -$0.43 vs -$0.20 for the same quarter",
-    "One secondary source described full-year FY2026 revenue as 'up 175% from $21.5M to $59.1M,' inconsistent with the company's own reported FY2026 revenue of $459.4M — likely a data error, not used"
+    "Price: $98.44 (Dec 11) vs $122.13 (Dec 24) - a >20% rise in under two weeks with no confirming catalyst found",
+    "Shares outstanding: 61.31M (10-Q cover) vs a broader range of 50.89M-68.18M across other aggregators"
   ],
   "pendingFilings": [],
-  "notes": "Routine re-check: no new dated catalyst since the 2026-12-17 conference-presentation announcement (CEO at J.P. Morgan 2027 Healthcare Conference, 2027-01-13) already on file. Nothing material changed.",
+  "notes": "Fiscal year ends ~September 30. FY2027 guidance implies deceleration to ~21% growth from 22-28% recently.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -684,10 +703,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

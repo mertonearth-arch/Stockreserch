@@ -8,82 +8,78 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.774Z",
+  "lastResearched": "2026-12-29T21:36:00.118Z",
   "fundamentals": {
     "marketCap": {
-      "value": 50120000000,
-      "asOf": "2026-12-10",
-      "source": "Motley Fool (carried from baseline; not re-confirmed at the current ~$691 price level)"
+      "value": null,
+      "note": "sources conflict sharply: ~$72.5B and ~$84.8B (undated snapshots) vs ~$65.16B (stale July 2026 reading)"
     },
     "float": {
-      "value": 64680000,
-      "asOf": "stale, ~May 2025",
-      "source": "StockAnalysis.com"
+      "value": null,
+      "note": "not found"
     },
     "sharesOutstanding": {
-      "value": 90700000,
-      "asOf": "recent",
-      "source": "Schwab"
+      "value": null,
+      "note": "77.80M reported but dated July 2026 and inconsistent with the market-cap figures above - unreliable"
     },
     "shortInterest": {
-      "value": 15.03,
-      "asOf": "stale snapshot",
-      "note": "% of shares outstanding; 16.06% of float per same stale source",
-      "source": "StockAnalysis.com"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 1980000000,
-      "asOf": "2026-09-26",
-      "note": "cash & short-term investments, down ~$759M in the quarter",
-      "source": "aggregator summaries of company Q1 FY2027 release"
+      "value": null,
+      "note": "not found in available sources"
     },
     "debt": {
-      "value": 1400000000,
-      "asOf": "2026-09-26",
-      "note": "down from ~$1.64B as convertible notes converted; ~$1.36B still classified current",
-      "source": "aggregator analysis (secondary)"
+      "value": null,
+      "note": "not found in available sources"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 145.02,
       "forward": null,
-      "note": "GAAP trailing EPS/TTM not established; non-GAAP FY2026 diluted EPS was $8.67 and non-GAAP Q1 FY2027 diluted EPS was $4.57 (vs GAAP basic EPS cited as $3.90 by one secondary source)",
-      "asOf": "2026-11-02"
+      "note": "trailing EPS $6.43 per an undated snapshot; a separate stale (July) snapshot shows P/E 155.45",
+      "asOf": "2026-12 (approx.)"
     },
     "eps": [
       {
-        "period": "FY2025",
+        "period": "FY2025 (ended ~2025-06)",
         "value": 2.06,
         "basis": "non-GAAP diluted"
       },
       {
-        "period": "FY2026",
+        "period": "FY2026 (ended 2026-06-27)",
         "value": 8.67,
         "basis": "non-GAAP diluted"
       },
       {
-        "period": "Q1 FY2027 (qtr ended 2026-09-26)",
+        "period": "Q1 FY2027 (ended ~2026-09)",
         "value": 4.57,
-        "basis": "non-GAAP diluted"
+        "basis": "non-GAAP diluted (GAAP: $3.54)"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q1 FY2027",
+        "value": 1260000000,
+        "yoy": 136.5
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q1 FY2027",
-      "pct": 136.6,
-      "note": "Q1 FY2027 revenue $1.263B vs $533.8M in Q1 FY2026"
+      "pct": 136.5
     },
     "nextEarnings": {
-      "date": "2027-02-02",
+      "date": "2027-02",
       "confirmed": false,
-      "note": "unchanged from baseline; next report guided to $1.575-1.625B revenue and $5.90-6.20 non-GAAP diluted EPS"
+      "note": "month-only estimate for Q2 FY2027, by analogy to the prior-year Feb 3, 2026 report date"
     }
   },
   "price": {
     "last": 691.19,
-    "changePct": null,
+    "changePct": -1.18,
     "asOf": "2026-12-18",
-    "source": "TIKR.com (also referenced in a 2026-12-22 TIKR update noting the stock remains ~40% below its 52-week high of $1,143)"
+    "source": "AAII (via web search); up ~25.5% month-to-date as of that date"
   },
   "catalysts": [
     {
@@ -106,6 +102,13 @@
       "headline": "Record date of 2026-12-15 set for both Marvell and Lumentum stockholders ahead of votes on the pending stock-for-stock combination; Marvell's special stockholder meeting scheduled for 2027-02-09; related S-4/A, 424B3 prospectus, and DEFM14A joint proxy filed mid-December 2026",
       "impact": "Procedural step advancing the Marvell-Lumentum merger toward a shareholder vote; deal terms unchanged (4.5 Marvell shares per Lumentum share; Marvell ~67%/Lumentum ~33% pro forma; termination fees $5.8B/$2.9B/$3.2B regulatory); Marvell aims to close by end of calendar year 2027",
       "source": "https://www.sec.gov/Archives/edgar/data/0001633978/000110465926140133/tm2632407-1_defm14a.htm"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "price_move",
+      "headline": "LITE shares rise ~6% with no company-specific news, tracking a broader chip-sector rally alongside acquirer Marvell",
+      "impact": "Price-action only, no fundamental news",
+      "source": "https://www.tikr.com/blog/lumentum-soars-6-with-marvell-as-chip-rally-and-stmicros-photonics-deal-lift-ai-optics"
     },
     {
       "date": "2026-12-01",
@@ -133,6 +136,13 @@
       "impact": null,
       "source": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
       "note": "Company's own 2026-10-05 announcement scheduled this report for Nov 5, 2026 after market close; a secondary aggregator (ithome.com) carried the same figures under a Nov 2, 2026 dateline — not reconciled, see conflicts."
+    },
+    {
+      "date": "2026-11-02",
+      "type": "earnings",
+      "headline": "Q1 FY2027 results: revenue $1.26B (+136.5% YoY), non-GAAP EPS $4.57, GAAP EPS $3.54; guided Q2 FY2027 non-GAAP EPS $5.90-$6.20 on revenue $1.575-1.625B",
+      "impact": "Strong beat driven by AI/hyperscaler optical demand",
+      "source": "https://www.morningstar.com/news/business-wire/20261102315937/lumentum-announces-first-quarter-of-fiscal-year-2027-financial-results"
     },
     {
       "date": "2026-11-02",
@@ -233,6 +243,13 @@
     {
       "date": "2026-08-11",
       "type": "earnings",
+      "headline": "Q4/FY2026 results: non-GAAP EPS $3.23 (beat $2.97 est.); FY2026 non-GAAP EPS $8.67 vs FY2025 $2.06",
+      "impact": "Large year-over-year earnings growth",
+      "source": "https://www.morningstar.com/news/business-wire/20260811004279/lumentum-announces-fourth-quarter-and-full-fiscal-year-2026-results"
+    },
+    {
+      "date": "2026-08-11",
+      "type": "earnings",
       "headline": "Fiscal Q4/FY2026 results: revenue $1.01B (above $988.6M Zacks estimate); guided >50% YoY EML unit growth for the Dec 2026 quarter",
       "impact": null,
       "source": "https://www.morningstar.com/news/business-wire/20260811004279/lumentum-announces-fourth-quarter-and-full-fiscal-year-2026-results"
@@ -259,18 +276,34 @@
     }
   ],
   "conflicts": [
-    {
-      "field": "sharesOutstanding",
-      "detail": "90.7M per Schwab vs 77.8M per Motley Fool vs ~72M per Trefis (mid-2026)"
-    },
-    {
-      "field": "price",
-      "detail": "$552.60-$567 in early-mid Dec 2026 vs a 52-week high of $1,085.68-$1,132/share referenced elsewhere (merger implied value) - flagged as a possible data/dating inconsistency, not a confirmed reverse split (none found)."
-    }
+    "Market cap: ~$72.5B and ~$84.8B (two different undated snapshots) vs ~$65.16B (stale, July 2026)",
+    "Trailing P/E: 145.02 vs 155.45 across different undated snapshots"
   ],
   "pendingFilings": [],
-  "notes": "New since the 2026-12-25 pass: FTC second request on the Marvell-Lumentum merger, dated 2026-12-21. No new price confirmed for 2026-12-28; baseline's conflicting Dec 17/18/22 price readings remain unreconciled.",
+  "notes": "Lumentum is the target of a pending all-stock acquisition by Marvell Technology (reported ratio ~4.5 Marvell shares per Lumentum share); exact announcement date not found, so noted here rather than dated as a catalyst. LITE's share price now trades largely in step with Marvell's stock.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -794,11 +827,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

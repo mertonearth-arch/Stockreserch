@@ -8,64 +8,70 @@
   "addedOn": "2026-12-18",
   "addedReason": "rose ~25-31% on termination of equity-based financing facilities and an improved cash position",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.788Z",
+  "lastResearched": "2026-12-29T21:36:00.136Z",
   "fundamentals": {
     "cash": {
       "value": 10300000,
       "asOf": "2026-11-30",
-      "source": "RedHill Biopharma press release, preliminary unaudited figure"
+      "note": "preliminary unaudited figure, up from $5.3M at 2026-06-30"
     },
     "marketCap": {
       "value": 4000000,
       "asOf": "2026-12-11",
-      "note": "estimate based on Sept. 2025 share count"
+      "note": "approximate, per same source as price"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "ADS structure (each ADS = 10,000 ordinary shares) plus heavy 2026 dilution (+97.35% YoY per one source) makes a current reliable figure unavailable; last specific count was 3,329,857 ADSs as of 2025-09-03"
+      "note": "conflicting undated figures found: 2,292,000 and 1,769,000 (both MarketBeat); neither squares with the ~$4M market cap at $0.4542/share (implies ~8.8M shares)"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
       "note": "negative earnings"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "n/a",
+        "value": null,
+        "note": "EPS not found in sources reviewed this pass"
+      }
+    ],
     "revenue": [
       {
-        "period": "H1 2026",
-        "value": 0,
-        "yoy": -100
-      },
-      {
-        "period": "H1 2025",
-        "value": 300000
+        "period": "n/a",
+        "value": null,
+        "note": "company is transitioning into commercial GI products (Rebyota, Clenpiq); no current revenue figure found"
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "pct": null,
-      "note": "RedHill acquired global/US commercialization rights to Ferring's Rebyota and Clenpiq in September 2026 (combined ~$37.5M in 2025 U.S. net sales under prior owner Ferring); a RedHill-reported quarterly revenue figure reflecting the newly acquired business was not found, so no YoY figure can be given yet"
+      "metric": "cash position change",
+      "period": "2026-06-30 to 2026-11-30",
+      "pct": 94.3,
+      "note": "cash rose from $5.3M to $10.3M; best available disclosed metric for this micro-cap"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "One aggregator lists an estimated ~2027-04-28 date (unconfirmed); unchanged from baseline"
+      "note": "not found"
     }
   },
   "price": {
-    "last": 0.4395,
-    "asOf": "2026-12-10",
-    "source": "Fox Business",
-    "note": "a separate, undated snippet references shares 'up 25.89%, trading at $0.5990'"
+    "last": 0.4542,
+    "changePct": null,
+    "asOf": "2026-12-11",
+    "source": "Aggregated WebSearch result"
   },
   "catalysts": [
     {
@@ -84,10 +90,38 @@
     },
     {
       "date": "2026-12-10",
+      "type": "analyst",
+      "headline": "H.C. Wainwright initiated coverage with a Buy rating and a $5 price target (roughly 11x the Dec 11 close)",
+      "impact": "Bullish initiation far above trading price",
+      "source": "https://finviz.com/news/433130/redhill-biopharma-receives-5-price-target-and-buy-rating-from-wall-street-analyst-nasdaq-rdhl"
+    },
+    {
+      "date": "2026-12-10",
+      "type": "financing",
+      "headline": "RedHill issued termination notices for all remaining equity-based financing facilities (Standby Equity Purchase Agreement terminating ~Dec 10; at-the-market offering terminating ~Dec 17), reporting cash of ~$10.3M as of Nov 30, 2026",
+      "impact": "Removes dilution overhang from existing equity lines",
+      "source": "https://finviz.com/news/430764/redhill-biopharma-moves-to-terminate-all-existing-equity-financing-facilities-as-cash-position-rises-to-103-million"
+    },
+    {
+      "date": "2026-12-10",
       "type": "other",
       "headline": "H.C. Wainwright initiates coverage with Buy rating and $5 price target",
       "impact": "Price target implies large upside from sub-$1 share price",
       "source": "https://finviz.com/news/433130/redhill-biopharma-receives-5-price-target-and-buy-rating-from-wall-street-analyst-nasdaq-rdhl"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "acquisition",
+      "headline": "RedHill took over two FDA-approved GI drugs (Rebyota and Clenpiq) from Ferring, described by one source as a '$12 million upfront' deal",
+      "impact": "Commercial diversification; a cited '$37.5M in 2025 sales' figure comes from paid promotional content and should be weighted accordingly",
+      "source": "https://finviz.com/news/430631/redhill-biopharma-takes-over-two-fda-approved-gi-drugs-with-375-million-in-2025-sales-nasdaq-rdhl"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "preclinical data",
+      "headline": "RedHill highlighted mouse-study data showing combining opaganib with venetoclax reduced leukemia burden in mouse spleens",
+      "impact": "Early-stage research data; no human trial readout date announced",
+      "source": "https://www.merlintrader.com/?p=50997"
     },
     {
       "date": "2026-12-01",
@@ -119,11 +153,33 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: sources disagree sharply — ~3.33M, 1.77M, 6.08M, 5.19M, 8.89M, 2.29M, and an evidently erroneous ~50.9 billion. Not resolved; market cap omitted as a result",
-    "Price: Fox Business shows $0.4395 (2026-12-10) vs an undated snippet citing shares 'up 25.89%, trading at $0.5990'"
+    "Shares outstanding vs market cap: implied ~8.8M shares at $0.4542/$4M market cap vs two separate undated MarketBeat figures of 2.292M and 1.769M - not reconciled",
+    "A Benzinga snapshot showing $1.21 appears to be a stale 2025 figure mislabeled in the page; excluded from the primary price reading",
+    "1-for-25 reverse split occurred August 2024 (predates this pass's window, flagged per instructions anyway)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -192,13 +248,24 @@
       "from": "daily"
     }
   ],
-  "notes": "Routine 3-day cadence re-check. One new dated item found predating the existing Dec 18, 2026 baseline catalyst: the Dec 1, 2026 opaganib/CLL preclinical data release. No new dated catalyst found after the baseline (termination of equity-financing facilities) through 2026-12-24.",
+  "notes": "This is a sub-$5M market cap name with thin, inconsistent coverage; treat all figures as low-confidence and verify against SEC EDGAR/company IR before publishing. Theme (Biotech Catalyst) still fits structurally.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "4 new catalyst(s)",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

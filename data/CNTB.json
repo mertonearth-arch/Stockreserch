@@ -7,84 +7,104 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.755Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.096Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "Unresolvable — price and share-count sources conflict heavily; baseline also left this null"
+      "note": "conflicting/stale figures found (e.g., $24.22M at one undated snapshot); not reliable"
     },
     "float": {
       "value": null,
-      "note": "Conflicting figures: 12.57M vs 17.10M vs 44.412M, undated, cannot reconcile"
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 56520000,
-      "asOf": "unspecified",
-      "note": "Conflicts with 62,974,309 reported elsewhere"
+      "value": 62963853,
+      "asOf": "2026-04-30",
+      "note": "ordinary shares outstanding, $0.000174 par value; weighted-avg Q3 2026 shares ~62.97M"
     },
     "shortInterest": {
       "value": null,
-      "asOf": "2026-11-13",
-      "note": "3.61M shares short, 11.7 days to cover; conflicts with 3.9M shares/6.1% of float (10/27) and 2.06M shares/10.94% of float (undated)"
+      "note": "not found"
     },
     "cash": {
-      "value": 19500000,
+      "value": 16500000,
       "asOf": "2026-09-30",
-      "source": "Q3 2026 financial results",
-      "note": "down from ~$44.3M at 2025 year-end; company disclosed substantial doubt about its ability to continue as a going concern"
+      "note": "cash and equivalents alone; total cash+equivalents+short-term investments were $19.5M"
     },
     "debt": {
-      "value": 693000,
-      "asOf": "unspecified"
+      "value": null,
+      "note": "not disclosed"
     },
     "pe": {
       "trailing": null,
-      "note": "negative earnings / clinical-stage, pre-commercial"
+      "forward": null,
+      "note": "negative earnings"
     },
     "eps": [
       {
-        "period": "Q1 2026",
-        "value": -0.34,
-        "basis": "GAAP"
+        "period": "Q3 2026",
+        "value": null,
+        "basis": "GAAP",
+        "note": "net loss $16.15M; per-share figure not found (weighted avg shares ~62.97M implies roughly -$0.26/share, not independently sourced)"
       },
       {
-        "period": "Q3 2026",
-        "value": -0.26,
-        "basis": "GAAP"
+        "period": "Q3 2025",
+        "value": null,
+        "basis": "GAAP",
+        "note": "net loss $17.20M"
       }
     ],
     "revenue": [
       {
-        "period": "FY2025",
-        "value": 64000,
-        "yoy": -99.75
+        "period": "Q3 2026",
+        "value": 736000,
+        "yoy": null,
+        "note": "license revenue"
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "license revenue",
       "period": "Q3 2026",
       "pct": null,
-      "note": "pre-commercial clinical-stage biotech; only minor license/collaboration revenue ($736K in Q3 2026 vs $16K in Q3 2025)"
+      "note": "YoY comparison not found; narrower net loss YoY ($16.15M vs $17.20M)"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false,
-      "note": "no Q4/FY2026 report date found"
+      "confirmed": false
+    },
+    "goingConcern": {
+      "note": "Q3 2026 10-Q discloses substantial doubt about going concern - liquid resources may not cover cash requirements for the next 12 months from filing date, reversing prior guidance of runway through H2 2027"
     }
   },
   "price": {
-    "last": 0.6013,
+    "last": null,
     "changePct": null,
-    "asOf": "2026-11-20"
+    "asOf": null,
+    "note": "No reliable December 2026 quote found; most recent dated figure was $1.10 (2026-09-30), well before the current pass"
   },
   "catalysts": [
+    {
+      "date": "2026-12-02",
+      "type": "conference",
+      "headline": "Management participated in fireside chat at Piper Sandler 38th Annual Healthcare Conference",
+      "impact": "investor visibility event; no outcome/data disclosed",
+      "source": "https://finviz.com/news/426425/connect-biopharma-to-present-at-the-piper-sandler-38th-annual-healthcare-conference"
+    },
     {
       "date": "2026-11-16",
       "type": "earnings",
       "headline": "Q3 2026 results: net loss $16.15M (vs $17.20M YoY); cash/investments $19.5M at Sept 30 (down from ~$44.3M at YE2025); company disclosed substantial doubt about ability to continue as a going concern; Seabreeze STAT Phase 2 COPD primary endpoint did not reach statistical significance, while asthma results showed significant lung-function improvement",
       "impact": "negative — going-concern disclosure and COPD miss nuance the positive Sept 30 asthma data referenced in the prior pass",
       "source": "https://biospace.com/press-releases/connect-biopharma-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Q3 2026 results: net loss narrowed to $16.15M from $17.20M; cash+investments $19.5M; disclosed going-concern doubt; plans to seek FDA alignment in Dec 2026 on Phase 3 asthma exacerbation program and Q1 2027 on COPD program",
+      "impact": "going-concern flag is a significant new risk disclosure",
+      "source": "https://biospace.com/press-releases/connect-biopharma-reports-third-quarter-2026-financial-results-and-provides-business-update",
+      "note": "exact report date approximate"
     },
     {
       "date": "2026-11-12",
@@ -121,6 +141,13 @@
       "impact": null,
       "source": "https://www.fiercebiotech.com/biotech/connects-dupixent-rival-reduces-copd-attacks-85-misses-secondary-goal",
       "note": "Exact release date not independently pinned down (reported via secondary coverage, not the primary press release); 'early October 2026' is the best-supported window"
+    },
+    {
+      "date": "2026-09-30",
+      "type": "clinical",
+      "headline": "Stock rose ~25% on positive Phase 2 COPD trial results for rademikibart",
+      "impact": "positive clinical readout",
+      "source": "https://www.rttnews.com/companies/44956/connect-biopharma-holdings-ltd-cntb"
     },
     {
       "date": "2026-09-30",
@@ -197,12 +224,34 @@
     }
   ],
   "conflicts": [
-    "Price: Yahoo Finance (AU) shows an undated previous close of $1.52; Fox Business shows $0.76 as of 2026-10-23; Benzinga shows $1.10 and $1.135 — none of these post-date the Nov 12 deficiency notice or Nov 16 going-concern disclosure, so no reliable December 2026 price found",
-    "Shares outstanding: estimates range from ~55.3M (TipRanks) to ~64.5M (Motley Fool)"
+    "Cash figures: $19.5M (total cash+equivalents+short-term investments) vs $16.5M (cash and equivalents only) as of 2026-09-30 - both are from the same filing but measure different things; recorded separately.",
+    "Price snapshots ranged wildly and are mostly stale/undated (e.g., $0.44, $1.10, $2.16, $2.30, $2.36, $3.45) across different months; none confirmed for December 2026."
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day re-check: company reportedly planned an FDA meeting on the asthma program in December 2026, but no outcome has been announced as of the most recent secondary coverage found. No new dated catalyst, price, or fundamentals update found through 2026-12-28 beyond what's already on file (Nov 12 Nasdaq bid-price deficiency notice, Nov 16 going-concern Q3 disclosure).",
+  "notes": "Going-concern doubt newly disclosed in Q3 2026 filing is the most important development; FDA interactions on Phase 3 asthma/COPD programs are the near-term catalysts to watch (Dec 2026 / Q1 2027).",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -679,10 +728,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

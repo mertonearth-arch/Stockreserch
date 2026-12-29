@@ -8,69 +8,91 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.778Z",
+  "lastResearched": "2026-12-29T21:36:00.124Z",
   "fundamentals": {
     "marketCap": {
-      "value": 85810000,
-      "asOf": "2026-12-21",
-      "source": "YCharts"
+      "value": 45100000,
+      "asOf": "2026-12-10",
+      "source": "Upstox"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed in sources found"
     },
     "sharesOutstanding": {
       "value": 28805380,
-      "asOf": "2026-11-25",
-      "source": "Fidelity/Morningstar/Motley Fool (~28.81M, consistent across three sources)"
+      "asOf": "undated",
+      "source": "Fidelity"
     },
     "shortInterest": {
       "value": null,
-      "asOf": "2026-12-09",
-      "note": "No official % figure found; one report said short sales made up ~58.8% of off-exchange (FINRA) volume Dec 7-9, a different metric than total short interest % of float"
+      "note": "not found"
     },
     "cash": {
-      "value": 6200000,
-      "asOf": "2026-09-30",
-      "source": "Q3 2026 10-Q"
+      "value": 2000000,
+      "asOf": "2026-06-30",
+      "note": "approx. $2.0M cash at end of Q2 2026; pre-revenue clinical-stage company burning cash"
     },
     "debt": {
       "value": 310210,
-      "asOf": "2026-09-30",
+      "asOf": "undated",
       "source": "Motley Fool"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "pre-revenue, negative earnings"
     },
     "eps": [
       {
+        "period": "Q1 2026",
+        "value": -0.38,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "Q2 2026",
+        "value": -0.58,
+        "basis": "GAAP diluted"
+      },
+      {
         "period": "Q3 2026",
         "value": -0.28,
-        "basis": "GAAP",
-        "note": "loss attributable to common stockholders of $7.3M vs headline net loss of $4.4M"
+        "basis": "GAAP basic/diluted (net loss attributable to common stockholders $7.3M)"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "FY2026",
+        "value": null,
+        "note": "pre-revenue clinical-stage biotech; no product revenue disclosed"
+      }
+    ],
     "growth": {
-      "metric": "Phase 2a NEO100 six-month progression-free survival rate",
-      "period": "2026",
+      "metric": "revenue YoY",
+      "period": null,
       "pct": null,
-      "note": "Company is pre-revenue (clinical-stage); reported 48.9% six-month PFS rate vs a 20% historical benchmark in an open-label, single-arm study"
+      "note": "pre-revenue; company instead reports narrowing net loss ($4.4M Q3 2026 vs $8.6M Q3 2025 net loss, a ~49% improvement)"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "No confirmed date found; FY2025 annual results were reported ~April 1, 2026, so FY2026 annual results would plausibly land around March/April 2027"
+      "note": "listed Nov 12, 2026 on some quote pages but that date has passed without a confirmed new date found"
     }
   },
   "price": {
-    "last": 3.09,
-    "changePct": -5.5,
-    "asOf": "2026-12-21",
-    "source": "YCharts"
+    "last": 2.33,
+    "changePct": null,
+    "asOf": "2026-12-10",
+    "source": "Upstox"
   },
   "catalysts": [
+    {
+      "date": null,
+      "type": "insider activity",
+      "headline": "CEO Amir Heshmatpour made several open-market purchases in November 2026",
+      "impact": "insider buying",
+      "source": "undated in search result"
+    },
     {
       "date": "2026-12-18",
       "type": "regulatory",
@@ -90,6 +112,13 @@
       "type": "insider buying",
       "headline": "CEO Amir Heshmatpour purchased an additional 52,000 common shares",
       "source": "same compensated source as above"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "shareholder letter",
+      "headline": "CEO letter attributed a recent stock decline to a pre-IPO shareholder's sale of ~600,000 shares for year-end tax-loss harvesting, done without advance notice to the company; also noted NEO212 completed Phase 1 dose escalation, advancing to Phase 2",
+      "impact": "explains part of the stock's recent weakness",
+      "source": "https://finviz.com/news/430394/neonc-technologies-holdings-inc-nasdaq-nthi-issues-letter-to-shareholders"
     },
     {
       "date": "2026-12-04",
@@ -175,6 +204,13 @@
       "impact": null,
       "source": "RTTNews aggregator coverage (via WebSearch); exact per-transaction dates/prices not independently itemized this pass",
       "note": "Previously on file as an unconfirmed, undated item omitted per standing rules; now dateable to this 3-day window from secondary sourcing, so logged with that date range."
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Q3 2026: net loss $4.4M (narrowed from $8.6M in Q3 2025); net loss attributable to common stockholders $7.3M or $(0.28)/share vs $(0.45) prior year",
+      "impact": "narrowing loss",
+      "source": "https://www.earningswhispers.com/article/NTHI/2611051217"
     },
     {
       "date": "2026-11-05",
@@ -312,12 +348,35 @@
     }
   ],
   "conflicts": [
-    "One secondary aggregator claim ('NTHI closed Friday at $3.27, up 7.57%') could not be matched to any specific dated source; not used",
-    "Outcome of the Dec 21, 2026 investor webcast on the FDA minutes could not be found in search results"
+    "Price readings scattered across the quarter and inconsistent: $2.33 (12/10), $2.98, $3.25 (11/25, implying $92.9M market cap — inconsistent with the $45.1M figure at $2.33), $3.78-$5.00 range, $8.95, $4.68 (8/21), $5.31 (5/6) — large, unreconciled dispersion, likely reflecting the stock's documented sharp declines (52-week high $11.16 vs low $1.24 per Upstox)",
+    "Shares outstanding: Fidelity/Fool ~28.8M vs TipRanks 25.9M vs Simply Wall St 19.47M",
+    "Cash: Yahoo ~$6.17M (mrq) vs TipRanks $58.73K vs company's own Q2 10-Q ~$2.0M as of 6/30/2026 — materially different, different dates/definitions"
   ],
   "pendingFilings": [],
-  "notes": "Updates the stale Nov 25 price point with a confirmed Dec 21 close ($3.09, -5.50%, market cap $85.81M), down from the ~$93.62M market cap at the Nov 25 quote. No new dated catalyst found beyond the Dec 18 FDA-minutes item already on file; outcome of the Dec 21 investor webcast on those minutes still not located. No Dec 22-28 news found.",
+  "notes": "Micro-cap pre-revenue clinical-stage biotech (brain cancer, NEO100/NEO212). Listed ~March 2025. Given the large 52-week range ($1.24-$11.16) and wildly dispersed price readings, treat any single current price with caution — none of the sources found is confidently dated to late December 2026.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -845,11 +904,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "marketCap updated"
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

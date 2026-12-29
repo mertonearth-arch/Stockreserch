@@ -8,35 +8,21 @@
   "addedOn": "2026-10-30",
   "addedReason": "Q3 2026 earnings beat drove a ~23% premarket move on 2026-10-30 (day after the print); regular-session confirmation not independently verified this pass.",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.782Z",
+  "lastResearched": "2026-12-29T21:36:00.129Z",
   "fundamentals": {
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 63900000,
         "yoy": 12
-      },
-      {
-        "period": "FY2025",
-        "value": 243200000,
-        "yoy": 0
       }
     ],
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": 0.33,
-        "basis": "non-GAAP"
-      },
-      {
         "period": "Q3 2026",
-        "value": 0.35,
-        "basis": "non-GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": 0.2,
-        "basis": "GAAP"
+        "value": null,
+        "basis": "n/a",
+        "note": "GAAP/non-GAAP EPS not disclosed in sources reviewed; only adjusted EBITDA ($19.3M, 30.1% margin) and operating income (+12% to $9.2M) were found"
       }
     ],
     "growth": {
@@ -45,52 +31,59 @@
       "pct": 12
     },
     "sharesOutstanding": {
-      "value": 37600000,
-      "asOf": "2026-08",
-      "note": "approximate midpoint of conflicting sources"
+      "value": 36890000,
+      "asOf": "2026-09/12 snapshots (~36.78M-36.9M across sources)",
+      "source": "Fidelity/Ycharts/Equibles"
     },
     "shortInterest": {
-      "value": 3500000,
-      "asOf": "2026-10-23",
-      "note": "~3.3 days to cover; an August snapshot showed 8.1% of float and a separate figure showed 10.7% short float - not reconciled"
+      "value": 3700000,
+      "note": "10.13% of float, 10.3 days to cover, described as 'rising'",
+      "asOf": "2026-09 (may be stale)"
     },
     "cash": {
-      "value": 51400000,
-      "asOf": "2026-09-30",
-      "source": "OneSpan Q3 2026 earnings release"
+      "value": null,
+      "note": "not found in sources reviewed"
     },
     "debt": {
       "value": 0,
-      "asOf": "2026-10-29",
-      "note": "$5M drawn on credit facility at Q3-end was repaid after quarter close"
+      "asOf": "2025-09 (stale Simply Wall St figure)",
+      "note": "pre-dates Q3 2026 report; not independently reconfirmed"
     },
     "pe": {
-      "trailing": 10.59,
+      "trailing": 13.81,
       "forward": null,
-      "note": null,
-      "asOf": "2026-10-23"
+      "note": "forward P/E not found",
+      "asOf": "2026-12 (stockanalysis.com snapshot)"
     },
     "nextEarnings": {
-      "date": "2027-01-28",
-      "confirmed": false
+      "date": "2027-02-25",
+      "confirmed": true,
+      "source": "Benzinga (via WebSearch)"
     },
     "marketCap": {
-      "value": 909000000,
-      "asOf": "2026-12-15",
-      "source": "Calculated: $24.17 x ~37.6M shares outstanding"
+      "value": 920890000,
+      "asOf": "2026-12 (exact date unclear)",
+      "source": "stockanalysis.com snapshot (via WebSearch)"
     },
     "float": {
-      "value": 36110000,
-      "asOf": "2026-10-23",
-      "source": "Fox Business"
+      "value": null,
+      "note": "not disclosed"
     }
   },
   "price": {
-    "last": 27.3,
-    "asOf": "2026-12-21",
-    "source": "MarketBeat (intraday high $27.62, last trade ~$27.30)"
+    "last": 26.9,
+    "changePct": 0,
+    "asOf": "2026-12-18",
+    "source": "MarketBeat (via WebSearch); no later date found"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "price milestone",
+      "headline": "OSPN hit a new 52-week high",
+      "impact": "Stock reportedly up ~93% YTD per AAII as of mid-Dec",
+      "source": "https://www.marketbeat.com/instant-alerts/price-onespan-nasdaq-ospn-hits-new-52-week-high-whats-next-2026-12-21/"
+    },
     {
       "date": "2026-12-21",
       "type": "price_move",
@@ -124,9 +117,23 @@
     },
     {
       "date": "2026-10-30",
+      "type": "analyst",
+      "headline": "B. Riley Financial forecasts strong price appreciation for OSPN",
+      "impact": "Bullish analyst note ahead of Dec rally",
+      "source": "https://www.marketbeat.com/instant-alerts/analyst-b-riley-financial-forecasts-strong-price-appreciation-for-onespan-nasdaq-ospn-stock-2026-10-30/"
+    },
+    {
+      "date": "2026-10-30",
       "type": "analyst action",
       "headline": "B. Riley raised its price target on OneSpan to $32 from $22, kept Buy rating",
       "source": "MarketBeat headline (via WebSearch)"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "earnings",
+      "headline": "OneSpan Q3 2026: revenue $63.9M (+12% YoY), subscription revenue $51.5M (+16%), ARR $195.5M (+9%), NRR 105%, adj. EBITDA $19.3M (30.1% margin), FCF $13.3M vs $8.8M prior year",
+      "impact": "Supported continued stock rally into Q4",
+      "source": "https://finviz.com/news/412062/onespan-reports-third-quarter-2026-financial-results"
     },
     {
       "date": "2026-10-29",
@@ -203,12 +210,32 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding ranges 36.78M to 38.23M to 37.61M across sources",
-    "Market cap figures across aggregators vary widely by snapshot date/price: $400.52M (Apr 2026), $695.4M (baseline, Oct 2026), $943.77M (Fool, publicly traded shares only) — reflects stale snapshots rather than a genuine conflict at a single date",
-    "Price: AAII reported $24.80 close on Dec 11, 2026 vs Trefis $24.17 as of Dec 15, 2026"
+    "Price trend across Dec: $24.80 (Dec11) -> $24.17 (Dec15) -> $26.90 (Dec18) - generally rising, no single source confirms Dec29 close",
+    "Short interest snapshot (Sept 2026) likely stale relative to Dec price action"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -629,13 +656,24 @@
       "from": "daily"
     }
   ],
-  "notes": "Updates the stale Dec 15 price ($24.17) with a Dec 21 reading showing a fresh 52-week high; no company-specific news found behind the move. Also logs a Dec 12 Wall Street Zen downgrade (Buy->Hold) not previously on file. No Dec 22-28 news located.",
+  "notes": "Theme reused as-is; fits (enterprise identity/e-signature security software).",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)"
+      "3 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

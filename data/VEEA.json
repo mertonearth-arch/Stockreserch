@@ -8,65 +8,65 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.794Z",
+  "lastResearched": "2026-12-29T21:36:00.144Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "Baseline flagged range $5.29M-$31.25M; new search found range ~$9.8M-$28.77M across Yahoo/StockAnalysis/Google/TipRanks, all undated or pre-dating the Dec reverse-split-adjusted price action. Too inconsistent to assert a single figure."
+      "note": "one source showed an implausible $11.93B figure given share count and price, excluded as unreliable"
     },
     "float": {
-      "value": 12470000,
-      "asOf": "undated 2026 snapshot",
-      "source": "stockanalysis.com snippet via WebSearch"
+      "value": null,
+      "note": "not found"
     },
     "sharesOutstanding": {
-      "value": 50200000,
-      "asOf": "undated 2026 snapshot",
-      "note": "TipRanks lists 50,232,880; StockAnalysis lists ~50.41M; Google Finance shows 55.12M as of an undated July snapshot. Unclear whether all figures are post the Aug 31 2026 1-for-20 reverse split -- treated as low-confidence."
+      "value": 55120000,
+      "asOf": "unclear (~mid-2026)",
+      "note": "low confidence"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 1600000,
-      "asOf": "2026-09-30"
+      "value": null,
+      "note": "not found"
     },
     "debt": {
-      "value": 17100000,
-      "asOf": "2026-09-30",
-      "note": "total debt per one source (incl. $10.6M term loan + $3.4M related-party notes); another shows $10.6M long-term debt only; revolver balance fell to $0 at 9/30 from $14.0M at 12/31/25"
+      "value": null,
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
-      "note": "negative earnings"
+      "forward": null,
+      "note": "profitability status not confirmed; likely early-stage/unprofitable"
     },
     "eps": [],
-    "revenue": [
-      {
-        "period": "Q3 2026",
-        "value": 72135,
-        "yoy": -50.2
-      }
-    ],
+    "revenue": [],
     "growth": {
-      "metric": "net sales YoY",
-      "period": "Q3 2026",
-      "pct": -50.2,
-      "note": "Q3 2026 net sales $72,135 vs $144,926 in Q3 2025 per Kalkine summary of 10-Q; nine-month sales $428,773 vs $232,094 (up YoY). Net loss widened to $3.66M in Q3 2026 vs net income $1.38M in Q3 2025; nine-month net loss $12.36M."
+      "metric": "revenue YoY",
+      "pct": null,
+      "note": "not retrieved; company discloses commercial deployment counts rather than revenue figures"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "No confirmed date found; near-term focus remains the NovaGen transaction"
+      "note": "not found"
     }
   },
   "price": {
     "last": 2.93,
     "changePct": null,
     "asOf": "2026-12-16",
-    "source": "Investing.com (za.investing.com/equities/plum-acquisition-i), via WebSearch snippet; no Dec 24 print found"
+    "source": "investing.com (decimal-corrected); very low confidence - see conflicts"
   },
   "catalysts": [
+    {
+      "date": "2026-12-17",
+      "type": "commercial",
+      "headline": "16 businesses in Mexico completed proof-of-concept deployments and moved to commercial adoption of Veea SecureConnect, delivered via Telcel's managed internet service; named customers include Johnson Controls, BASF, and Goodyear",
+      "impact": "commercialization progress",
+      "source": "https://www.morningstar.com/news/globe-newswire/9891407/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement"
+    },
     {
       "date": "2026-12-17",
       "type": "contract",
@@ -78,6 +78,13 @@
       "type": "other",
       "headline": "Veea and NovaGen Longevity jointly unveiled a vision for a global AI-powered personalized healthcare network, building on the pending Dec 7, 2026 share-exchange agreement",
       "source": "WebSearch summary of a reprint (direct fetch blocked in this sandbox); headline verified via search snippet, full article text not independently confirmed"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "M&A",
+      "headline": "Agreed to acquire NovaGen Longevity (a regenerative-medicine company with no IND filed with the FDA or any comparable regulator) via a share-exchange agreement, implying a value for NovaGen of ~$1.08B (including milestone shares); Veea also intends to spin off its non-healthcare cloud-managed edge infrastructure business",
+      "impact": "major strategic pivot announced",
+      "source": "https://www.morningstar.com/news/globe-newswire/9891407/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement"
     },
     {
       "date": "2026-12-07",
@@ -331,12 +338,33 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: Investing.com (za) shows $2.93 as of 2026-12-16; other undated Yahoo/Google/TipRanks snapshots show prices from $0.17 to $6.30 and market caps from $9.8M to $31.25M -- likely a mix of pre- and post- Aug 2026 1-for-20 reverse-split data and stale captures; could not reconcile to one figure.",
-    "Shares outstanding: TipRanks/StockAnalysis ~50.2-50.4M vs Google Finance 55.12M (undated) -- not reconciled."
+    "Share price is badly inconsistent across sources/dates: ~$2.93 (Dec 16, decimal-corrected), $5.20 (undated), $0.51 (as of 2/27/2026), $1.70 (undated) - no single reliable current price could be established",
+    "Market cap figures are implausible/inconsistent (one source showed $11.93B, incompatible with a low-single-digit-dollar stock)"
   ],
   "pendingFilings": [],
-  "notes": "The Dec 7, 2026 NovaGen Longevity definitive share-exchange agreement remains unclosed as of this pass -- no 8-K reporting closing, a shareholder-vote date, or Nasdaq approval was found through 2026-12-28. The two new items above (Dec 16-17) are incremental PR/marketing updates, not new financial or regulatory facts; full article text could not be independently verified. No new, reliable current price was found this pass; the existing conflicts over VEEA's price/share count remain unresolved.",
+  "notes": "Theme 'Government IT & Defense Services' is only loosely supported by evidence found this pass - no specific government/defense contract was located. Veea just announced (2026-12-07) a ~$1.08B acquisition of a pre-IND regenerative-medicine company plus a plan to spin off its edge-infrastructure business - a potentially major pivot that may warrant re-theming (e.g., toward biotech) once the transaction structure is clearer.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -862,11 +890,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)"
+      "2 new catalyst(s)",
+      "pe updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

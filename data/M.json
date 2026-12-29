@@ -7,78 +7,81 @@
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "down ~13.4% on a sales/guidance miss amid tariff pressure",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.775Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.119Z",
   "fundamentals": {
     "marketCap": {
-      "value": 5400000000,
-      "asOf": "2026-12-03",
-      "source": "Trefis (baseline; no newer figure found)"
+      "value": 4670000000,
+      "asOf": "2026-12-24",
+      "note": "other sources show $4.5-6.1B across unclear/older dates"
     },
     "sharesOutstanding": {
       "value": 261180000,
-      "asOf": "2026-11-06",
-      "source": "Fox Business quote page"
+      "asOf": "2026-12-24"
     },
     "pe": {
-      "trailing": 9.39,
-      "forward": 6.1,
-      "note": "Fox Business (Nov 6) gives trailing PE 9.39/EPS $2.83; stockanalysis.com (undated) gives trailing PE 409.25 and forward PE 6.10 — large trailing-PE discrepancy likely ttm vs adjusted EPS basis",
-      "asOf": "2026-11-06"
+      "trailing": 6.53,
+      "forward": 9,
+      "note": "trailing on TTM EPS $2.76 (Dec 24); forward is an approximate calculation using the FY2026 adjusted EPS guidance midpoint ($2.00) against the $18.01 price, not a published analyst consensus figure",
+      "asOf": "2026-12-24"
     },
     "eps": [
       {
-        "period": "TTM (as of 2026-11-06)",
-        "value": 2.83,
-        "basis": "unspecified/aggregator"
+        "period": "FY2024",
+        "value": 2.64,
+        "basis": "Adjusted (non-GAAP)"
       },
       {
-        "period": "TTM (as of 2026-09-15)",
-        "value": 2.74,
-        "basis": "unspecified/aggregator (Google Finance)"
+        "period": "FY2025 (reported 2026-03-18)",
+        "value": 2.32,
+        "basis": "Adjusted (non-GAAP); GAAP diluted EPS was $2.07"
+      },
+      {
+        "period": "Q3 FY2026 (ended ~2026-11-01)",
+        "value": -0.06,
+        "basis": "Adjusted (non-GAAP); beat consensus loss of $0.16-$0.17"
       }
     ],
     "revenue": [
       {
         "period": "Q3 FY2026",
         "value": 4700000000,
-        "yoy": -0.3
+        "yoy": null
       }
     ],
     "growth": {
-      "metric": "net sales YoY",
-      "period": "Q3 FY2026 (reported 2026-12-02)",
-      "pct": -0.3,
-      "note": "total revenue (incl. other revenue) +0.3%; comparable sales +1.0% (6th straight quarterly comp gain)"
+      "metric": "comparable sales YoY",
+      "period": "Q3 FY2026",
+      "pct": 1,
+      "note": "sixth consecutive quarter of comparable-sales growth; explicit total-revenue YoY not found"
     },
     "nextEarnings": {
-      "date": "2027-03-18",
+      "date": "2027-03",
       "confirmed": false,
-      "note": "unconfirmed; inferred from prior-year pattern (FY2025 Q4 report was held 2026-03-18); no FY2026 Q4 date announcement found"
+      "note": "month-only estimate for Q4/FY2026 full-year results, by analogy to the prior-year March 18, 2026 report date"
     },
     "debt": {
       "value": null,
-      "note": "described only qualitatively ('net debt is significant') by Trefis; no figure found"
+      "note": "not found in available sources"
     },
     "float": {
-      "value": 235920000,
-      "asOf": "2026-07-25",
-      "source": "GuruFocus"
+      "value": null,
+      "note": "not disclosed separately from shares outstanding"
     },
     "shortInterest": {
-      "value": 13,
-      "asOf": "2026-11-13 settlement",
-      "note": "33.6M shares short, 6.4 days to cover",
-      "source": "FINRA via massive.com"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": null
+      "value": null,
+      "note": "not found in available sources"
     }
   },
   "price": {
-    "last": 20.94,
-    "changePct": null,
-    "asOf": "2026-12-03"
+    "last": 18.01,
+    "changePct": -1.26,
+    "asOf": "2026-12-24",
+    "source": "Coinglass (via web search); day range $17.94-$18.38"
   },
   "catalysts": [
     {
@@ -86,6 +89,20 @@
       "type": "dividend",
       "headline": "Regular quarterly cash dividend of $0.1915/share, record date 2026-12-15, payable 2027-01-04",
       "source": "https://www.nasdaq.com/articles/macys-year-review-and-look-ahead"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "earnings",
+      "headline": "Q3 FY2026 results: adjusted loss $0.06/share (beat consensus loss of $0.16-$0.17 est.), revenue $4.70B (vs $4.71B est.), comparable sales +1%; raised FY2026 adjusted EPS guidance to $2.20-$2.35 (from $2.15-$2.35); guided holiday-quarter (Q4 FY2026) adjusted EPS of $1.50-$1.65, below the $1.75 consensus",
+      "impact": "Shares fell 13% to $21.46 on the day despite the beat, as the weak Q4 guidance outweighed the Q3 beat; by Dec 4 close the stock was at $20.38",
+      "source": "https://www.rttnews.com/3719885/macy-s-stock-drops-13-despite-higher-q3-revenue.aspx"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "dividend",
+      "headline": "Board declares quarterly dividend of $0.1915/share, payable January 4, 2027 to holders of record December 15, 2026",
+      "impact": "Routine dividend declaration",
+      "source": "company release (via web search)"
     },
     {
       "date": "2026-12-02",
@@ -161,12 +178,33 @@
     }
   ],
   "conflicts": [
-    "Trailing P/E: Fox Business (2026-11-06) 9.39 (EPS $2.83) vs Google Finance (2026-09-15) 8.06 (EPS $2.74) vs stockanalysis.com (undated) 409.25 — not reconciled",
-    "Shares outstanding: Fox Business 261.18M vs stockanalysis.com 276.41M",
-    "Market cap: Fox Business implies ~$6.71B (2026-11-06) vs Google Finance ~$5.77B (2026-09-15) vs baseline Trefis $5.4B (2026-12-03) — none confirmed as of 2026-12-23/24"
+    "Market cap: $4.67B (Dec 24) vs $4.5-6.1B range from other snapshots of unclear or earlier dates",
+    "Trailing P/E: 6.53 vs roughly 7.7-10 from other, likely earlier/higher-price snapshots"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -394,12 +432,26 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated catalyst found after the baseline's 2026-12-15 dividend-record item through 2026-12-28. No confirmed fresher closing price or market cap found. Quiet pass.",
+  "notes": "Stock fell sharply (-13%) on Dec 2 despite an earnings beat, due to weaker-than-expected holiday-quarter guidance; has since drifted down further to $18.01 by Dec 24. Cash/debt balance-sheet figures not located.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

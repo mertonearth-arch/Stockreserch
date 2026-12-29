@@ -8,83 +8,69 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.767Z",
+  "lastResearched": "2026-12-29T21:36:00.109Z",
   "fundamentals": {
     "marketCap": {
-      "value": 91280000000,
-      "asOf": null,
-      "source": "aggregator snapshot paired with a ~$94.38 price point; exact date not confirmed",
-      "note": "conflicts with baseline's $102.31B (asOf 2026-11-06)"
+      "value": null,
+      "note": "wide range across snapshots $126.5B-$161.7B depending on date/source; not reliable enough to pick one"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 861400000,
-      "asOf": "2026-11-06",
-      "source": "Fox Business (Macrotrends separately shows ~871M as of 2026-03-31)"
+      "value": 859010000,
+      "asOf": "undated snapshot",
+      "source": "StockAnalysis via WebSearch (figure, not the site directly — site itself unreachable)"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 2537000000,
-      "asOf": "2026-09-30",
-      "source": "CSIMarket"
+      "value": 1530000000,
+      "note": "range $1.53B-$1.78B across sources",
+      "asOf": "undated"
     },
     "debt": {
-      "value": 9170000000,
-      "asOf": "2026-09-30",
-      "note": "CSIMarket states total debt $9.17B, but its own current+long-term line items sum to only ~$8.2B - discrepancy unresolved",
-      "source": "CSIMarket"
+      "value": 9380000000,
+      "note": "range $8.97B-$10.22B across sources depending on quarter",
+      "asOf": "undated"
     },
     "pe": {
-      "trailing": 48.17,
-      "forward": 46.95,
-      "note": "Trailing P/E conflicts sharply by source/date: 48.17 vs 70.41/74.28/~90 in various mid-2026 snapshots",
-      "asOf": "2026-11-06"
+      "trailing": null,
+      "forward": null,
+      "note": "EPS figures conflicting across periods (see eps array); no clean P/E computed"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": 0.78,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "Q3 2026",
+        "period": "Q3 2026 (core/non-GAAP)",
         "value": 0.91,
-        "basis": "core/non-GAAP"
-      },
-      {
-        "period": "Q3 2025",
-        "value": null,
-        "note": "GAAP EPS up 56% YoY and core EPS up 36% YoY, per-share base figures not independently found"
+        "basis": "non-GAAP (core EPS), beat $0.88 est."
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
         "value": 5080000000,
-        "yoy": 18.9,
-        "note": "core basis; GAAP net sales reported as $4,855M"
+        "yoy": 19
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "revenue YoY (Q3 core sales)",
       "period": "Q3 2026",
-      "pct": 18
+      "pct": 19
     },
     "nextEarnings": {
       "date": "2027-01-27",
-      "confirmed": false,
-      "note": "matches baseline; one third-party estimate (Investing.com) instead suggests 2027-02-03"
+      "confirmed": false
     }
   },
   "price": {
-    "last": 105.31,
-    "changePct": -4.89,
-    "asOf": "2026-12-22",
-    "source": "Admiral Markets (intraday snapshot, ~10:40am ET, vs prior close of $110.73; not an official close)"
+    "last": 101.88,
+    "changePct": null,
+    "asOf": "2026-12-11",
+    "source": "WebSearch snapshot; a conflicting Nov 21 figure also found (see conflicts)"
   },
   "catalysts": [
     {
@@ -166,6 +152,20 @@
       "type": "analyst action",
       "headline": "Multiple analysts revised price targets, apparently following a Q3 2026 earnings report: UBS lowered target to $192 from $201 (kept Buy); Morgan Stanley lowered target to $155 from $165 (Equal-weight); Truist lowered target to $175 from $182 (kept Buy); Barclays raised target to $132 from $129 (Equal-weight)",
       "source": null
+    },
+    {
+      "date": "2026-10-27",
+      "type": "earnings",
+      "headline": "Q3 2026: core EPS $0.91 and revenue $5.08B beat estimates ($0.88/$5.03B); growth driven by optical connectivity demand for AI data centers; stock fell ~2.97% premarket despite beat",
+      "impact": "beat, but sold off",
+      "source": "https://finviz.com/news/408933/corning-reports-19-rise-in-q3-core-sales-to-508-billion-forecasts-higher-fourth-quarter-earnings"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "guidance",
+      "headline": "Q4 2026 core EPS guided to $0.96-$1.00, above $0.93 consensus; company targets $40B annualized sales run rate by 2030",
+      "impact": "guide above consensus; long-term AI-driven target",
+      "source": "https://stocktwits.com/news-articles/markets/equity/glw-stock-gains-as-corning-tops-q3-earnings-estimates-company-targets-40-b-annualized-sales-run-rate-by-2030/cZUeJ5FRBCa"
     },
     {
       "date": "2026-10-27",
@@ -258,11 +258,35 @@
     }
   ],
   "conflicts": [
-    "Price 2026-12-22: intraday $105.31 (-4.89%) is a snapshot, not a confirmed close; no reliable 2026-12-23 through 2026-12-28 closing price was located, so current price/market cap remain unresolved (carried over from prior pass's data-quality gap)."
+    "Price: $101.88 (Dec 11) vs $94.38 with prior close $105.97 (Nov 21) — not reconciled, both recorded",
+    "Market cap: ~$126.5B (April 2026) vs $157.59B and $161.70B (Motley Fool, undated pages) vs $131.62B (Yahoo 'current', undated)",
+    "EPS: trailing figures wildly different across snapshots ($1.83, $1.86, $0.59, $0.72) likely reflecting different periods/bases not labeled by source — none used for headline EPS given ambiguity"
   ],
   "pendingFilings": [],
-  "notes": "December's large single-day swings continue to track AI-infrastructure sentiment rather than a new Corning-specific fundamental catalyst. The board appointment (Eggers, eff. 12/1) is newly logged here. Could not establish a confident current price or market cap for GLW this pass either.",
+  "notes": "AI data center optical-connectivity demand is the dominant growth narrative. 'Advanced Materials' theme reused as given and fits (glass/ceramics/optical fiber maker).",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -722,11 +746,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
       "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

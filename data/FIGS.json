@@ -7,38 +7,42 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.765Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.107Z",
   "fundamentals": {
     "marketCap": {
-      "value": 3800000000,
-      "asOf": "2026-12-18",
-      "source": "Simply Wall St"
+      "value": 2230000000,
+      "asOf": "2026-09-25",
+      "source": "PitchBook/Benzinga via WebSearch"
     },
     "float": {
-      "value": 150330000,
-      "asOf": "2026-12",
-      "source": "Fox Business"
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 165770000,
-      "asOf": "2026-12",
-      "source": "Fox Business / Fidelity"
+      "value": 166000000,
+      "asOf": "2026-09-25",
+      "source": "PitchBook"
     },
     "shortInterest": {
       "value": null,
-      "note": "Sources disagree sharply: 13.1% of float (2026-07-15), 9.36% (2026-04-30), 16.59% (undated), 5.57% (2025-09-30) - no reliable current figure"
+      "note": "not found"
     },
     "cash": {
-      "value": null
+      "value": 331170000,
+      "note": "cash and short-term investments, TTM",
+      "asOf": "2026 (quarter unclear)"
     },
     "debt": {
-      "value": null
+      "value": 67020000,
+      "asOf": "2026 (quarter unclear)",
+      "source": "Motley Fool snapshot"
     },
     "pe": {
-      "trailing": null,
+      "trailing": 37.8,
       "forward": null,
-      "note": "One Motley Fool reference cites a ~52x trailing P/E but did not disclose the EPS basis used — left null rather than reuse an unverifiable multiple"
+      "note": "based on ~$0.37 TTM EPS; TTM EPS conflicts across sources (see conflicts)",
+      "asOf": "2026-09-27"
     },
     "eps": [
       {
@@ -47,9 +51,9 @@
         "basis": "GAAP diluted"
       },
       {
-        "period": "Q3 2025",
-        "value": 0.05,
-        "basis": "GAAP diluted"
+        "period": "TTM (as of Sept 2026)",
+        "value": 0.37,
+        "basis": "unclear GAAP/non-GAAP"
       }
     ],
     "revenue": [
@@ -65,16 +69,15 @@
       "pct": 25.7
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "No Q4/FY2026 earnings date announced yet; prior-year pattern (date announced 2026-02-05, reported 2026-02-26) suggests early/late Feb 2027"
+      "date": "2027-02 (late Feb, est.)",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 22.86,
+    "last": 23.05,
     "changePct": null,
-    "asOf": "2026-12-18",
-    "source": "aggregated web search snapshot (Simply Wall St)"
+    "asOf": "2026-12-24",
+    "source": "TIKR via WebSearch"
   },
   "catalysts": [
     {
@@ -85,9 +88,23 @@
     },
     {
       "date": "2026-11-06",
+      "type": "price move",
+      "headline": "Shares fell ~2% despite the beat, then rebounded the following Monday",
+      "impact": "initial negative reaction despite beat",
+      "source": "https://www.fool.com/investing/2026/11/09/why-figs-stock-popped-today/"
+    },
+    {
+      "date": "2026-11-06",
       "type": "analyst coverage",
       "headline": "Barclays and KeyBanc both maintained Overweight ratings on FIGS following the Q3 2026 beat-and-raise print.",
       "source": "https://www.nasdaq.com/articles/figs-consensus-price-target-increased-1572-2346"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Q3 2026: EPS $0.10 and revenue $190.7M both beat estimates; 4th straight quarter of >25% YoY revenue growth; guided Q4 net revenue growth ~15%",
+      "impact": "beat & raise, 4th consecutive beat-and-raise quarter",
+      "source": "https://247wallst.com/cards/figs-q3-2026-earnings-figs-01m6psnqv3h3a143jxrhkrfh3p"
     },
     {
       "date": "2026-11-05",
@@ -228,11 +245,33 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: Macrotrends $3.733B (2026-12-02), Investsnips $3.55B at $21.41 (2026-12-14), Simply Wall St $3.8B at $22.86 (undated), YCharts $3.784B and Motley Fool $3.69B (both undated) — all roughly consistent but none pinned to 2026-12-24"
+    "Market cap: $2.23B (PitchBook, Sept 25) vs $3.77B (Motley Fool, footnoted as 'publicly traded shares only' and flagged by search summary as likely inconsistent with price×shares)",
+    "TTM EPS: $0.37 (PitchBook/Fool) vs $0.44 (investing.com) vs $0.327 (UK investing.com page) — not averaged, recorded as-is",
+    "Stock up ~102% YTD per TIKR citing demand 'far outstripping supply' (Jordan brand collab per other headlines), closing $23.05 on 2026-12-24; a 24/7 Wall St page shows $21.95 undated"
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found 2026-12-24 through 2026-12-28. Most recent reliable price point remains the 2026-12-18 close of $22.86 (+3.16%); no December 24-28 close located. Nothing new on insider selling or analyst actions beyond baseline's early-Dec items.",
+  "notes": "Strong momentum story in 2026 (4 consecutive beat-and-raise quarters, stock +~102% YTD per TIKR) but exact current share count/market cap not fully reconciled across sources.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -688,10 +727,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

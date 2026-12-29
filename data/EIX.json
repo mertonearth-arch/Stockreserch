@@ -7,97 +7,69 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.760Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.103Z",
   "fundamentals": {
     "marketCap": {
-      "value": 24510000000,
-      "asOf": "2026-12-18",
-      "source": "YCharts"
+      "value": 22800000000,
+      "asOf": "2026-11-10",
+      "source": "Fox Business/digital.fidelity via WebSearch"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed in sources found"
     },
     "sharesOutstanding": {
       "value": 384790000,
-      "asOf": "2026-12-18",
-      "source": "YCharts/aggregator snapshot"
+      "asOf": "2026-11-10",
+      "source": "Fox Business"
     },
     "shortInterest": {
-      "value": 3.7,
-      "asOf": "2026-11-30",
-      "source": "Massive.com (14.08M shares short); Ortex reports 4.47% of free float as of 2026-10-21"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 171000000,
-      "asOf": "2026-09-30",
-      "source": "Q3 2026 10-Q, per Zacks coverage"
+      "value": null,
+      "note": "not found in this pass"
     },
     "debt": {
-      "value": 39792000000,
-      "asOf": "2026-09-30",
-      "note": "Long-term debt ~$39.002B + short-term debt ~$790M per Q3 2026 10-Q coverage; one analysis estimates net debt (incl. other liabilities) at ~$41.4B"
+      "value": null,
+      "note": "not found in this pass"
     },
     "pe": {
-      "trailing": null,
-      "forward": null,
-      "note": "Reported GAAP EPS bases are inconsistent across aggregators; no reliable single P/E established"
+      "trailing": 6.3,
+      "forward": 8.45,
+      "note": "trailing P/E varies 5.67-6.3 across snapshots; forward from a mid-2026 Yahoo snapshot, may be stale",
+      "asOf": "2026-11-10"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": 3.33,
-        "basis": "GAAP"
+        "period": "TTM (as of Nov 2026)",
+        "value": 9.45,
+        "basis": "GAAP, unclear"
       },
       {
-        "period": "FY2024",
-        "value": 4.93,
-        "basis": "non-GAAP (core)"
-      },
-      {
-        "period": "FY2025",
-        "value": 11.58,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": 6.55,
-        "basis": "non-GAAP (core)"
-      },
-      {
-        "period": "Q3 2026",
-        "value": 1.88,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
+        "period": "Q3 2026 (reported 10/29/26)",
         "value": 1.92,
-        "basis": "non-GAAP (core)"
+        "basis": "vs 1.98 est, GAAP/non-GAAP unspecified"
       }
     ],
-    "revenue": [
-      {
-        "period": "Q3 2026",
-        "value": 4886000000,
-        "yoy": -15
-      }
-    ],
+    "revenue": [],
     "growth": {
-      "metric": "operating cash flow YoY (9-month 2026)",
-      "period": "9M 2026",
-      "pct": 27.4,
-      "note": "$5.39B vs $4.23B in 9M 2025"
+      "metric": "not established this pass",
+      "period": null,
+      "pct": null
     },
     "nextEarnings": {
-      "date": "2027-02-16",
+      "date": "2027-02-25",
       "confirmed": false
     }
   },
   "price": {
-    "last": 63.7,
-    "changePct": 0.58,
-    "asOf": "2026-12-18",
-    "source": "YCharts"
+    "last": 64.06,
+    "changePct": null,
+    "asOf": "2026-12-23",
+    "source": "Trefis (no exact 12-29 quote found; investing.com showed ~63.65-63.70 on 12-20/12-22)"
   },
   "catalysts": [
     {
@@ -181,6 +153,13 @@
       "type": "analyst action",
       "headline": "Mizuho cut its price target on Edison International to $63, citing ongoing California wildfire-liability-reform uncertainty.",
       "source": "https://www.trefis.com/data/companies/EIX?from=section_ticker"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "earnings",
+      "headline": "Q3 2026 EPS $1.92 vs $1.98 est (per investing.com)",
+      "impact": "miss vs consensus",
+      "source": "https://ca.investing.com/equities/edison-intl-earnings"
     },
     {
       "date": "2026-10-29",
@@ -434,12 +413,35 @@
     }
   ],
   "conflicts": [
-    "Market cap: YCharts $24.51B (2026-12-18) vs Trade Ideas $24.3B (2026-12-10) vs prior-pass baseline $24.52B (2026-12-10) — different dates, not necessarily contradictory",
-    "Eaton Fire payout total: prior-pass baseline cites '$750M+ paid out' vs new reporting citing '$700 million paid to nearly 5,000 claimants' since Oct 2025 — unclear if different measurement dates/methodologies"
+    "Market cap: ~$22.8B (Fox/Fidelity, Nov 10) vs $21.15B (Yahoo, June 30, 2026) vs $24.6B (Trefis, Dec 23, 2026)",
+    "Trailing P/E: 6.30 (Fox) vs 6.12 (Google Finance, early Sept) vs 5.67 (Yahoo, June 30) vs 9.58 (Fidelity, undated)",
+    "EPS: $9.45 TTM (Fox, Nov) vs $9.69 (Google Finance, early Sept)"
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day re-check: no new dated catalyst found beyond the 2026-12-21/23 Eaton Fire compensation-program and litigation-deadline items already on file. Dec 31, 2026 claims deadline and Jan 7, 2027 litigation deadline remain unchanged. Nothing new this pass.",
+  "notes": "stockanalysis.com and google.com largely unreachable from sandbox; relied on WebSearch snippets of Yahoo/Fox/Fidelity/Trefis/investing.com. No confirmed exact 12-29-2026 close found.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -1084,10 +1086,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -7,74 +7,72 @@
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "fell ~13.7% intraday Dec 18, a giveback after a +21.3% jump the prior day on IND-related news",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.772Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.115Z",
   "fundamentals": {
     "marketCap": {
-      "value": 304800000,
-      "asOf": "2026-12-16",
-      "source": "Calculated: $1.69 x 180,354,809 shares outstanding (10-Q cover, as of 2026-05-01) — not directly sourced"
+      "value": 306900000,
+      "asOf": "2026-12-01",
+      "note": "conflicts with $357.96M and $325.06M from other sources - see conflicts"
     },
     "float": {
       "value": null,
-      "note": "2025 reading of 20.25M shares is stale given large 2026 share-count increase"
+      "note": "not directly disclosed"
     },
     "sharesOutstanding": {
-      "value": 180354809,
-      "asOf": "2026-05-01",
-      "source": "company 10-Q cover page"
+      "value": 181000000,
+      "asOf": "2026-Q4 (undated, consistent ~180-181.6M across sources)"
     },
     "shortInterest": {
-      "value": 33100000,
+      "value": 33110000,
       "asOf": "2026-11-13",
-      "note": "33.1M shares short, 38.8 days to cover (FINRA settlement)",
-      "source": "curvedtrading.com / massive.com"
+      "note": "38.8 days to cover per one source vs 32.52% short-float / 44.09 days to cover per another - conflicting days-to-cover"
     },
     "cash": {
       "value": 174100000,
       "asOf": "2026-09-30",
-      "source": "company Q3 2026 release; guided to fund operations into Q1 2029"
+      "note": "cash, cash equivalents and investments; up from $117.1M at 2025-12-31"
     },
     "debt": {
       "value": null,
-      "note": "not disclosed in sources reviewed"
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "pre-revenue/negative earnings; Q3 2026 net loss $23.5M, EPS -$0.11",
-      "asOf": "2026-11"
+      "note": "pre-revenue / negative earnings"
     },
     "eps": [
       {
-        "period": "Q3 2025",
+        "period": "FY2025",
         "value": null,
         "basis": "GAAP",
-        "note": "prior-year net loss $34.4M cited; per-share figure not found"
+        "note": "not found in available sources"
       },
       {
         "period": "Q3 2026",
         "value": -0.11,
-        "basis": "GAAP basic/diluted"
+        "basis": "GAAP basic & diluted (beat -$0.12 consensus)"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "pct": null,
-      "note": "Pre-revenue/platform-stage biotech; Q3 2026 collaboration revenue $0. Net loss narrowed to $23.5M from $34.4M YoY; R&D expense fell to $18.1M from $22.5M YoY"
+      "metric": "cash & investments growth",
+      "period": "9M 2026 vs FY2025",
+      "pct": 48.7,
+      "note": "pre-revenue company; cash rose from $117.1M (2025-12-31) to $174.1M (2026-09-30)"
     },
     "nextEarnings": {
-      "date": "2027-03-12",
+      "date": "2027-03",
       "confirmed": false,
-      "note": "unchanged from baseline"
+      "note": "month-only estimate; no specific date found"
     }
   },
   "price": {
-    "last": 1.69,
-    "changePct": null,
-    "asOf": "2026-12-16",
-    "source": "Tickeron (article dated 2026-12-17)"
+    "last": 1.97,
+    "changePct": 16.57,
+    "asOf": "2026-12-01",
+    "source": "Fintel (via web search); one undated snapshot shows $1.91, unverifiable"
   },
   "catalysts": [
     {
@@ -94,9 +92,23 @@
     {
       "date": "2026-12-17",
       "type": "regulatory",
+      "headline": "Century Therapeutics submits IND to FDA for CNTY-813, an iPSC-derived islet replacement therapy for type 1 diabetes; initial clinical data expected H2 2027",
+      "impact": "Pipeline advancement into the clinic",
+      "source": "https://finviz.com/news/434601/"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "regulatory",
       "headline": "Shares rose +21.3% on IND-related news for the CNTY-813 program; company had previously guided to a Q4 2026 IND submission for this program.",
       "impact": "+21.3% on 2026-12-17",
       "source": "https://www.gurufocus.com/news/9264654/century-therapeutics-ipsc-stock-drops-137-today (referencing the prior day's move)"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "regulatory/analyst",
+      "headline": "FDA clears IND for CNTY-308 (Phase 1 basket trial across 10 B-cell-mediated autoimmune diseases); Cantor Fitzgerald initiates coverage at Overweight same day",
+      "impact": "Stock closed $1.97, up 16.57% on the day",
+      "source": "https://www.rttnews.com/3719716/century-ipsc-begins-first-cnty-308-trial-cnty-813-milestones-ahead.aspx"
     },
     {
       "date": "2026-11-12",
@@ -114,10 +126,33 @@
     }
   ],
   "conflicts": [
-    "Price: some undated/conflicting aggregator snapshots this pass (e.g. financialcontent.com showing $0.5719 'Dec 15' and TradingView undated $0.5685) appear stale/erroneous vs the $1.69 (2026-12-16) and ~$1.74-1.97 range seen elsewhere — treat sub-$1 figures as unreliable, not a genuine reverse split or crash"
+    "Market cap: $306.9M (Dec 1) vs $357.96M vs $325.06M - same approximate period, different readings",
+    "Short-interest days-to-cover: 38.8 days vs 44.09 days"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 16.57%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -196,12 +231,26 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated catalyst or company press release found after the baseline's 2026-12-18 note through 2026-12-28. Quiet pass.",
+  "notes": "Pre-revenue cell-therapy company; cash runway cited elsewhere as extending into 2029.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move 16.57%",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

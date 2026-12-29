@@ -7,59 +7,51 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.788Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.137Z",
   "fundamentals": {
     "marketCap": {
-      "value": 6420000000,
-      "asOf": "2026-12-22",
-      "source": "calculated: ~42.6M shares (implied from baseline $7.12B/$167.00) x $150.65; Yahoo Finance key-statistics page separately showed $5.30B market cap (undated)"
+      "value": 6210000000,
+      "asOf": "2026-12-24",
+      "source": "same aggregator snapshot"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed separately"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "Not found in available sources; market cap divided by price implies roughly 42-43M shares, but that is inference, not a disclosed figure"
+      "value": 41970000,
+      "asOf": "~2026-12",
+      "note": "stockanalysis.com; a companiesmarketcap.com snapshot from Aug 2026 showed 43.7M"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 182000000,
-      "asOf": "2026-01-30",
-      "source": "FY2026 (fiscal year ended) earnings release"
+      "value": null,
+      "note": "not found this pass"
     },
     "debt": {
-      "value": 2490000000,
-      "asOf": "2026-10-30",
-      "note": "Principal amount per Q3 FY2027 10-Q summary; was $2,501M at 2026-01-30"
+      "value": null,
+      "note": "a 'debt retirement' was referenced around 2026-11-13 but no amount was found"
     },
     "pe": {
-      "trailing": 16.34,
-      "forward": null,
-      "asOf": "2026-12-22",
-      "source": "fullratio.com, TTM GAAP EPS $9.22"
+      "trailing": null,
+      "forward": 12.86,
+      "note": "Trailing: insufficient data for TTM GAAP EPS, left null. Forward: derived from company's FY2027 adjusted EPS guidance (~$11.50) and 2026-12-24 close of $147.86 - not an independently sourced consensus figure",
+      "asOf": "2026-12-24"
     },
     "eps": [
       {
-        "period": "Q3 FY2026",
-        "value": 1.69,
-        "basis": "GAAP"
+        "period": "Q3 FY2027",
+        "value": 3.07,
+        "basis": "adjusted (non-GAAP)",
+        "note": "beat ~$2.33-2.35 consensus"
       },
       {
         "period": "Q3 FY2027",
         "value": 2.27,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 FY2027",
-        "value": 3.07,
-        "basis": "non-GAAP adjusted"
-      },
-      {
-        "period": "TTM ending Oct 2026",
-        "value": 9.22,
         "basis": "GAAP"
       }
     ],
@@ -78,15 +70,30 @@
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "FY2026 Q4/full-year reported 2026-03-16; FY2027 Q4 likely ~March 2027. No confirmed date found"
+      "note": "Q4 FY2027 report expected ~Feb 2027; not company-confirmed"
     }
   },
   "price": {
-    "last": 150.65,
-    "asOf": "2026-12-22",
-    "source": "fullratio.com (TTM P/E calc page); GuruFocus showed $152.44 on 2026-12-18 and $149.03 on 2026-12-15"
+    "last": 147.86,
+    "changePct": null,
+    "asOf": "2026-12-24",
+    "source": "aggregated quote snapshot (exact provider unclear from search synthesis)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-03",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results: adjusted diluted EPS $3.07 (vs ~$2.33-2.35 est), GAAP diluted EPS $2.27, revenue $1.93B (+3.5% YoY); raised FY2027 revenue guidance to ~$7.375B (from $7.2-7.3B) and adjusted EPS guidance to ~$11.50; shares jumped intraday to $174.75 (+16.5%) from prior close $150.01",
+      "impact": "stock +16.5% intraday",
+      "source": "https://www.govconwire.com/articles/saic-q3-fy2027-results-raised-guidance"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "dividend",
+      "headline": "Board declared $0.37 quarterly dividend, payable 2027-01-27",
+      "impact": "unchanged dividend",
+      "source": "https://www.govconwire.com/articles/saic-q3-fy2027-results-raised-guidance"
+    },
     {
       "date": "2026-12-03",
       "type": "earnings",
@@ -265,12 +272,32 @@
     }
   ],
   "conflicts": [
-    "Price/P/E: fullratio.com $150.65/P/E 16.34 (2026-12-22, TTM EPS $9.22) vs GuruFocus $152.44 (2026-12-18) vs GuruFocus $149.03 (2026-12-15) vs Yahoo Finance trailing P/E 14.75 (undated) vs Investing.com TTM P/E 15.83 vs Macrotrends P/E 8.53 (stale, 2026-06-18) vs Public.com P/E 11.73 (stale, 2026-03-13)",
-    "Market cap: calculated ~$6.42B vs Yahoo Finance key-statistics page $5.30B (undated)"
+    "Price/market cap trajectory: $147.86/$6.21B (2026-12-24) vs $167.00/$7.12B (2026-12-07) vs intraday $174.75 on earnings day 2026-12-03 - stock appears to have given back most of its post-earnings pop by late December, though exact 12/29 level unconfirmed",
+    "Shares outstanding: ~41.97M vs 43.7M (Aug 2026)"
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day cadence re-check. No new dated catalyst found beyond the existing baseline (Dec 3, 2026 Q3 FY2027 earnings/guidance raise; Dec 1, 2026 dividend declaration) through 2026-12-24. A single-source, unconfirmed reference to '$7.26B Revenue for FY26' dated Dec 21 was found but could not be corroborated against a primary source and was excluded.",
+  "notes": "Backlog softening flagged: trailing book-to-bill 0.8, only ~$4.3B of backlog funded. New CFO (Ken Kruse) transition; Q3 buybacks curtailed during transition.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -830,10 +857,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

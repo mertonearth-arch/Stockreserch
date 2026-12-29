@@ -8,49 +8,43 @@
   "addedOn": "2026-11-11",
   "addedReason": "up ~122.9% premarket on positive mid-stage DMD trial data",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.784Z",
+  "lastResearched": "2026-12-29T21:36:00.130Z",
   "fundamentals": {
     "marketCap": {
-      "value": 299000000,
-      "asOf": "2026-12-10",
-      "source": "Kalkine (baseline figure, unchanged)"
+      "value": 303000000,
+      "asOf": "2026-12-21",
+      "source": "MarketChameleon"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 69300000,
-      "asOf": "2026-06-30",
-      "source": "PepGen 8-K (filed 2026-08-06)",
-      "note": "Predates the Nov 2026 $125M offering (~25M new shares at $5.00); post-offering count likely ~94-98M but not confirmed"
+      "value": null,
+      "note": "not found in sources reviewed"
     },
     "shortInterest": {
-      "value": 3930000,
-      "asOf": "2026-11-15"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
       "value": 104800000,
       "asOf": "2026-09-30",
-      "source": "PepGen Q3 2026 earnings release",
-      "note": "Predates the $125M public offering that closed on/about 2026-11-13; post-offering cash not independently confirmed"
+      "note": "company said this funds operations into 2028; conflicts with an earlier FY2025 year-end figure of $148.5M said to fund into H2 2027 - see conflicts"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings (pre-revenue clinical-stage biotech)"
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -2.85,
-        "basis": "GAAP"
-      },
-      {
-        "period": "FY2025",
-        "value": -2.12,
+        "period": "Q3 2025",
+        "value": -0.52,
         "basis": "GAAP"
       },
       {
@@ -60,22 +54,29 @@
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "pct": null,
-      "note": "pre-revenue clinical-stage biotech"
+      "metric": "net loss YoY (Q3)",
+      "period": "Q3 2026",
+      "pct": 7.8,
+      "note": "net loss grew from $18.0M to $19.4M YoY; best available quantifiable metric for a pre-revenue biotech"
     },
     "nextEarnings": {
-      "date": "2027-03-03",
+      "date": null,
       "confirmed": false,
-      "note": "Unusual Whales estimate; company has not confirmed"
+      "note": "no confirmed date found; next disclosed catalysts are clinical readouts (Jan 2027 interim 10mg/kg safety data; H1 2027 12.5mg/kg cohort data)"
     },
-    "revenue": []
+    "revenue": [
+      {
+        "period": "Q3 2026",
+        "value": null,
+        "note": "pre-revenue; not a commercial-stage company"
+      }
+    ]
   },
   "price": {
-    "last": 4.32,
-    "changePct": 0,
-    "asOf": "2026-12-10",
-    "source": "Kalkine"
+    "last": 4.38,
+    "changePct": null,
+    "asOf": "2026-12-21",
+    "source": "MarketChameleon (via WebSearch)"
   },
   "catalysts": [
     {
@@ -91,6 +92,13 @@
       "headline": "PepGen closed its previously announced $125M public offering of 25,000,000 shares at $5.00/share",
       "impact": "",
       "source": "https://www.goodwinlaw.com/en/news-and-events/news/2026/11/announcements-lifesciences-goodwin-advises-pepgen-public-offering"
+    },
+    {
+      "date": "2026-11-11",
+      "type": "offering",
+      "headline": "PepGen priced a $125M public offering, the day after the FREEDOM2 data release",
+      "impact": "Dilutive financing following the data-driven rally",
+      "source": "https://kalkine.com.au/news/healthcare/which-factors-sit-behind-pepgen-nasdaqpepg-and-its-7143-gain-over-the-month"
     },
     {
       "date": "2026-11-11",
@@ -125,6 +133,13 @@
       "headline": "PepGen's lead candidate (PGN-EDO51, Duchenne muscular dystrophy program) reported to have achieved the highest splicing correction yet seen in its mid-stage trial, per aggregator coverage; underlying primary source (company release / trial data) not independently located this session.",
       "impact": "+122.9% premarket on ~29M shares",
       "source": "https://benzinga.com/trading-ideas/movers/26/11/63080101/why-sanmina-shares-are-trading-higher-by-around-19-here-are-20-stocks-moving-premarket"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "clinical data",
+      "headline": "PepGen released FREEDOM2 Phase 2 multiple-dose data in myotonic dystrophy and reported Q3 2026 results: net loss $19.4M ($0.28/share) vs $18.0M ($0.52/share) YoY; cash $104.8M",
+      "impact": "Stock rallied; up ~84% over the trailing month as of Dec 1 readings, still down ~33% YTD",
+      "source": "https://finviz.com/news/419895/pepgen-reports-third-quarter-2026-financial-results-and-recent-corporate-highlights"
     },
     {
       "date": "2026-11-10",
@@ -182,12 +197,34 @@
     }
   ],
   "conflicts": [
-    "Baseline market cap ($299M at $4.32) implies ~69.2M shares, matching pre-offering June 30, 2026 count rather than reflecting the ~25-28.75M new shares issued in the November 2026 offering — likely understated post-dilution; a recalculation using ~94.3M shares would put market cap closer to ~$407M, but this is an estimate, not a sourced figure.",
-    "Price conflicts across sources/dates: ~$4.36 (-13.49%) Nov 12 vs $4.41 close Nov 30 vs $4.32 flat Dec 10 — not fully reconcilable.",
-    "Additional unresolved price conflict found this pass: one aggregator cites $4.38 close on Dec 21, 2026 (-0.7%) while another cites $4.92 on Dec 22, 2026 (+1.4M shares traded) — the Dec 22 figure could not be corroborated by a second source."
+    "Price: $4.38 (Dec 21, MarketChameleon) vs an unverified $4.92 (Dec 22) seen in one secondary mention - not independently confirmed",
+    "Cash runway statements: $148.5M at FY2025 year-end said to fund into H2 2027, vs $104.8M at Q3 2026 (Sep 30) said to fund into 2028 - likely due to the subsequent $125M Nov 11 offering, not reflected in the Sep 30 balance",
+    "Market cap: $303M (Dec 21, MarketChameleon) vs $350.46M (Yahoo, dated Nov 12, pre-FREEDOM2-rally pricing)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -536,12 +573,24 @@
       "from": "daily"
     }
   ],
-  "notes": "Routine 3-day cadence re-check. No new dated company press release or filing found beyond the existing baseline (through the Nov 13, 2026 offering close) through 2026-12-24. Added one further unresolved price conflict.",
+  "notes": "US study reportedly remains on partial clinical hold per one secondary source (Quartr); not independently confirmed/dated so not listed as a catalyst.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
       "conflicts updated"
     ],
     "tradingDay": true

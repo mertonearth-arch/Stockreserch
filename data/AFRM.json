@@ -7,67 +7,79 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.743Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.084Z",
   "fundamentals": {
     "marketCap": {
-      "value": 23200000000,
-      "asOf": "2026-12-19",
-      "source": "Baseline figure (Schwab), unchanged — no newer figure found"
+      "value": 23160000000,
+      "asOf": "2026-12-18",
+      "note": "computed off publicly traded shares; roughly consistent with a separate $23.2B reading"
     },
     "float": {
-      "value": 291850000,
-      "asOf": "2026-06-30",
-      "source": "Benzinga short interest table"
+      "value": null,
+      "note": "not disclosed separately"
     },
     "sharesOutstanding": {
-      "value": 318060000,
-      "asOf": "stale/undated",
-      "note": "Older stockanalysis.com snapshot; predates FY2026 10-K, should be re-verified"
+      "value": 339010000,
+      "asOf": null,
+      "note": "multiple sources agree on this figure but none carry a clear date"
     },
     "shortInterest": {
-      "value": 16300000,
-      "asOf": "2026-10-early",
-      "source": "Equibles.com: ~16.3M shares short, 4.8% of float, 3.6 days to cover (early October 2026)"
+      "value": null,
+      "note": "not found this pass"
     },
-    "cash": null,
-    "debt": null,
+    "cash": {
+      "value": null,
+      "note": "not found this pass"
+    },
+    "debt": {
+      "value": null,
+      "note": "not found this pass"
+    },
     "pe": {
-      "trailing": 14.01,
-      "forward": 40.16,
-      "asOf": "~2026-03-31",
-      "note": "Figures are stale (Q1/spring 2026 snapshot via Yahoo Finance); sources disagree — see conflicts"
+      "trailing": null,
+      "forward": null,
+      "note": "conflicting readings across snapshots (trailing ~72x vs ~13-14x; forward ~54.6x vs ~21-27x), likely distorted by a one-time tax benefit in FY2026 Q4 (Aug 2026) GAAP EPS",
+      "asOf": "2026-12-18"
     },
     "eps": [
       {
-        "period": "TTM (as of ~March 2026 snapshot)",
-        "value": 0.69,
-        "basis": "GAAP diluted, per Yahoo Finance"
+        "period": "FY2026 Q4 (reported Aug 2026)",
+        "value": 4.62,
+        "basis": "GAAP",
+        "note": "includes a one-time tax benefit"
+      },
+      {
+        "period": "Q1 FY2027",
+        "value": 0.47,
+        "basis": "GAAP",
+        "note": "beat $0.35 consensus"
       }
     ],
     "revenue": [
       {
-        "period": "Q1 2027",
+        "period": "Q1 FY2027 (qtr ended 2026-09-30)",
         "value": 1260000000,
-        "yoy": 35
+        "yoy": null
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
-      "period": "FY2026 (ended 2026-09-30)",
-      "pct": 33
+      "metric": "revenue (vs consensus)",
+      "period": "Q1 FY2027",
+      "pct": null,
+      "note": "revenue $1.26B beat $1.22B consensus; company guides FY2027 GMV growth of 30%+ YoY, early Q2 GMV growth in the high-30% range; explicit revenue YoY% not found"
     },
     "nextEarnings": {
-      "date": "2027-02-04",
+      "date": null,
       "confirmed": false,
-      "note": "Consistent with baseline; still only on third-party earnings calendars — no company press release confirming this date found"
+      "note": "Q2 FY2027 (qtr ended 2026-12-31) results expected ~Feb 2027, unconfirmed"
     }
   },
   "price": {
     "last": 68.31,
-    "changePct": -0.28,
+    "changePct": null,
     "asOf": "2026-12-18",
-    "source": "Charles Schwab (schwab.wallst.com) quote page, 4:00pm ET 12/18/2026"
+    "source": "The Motley Fool"
   },
   "catalysts": [
     {
@@ -85,11 +97,25 @@
       "source": "https://www.tikr.com/blog/affirm-cfo-says-holiday-growth-is-firing-on-all-cylinders-the-stock-is-still-down-14-in-2026"
     },
     {
+      "date": "2026-12-18",
+      "type": "management commentary",
+      "headline": "CFO described holiday-season growth as 'firing on all cylinders'",
+      "impact": "Positive intra-quarter commentary; stock nonetheless noted as down ~14% YTD 2026 as of this report",
+      "source": "https://www.tikr.com/blog/affirm-cfo-says-holiday-growth-is-firing-on-all-cylinders-the-stock-is-still-down-14-in-2026"
+    },
+    {
       "date": "2026-12-09",
       "type": "regulatory",
       "headline": "Affirm receives FDIC approval to establish Affirm Bank (Nevada-chartered industrial loan company)",
       "impact": "Affirm Bank targeted for fiscal 2028 launch (starts July 1, 2027); approval conditions require Affirm Bank to maintain at least a 15% leverage ratio and Affirm Holdings to backstop the bank's capital/liquidity",
       "source": "https://www.morningstar.com/news/business-wire/20261209497670/affirm-receives-fdic-approval-to-establish-affirm-bank"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Q1 FY2027 results: EPS $0.47 (beat $0.35 consensus); revenue $1.26B (beat $1.22B consensus); operating cash flow fell to $207.1M from $374.6M YoY; guided Q2 FY2027 GMV $17.9B-$18.2B and FY2027 GMV above $65.25B; targets 30%+ GMV growth in FY2027",
+      "impact": "Beat on EPS/revenue; cash flow and credit costs flagged as watch items",
+      "source": "https://zacks.com/stock/news/3025879/affirm-q1-earnings-call-highlights-30-growth-goal-and-credit-risks"
     },
     {
       "date": "2026-11-05",
@@ -232,13 +258,35 @@
     }
   ],
   "conflicts": [
-    "YTD stock performance: TIKR reports AFRM down ~14% in 2026 YTD as of 2026-12-19; Stocktwits reports AFRM down ~18% YTD — figures not reconciled.",
-    "Trailing P/E: Yahoo Finance shows trailing P/E 14.01 (TTM diluted EPS $0.69) as of a ~March 2026 snapshot; Seeking Alpha shows GAAP TTM P/E of 55.18 and non-GAAP TTM P/E of 21.38 as of late March 2026 — large discrepancy likely due to GAAP vs non-GAAP EPS basis; neither could be confirmed as current for 2026-12-24.",
-    "Short interest: Equibles shows ~16.3M shares short / 4.8% of float (early Oct 2026, rising); Benzinga (older/undated) shows 6.62% of float — different dates/methodology, not reconciled."
+    "Trailing P/E and EPS readings conflict sharply across snapshots (e.g., EPS $1.07 vs $5.53; P/E ~72x vs ~13-14x), likely due to a one-time tax benefit in the FY2026 Q4 report distorting GAAP comparisons",
+    "Forward P/E estimates range from ~21.5x-27x (stale Jan 2026) to ~54.6x depending on source/date",
+    "Market cap: $21.32B (Dec 9) vs $23.16-23.2B (Dec 18) - mainly reflects price appreciation between the two dates"
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found since the 2026-12-19 CFO commentary on file. A search result describing Affirm shares soaring on an Amazon contract renewal was investigated and confirmed to be dated December 2025, not 2026 — a year-old event; deliberately excluded. No price newer than 2026-12-18 ($68.31) found.",
+  "notes": "Fiscal year ends June 30. No Dec 29 price confirmed; Dec 18 is the most recent reliably dated figure found.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -828,10 +876,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

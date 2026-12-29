@@ -7,41 +7,40 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.790Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.139Z",
   "fundamentals": {
     "marketCap": {
-      "value": 18760000000,
-      "asOf": "2026-12-18",
-      "source": "calculated: ~799.76M shares outstanding (per baseline) x $23.45; baseline was $19.16B as of 2026-12-11 at $23.96"
+      "value": 20426000000,
+      "asOf": "~2026-12 (date format ambiguous)",
+      "note": "figure not firmly pinned to a date, see conflicts"
     },
     "float": {
-      "value": 154300000,
-      "asOf": "undated",
-      "note": "insiders reported to own ~76.69% of shares outstanding"
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 799760000,
-      "asOf": "~2026-10",
-      "note": "10-Q (filed ~4/24) showed 776,162,645 shares; another series showed 793.12M as of 6/30 - share count has been rising through the year"
+      "value": 793000000,
+      "asOf": "2026-06-30",
+      "note": "Q1 2026 10-Q cover (2026-04-24) showed 776.16M; AstraZeneca preferred shares convertible into an additional ~108.96M common shares pending conditions, not yet counted"
     },
     "shortInterest": {
-      "value": 42260000,
-      "asOf": "2026-10-30",
-      "note": "~26.67% of shares outstanding, 9.4 days to cover; conflicts with 36.2M shares as of 8/19"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
       "value": 629800000,
       "asOf": "2026-09-30",
-      "source": "Summit Q3 2026 earnings release; down from $690.7M at 2026-06-30. Does not yet reflect AstraZeneca's $2.0B investment, which closed 2026-10-05"
+      "note": "cash + short-term investments; down from $690.7M at 2026-06-30; excludes the $2.0B AstraZeneca investment, which closed 2026-10-05"
     },
     "debt": {
-      "value": 19980000,
-      "asOf": "undated"
+      "value": null,
+      "note": "not found; typically minimal for a clinical-stage biotech"
     },
     "pe": {
       "trailing": null,
-      "note": "negative earnings"
+      "forward": null,
+      "note": "negative earnings / pre-revenue biotech"
     },
     "eps": [
       {
@@ -60,22 +59,30 @@
         "basis": "non-GAAP"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q3 2026",
+        "value": 0,
+        "yoy": null,
+        "note": "pre-revenue; ivonescimab not yet approved in Summit's licensed territories"
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
       "pct": null,
-      "note": "no commercial product revenue; Summit is a pre-revenue clinical-stage company"
+      "note": "pre-revenue - cash position and clinical/regulatory catalysts are the operative metrics"
     },
     "nextEarnings": {
-      "date": "2027-02-23",
-      "confirmed": false
+      "date": null,
+      "confirmed": false,
+      "note": "Company skipped a regular Q3 earnings call in favor of a post-FDA-decision webcast; next scheduled earnings date not confirmed"
     }
   },
   "price": {
-    "last": 23.45,
-    "changePct": 0,
-    "asOf": "2026-12-18",
-    "source": "quantisnow.com; Morningstar separately showed $23.44 for 2026-12-17"
+    "last": 23.96,
+    "changePct": null,
+    "asOf": "2026-12-11",
+    "source": "Yahoo Finance (per search synthesis); see conflicts for other cited prices"
   },
   "catalysts": [
     {
@@ -132,6 +139,13 @@
       "type": "analyst action / price reaction",
       "headline": "Shares closed at $11.82 (-16.47%), lowest close since 2026-08-10, in the session following the FDA's 2026-11-15 Complete Response Letter on the ivonescimab+chemo NSCLC BLA. Barclays cut its price target to $18 (from $20, Equal Weight); Citi trimmed its target to $42 (from $43). Jefferies kept a Buy rating and $30 target, characterizing the CRL as largely anticipated.",
       "source": "equibles.com; Trefis; AskTraders; Stocktwits (analyst-action roundup)"
+    },
+    {
+      "date": "2026-11-15",
+      "type": "regulatory",
+      "headline": "FDA issued a Complete Response Letter declining to approve ivonescimab + platinum chemotherapy for EGFR-mutated NSCLC, citing lack of statistically significant overall survival benefit in the HARMONi trial; shares fell ~15% that Monday after a 6% drop the preceding Friday, closing around $10.50 by Nov 18 (~26% below pre-announcement level)",
+      "impact": "stock fell ~26% over the following days",
+      "source": "https://www.statnews.com/2026/11/15/fda-rejects-ivonescimab-lung-cancer-treatment-summit-therapeutics"
     },
     {
       "date": "2026-11-15",
@@ -225,6 +239,13 @@
     },
     {
       "date": "2026-10-05",
+      "type": "financing",
+      "headline": "Closed $2.0B AstraZeneca strategic equity investment (Class A convertible preferred, convertible into ~108.96M common shares at an $18.3561/share-equivalent conversion price); AstraZeneca to hold rights equivalent to ~12% of common stock upon conversion, subject to HSR clearance and shareholder approval (obtained 2026-11-04)",
+      "impact": "major capital infusion",
+      "source": "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-announces-equity-investment-summit.html"
+    },
+    {
+      "date": "2026-10-05",
       "type": "offering",
       "headline": "AstraZeneca's $2.0B strategic equity investment (convertible preferred stock) closed; AstraZeneca to hold ~12% of Summit; one-year lock-up",
       "impact": "major capital infusion",
@@ -267,6 +288,13 @@
     },
     {
       "date": "2026-09-28",
+      "type": "financing/partnership",
+      "headline": "AstraZeneca $2B equity investment announced alongside a clinical collaboration on ivonescimab and sonesitatug vedotin; shares rose ~22% on the announcement",
+      "impact": "stock +22%",
+      "source": "https://finviz.com/news/396188/astrazeneca-makes-2-billion-strategic-equity-investment-in-summit-therapeutics"
+    },
+    {
+      "date": "2026-09-28",
       "type": "contract",
       "headline": "AstraZeneca announced $2 billion strategic equity investment in Summit plus a co-funded clinical collaboration to combine ivonescimab with AstraZeneca's Sone-Ve ADC",
       "impact": "validates ivonescimab platform, strong positive price reaction reported at announcement",
@@ -285,6 +313,13 @@
       "headline": "AstraZeneca agrees to make a $2.0 billion strategic equity investment in Summit Therapeutics via convertible preferred shares (implied common price $18.36/share), alongside a clinical trial collaboration testing ivonescimab with AstraZeneca's ADC sonesitatug vedotin in several GI cancers, with plans to test ivonescimab with other AstraZeneca ADCs/cancer medicines",
       "impact": "Secondary trade press reports the resulting stake at roughly 12.0% of outstanding common stock (10.6% fully diluted); Summit agreed to register resale of the underlying common shares with the SEC",
       "source": "https://secure.businesswire.com/news/home/20260928506972/en/AstraZeneca-Makes-%242-Billion-Strategic-Equity-Investment-in-Summit-Therapeutics ; SEC 8-K exhibit: https://www.sec.gov/Archives/edgar/data/0001599298/000119312526405776/d178892dex991.htm"
+    },
+    {
+      "date": "2026-09-15",
+      "type": "clinical data",
+      "headline": "Updated HARMONi Phase III overall survival data (median OS 16.8 months for ivonescimab + chemo) presented at WCLC 2026, consistent across Western and Asian patients",
+      "impact": "n/a",
+      "source": "https://secure.businesswire.com/news/home/20260915307340/en/Updated-HARMONi-Data-Presented-at-WCLC-2026-Demonstrate-Consistent-Overall-Survival-Results-with-Ivonescimab-Plus-Chemotherapy-in-Western-and-Asian-Patients"
     },
     {
       "date": "2026-09-15",
@@ -326,11 +361,34 @@
     }
   ],
   "conflicts": [
-    "Price for mid/late December 2026 varies: $22.60 (2026-12-15) vs $23.00 (2026-12-14) vs $23.44 (2026-12-17) vs $23.45 (2026-12-18) — sequence directionally consistent but exact figures disagree across providers"
+    "Market cap: $20.43B (date ambiguous) vs $19.50-19.83B (undated)",
+    "Price: $23.96 (Dec 11) vs $26.64 (date format ambiguous) vs $25.14 (undated) - all show a large rebound from the Nov 18 post-CRL low of ~$10.50, but exact current level unconfirmed",
+    "Shares outstanding: 776.16M (Q1 2026 10-Q cover) vs ~793-800M (more recent but undated) vs 775.46M (Aug 2026)"
   ],
   "pendingFilings": [],
-  "notes": "Routine re-check: no new dated catalyst found since the 2026-12-24 pass. Confirmed the Nov 4, 2026 shareholder vote to double authorized common shares (1B to 2B, tied to AstraZeneca preferred-stock conversion) already on file is the same event referenced by newer aggregator summaries -- not a separate new event.",
+  "notes": "FDA rejected lead asset ivonescimab for EGFR-mutated NSCLC on 2026-11-15 (Complete Response Letter), but the stock had substantially recovered by December per later (less precisely dated) snapshots - plausibly tied to the AstraZeneca deal closing; this recovery narrative is not independently confirmed.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -810,10 +868,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "4 new catalyst(s)",
+      "pe updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

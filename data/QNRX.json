@@ -1,39 +1,39 @@
 {
   "ticker": "QNRX",
-  "name": "Quoin Pharmaceuticals Ltd.",
+  "name": "Quoin Pharmaceuticals, Ltd.",
   "sector": "Healthcare",
   "theme": "Biotech Catalyst",
   "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.785Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.131Z",
   "fundamentals": {
     "marketCap": {
-      "value": 35100000,
-      "asOf": "2026-12-19",
-      "source": "Baseline figure; unchanged"
+      "value": null,
+      "note": "cannot compute reliably given share-count and price conflicts (see conflicts)"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 70294615,
-      "asOf": "2026-06-30",
-      "note": "ordinary shares; company trades in ADS, each representing 35 ordinary shares post April-2025 reverse split"
+      "value": null,
+      "note": "conflicting figures: 588,166 (2025 stockanalysis snapshot), 2,830,970 (Aug 2026, companiesmarketcap), 4.80M (Dec 10 2026, FoxBusiness) - not set due to inconsistency"
     },
     "shortInterest": {
-      "value": null
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 33000000,
-      "asOf": "2026-09-30",
-      "source": "Panabee aggregator summary of Q3 2026 results",
-      "note": "Breaks down to ~$10M cash + ~$23M investments; not independently confirmed against company's own release. Monthly cash burn cited at ~$1.5M"
+      "value": 18700000,
+      "asOf": "2025-12-31",
+      "note": "company said this would fund operations into 2027; no more recent cash figure found"
     },
     "debt": {
-      "value": null
+      "value": null,
+      "note": "not found; one secondary TipRanks headline (undated, unconfirmed) warns of 'heightened risk of funding shortfall' tied to financing covenants"
     },
     "pe": {
       "trailing": null,
@@ -42,38 +42,48 @@
     },
     "eps": [
       {
-        "period": "FY2024",
-        "value": -67.9,
+        "period": "FY2025",
+        "value": -14.8,
         "basis": "GAAP",
-        "note": "Per-share figure reflects a much smaller share count prior to 2025-2026 dilution/share-count changes"
+        "note": "per stockanalysis.com, updated 2026-03-26"
       },
       {
         "period": "FY2025",
-        "value": -14.7,
-        "basis": "GAAP"
+        "value": -9.14,
+        "basis": "GAAP",
+        "note": "conflicting figure per FoxBusiness - see conflicts"
       },
       {
-        "period": "Q3 2026",
-        "value": -0.97,
-        "basis": "GAAP"
+        "period": "Q4 (unspecified year)",
+        "value": -1.74,
+        "basis": "GAAP",
+        "note": "Seeking Alpha headline 'beats by $2.28'; period/year not clearly dated in source"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "n/a",
+        "value": null,
+        "note": "pre-commercial; lead asset QRX003 not yet approved"
+      }
+    ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": null,
       "pct": null,
-      "note": "pre-revenue clinical-stage biotech"
+      "note": "pre-revenue; no reliable comparable metric found"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Third-party trackers disagree: EarningsWhispers Feb 4, 2027; FXEmpire Mar 24, 2027. No company confirmation found"
+      "note": "one source listed 'Earnings Date Nov 5, 2026' which has already passed - likely that was the last reported date, not an upcoming one"
     }
   },
   "price": {
-    "last": 3.95,
-    "asOf": "2026-12-19",
-    "source": "Aggregator snapshot, consistent with baseline's 2026-12-19 marketCap date"
+    "last": null,
+    "changePct": null,
+    "asOf": null,
+    "source": null,
+    "note": "No reliably dated current price could be established. WebSearch snapshots show wildly inconsistent values ($3.65 to $13.35 to $41.80 52-wk high) with no confirmed dates near Dec 2026; several appear to predate or postdate an ~1:35 reverse split that occurred April 2025."
   },
   "catalysts": [
     {
@@ -89,6 +99,13 @@
       "headline": "Quoin said its QRX003 Peeling Skin Syndrome (PSS) program has an active FDA IND and 'Study May Proceed' letter, has contracted a global CRO, and confirmed clinical trial sites in multiple countries; first patient enrollment anticipated January 2027",
       "source": "WebSearch aggregation (biopharmawatch.com / Zacks SCR research feed); exact primary press-release URL not independently confirmed — moderate confidence only",
       "note": "Borderline: date attribution came from an AI-generated search summary rather than a directly verified dateline, so treat with caution"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Quoin reported Q3 2026 corporate update and financial results, plus a separate update on the QRX003 Peeling Skin Syndrome program",
+      "impact": "Not quantified in sources found",
+      "source": "https://finance.yahoo.com/quote/qnrx"
     },
     {
       "date": "2026-11-05",
@@ -265,12 +282,35 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding wildly inconsistent: ~588,000 (stale), ~52M (start of 2026), ~168M (as of 2026-09-30) — large per-share loss figures alongside large stated share counts suggests one or more reverse splits/ADS ratio changes or aggregator errors; declines to guess a ratio",
-    "Market cap at $3.95 does not reconcile with either the ~52M or ~168M share counts ($35.1M implies ~8.9M shares) — flagging rather than resolving"
+    "Shares outstanding: 588,166 (2025) vs 2,830,970 (Aug 2026) vs 4.80M (Dec 10, 2026) - over 8x spread, likely reflects ongoing dilution but not independently verified",
+    "FY2025 GAAP EPS: -$14.80 (stockanalysis) vs -$9.14 (FoxBusiness)",
+    "Price: sources show values from ~$3.65 to $13.35 with no reliable common date; 52-week range cited as $5.01-$41.80 in one Yahoo snapshot, suggesting a reverse split or major dilution event not pinpointed",
+    "Analyst targets: Craig-Hallum Buy/$16 PT vs 8-analyst average 'Strong Buy'/$19.44 PT - both far above any price snapshot found"
   ],
   "pendingFilings": [],
-  "notes": "Routine 3-day cadence re-check. No new dated catalyst found beyond the existing baseline (Dec 8, 2026 QRX003 PSS program update) through 2026-12-24. Note: a search hit for a 'new CFO appointment' dated 2026-12-11 was investigated and found to be a stale re-syndication of the August 18, 2025 Sally Lawlor CFO appointment (identical press-release headline, same person) — NOT a new event; intentionally excluded as a catalyst.",
+  "notes": "Data quality for this ticker is poor across all sources checked this pass; recommend a dedicated SEC-EDGAR-sourced pass before publishing fundamentals for QNRX. Theme (Biotech Catalyst) still fits structurally.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -855,10 +895,23 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -7,63 +7,58 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-28T21:23:14.781Z",
+  "quietRuns": 0,
+  "lastResearched": "2026-12-29T21:36:00.128Z",
   "fundamentals": {
     "marketCap": {
-      "value": 346900000000,
-      "asOf": "2026-12-18",
-      "source": "Calculated: $120.46 x 2,880,471,000 shares outstanding (Oracle FY2026 10-K cover page, shares as of 2026-06-12)"
+      "value": 368900000000,
+      "asOf": "2026-12-23",
+      "source": "Trefis (price $117.52)"
     },
     "float": {
-      "value": 1710000000,
-      "asOf": null,
-      "source": "Yahoo Finance"
+      "value": null,
+      "note": "not disclosed separately from shares outstanding"
     },
     "sharesOutstanding": {
-      "value": 2880471000,
-      "asOf": "2026-06-12",
-      "source": "Oracle FY2026 10-K"
+      "value": null,
+      "note": "conflicting figures found (2.88B Aug snapshot vs 3.02B Sep/Oct snapshot, both stale pre-Dec)"
     },
     "shortInterest": {
-      "value": 50140000,
-      "asOf": "2026-07-31",
-      "note": "~2.92% of float; up from 41.97M the prior month"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 31894000000,
-      "asOf": "2026-05-31",
-      "note": "Cash & short-term investments; one source cited $36.37B cash & equivalents separately"
+      "value": null,
+      "note": "not found in sources reviewed this pass"
     },
     "debt": {
-      "value": 108000000000,
-      "asOf": "2026-11-30",
-      "note": "Company stated $108B total debt as of quarter-end; a May 31, 2026 balance sheet showed $156.189B total debt, and another source cited $169.14B - not reconciled"
+      "value": null,
+      "note": "not found in sources reviewed this pass"
     },
     "pe": {
-      "trailing": 20.66,
-      "forward": 14.9,
-      "note": "Trailing computed using FY2026 GAAP EPS of $5.83 as approximation (not a true rolling-4-quarter ttm); forward uses non-GAAP FY2027 guidance EPS ~$8.05-8.15",
-      "asOf": "2026-12-18"
+      "trailing": null,
+      "forward": null,
+      "note": "sources disagree sharply (trailing reported 15.6 to ~25.6 depending on snapshot date/definition; forward ~16-17.6 from stale Aug-Oct snapshots). Company guided FY2027 non-GAAP EPS 'above $8.10', which at $120.04 implies a forward P/E ceiling near 14.8x (derived, not a consensus figure)",
+      "asOf": "2026-12-24"
     },
     "eps": [
       {
-        "period": "FY2025",
-        "value": 4.34,
+        "period": "Q2 FY2026 (qtr ended Nov 2025)",
+        "value": 2.1,
         "basis": "GAAP"
       },
       {
-        "period": "FY2026",
-        "value": 5.83,
-        "basis": "GAAP"
+        "period": "Q2 FY2026 (qtr ended Nov 2025)",
+        "value": 2.26,
+        "basis": "non-GAAP"
       },
       {
-        "period": "Q2 FY2027",
+        "period": "Q2 FY2027 (qtr ended Nov 2026)",
         "value": 1.58,
         "basis": "GAAP"
       },
       {
-        "period": "Q2 FY2027",
+        "period": "Q2 FY2027 (qtr ended Nov 2026)",
         "value": 2.04,
         "basis": "non-GAAP"
       }
@@ -73,27 +68,24 @@
         "period": "Q2 FY2027",
         "value": 22100000000,
         "yoy": 38
-      },
-      {
-        "period": "FY2026",
-        "value": 67400000000,
-        "yoy": 17
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q2 FY2027",
+      "period": "Q2 FY2027 (qtr ended Nov 2026)",
       "pct": 38
     },
     "nextEarnings": {
-      "date": "2027-03-09",
-      "confirmed": false
+      "date": "2027-03",
+      "confirmed": false,
+      "note": "Oracle guided Q3 FY2027 non-GAAP EPS $2.03-$2.11; exact report date not found, historically reported in March"
     }
   },
   "price": {
     "last": 120.04,
+    "changePct": 1.88,
     "asOf": "2026-12-24",
-    "source": "fourweekmba.com; single secondary source, not independently corroborated against a primary exchange feed"
+    "source": "Wedbush quote page (via WebSearch); not confirmed for 2026-12-29"
   },
   "catalysts": [
     {
@@ -109,6 +101,13 @@
       "headline": "Oracle introduced Oracle Cloud Universal Credits, a single-contract purchasing model letting customers buy OCI, AI Database, Fusion Cloud and industry app services globally with upfront pricing",
       "impact": "Commercial/go-to-market, not a financial catalyst",
       "source": "https://finviz.com/news/433480/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "earnings",
+      "headline": "Oracle reports Q2 FY2027: revenue $22.1B (+38% YoY) beating guidance by ~$1B; non-GAAP EPS $2.04 beat ~$1.88-1.89 consensus; cloud infrastructure revenue $10.0B (+146%); RPO reached $638B",
+      "impact": "Stock rose further through late Dec after a prior Dec 4/7 selloff to a 35-month low near $94.80-$99.34",
+      "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion"
     },
     {
       "date": "2026-12-14",
@@ -150,6 +149,13 @@
       "headline": "Oracle formally announced (IR \"Sets the Date\" release) that fiscal Q2 FY2027 results will be released Monday 2026-12-14 after market close, with a conference call/webcast at 4:00pm ET",
       "impact": "Confirms next-earnings date",
       "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Sets-the-Date-for-its-Second-Quarter-Fiscal-Year-2027-Earnings-Announcement/default.aspx"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "price move",
+      "headline": "ORCL fell to a 35-month low (~$99.34, reportedly as low as $94.80 intraday Dec 7) ahead of earnings",
+      "impact": "Stock down ~38% YTD at the low before rebounding ~20%+ into year-end on the Dec 14 beat",
+      "source": "https://tradingeconomics.com/orcl:us/news/607144"
     },
     {
       "date": "2026-12-04",
@@ -450,12 +456,35 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: Oracle FY2026 10-K lists 2,880,471,000 vs other aggregators showing 3.02B and 3.11B (which also reported a materially lower market cap of $308.97B used in the prior pass baseline despite the higher share count)",
-    "Price history conflicting around early Dec 2026: Morningstar reported ORCL down over 9% around Dec 4, 2026 near $97.33 (lowest close since May 2023), while other sources show ~$112-120 by Dec 16-18 — consistent with a sharp post-earnings (Dec 14) rebound rather than a data error"
+    "Market cap: Trefis $368.9B @ $117.52 (2026-12-23) vs Macrotrends $379.8B (2026-12-21) vs stale Google/Yahoo Aug-Oct snapshots $414-422B",
+    "Shares outstanding: 2.88B (Aug snapshot) vs 3.02B (Sep/Oct snapshot)",
+    "Trailing P/E reported between 15.58 and ~25.6 depending on source/date"
   ],
   "pendingFilings": [],
-  "notes": "Dec 24 close ($120.04) comes from a single secondary source and could not be corroborated elsewhere; treat as approximate. No new dated ORCL-specific catalyst found beyond the Dec 16 Oracle Cloud Universal Credits item already on file. No Dec 25-28 news located.",
+  "notes": "FY2025/FY2026 full fiscal-year EPS not confirmed via search this pass; only quarterly GAAP/non-GAAP figures captured. Reuses existing theme; fits (database/cloud infra + security).",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -1051,10 +1080,24 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
+    ],
     "tradingDay": true
   }
 }

@@ -8,49 +8,52 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~29% premarket after a weaker Q3 2026 report",
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.770Z",
+  "lastResearched": "2026-12-29T21:36:00.112Z",
   "fundamentals": {
     "marketCap": {
-      "value": 53800000,
-      "asOf": "2026-12-01",
-      "source": "massive.com (baseline figure, unchanged — no fresher reliable market-cap figure found)"
+      "value": 50700000,
+      "asOf": "2026-12-03",
+      "note": "calculated on publicly-traded shares only, using ~$0.33 price"
     },
     "float": {
-      "value": 119910000,
-      "asOf": "2026-11",
-      "source": "Fox Business (also reported as 141.52M by stockanalysis.com)"
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 155180000,
-      "asOf": "2026-11",
-      "source": "stockanalysis.com"
+      "value": 154820000,
+      "asOf": "2026-12 (undated snapshot)",
+      "note": "conflicts with an older Aug 2026 reading of 130.06M"
     },
     "shortInterest": {
-      "value": 6920000,
-      "asOf": "2026-11-13",
-      "source": "massive.com; equibles.com reported 6.4M (2026-10-05)"
+      "value": null,
+      "note": "not found"
     },
     "cash": {
-      "value": 140000000,
-      "asOf": "2026-09-30",
-      "source": "iHeartMedia Q3 2026 earnings release (2026-11-09)"
+      "value": null,
+      "note": "not found in available sources"
     },
     "debt": {
-      "value": 4920000000,
-      "asOf": "2026-09-30",
-      "source": "Kalkine, citing iHeartMedia Form 10-Q",
-      "note": "Long-term debt figure; a second source (Panabee) describes total debt near $5.0B/net debt ~$4.7B"
+      "value": null,
+      "note": "balance-sheet total not found; company's $2.1B term loan due 2029 was quoted around 55 cents on the dollar in December 2026, down from ~78 in early November, per Octus"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings (FY2025 net loss $471.9M)",
+      "asOf": "2026-12"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -0.43,
-        "basis": "GAAP"
+        "period": "FY2024",
+        "value": null,
+        "basis": "GAAP",
+        "note": "net loss $1.009B; per-share figure not found"
+      },
+      {
+        "period": "FY2025",
+        "value": null,
+        "basis": "GAAP",
+        "note": "net loss $471.9M; per-share figure not found"
       },
       {
         "period": "Q3 2026",
@@ -61,14 +64,20 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 3.3
+      "pct": 3.3,
+      "note": "0.9% YoY excluding political ad revenue"
     },
     "nextEarnings": {
       "date": "2027-03-02",
       "confirmed": false,
-      "note": "Inferred from prior-year reporting pattern (unchanged from baseline)"
+      "note": "estimated by analogy to prior-year FY2025 report date (2026-03-02)"
     },
     "revenue": [
+      {
+        "period": "FY2025",
+        "value": 3865000000,
+        "yoy": 0.3
+      },
       {
         "period": "Q3 2026",
         "value": 1030000000,
@@ -77,12 +86,19 @@
     ]
   },
   "price": {
-    "last": 0.367,
-    "changePct": -3.02,
-    "asOf": "2026-12-18",
-    "source": "AAII investingideas snapshot"
+    "last": 0.408,
+    "changePct": -8.66,
+    "asOf": "2026-12-23",
+    "source": "MarketScreener (Cboe BZX real-time feed, via web search); no 2026-12-29 print found"
   },
   "catalysts": [
+    {
+      "date": "2026-12-16",
+      "type": "restructuring",
+      "headline": "Bloomberg reports iHeartMedia re-enlisted Simpson Thacher and PJT Partners as advisers after its debt prices fell following the Q3 earnings miss",
+      "impact": "Confirms active restructuring/liability-management preparations",
+      "source": "https://news.bloombergtax.com/bankruptcy-law/iheartmedia-re-enlists-simpson-thacher-pjt-after-earnings-miss"
+    },
     {
       "date": "2026-12-16",
       "type": "other",
@@ -138,6 +154,13 @@
       "headline": "iHeartMedia fell ~29% premarket after its Q3 2026 report; no further detail (reported figures, consensus comparison) located beyond the aggregator mover headline this session.",
       "impact": "-29% premarket",
       "source": "https://benzinga.com/trading-ideas/movers/26/11/63080101/why-sanmina-shares-are-trading-higher-by-around-19-here-are-20-stocks-moving-premarket"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "iHeartMedia reports Q3 2026 results: revenue $1.03B (+3.3% YoY), GAAP loss $0.06/share, cuts full-year outlook; shares plunge 36.9% to $1.12",
+      "impact": "Guidance cut (radio/broadcast weakness overwhelming podcast/digital growth) triggered sharp sell-off and subsequent adviser re-engagement",
+      "source": "https://www.webull.com/news/15896286598251520"
     },
     {
       "date": "2026-11-10",
@@ -239,13 +262,35 @@
     }
   ],
   "conflicts": [
-    "Total available liquidity/debt: Kalkine reports long-term debt ~$4.92B at 2026-09-30; Panabee describes total debt near $5.0B with net debt ~$4.7B",
-    "Market cap: massive.com $53.8M (2026-12-01, baseline) vs Schwab $54.2M (undated)",
-    "Revenue figure for Q3 2026: company release/most sources show $1.03B (+3.3% YoY); one secondary aggregator figure of $997M (matching the prior-year number) appears to be an error",
-    "One Webull article claims the stock 'plunged more than 60%' on the earnings reaction day; could not be independently corroborated"
+    "Shares outstanding: 154.82M (recent) vs 130.06M (Aug 2026) - likely reflects dilution/different dates",
+    "Market cap: ~$50.7M (Dec 3) vs ~$594M (Aug 2026) vs ~$465M (early 2026) - reflects the stock's collapse through 2026, not a data error",
+    "Octus reporting names Simpson Thacher + Alvarez & Marsal as advisers while Bloomberg names Simpson Thacher + PJT Partners - financial adviser identity is disputed between sources"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move -8.66%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -572,13 +617,26 @@
       "from": "daily"
     }
   ],
-  "notes": "New since the 2026-12-25 pass: Bloomberg Law reported (2026-12-16) iHeart re-engaged Simpson Thacher and PJT Partners as restructuring advisers after a bond-price selloff tied to the Q3 2026 earnings miss. A separate, undated report describes iHeart exploring 'strategic alternatives including restructuring'; a separate undated item describes Pimco forming a creditor group advised by Perella Weinberg Partners. No confirmed bankruptcy filing as of this pass.",
+  "notes": "Stock has fallen roughly 90%+ year-to-date amid deteriorating radio ad revenue, debt distress, and active restructuring discussions; some reports raise possibility of a Chapter 11 filing, others say this is contested. Treat all fundamentals as highly stale given the pace of decline.",
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)"
+      "2 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "revenue updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "move -8.66%",
+      "conflicts updated"
     ],
     "tradingDay": true
   }

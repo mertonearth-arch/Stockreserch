@@ -8,68 +8,76 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-28T21:23:14.783Z",
+  "lastResearched": "2026-12-29T21:36:00.078Z",
   "fundamentals": {
     "marketCap": {
       "value": 23490000,
-      "asOf": "2026-12-18"
+      "asOf": "2026-12-18",
+      "source": "Market data snapshot"
     },
     "float": {
-      "value": null
+      "value": null,
+      "note": "not disclosed"
     },
     "sharesOutstanding": {
-      "value": 55496000,
-      "asOf": "2026-03-31",
-      "note": "basic weighted shares; not a Q3 2026 figure"
+      "value": 105010000,
+      "asOf": "2026-10-26"
     },
     "shortInterest": {
-      "value": null
+      "value": 3520000,
+      "asOf": "2026-10-30",
+      "note": "conflicting reading of 1.85M from an undated source"
     },
     "cash": {
       "value": 15200000,
-      "asOf": "2026-09-30",
-      "source": "PDS Biotech Q3 2026 earnings release",
-      "note": "Does not include ~$10.98M PIPE second-tranche milestone proceeds received 2026-12-16 or NantWorks warrant exercise proceeds; company cites total gross proceeds of ~$26.2M"
+      "asOf": "2026-09-30"
     },
     "debt": {
-      "value": null
+      "value": 0,
+      "asOf": "2026-09-30",
+      "note": "long-term debt"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings; no analyst consensus EPS found",
+      "asOf": "2026-12-18"
     },
     "eps": [
       {
-        "period": "FY2025",
-        "value": -0.74,
-        "basis": "GAAP"
-      },
-      {
         "period": "Q3 2026",
-        "value": -0.11,
-        "basis": "GAAP"
+        "value": -0.29,
+        "basis": "GAAP",
+        "note": "vs -0.28 consensus"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "revenue",
+      "period": null,
       "pct": null,
-      "note": "pre-revenue clinical-stage biotech"
+      "note": "pre-revenue clinical-stage biotech (Versamune platform); no product revenue"
     },
     "nextEarnings": {
-      "date": "2027-03-30",
+      "date": null,
       "confirmed": false,
-      "note": "Inferred estimate based on prior-year pattern; no company-confirmed date found"
+      "note": "likely ~March 2027 (FY2026 results); not found/confirmed"
     }
   },
   "price": {
     "last": 0.42,
     "changePct": -6.26,
     "asOf": "2026-12-18",
-    "source": "Aggregator quote snapshot (4:00pm ET)"
+    "source": "Market data snapshot via web search (Yahoo/Benzinga aggregation)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "regulatory/corporate",
+      "headline": "Shareholders approved board authority to effect a 1-for-10 to 1-for-35 reverse stock split, board's sole discretion, exercisable through 2027-12-31",
+      "impact": "No split executed yet; ratio not yet selected. Approval followed 61.73% quorum, 54.4M votes for vs 16.0M against",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001472091/000114036126049248/ef20088410_8k.htm"
+    },
     {
       "date": "2026-12-22",
       "type": "corporate action",
@@ -77,6 +85,13 @@
       "impact": "Gives the board standing authority to address the stock's sub-$1 nominal price (last $0.42 per baseline, 2026-12-18) without a further shareholder vote; does not itself change the share count or trigger Nasdaq compliance yet",
       "source": "https://last10k.com/sec-filings/pdsb/0001140361-26-049248.htm",
       "note": "Filing content summarized via a filing digest (accession 0001140361-26-049248, 8-K filed 2026-12-22); not independently read from the raw EDGAR exhibit text this session"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "financing",
+      "headline": "Received $10.98M milestone closing of PIPE led by Nant Capital, bringing total PIPE gross proceeds to ~$26.2M",
+      "impact": "Dilutive financing; stock had risen ~29% around the announcement",
+      "source": "https://www.rttnews.com/3721849/pds-biotechnology-pdsb-secures-11-mln-financing-milestone-following-fda-protocol-submission.aspx?type=bio"
     },
     {
       "date": "2026-12-16",
@@ -98,6 +113,13 @@
       "headline": "NantWorks exercised warrants for ~17.7M shares at $0.22/share, ~$3.9M gross proceeds (warrants from Sept 2026 private placement)",
       "impact": null,
       "source": "https://finviz.com/news/420006/pds-biotech-announces-exercise-of-warrants-by-nantworks-for-approximately-39-million-in-gross-proceeds"
+    },
+    {
+      "date": "2026-12-09",
+      "type": "regulatory",
+      "headline": "Submitted registrational Phase 3 protocol for PDS0301 in metastatic colorectal cancer with liver metastases to FDA",
+      "impact": "Pipeline expansion catalyst; triggered PIPE milestone payment",
+      "source": "https://finviz.com/news/431723/pds-biotech-announces-submission-of-registrational-phase-3-protocol-for-pds0301-in-metastatic-colorectal-cancer-with-liver-metastases-to-fda"
     },
     {
       "date": "2026-12-09",
@@ -157,6 +179,13 @@
       "headline": "PDS Biotech reported Q3 2026 results: cash and equivalents of $15.2M at quarter-end; R&D expense fell to $2.1M from $4.6M YoY; G&A rose to $3.8M from $3.6M; total opex $5.9M (down from $8.1M); net interest expense rose to $1.7M from $0.9M; company continues to prioritize PDS0301 (tumor-targeted IL-12 immunocytokine) as its lead program; also disclosed a PIPE financing of up to $22.3M",
       "impact": null,
       "source": "https://finviz.com/news/422532/pds-biotech-reports-third-quarter-2026-financial-results"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Q3 2026 financial results: cash $15.2M, EPS -$0.29 (vs -$0.28 consensus)",
+      "impact": "Earnings roughly in line; cash runway remains thin",
+      "source": "https://biospace.com/press-releases/pds-biotech-reports-third-quarter-2026-financial-results"
     },
     {
       "date": "2026-11-12",
@@ -326,15 +355,34 @@
     }
   ],
   "conflicts": [
-    "Market cap at the identical $0.42 Dec 18, 2026 close: one source computes ~$12M while another computes ~$23.5M — implies very different share-count assumptions",
-    "Price fell from ~$0.79 (Nov 23, 2026) to $0.42 (Dec 18, 2026), roughly a 47% decline over ~3.5 weeks; coincides with heavy dilution (NantWorks ~17.7M warrant shares exercised Dec 10, plus PIPE tranche closing Dec 16) rather than a reverse split",
-    "Shares outstanding unclear: Q3 2026 implies ~69M weighted-average shares, above a Barchart figure of ~55.8M for March 2026"
+    "Market cap: $23.49M (Dec 18) vs $95.4M (Nov 20) vs $61.0M (undated) vs $42.4M (Sep 15) - large swings likely reflect real price volatility plus stale snapshots",
+    "Short interest: 3.52M (Oct 30) vs 1.85M (undated, likely older)",
+    "Price readings: $0.76 +29% (Dec 15) vs $0.42 -6.26% (Dec 18) vs $0.79 (Nov 23) vs $1.30 (Oct 27) - consistent with a volatile sub-$1 microcap ahead of a reverse split"
   ],
-  "pendingFilings": [
-    "8-K 2026-12-22 (reverse stock split authorization, 1-for-10 to 1-for-35, board discretion, exercisable by 2027-12-31)"
-  ],
-  "notes": "Routine 3-day cadence re-check. No price point newer than the existing baseline ($0.42, 2026-12-18) was found. One new dated item: 2026-12-22 reverse-split authorization vote.",
+  "pendingFilings": [],
+  "notes": "Reverse split authorization (1-for-10 to 1-for-35) approved 2026-12-22; board has not yet selected a ratio or execution date (deadline 2027-12-31). Sub-$1 price is consistent with Nasdaq minimum-bid-price pressure that likely motivated the split request. No Dec 29 price confirmed.",
   "history": [
+    {
+      "date": "2026-12-29",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-28",
       "run": "pm",
@@ -900,12 +948,22 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
-      "new filing(s)"
+      "4 new catalyst(s)",
+      "pe updated",
+      "eps updated",
+      "growth updated",
+      "nextEarnings updated",
+      "marketCap updated",
+      "float updated",
+      "sharesOutstanding updated",
+      "shortInterest updated",
+      "cash updated",
+      "debt updated",
+      "conflicts updated"
     ],
     "tradingDay": true
   }
