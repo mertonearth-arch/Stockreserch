@@ -3,74 +3,98 @@
   "name": "Viking Therapeutics, Inc.",
   "sector": "Healthcare",
   "theme": "Biotech Catalyst",
-  "themeLabel": "story stock",
+  "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.082Z",
+  "lastResearched": "2026-12-30T21:26:25.512Z",
   "fundamentals": {
     "marketCap": {
-      "value": 5060000000,
-      "asOf": "2026-09-30",
-      "note": "computed off publicly traded shares; conflicting mid-2026 reading of ~$4.00B also found"
+      "value": null,
+      "asOf": "2026-12-23",
+      "source": null,
+      "note": "Not reported with confidence due to conflicting shares-outstanding figures (see conflicts). Using $28.13 close x 116.65M shares (StockAnalysis) = ~$3.28B; using 127.52M shares (Fidelity/Motley Fool) = ~$3.59B."
     },
     "float": {
-      "value": null,
-      "note": "not disclosed separately"
+      "value": 113730000,
+      "asOf": null,
+      "source": "StockAnalysis statistics page (undated, possibly predates recent share-count changes)"
     },
     "sharesOutstanding": {
-      "value": 127520000,
-      "asOf": "2026-09-30",
-      "note": "conflicting mid-2026 reading of 116.65M also found"
+      "value": 127522189,
+      "asOf": "2026-12-14",
+      "source": "Fidelity / Motley Fool",
+      "note": "StockAnalysis reports a lower 116.65M figure (last earnings date referenced: 2026-07-29), likely stale relative to a Sept 2026 equity/convertible note financing noted by Quiver Quantitative -- see conflicts."
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 19.3,
+      "asOf": "2026-11-13",
+      "source": "Aggregated from YCharts (23.69M shares short, 2026-11-13) and StockAnalysis (22.54M shares, 19.32% of shares outstanding) -- treated as approximate, see conflicts",
+      "note": "Percent of shares outstanding, approximate; days-to-cover estimates range 6-12 across sources."
     },
     "cash": {
       "value": 960000000,
       "asOf": "2026-09-30",
-      "note": "cash, cash equivalents, and short-term investments"
+      "source": "Viking Therapeutics Q3 2026 results release (2026-10-28): cash, cash equivalents and short-term investments of $960 million"
     },
     "debt": {
-      "value": 250600000,
-      "asOf": "2026-09-30",
-      "note": "approximate; raised via convertible notes offering Sept 2026"
+      "value": null,
+      "asOf": null,
+      "note": "No confirmed debt figure found; company has historically been equity-funded. A 2025 report referenced a convertible note financing but this could not be dated or quantified with confidence from available search snippets."
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": "2026-12-22"
+      "note": "negative earnings (pre-revenue clinical-stage biotech)",
+      "asOf": "2026-12-23"
     },
     "eps": [
       {
-        "period": "TTM (through ~Q3 2026)",
-        "value": -5.41,
+        "period": "FY2024",
+        "value": -1.01,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -3.19,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -1.55,
         "basis": "GAAP"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue",
-      "period": null,
-      "pct": null,
-      "note": "pre-revenue; all products (VK2735 oral and injectable) in clinical development, zero revenue for the nine months ended 2026-09-30"
+      "metric": "R&D expense YoY",
+      "period": "Q3 2026",
+      "pct": 85.4,
+      "note": "Pre-revenue clinical-stage biotech; no product revenue. Q3 2026 R&D expense rose 85.4% YoY to $166.8M (vs ~$90M in Q3 2025) as Phase 3 VANQUISH and newly-initiated SUNRISE oral programs ramped; net loss widened to $183.2M ($1.55/share) from $90.8M ($0.81/share) in Q3 2025."
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-09",
       "confirmed": false,
-      "note": "not found this pass"
+      "note": "FXEmpire-estimated date for Q4/FY2026 results; not yet confirmed by company. Prior-year Q4/FY2025 report was held 2026-02-11."
     }
   },
   "price": {
-    "last": 38.78,
+    "last": 28.13,
     "changePct": null,
-    "asOf": "2026-12-22",
-    "source": "Simply Wall St"
+    "rvol": null,
+    "asOf": "2026-12-23",
+    "source": "MarketXLS historical close for 2026-12-23",
+    "note": "No confirmed 2026-12-29/30 close found via search. Most recent dated close available is 2026-12-23 ($28.13); the stock plunged ~21-28% (sources disagree on exact figure) on 2026-12-21 after AbbVie's licensing deal for a rival obesity drug (see catalysts), from a prior close near $38.78 (2026-12-18) to roughly $28-30."
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "competitive/M&A sentiment",
+      "headline": "VKTX shares plunge after AbbVie licenses rival obesity drug RAY1225 from Raynovent",
+      "impact": "AbbVie paid Raynovent Biotech $150M upfront plus up to $2.05B in milestones for ex-Greater-China rights to GLP-1/GIP dual agonist RAY1225. Coverage attributed the VKTX sell-off primarily to dimmed hopes of an AbbVie takeover of Viking (no acquisition talks were confirmed by either company). Reported single-day decline ranges 20.9%-28% across sources (see conflicts).",
+      "source": "https://www.proactiveinvestors.com/companies/news/1103908/viking-therapeutics-plunges-21-as-abbvie-obesity-deal-dents-takeover-hopes-1103908.html"
+    },
     {
       "date": "2026-12-21",
       "type": "competitive/market",
@@ -119,6 +143,13 @@
       "headline": "Stock gave back most of the prior session's takeover-speculation-driven gains as investors refocused on awaited VK2735 Phase 3 (VANQUISH) topline data, expected in 2027; no company confirmation of any acquisition process",
       "impact": null,
       "source": "https://stocktwits.com/news-articles/markets/equity/vktx-stock-gives-back-buyout-speculation-spurred-gains-investors-continue-to-await-key-obesity-trial-topline-data/cNb7DUxR9gX"
+    },
+    {
+      "date": "2026-11-15",
+      "type": "clinical data",
+      "headline": "Viking Therapeutics highlights VK2735 obesity program clinical data at ObesityWeek 2026",
+      "impact": "Company presentation reviewed existing clinical data across subcutaneous and oral VK2735 obesity programs; no new topline Phase 3 efficacy data disclosed.",
+      "source": "https://www.morningstar.com/news/pr-newswire/20261115la98030/"
     },
     {
       "date": "2026-11-15",
@@ -188,6 +219,13 @@
     {
       "date": "2026-10-28",
       "type": "earnings",
+      "headline": "Viking Therapeutics reports Q3 2026 financial results and corporate update",
+      "impact": "Net loss widened to $183.2M ($1.55/share) from $90.8M ($0.81/share) YoY, missing consensus of roughly -$1.00/share; R&D expense +85.4% YoY to $166.8M; cash/investments $960M, said to support operations through at least Dec 31, 2027; confirmed SUNRISE oral Phase 3 initiation and positive Part 1 topline results from VK2735 maintenance dosing study; VANQUISH Phase 3 (subcutaneous) data still expected in 2027.",
+      "source": "https://www.rttnews.com/3704901/viking-therapeutics-reports-wider-q3-loss-as-vk2735-phase-3-programs-advance.aspx"
+    },
+    {
+      "date": "2026-10-28",
+      "type": "earnings",
       "headline": "Viking Therapeutics reported Q3 2026 financial results: net loss $183.2M (-$1.55/share) vs -$0.81/share Q3 2025; cash/investments $960M as of 9/30/2026; zero revenue; VK2735 Phase 3 programs advancing",
       "impact": "wider loss than year-ago, driven by higher R&D/G&A spend; consensus estimates for the loss varied by source (-$1.00 to -$1.06 vs actual -$1.55, i.e. a miss)",
       "source": "https://www.rttnews.com/3704901/viking-therapeutics-reports-wider-q3-loss-as-vk2735-phase-3-programs-advance.aspx"
@@ -243,6 +281,13 @@
       "type": "earnings_date",
       "headline": "Viking Therapeutics announced it will report Q3 2026 results after market close on Wednesday, October 28, 2026, with a conference call at 4:30pm ET",
       "source": "https://www.aaii.com/investingideas/article/545576-why-viking-therapeutics-inc8217s-vktx-stock-is-up-3361; corroborated by unusualwhales.com earnings calendar"
+    },
+    {
+      "date": "2026-10-14",
+      "type": "regulatory/trial",
+      "headline": "Viking Therapeutics announces initiation of Phase 3 SUNRISE program for oral VK2735 in obesity",
+      "impact": "Two studies (SUNRISE-1 obesity; SUNRISE-2 obesity/overweight with type 2 diabetes), each targeting ~560 adults, testing once-daily oral VK2735 at 27.5mg/35mg/55mg vs placebo over 68 weeks, following positive Phase 2 VENTURE-Oral results (up to 12.2% weight loss at 13 weeks).",
+      "source": "https://www.rttnews.com/3698983/viking-launches-phase-3-sunrise-program-for-oral-obesity-drug-vk2735.aspx"
     },
     {
       "date": "2026-10-14",
@@ -323,13 +368,35 @@
     }
   ],
   "conflicts": [
-    "Market cap ($4.0B-$5.06B) and shares outstanding (116.65M-127.52M) differ by snapshot date, likely reflecting dilution from the September 2026 offering",
-    "Price readings conflict: $28.03 close (Dec 21) vs $38.78 close (Dec 22) vs $32.88 premarket (Dec 21) - if both Dec 21 and Dec 22 closes are accurate, that implies an additional ~38% one-day rebound not corroborated by any catalyst found; flagged rather than asserted",
-    "No Dec 29, 2026 price or news was found despite a 'large move today' expectation - most recent confirmed large move is the Dec 21 AbbVie-related plunge"
+    "Price: MarketXLS close $28.13 (asOf 2026-12-23) vs journalarta.com reported close $28.03 after a 27.72% one-day drop (2026-12-21) vs several undated snapshots (Google Finance $29.23, Coinbase ~$28.25, Robinhood $30.53, Kraken $34.80) that could not be confirmed as current.",
+    "Market cap/shares outstanding: StockAnalysis reports 116.65M shares outstanding and ~$3.95B market cap (referencing a 2026-07-29 earnings date, likely stale) vs Motley Fool/Fidelity reporting 127.52M shares outstanding and $5.06B market cap (asOf 2026-12-14) -- an ~11M share discrepancy not reconciled from available sources, possibly tied to a Sept 2026 equity/convertible note financing mentioned by Quiver Quantitative without a confirmed date.",
+    "2026-12-21 one-day decline on AbbVie/Raynovent news reported inconsistently: IBTimes ~25% intraday (to $29.17 from $38.78 prior close) vs Proactive Investors 21% (to $30.63) vs Benzinga 20.89% (to $30.68) vs Trefis ~28% full-day vs journalarta.com 27.72% (to $28.03). Direction and rough magnitude (large single-day decline) are consistent; exact percentage is not.",
+    "Short interest: YCharts 23.69M shares short (asOf 2026-11-13) vs StockAnalysis 22.54M shares / 19.32% of shares outstanding (undated) vs Equibles 22.37M shares (asOf 2026-05-29) -- magnitudes are roughly consistent (~19-20% of shares outstanding) but figures are not identical."
   ],
   "pendingFilings": [],
-  "notes": "Could not confirm the specific Dec 29, 2026 move referenced in the research due list; most recent dated price is Dec 22 ($38.78). Recommend a live-terminal check for same-day confirmation.",
+  "notes": "Insider sales flagged in search results (CFO Greg Zante ~$1.9M in Jan 2026; CEO Brian Lian ~$7.7M, reported Jan/March 2026 with inconsistent dating) fall outside the ~6-month catalyst window (since July 2026) and were excluded from the catalysts list per instructions. No new Viking-originated partnership/licensing deal was found in 2026 search results (the Dec 2026 licensing news is AbbVie-Raynovent, a competitor deal, not a Viking transaction). CordenPharma manufacturing supply agreement referenced in search results was announced in 2025, outside the window.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -902,7 +969,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [

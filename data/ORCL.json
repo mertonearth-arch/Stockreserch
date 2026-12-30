@@ -8,59 +8,55 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.128Z",
+  "lastResearched": "2026-12-30T21:26:25.536Z",
   "fundamentals": {
     "marketCap": {
-      "value": 368900000000,
-      "asOf": "2026-12-23",
-      "source": "Trefis (price $117.52)"
+      "value": 325820000000,
+      "asOf": "2026-12-24",
+      "source": "Wedbush quote page"
     },
     "float": {
       "value": null,
-      "note": "not disclosed separately from shares outstanding"
+      "note": "Not found in search results."
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "conflicting figures found (2.88B Aug snapshot vs 3.02B Sep/Oct snapshot, both stale pre-Dec)"
+      "value": 2880471000,
+      "asOf": "2026-06-12",
+      "source": "Oracle FY2026 10-K cover page"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "Not found in search results."
     },
     "cash": {
       "value": null,
-      "note": "not found in sources reviewed this pass"
+      "note": "Not found in search results."
     },
     "debt": {
       "value": null,
-      "note": "not found in sources reviewed this pass"
+      "note": "Not found in search results."
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "sources disagree sharply (trailing reported 15.6 to ~25.6 depending on snapshot date/definition; forward ~16-17.6 from stale Aug-Oct snapshots). Company guided FY2027 non-GAAP EPS 'above $8.10', which at $120.04 implies a forward P/E ceiling near 14.8x (derived, not a consensus figure)",
-      "asOf": "2026-12-24"
+      "note": "Not directly reported by any source found; FY2026 GAAP EPS was $5.83 and non-GAAP $7.631, but a confirmed TTM P/E figure was not located.",
+      "asOf": "2026-12-30"
     },
     "eps": [
       {
-        "period": "Q2 FY2026 (qtr ended Nov 2025)",
-        "value": 2.1,
-        "basis": "GAAP"
+        "period": "FY2025",
+        "value": 4.34,
+        "basis": "GAAP diluted"
       },
       {
-        "period": "Q2 FY2026 (qtr ended Nov 2025)",
-        "value": 2.26,
-        "basis": "non-GAAP"
+        "period": "FY2026",
+        "value": 5.83,
+        "basis": "GAAP diluted"
       },
       {
-        "period": "Q2 FY2027 (qtr ended Nov 2026)",
+        "period": "Q2 FY2027",
         "value": 1.58,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q2 FY2027 (qtr ended Nov 2026)",
-        "value": 2.04,
-        "basis": "non-GAAP"
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
@@ -72,20 +68,22 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q2 FY2027 (qtr ended Nov 2026)",
+      "period": "Q2 FY2027",
       "pct": 38
     },
     "nextEarnings": {
-      "date": "2027-03",
+      "date": "2027-03-08",
       "confirmed": false,
-      "note": "Oracle guided Q3 FY2027 non-GAAP EPS $2.03-$2.11; exact report date not found, historically reported in March"
+      "note": "Third-party estimate (Bullstory) for Q3 FY2027; no official Oracle announcement found."
     }
   },
   "price": {
     "last": 120.04,
     "changePct": 1.88,
+    "rvol": null,
     "asOf": "2026-12-24",
-    "source": "Wedbush quote page (via WebSearch); not confirmed for 2026-12-29"
+    "source": "Wedbush quote page",
+    "note": "No Dec 29-30 close found. Stock hit a 2-year closing low of $94.80 on 2026-12-07, then rallied on Q2 FY2027 earnings (Dec 14) before the Dec 24 close shown here."
   },
   "catalysts": [
     {
@@ -101,6 +99,20 @@
       "headline": "Oracle introduced Oracle Cloud Universal Credits, a single-contract purchasing model letting customers buy OCI, AI Database, Fusion Cloud and industry app services globally with upfront pricing",
       "impact": "Commercial/go-to-market, not a financial catalyst",
       "source": "https://finviz.com/news/433480/oracle-introduces-oracle-cloud-universal-credits-to-help-customers-accelerate-ai-adoption"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "earnings",
+      "headline": "Q2 FY2027 results (quarter ended Nov 30, 2026): revenue $22.1B (+38% YoY, beat $21.32B est.); non-GAAP EPS $2.04 (beat $1.89 est.); GAAP EPS $1.58 (down 25% YoY, due to prior-year Ampere stake gain — ex-gain adj. EPS grew 33%); cloud infrastructure revenue +146% to $10.0B, total cloud revenue +80% to $14.3B; RPO $638B (+22% YoY, down from $664B last quarter)",
+      "impact": "Large beat; stock rallied roughly 23% over the following week",
+      "source": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Strong-Q2-Results-beating-revenue-guidance-by-nearly-1-billion"
+    },
+    {
+      "date": "2026-12-14",
+      "type": "guidance",
+      "headline": "FY2027 outlook reaffirmed at revenue above $90B and non-GAAP EPS above $8.10 (unchanged from September); Q3 FY2027 non-GAAP EPS guided $2.03-$2.11; management flagged ~$5B negative free cash flow expected in H2 FY2027 after a $24.4B FCF burn in Q2",
+      "impact": "Confirms continued heavy AI/cloud capex spend",
+      "source": "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat/"
     },
     {
       "date": "2026-12-14",
@@ -142,6 +154,13 @@
       "headline": "Next quarterly earnings report expected (date unconfirmed)",
       "impact": "Will be the next scheduled read on cloud/AI infrastructure demand and capex/debt trajectory following the stock's sharp 2026 decline",
       "source": "Aggregator search result (unconfirmed); verify via Oracle investor relations"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "price move",
+      "headline": "Oracle shares closed at $94.80, their lowest close in roughly two years, ahead of the Q2 earnings report",
+      "impact": "Marked a multi-year low prior to the earnings-driven rally",
+      "source": "https://tradingeconomics.com/orcl:us/news/607144"
     },
     {
       "date": "2026-12-07",
@@ -456,13 +475,33 @@
     }
   ],
   "conflicts": [
-    "Market cap: Trefis $368.9B @ $117.52 (2026-12-23) vs Macrotrends $379.8B (2026-12-21) vs stale Google/Yahoo Aug-Oct snapshots $414-422B",
-    "Shares outstanding: 2.88B (Aug snapshot) vs 3.02B (Sep/Oct snapshot)",
-    "Trailing P/E reported between 15.58 and ~25.6 depending on source/date"
+    "Pre-earnings ORCL quotes found in search were badly stale/conflicting (ranging $121-$155 across Mar-Aug 2026 snapshots); only the Dec 24 Wedbush quote and Dec 7 low are treated as reliable for this report.",
+    "Q3 FY2027 revenue guidance range: Benzinga cites $23.38-$24.07B vs Earnings Whispers $23.78-$24.07B."
   ],
   "pendingFilings": [],
-  "notes": "FY2025/FY2026 full fiscal-year EPS not confirmed via search this pass; only quarterly GAAP/non-GAAP figures captured. Reuses existing theme; fits (database/cloud infra + security).",
+  "notes": "Theme kept as 'Enterprise Software & Security' per instructions, but note Oracle's current stock narrative is dominated by OCI/AI cloud infrastructure growth (cloud infra revenue +146% YoY) rather than traditional enterprise software — closer in spirit to 'AI Cloud Infrastructure' theme, flagged for PM review.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -1080,14 +1119,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",

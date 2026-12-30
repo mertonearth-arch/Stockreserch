@@ -3,70 +3,72 @@
   "name": "Beneficient",
   "sector": "Financial Services / Alternative Asset Management",
   "theme": "Distressed / Restructuring",
-  "themeLabel": "distressed",
+  "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.087Z",
+  "lastResearched": "2026-12-30T21:26:25.513Z",
   "fundamentals": {
     "marketCap": {
       "value": 9650000,
       "asOf": "2026-12-18",
-      "source": "quote aggregator"
+      "source": "insidearbitrage.com"
     },
     "float": {
       "value": null,
-      "note": "not disclosed in sources found"
+      "note": "not found"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "not directly found; implied ~15.6M from mkt cap/price, not a sourced figure"
+      "value": 14518468,
+      "asOf": "2026-06-22",
+      "source": "company filing (14,488,560 Class A + 29,908 Class B)"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "not found in search results"
     },
     "cash": {
-      "value": 7500000,
-      "asOf": "2026-09-30",
-      "note": "up from $2.5M at prior fiscal year-end; one source (panabee/minichart)"
+      "value": null,
+      "note": "not found in search results"
     },
     "debt": {
-      "value": null,
-      "note": "not disclosed; ~$130M disputed ex-CEO-linked obligation and HCLP litigation overhang referenced in filings"
+      "value": 96800000,
+      "asOf": "2026-03-31",
+      "source": "FY2026 (year ended 3/31/26) results / 10-K coverage"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "complex multi-class, fund-accounting structure with net losses; no standard P/E located"
     },
     "eps": [
       {
-        "period": "Q1 FY2027",
-        "value": null,
-        "basis": "GAAP",
-        "note": "net loss $6.8M, per-share not disclosed in sources found"
-      },
-      {
-        "period": "Q2 FY2027 (qtr ended 2026-09-30)",
+        "period": "Q2 FY2027",
         "value": -1.49,
-        "basis": "GAAP",
-        "note": "loss attributable to common Class A shareholders of $22.1M"
+        "basis": "GAAP, per Class A share (quarter ended 2026-09-30)",
+        "note": "net loss attributable to common shareholders was $22.1M for the quarter"
       }
     ],
     "revenue": [
       {
-        "period": "Q2 FY2027",
-        "value": -25300000,
+        "period": "FY2025 (ended 2025-03-31)",
+        "value": -7900000,
         "yoy": null,
-        "note": "GAAP revenue line was negative $25.3M, reflecting fair-value remeasurements typical of this trust-finance structure, not a conventional sales figure"
+        "note": "GAAP revenue reported as a loss under Beneficient's fair-value/fund accounting"
+      },
+      {
+        "period": "FY2026 (ended 2026-03-31)",
+        "value": -39100000,
+        "yoy": null,
+        "note": "GAAP revenue reported as a loss"
       }
     ],
     "growth": {
-      "metric": "revenue YoY",
+      "metric": "GAAP revenue (loss)",
+      "period": "FY2026",
       "pct": null,
-      "note": "revenue line is a fair-value remeasurement, not comparable YoY; company is not a conventional operating/sales business"
+      "note": "Beneficient's GAAP 'revenue' line is itself a loss figure due to fair-value fund accounting, so a conventional YoY growth percentage is not meaningful. Operating loss widened from $24.2M (FY2025) to $166.5M (FY2026), driven largely by a $62.8M litigation-contingency accrual."
     },
     "nextEarnings": {
       "date": "2027-02-16",
@@ -76,8 +78,9 @@
   "price": {
     "last": 0.62,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-18",
-    "source": "Benzinga-style quote aggregator (via WebSearch), implies mkt cap ~$9.65M"
+    "source": "insidearbitrage.com (close 4:00 PM EST 12/18/26; after-market $0.64)"
   },
   "catalysts": [
     {
@@ -118,6 +121,27 @@
       "source": "https://www.minichart.com.sg/?p=4295028736"
     },
     {
+      "date": "2026-11-19",
+      "type": "litigation",
+      "headline": "Beneficient files verified complaint against HCLP seeking to invalidate/cancel disputed debt (associated with former CEO) and recover ~$211M already paid",
+      "impact": "Potential balance-sheet repair if successful; outcome not yet determined",
+      "source": "morningstar.com (GlobeNewswire release)"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "litigation",
+      "headline": "Delaware Court of Chancery grants Beneficient's motion to intervene in HCLP-related litigation",
+      "impact": "Procedural step enabling the above complaint; does not resolve the underlying dispute",
+      "source": "minichart.com.sg (secondary summary)"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "earnings",
+      "headline": "Beneficient reports Q2 FY2027 results: net loss attributable to common shareholders of $22.1M (-$1.49/Class A share); operating expenses down ~6.9% QoQ to $14.1M; operating loss $17.3M vs operating income $7.4M in prior quarter",
+      "impact": "Continued losses; cost-cutting progress",
+      "source": "morningstar.com (GlobeNewswire release)"
+    },
+    {
       "date": "2026-11-16",
       "type": "earnings",
       "headline": "Beneficient reports Q2 fiscal 2027 results: net loss $22.1M ($1.49/share), operating loss $17.3M, opex down 6.9%",
@@ -156,6 +180,13 @@
       "type": "regulatory/listing",
       "headline": "Nasdaq notified Beneficient that the market value of its listed securities has been below the $35 million minimum required for continued listing for 30 consecutive business days",
       "source": "massive.com"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "listing/compliance",
+      "headline": "Nasdaq notifies Beneficient that market value of listed securities was below the $35M minimum for 30 consecutive business days; deadline to regain compliance is 2027-05-04",
+      "impact": "Delisting risk",
+      "source": "SEC 8-K filing"
     },
     {
       "date": "2026-11-05",
@@ -276,6 +307,13 @@
     {
       "date": "2026-07-13",
       "type": "contract",
+      "headline": "Beneficient closes $7.44M GP primary capital transaction with Quartus AI Fund II LP (commitment could scale to $26.25M if fund reaches its $150M target)",
+      "impact": "Incremental AI-fund collateral/fee business",
+      "source": "globenewswire.com"
+    },
+    {
+      "date": "2026-07-13",
+      "type": "contract",
       "headline": "Beneficient closes $7.44M GP primary capital transaction with Quartus AI Fund II LP (commitment can scale up to $26.25M if fund reaches $150M target)",
       "impact": "Second AI-focused fund deal with Quartus Capital Partners this year",
       "source": "https://www.globenewswire.com/news-release/2026/07/13/3326487/0/en/Beneficient-Closes-7-44-Million-GP-Primary-Capital-Transaction.html"
@@ -341,12 +379,33 @@
     }
   ],
   "conflicts": [
-    "Market cap: Yahoo $49.65M (2026-07-10) vs Robinhood $46.46M (2026-07-13) vs Motley Fool $17.26M (last close $0.92, 2026-11-24) vs quote aggregator $9.65M (price $0.62, 2026-12-18). Large divergence likely reflects a steep price decline through H2 2026 plus possible share-count/reverse-split effects; not averaged.",
-    "A 1-for-8 reverse stock split took effect December 2025 per some stale pages; current share count not independently confirmed."
+    "Market cap across 2026 ranged from ~$4.5M to ~$53.59M depending on source and date, reflecting extreme share-price volatility (e.g., close $0.4552 on 11/23, intraday high $1.10 the next session, close $0.4999 on 12/10, back to $0.62-0.64 by 12/18)",
+    "Company underwent a 1-for-80 reverse split (effective 2024-04-18) and a 1-for-8 reverse split (effective 2025-12-15); some aggregator pages still show pre-split prices, which are not comparable to current figures"
   ],
   "pendingFilings": [],
-  "notes": "Highly illiquid micro-cap trust-finance vehicle with ongoing litigation (ex-CEO Heppner/HCLP matters) and going-concern-type overhangs. Fundamentals data very sparse/stale across sources; treat all figures as low-confidence.",
+  "notes": "Former CEO's sentencing in a related criminal matter is scheduled for 2027-01-11, which may bear on the $130M disputed-debt claims referenced above. stockanalysis.com, cnbc.com and google.com were not directly fetchable.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -875,7 +934,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
@@ -884,7 +943,6 @@
       "eps updated",
       "revenue updated",
       "growth updated",
-      "nextEarnings updated",
       "marketCap updated",
       "float updated",
       "sharesOutstanding updated",

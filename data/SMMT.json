@@ -8,81 +8,78 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.139Z",
+  "lastResearched": "2026-12-30T21:26:25.543Z",
   "fundamentals": {
     "marketCap": {
-      "value": 20426000000,
-      "asOf": "~2026-12 (date format ambiguous)",
-      "note": "figure not firmly pinned to a date, see conflicts"
+      "value": 19160000000,
+      "asOf": "2026-12-11",
+      "source": "Computed: $23.96 x 799.76M shares outstanding (StockAnalysis, Dec 2026) — see conflicts for a sharply conflicting alternate figure"
     },
     "float": {
-      "value": null,
-      "note": "not disclosed"
+      "value": 154300000,
+      "asOf": "~2026-12",
+      "source": "StockAnalysis"
     },
     "sharesOutstanding": {
-      "value": 793000000,
-      "asOf": "2026-06-30",
-      "note": "Q1 2026 10-Q cover (2026-04-24) showed 776.16M; AstraZeneca preferred shares convertible into an additional ~108.96M common shares pending conditions, not yet counted"
+      "value": 799760000,
+      "asOf": "~2026-12",
+      "source": "StockAnalysis/Google Finance"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 26.67,
+      "asOf": "~2026-12-16",
+      "note": "Reported by StockAnalysis as '26.67% of shares outstanding' (42.26M shares short) but 42.26M/799.76M is actually ~5.3%; 42.26M/154.3M float is ~27.4%, so this figure more likely represents % of float, mislabeled by the source"
     },
     "cash": {
       "value": 629800000,
       "asOf": "2026-09-30",
-      "note": "cash + short-term investments; down from $690.7M at 2026-06-30; excludes the $2.0B AstraZeneca investment, which closed 2026-10-05"
+      "source": "Q3 2026 earnings release (cash, equivalents & short-term investments)"
     },
     "debt": {
       "value": null,
-      "note": "not found; typically minimal for a clinical-stage biotech"
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings / pre-revenue biotech"
+      "note": "negative earnings (clinical-stage, pre-revenue biopharma)"
     },
     "eps": [
       {
-        "period": "Q3 2025",
+        "period": "FY2024",
         "value": -0.31,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -1.44,
         "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": -0.26,
         "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.2,
-        "basis": "non-GAAP"
       }
     ],
-    "revenue": [
-      {
-        "period": "Q3 2026",
-        "value": 0,
-        "yoy": null,
-        "note": "pre-revenue; ivonescimab not yet approved in Summit's licensed territories"
-      }
-    ],
+    "revenue": [],
     "growth": {
-      "metric": "revenue YoY",
-      "pct": null,
-      "note": "pre-revenue - cash position and clinical/regulatory catalysts are the operative metrics"
+      "metric": "cash & short-term investments QoQ change",
+      "period": "Q3 2026",
+      "pct": -8.8,
+      "note": "Pre-revenue clinical-stage biotech (ivonescimab not yet approved in Summit's licensed territories incl. US/Europe); cash fell from $690.7M (Q2 2026) to $629.8M (Q3 2026) on continued R&D spend, ahead of AstraZeneca's $2.0B investment closing Oct 5, 2026"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-02-23",
       "confirmed": false,
-      "note": "Company skipped a regular Q3 earnings call in favor of a post-FDA-decision webcast; next scheduled earnings date not confirmed"
+      "note": "Estimated by analogy to FY2025 results call held Feb 23, 2026; not yet confirmed for FY2026"
     }
   },
   "price": {
     "last": 23.96,
-    "changePct": null,
+    "changePct": -3.27,
+    "rvol": null,
     "asOf": "2026-12-11",
-    "source": "Yahoo Finance (per search synthesis); see conflicts for other cited prices"
+    "source": "Yahoo Finance / FinancialContent delayed quote via web search; exact Dec 29-30, 2026 close not found"
   },
   "catalysts": [
     {
@@ -213,6 +210,13 @@
     {
       "date": "2026-11-04",
       "type": "earnings",
+      "headline": "Q3 2026 results: GAAP net loss $208.4M (-$0.26/share) vs -$0.28 consensus; cash $629.8M at quarter-end (down from $690.7M)",
+      "impact": "Beat loss-per-share estimate; cash still well ahead of near-term burn, before AstraZeneca investment closed",
+      "source": "https://www.rttnews.com/3583550/summit-therapeutics-posts-wider-loss-in-q3.aspx"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
       "headline": "Q3 2026 results: GAAP net loss $0.26/share (vs. -$0.28 consensus) on $0 revenue; cash & short-term investments $629.8M",
       "impact": "narrower-than-expected loss",
       "source": "https://www.rttnews.com/3583550/summit-therapeutics-posts-wider-loss-in-q3.aspx"
@@ -236,6 +240,13 @@
       "headline": "Q3 2026 results: GAAP net loss $208.4M (-$0.26/share), non-GAAP net loss $160.7M (-$0.20/share); cash and investments of $629.8M as of Sept 30, 2026; disclosed receipt of $2.0 billion from AstraZeneca tied to an equity investment, and expanded clinical collaborations with AstraZeneca and Daiichi Sankyo",
       "impact": null,
       "source": "https://quartr.com/events/summit-therapeutics-inc-smmt-q3-2026_FkQBrph5"
+    },
+    {
+      "date": "2026-10-05",
+      "type": "financing/offering",
+      "headline": "AstraZeneca's $2.0 billion investment in Summit closed",
+      "impact": "Major capital infusion supporting continued ivonescimab development",
+      "source": null
     },
     {
       "date": "2026-10-05",
@@ -317,6 +328,13 @@
     {
       "date": "2026-09-15",
       "type": "clinical data",
+      "headline": "Updated HARMONi-2 overall survival data presented at WCLC 2026: median OS 30.8 months (ivonescimab) vs 22.6 months (pembrolizumab), HR 0.73",
+      "impact": "Positive survival data supporting ivonescimab's competitive profile vs. Merck's Keytruda",
+      "source": "https://secure.businesswire.com/news/home/20260915307340/en/Updated-HARMONi-Data-Presented-at-WCLC-2026-Demonstrate-Consistent-Overall-Survival-Results-with-Ivonescimab-Plus-Chemotherapy-in-Western-and-Asian-Patients"
+    },
+    {
+      "date": "2026-09-15",
+      "type": "clinical data",
       "headline": "Updated HARMONi Phase III overall survival data (median OS 16.8 months for ivonescimab + chemo) presented at WCLC 2026, consistent across Western and Asian patients",
       "impact": "n/a",
       "source": "https://secure.businesswire.com/news/home/20260915307340/en/Updated-HARMONi-Data-Presented-at-WCLC-2026-Demonstrate-Consistent-Overall-Survival-Results-with-Ivonescimab-Plus-Chemotherapy-in-Western-and-Asian-Patients"
@@ -326,6 +344,13 @@
       "type": "clinical data",
       "headline": "Updated HARMONi data at WCLC 2026: ivonescimab plus chemo showed median OS of 16.8 months vs 14.0 months for placebo plus chemo, consistent across Western and Asian patients",
       "source": "https://secure.businesswire.com/news/home/20260915307340/en/Updated-HARMONi-Data-Presented-at-WCLC-2026-Demonstrate-Consistent-Overall-Survival-Results-with-Ivonescimab-Plus-Chemotherapy-in-Western-and-Asian-Patients"
+    },
+    {
+      "date": "2026-09-13",
+      "type": "clinical data",
+      "headline": "Akeso's HARMONi-2 China study: ivonescimab monotherapy shows statistically significant, clinically meaningful benefit vs pembrolizumab monotherapy in PD-L1-positive advanced NSCLC",
+      "impact": "Supports Summit's licensed ivonescimab program outside China",
+      "source": "https://secure.businesswire.com/news/home/20260913549808/en/Ivonescimab-Monotherapy-Demonstrates-a-Statistically-Significant-Clinically-Meaningful-Benefit-Compared-to-Pembrolizumab-Monotherapy-in-PD-L1-Positive-Advanced-NSCLC-in-Akesos-HARMONi-2-Study-Conducted-in-China"
     },
     {
       "date": "2026-09-13",
@@ -361,13 +386,35 @@
     }
   ],
   "conflicts": [
-    "Market cap: $20.43B (date ambiguous) vs $19.50-19.83B (undated)",
-    "Price: $23.96 (Dec 11) vs $26.64 (date format ambiguous) vs $25.14 (undated) - all show a large rebound from the Nov 18 post-CRL low of ~$10.50, but exact current level unconfirmed",
-    "Shares outstanding: 776.16M (Q1 2026 10-Q cover) vs ~793-800M (more recent but undated) vs 775.46M (Aug 2026)"
+    "Shares outstanding: StockAnalysis/Google Finance ~799.76M (Dec 2026) vs an alternate Dec 11, 2026 quote page implying only ~97.38M shares (derived from a $2.33B market cap at $23.96) — roughly 8x discrepancy, likely a data/methodology error on one side",
+    "Closing price highly inconsistent across sources/dates: $23.96 (Dec 11, 2026) vs $16.80 (Google Finance, undated) vs $15.92 (Motley Fool, undated) vs $13.73-13.95 / $16.02 (Hargreaves Lansdown, two snapshots) vs an unconfirmed-year $18.10 'Dec 24' figure — exact Dec 29-30, 2026 close not established",
+    "A separate HARMONi-3 Phase 3 readout reportedly sent shares up >80% in one day per RTTNews, and a separate RTTNews headline says the FDA rejected an ivonescimab BLA for EGFR-mutated NSCLC — neither event could be dated from available sources, so both are omitted from catalysts per instructions"
   ],
   "pendingFilings": [],
-  "notes": "FDA rejected lead asset ivonescimab for EGFR-mutated NSCLC on 2026-11-15 (Complete Response Letter), but the stock had substantially recovered by December per later (less precisely dated) snapshots - plausibly tied to the AstraZeneca deal closing; this recovery narrative is not independently confirmed.",
+  "notes": "Pre-revenue clinical-stage oncology biotech (ivonescimab, licensed from Akeso); no product revenue. FY2025 GAAP loss was dominated by $732.4M of stock-based compensation tied to performance option modifications, not core cash operating costs.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -868,12 +915,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
       "4 new catalyst(s)",
       "pe updated",
+      "eps updated",
       "revenue updated",
       "growth updated",
       "nextEarnings updated",

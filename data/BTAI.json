@@ -1,63 +1,66 @@
 {
   "ticker": "BTAI",
-  "name": "BX Liquidation, Inc. (formerly BioXcel Therapeutics, Inc.)",
+  "name": "BX Liquidation, Inc. (f/k/a BioXcel Therapeutics, Inc.)",
   "sector": "Health Care / Pharmaceuticals (in liquidation)",
   "theme": "Distressed / Restructuring — equity cancelled in Chapter 11, not an ongoing operating company for equity-holder purposes",
-  "themeLabel": "distressed",
+  "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.091Z",
+  "lastResearched": "2026-12-30T21:26:25.517Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "equity cancelled effective 2026-12-17 per Chapter 11 Plan; no longer a meaningful figure"
+      "note": "not applicable — equity cancelled"
     },
     "float": {
       "value": null,
-      "note": "n/a post-cancellation"
+      "note": "not applicable"
     },
     "sharesOutstanding": {
-      "value": 31300000,
-      "asOf": "pre-cancellation",
-      "note": "BX Liquidation cancelled 31.3 million shares per 8-K"
+      "value": 31305499,
+      "asOf": "2026-12-11",
+      "source": "FINRA/SEC filing summaries",
+      "note": "this was the share count immediately before cancellation; all were cancelled on 2026-12-17"
     },
     "shortInterest": {
       "value": null,
-      "note": "not meaningful post-cancellation"
+      "note": "not applicable"
     },
     "cash": {
       "value": null,
-      "note": "not disclosed; liquidation trust assets to be distributed per plan"
+      "note": "not researched — not meaningful for cancelled equity"
     },
     "debt": {
       "value": null,
-      "note": "not disclosed; resolved through Chapter 11 plan"
+      "note": "not researched — not meaningful for cancelled equity"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "n/a - company liquidating, equity cancelled"
+      "note": "not applicable — equity cancelled, no ongoing operating company for equity-holder purposes"
     },
     "eps": [],
     "revenue": [],
     "growth": {
       "metric": null,
       "pct": null,
-      "note": "pre-liquidation; not a going operating concern for equity holders"
+      "note": "not applicable — company liquidated; any recovery flows through a liquidation trust per the Chapter 11 plan waterfall, not to former common shareholders directly"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "company liquidating; no further earnings expected"
+      "note": "the company intends to deregister its common stock under the Exchange Act and suspend reporting obligations; no further earnings reports to common equity holders are expected"
     }
   },
   "price": {
-    "last": 0.0042,
-    "changePct": -7.44,
-    "asOf": "2026-12-17",
-    "source": "Zonebourse (last trade before cancellation); note OTC ticker BTAIQ"
+    "last": null,
+    "changePct": null,
+    "rvol": null,
+    "asOf": "2026-12-21",
+    "source": "FINRA UPC #97-26 / Nasdaq Form 25-NSE",
+    "note": "No tradeable price exists: common stock was delisted from Nasdaq effective 2026-12-21 and all outstanding shares (31,305,499) were cancelled, extinguished and discharged on the Chapter 11 plan's effective date (2026-12-17), with an estimated 0% recovery for equity holders. The successor OTC ticker BTAIQ stopped being quoted once the cancellation took effect."
   },
   "catalysts": [
     {
@@ -66,6 +69,20 @@
       "headline": "BX Liquidation cancels 31.3 million shares, estimates 0% equity recovery",
       "impact": "confirms equity holders recover nothing",
       "source": "https://www.panabee.com/news/bx-liquidation-cancels-31-3-million-shares-estimates-0-equity-recovery"
+    },
+    {
+      "date": "2026-12-21",
+      "type": "delisting",
+      "headline": "Nasdaq removes BioXcel Therapeutics common stock from listing (Form 25-NSE), effective at the opening of trading",
+      "impact": "Formal end of Nasdaq listing",
+      "source": "sec.gov (Form 25-NSE filing)"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "regulatory notice",
+      "headline": "FINRA issues Uniform Practice Advisory (UPC #97-26) regarding BX Liquidation, Inc. (BTAIQ), consistent with the wind-down",
+      "impact": "Administrative confirmation of wind-down status",
+      "source": "finra.org (UPC-97-2026-BTAIQ.pdf)"
     },
     {
       "date": "2026-12-18",
@@ -80,6 +97,13 @@
       "headline": "Ticker changed/delisted to OTC as BTAIQ following plan effectiveness",
       "impact": "Reflects transition from Nasdaq-listed equity to post-liquidation OTC designation",
       "source": "https://www.tipranks.com/stocks/btaiq/stock-analysis"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "bankruptcy/restructuring",
+      "headline": "BioXcel's Chapter 11 plan becomes effective; all existing common equity interests (31,305,499 shares) cancelled, extinguished and discharged with an estimated 0% recovery for equity holders; company renamed BX Liquidation, Inc.",
+      "impact": "Common equity wiped out",
+      "source": "FINRA notice / panabee.com summary"
     },
     {
       "date": "2026-12-17",
@@ -248,6 +272,13 @@
     {
       "date": "2026-09-08",
       "type": "listing",
+      "headline": "Trading in BioXcel common stock suspended on Nasdaq; shares begin quoting on OTC Pink under symbol BTAIQ",
+      "impact": "Loss of Nasdaq listing ahead of plan confirmation",
+      "source": "Yahoo Finance quote-page disclosure (via search snippet)"
+    },
+    {
+      "date": "2026-09-08",
+      "type": "listing",
       "headline": "Nasdaq suspended trading of BTAI; shares moved to OTC under symbol BTAIQ",
       "impact": "delisting from Nasdaq ahead of bankruptcy resolution",
       "source": null
@@ -277,6 +308,13 @@
       "headline": "Filed voluntary Chapter 11 bankruptcy petitions (case 26-11360, D. Del.) for the company and two subsidiaries; agreed to sell substantially all assets to Teva as stalking-horse bidder under a Section 363 sale process",
       "impact": "not established",
       "source": "https://www.streetinsider.com/entities/Mark+Zuckerberg/btai"
+    },
+    {
+      "date": "2026-08-27",
+      "type": "bankruptcy filing",
+      "headline": "BioXcel Therapeutics files for Chapter 11 bankruptcy in Delaware, agreeing to sell its drug assets to Teva for $57.5M cash plus up to $67.5M in milestone payments",
+      "impact": "Start of the wind-down process",
+      "source": "bloombergtax.com / hartfordbusiness.com"
     },
     {
       "date": "2026-08-27",
@@ -347,11 +385,31 @@
     }
   ],
   "conflicts": [
-    "Several quote aggregators (Schwab, Benzinga, Fidelity) may still carry stale BTAIQ quotes after the 2026-12-17 cancellation date; these should not be treated as live prices."
+    "Nasdaq's own Form 25-NSE filing states the delisting effective date as 2026-12-21, while a Yahoo Finance quote-page note instead describes the Nasdaq-to-OTC-Pink move as happening on 2026-09-08 and calls that the 'suspension' date; both events appear to be real but describe different steps in the process (initial suspension/OTC move in September vs formal Nasdaq delisting in December)"
   ],
   "pendingFilings": [],
-  "notes": "IMPORTANT: Per the Chapter 11 Plan effective 2026-12-17, all BTAI/BTAIQ equity interests were cancelled, extinguished and discharged; the company (renamed BX Liquidation, Inc.) is winding down and equity holders are estimated to receive ~0% recovery. This ticker should likely be removed from the watchlist or flagged as a dead/cancelled equity rather than tracked as a normal distressed name going forward.",
+  "notes": "BTAI (and successor OTC ticker BTAIQ) is no longer an operating public equity: the Chapter 11 plan cancelled all common stock on 2026-12-17 with an estimated 0% recovery for former shareholders, and Nasdaq formally delisted the (already-cancelled) stock effective 2026-12-21. No fundamentals, price, or forward-looking earnings data apply to former equity holders going forward; any recovery would come only through a liquidation trust per the confirmed plan.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -924,11 +982,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "5 new catalyst(s)",
       "pe updated",
       "growth updated",
       "nextEarnings updated",

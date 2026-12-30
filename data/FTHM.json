@@ -8,58 +8,87 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.108Z",
+  "lastResearched": "2026-12-30T21:26:25.527Z",
   "fundamentals": {
     "marketCap": {
-      "value": 21560000,
-      "asOf": "2026-09-06",
-      "source": "Benzinga (pre-delisting; now stale given subsequent price collapse)"
+      "value": 2090000,
+      "asOf": "2026-12-01",
+      "source": "massive.com",
+      "note": "pre-delisting snapshot; market cap is almost certainly lower now that shares trade off-exchange near $0.01"
     },
     "float": {
-      "value": null,
-      "note": "not disclosed"
+      "value": 20610000,
+      "asOf": "unknown",
+      "note": "Fox Business figure; Benzinga shows 24.186M — see conflicts"
     },
     "sharesOutstanding": {
-      "value": 33790000,
-      "asOf": "2026-06-30",
-      "source": "YCharts"
+      "value": 34210000,
+      "asOf": "unknown",
+      "source": "Fox Business / Benzinga (consistent at ~34.2M); Google Finance and YCharts show slightly lower counts (~32.8M-33.8M)"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found; likely not meaningful now that stock trades OTC at pennies"
+      "value": 476820,
+      "asOf": "2026-11-13",
+      "note": "~1.0 days to cover per a 2026-12-01 snapshot; older reports put short interest at 1.5%-2.8% of float",
+      "source": "massive.com"
     },
     "cash": {
       "value": null,
-      "note": "not found this pass"
+      "note": "only stale 2024 figures found ($13.10M per stockanalysis.com vs $7.39M per Barchart for 12/2024); no 2026 balance-sheet figure found"
     },
     "debt": {
       "value": null,
-      "note": "8-K disclosed a payment default on secured convertible notes (Dec 4, 2026); no dollar amount found this pass"
+      "note": "stale 2024 figure of $22.46M found (stockanalysis.com); no 2026 figure found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings / distressed — not meaningful"
+      "note": "company has reported recurring losses; stock was delisted from Nasdaq in December 2026, making P/E not meaningful"
     },
-    "eps": [],
-    "revenue": [],
+    "eps": [
+      {
+        "period": "Q1 FY2026",
+        "value": null,
+        "note": "Q1 2026 revenue fell 7.2% YoY to $86.4M with adjusted EBITDA loss widening to $5.64M; a per-share EPS figure was not confirmed in sources found"
+      },
+      {
+        "period": "Q4 FY2025",
+        "value": -0.21,
+        "basis": "GAAP",
+        "note": "figure appears in multiple aggregator sites (vs a -$0.14 estimate) but looks auto-generated and is not confirmed against a primary filing"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "FY2025",
+        "value": null,
+        "yoy": 25,
+        "note": "company reported '25% Revenue Growth in 2025, driven by 15% Transaction Growth' without a specific dollar figure in sources found"
+      },
+      {
+        "period": "Q1 FY2026",
+        "value": 86400000,
+        "yoy": -7.2
+      }
+    ],
     "growth": {
-      "metric": "not established",
-      "period": null,
-      "pct": null,
-      "note": "distressed micro-cap; no current growth figure found"
+      "metric": "revenue YoY",
+      "period": "Q1 FY2026",
+      "pct": -7.2,
+      "note": "most recent concrete figure found; no Q2/Q3 2026 revenue was located, likely due to the company's distress/delisting disrupting normal disclosure"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "no date found; company in active restructuring"
+      "note": "Company was delisted from Nasdaq in December 2026 and is in the process of selling its mortgage origination business; no earnings calendar entry found"
     }
   },
   "price": {
     "last": 0.01,
     "changePct": null,
-    "asOf": "2026-12-15 (post-delisting, OTC)",
-    "source": "realestatenews.com via WebSearch"
+    "rvol": null,
+    "asOf": "2026-12-15",
+    "source": "realestatenews.com (via WebSearch), reporting shares trading off-exchange at ~$0.01 after Nasdaq suspended trading on 2026-12-07. A Massive.com snapshot dated 2026-12-01 showed $0.06 (mkt cap $2.09M); the same realestatenews.com article says shares had fallen to $0.10 'last month' (November)."
   },
   "catalysts": [
     {
@@ -85,6 +114,13 @@
     },
     {
       "date": "2026-12-09",
+      "type": "divestiture",
+      "headline": "Fathom agrees to sell all membership interests in E4:9 Holdings (its mortgage origination business, including Encompass Lending Group) to KRMVJGPM Holdings for $2.95 million in cash, with closing targeted for Dec 30, 2026, subject to approvals; a Fathom Realty subsidiary expected to enter a marketing services agreement with the buyer",
+      "impact": "asset sale amid wind-down/restructuring",
+      "source": "https://www.panabee.com/news/fathom-agrees-to-sell-mortgage-origination-business-for-2-95-million"
+    },
+    {
+      "date": "2026-12-09",
       "type": "asset sale",
       "headline": "Agreed to sell mortgage origination business to KRMVJGPM Holdings for $2.95M cash, targeting close on/before Dec 30, 2026",
       "impact": "divestiture to raise cash",
@@ -106,6 +142,13 @@
     },
     {
       "date": "2026-12-07",
+      "type": "delisting",
+      "headline": "Nasdaq suspended trading in FTHM shares at the open under its low-priced stock rule, after the stock's bid price closed at or below $0.10 for 10 consecutive sessions through Nov 27, 2026; shares have since traded off-exchange near $0.01",
+      "impact": "severely negative / delisting",
+      "source": "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
+    },
+    {
+      "date": "2026-12-07",
       "type": "halt",
       "headline": "Trading suspended following a post-close filing disclosing a debt payment default and a Nasdaq delisting determination",
       "impact": "Suspension preceding formal delisting",
@@ -113,10 +156,24 @@
     },
     {
       "date": "2026-12-04",
+      "type": "filing",
+      "headline": "Fathom disclosed in an 8-K that it was considering a reverse stock split and/or an equity sale to try to regain Nasdaq compliance, but noted no assurance either step would keep the stock listed",
+      "impact": "negative",
+      "source": "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
+    },
+    {
+      "date": "2026-12-04",
       "type": "default/regulatory",
       "headline": "8-K disclosed payment default on secured convertible notes, Nasdaq Staff Delisting Determination, and for-cause termination of a subsidiary president; reverse split 'contemplated' but not executed",
       "impact": "severe financial distress",
       "source": "WebSearch summary of 8-K coverage"
+    },
+    {
+      "date": "2026-11-17",
+      "type": "delisting warning",
+      "headline": "Nasdaq issued a delisting deficiency notice to Fathom (followed by a second notice later in November 2026)",
+      "impact": "negative",
+      "source": "https://www.realestatenews.com/2026/12/15/fathom-holdings-delisted-after-nasdaq-warnings"
     },
     {
       "date": "2026-11-17",
@@ -193,6 +250,13 @@
       "source": "https://www.sec.gov/Archives/edgar/data/1753162/000143774926032044/fthm20261005_8k.htm"
     },
     {
+      "date": "2026-09-25",
+      "type": "M&A",
+      "headline": "Fathom and Bed Bath & Beyond announced a 'Proposed Alternative Transaction' to replace their June 16, 2026 merger agreement, shifting to an asset-contribution structure (Neighborhood Intelligence named as counterparty) ascribing no less than $130 million in value to the contributed assets, subject to due diligence and a definitive agreement",
+      "impact": "deal restructuring; no confirmation a definitive agreement was signed",
+      "source": "https://www.housingwire.com/articles/fathom-neighborhood-asset-deal/"
+    },
+    {
       "date": "2026-09-24",
       "type": "M&A (superseded)",
       "headline": "Per the prior (unverified) snapshot on file, a restructured transaction was proposed around this date under which NXH would contribute its tZERO/Medici/GrainChain stakes for at least $130 million in newly issued Fathom shares, with NXH retaining control. This restructured plan was itself abandoned roughly eleven days after being floated, ahead of the full mutual termination on 2026-10-05.",
@@ -226,6 +290,13 @@
       "headline": "Q2 2026 results: revenue $114.6M (-6.0% YoY vs $121.4M); GAAP EPS -$0.19 (vs -$0.13 in Q2 2025); net loss $6.2M; transaction volumes down 13-15% YoY; agent count down ~30% due to strategic rationalization",
       "impact": "negative (wider loss, revenue decline)",
       "source": "https://www.tradingview.com/news/tradingview:41832e204df45:0-fathom-holdings-inc-q2-2026-revenue-114-6m-eps-0-19-10-q-summary/"
+    },
+    {
+      "date": "2026-07-06",
+      "type": "compliance",
+      "headline": "Nasdaq notified Fathom it had regained compliance with the minimum bid price rule after shares closed at or above $1 for 10 consecutive sessions (June 19-July 6, 2026)",
+      "impact": "positive but temporary",
+      "source": "https://www.sahmcapital.com/news/content/fathom-holdings-regains-nasdaq-compliance-after-shares-close-above-1-for-10-days-2026-07-09"
     },
     {
       "date": "2026-06-16",
@@ -271,12 +342,40 @@
     }
   ],
   "conflicts": [
-    "Price near delisting conflicting: fell to $0.10 'last month' per Real Estate News, MarketChameleon showed $0.05 (Dec 10), Motley Fool showed last close $0.04 (Dec 7), Real Estate News said now trading OTC at $0.01 — all low-single-cent figures, recorded as-is without averaging",
-    "A reverse split (reportedly 1-for-20) was claimed by one low-confidence source (ad-hoc-news.de) with internally inconsistent dating (April 2025 vs 2026); NOT corroborated elsewhere — treat as unconfirmed, not fact"
+    "Price: Massive.com 2026-12-01 $0.06 (mkt cap $2.09M) vs realestatenews.com (2026-12-15 article) describing shares at $0.10 'last month' and $0.01 'now' after trading off-exchange — directionally consistent but not reconcilable to a single figure",
+    "A separate original BBBY merger agreement (signed 2026-06-16, implied equity value ~$53.38M, exchange ratio 0.2236 BBBY shares per FTHM share) was reported terminated around October 2026 per background context in the Sept 25 HousingWire piece, but no exact termination date/primary source was found, so it is omitted from the dated catalyst list above",
+    "Shares outstanding: Fox Business/Benzinga ~34.2M vs Google Finance ~32.78M vs YCharts 33.79M (as of 2026-06-30)"
   ],
-  "pendingFilings": [],
-  "notes": "Theme 'Distressed / Restructuring' remains correct and is now more apt than ever: Nasdaq delisting (effective ~Dec 15, 2026), note payment default, and active divestiture of the mortgage business. Fundamentals largely not meaningful/available for a company in this state.",
+  "pendingFilings": [
+    "8-K 2026-12-09 (mortgage business sale agreement)",
+    "8-K 2026-12-04 (reverse split/equity sale consideration)",
+    "8-K 2026-12-07 (Nasdaq trading suspension/delisting)"
+  ],
+  "notes": "Fathom Holdings is now squarely a 'Distressed / Restructuring' story: a failed/restructured merger with Bed Bath & Beyond, Nasdaq delisting in December 2026, consideration of a reverse split, and a December 2026 agreement to sell its mortgage origination business for $2.95M. This is a major escalation versus any prior characterization of the name and should be treated as high-confidence given multiple corroborating sources (Nasdaq notices, 8-K filings, trade press).",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "6 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -776,11 +875,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "6 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",
@@ -792,6 +891,7 @@
       "shortInterest updated",
       "cash updated",
       "debt updated",
+      "new filing(s)",
       "conflicts updated"
     ],
     "tradingDay": true

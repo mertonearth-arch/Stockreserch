@@ -3,25 +3,26 @@
   "name": "Teradyne, Inc.",
   "sector": "Technology",
   "theme": "AI Semiconductors",
-  "themeLabel": "established",
+  "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.080Z",
+  "lastResearched": "2026-12-30T21:26:25.544Z",
   "fundamentals": {
     "marketCap": {
-      "value": 38330000000,
-      "asOf": "2026-12-18",
-      "note": "derived: $245.48 price x 156.13M shares outstanding (2026-11-09 share count); see conflicts for other reported figures"
+      "value": 35870000000,
+      "asOf": "2026-12-22",
+      "note": "Computed: $223.92 x 160.20M shares outstanding"
     },
     "float": {
       "value": null,
-      "note": "not disclosed in sources checked"
+      "note": "not found"
     },
     "sharesOutstanding": {
-      "value": 156130000,
-      "asOf": "2026-11-09"
+      "value": 160200000,
+      "asOf": "~2026-12-11",
+      "source": "Delayed-quote aggregator"
     },
     "shortInterest": {
       "value": null,
@@ -29,56 +30,73 @@
     },
     "cash": {
       "value": null,
-      "note": "not found this pass"
+      "note": "not found in sources reviewed"
     },
     "debt": {
       "value": null,
-      "note": "not found this pass"
+      "note": "not found in sources reviewed"
     },
     "pe": {
-      "trailing": 24.42,
-      "forward": 25.9,
-      "note": "Trailing from Nov 9, 2026 snapshot (diluted EPS $4.22 trailing); forward derived from $245.48 price / $9.49 current-FY consensus EPS. Multiple conflicting trailing P/E reads exist (52x, 88x, 90x) from other dates/bases",
-      "asOf": "2026-11-09"
+      "trailing": 65.32,
+      "forward": 34.01,
+      "note": "Yahoo Finance snapshot (undated); that snapshot's accompanying market cap ($28.13B) does not match the Dec 2026 price/share-count basis used above, so this P/E pair may reflect an earlier price level — treat as approximate",
+      "asOf": "unknown (snapshot inconsistent with Dec 2026 price)"
     },
     "eps": [
       {
-        "period": "Q4 2025",
-        "value": 1.8,
-        "basis": "non-GAAP (beat $1.36 est.)"
+        "period": "FY2024",
+        "value": 3.32,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": 3.47,
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
-        "value": 2.29,
-        "basis": "non-GAAP",
-        "note": "conflicting GAAP diluted EPS of $2.17 also reported for the same quarter"
+        "value": 2.17,
+        "basis": "GAAP"
       }
     ],
     "revenue": [
       {
+        "period": "Q3 2025",
+        "value": null,
+        "yoy": null
+      },
+      {
         "period": "Q3 2026",
-        "value": 1306000000,
-        "yoy": 69.8
+        "value": 1310000000,
+        "yoy": 70
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 69.8
+      "pct": 70
     },
     "nextEarnings": {
-      "date": "2027-01-27",
+      "date": null,
       "confirmed": false,
-      "note": "estimated from prior-year reporting pattern; not confirmed"
+      "note": "No confirmed date found; FY2025 results were reported Feb 2, 2026, suggesting the Q4/FY2026 report likely falls in early February 2027"
     }
   },
   "price": {
-    "last": 245.48,
-    "changePct": -3.81,
-    "asOf": "2026-12-18",
-    "source": "Nasdaq quote snapshot via web search aggregation"
+    "last": 223.92,
+    "changePct": -8.3,
+    "rvol": null,
+    "asOf": "2026-12-22",
+    "source": "Trefis / FourWeekMBA via web search; no Dec 29-30, 2026 close found"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "sector selloff",
+      "headline": "TER fell ~8.3% (Trefis/FourWeekMBA) to $223.92 (TradingKey reported -8.70% for the same session) amid a broad semiconductor-equipment sector selloff tied to chip-export policy concerns, with no company-specific news or SEC filing identified",
+      "impact": "Sharp, sector-wide (not company-specific) decline; median semiconductor-materials-and-equipment peer fell ~7.1% same day",
+      "source": "https://www.trefis.com/stock/ter/articles/638048/why-did-teradyne-stock-fall/2026-12-23"
+    },
     {
       "date": "2026-12-22",
       "type": "sector selloff",
@@ -132,6 +150,13 @@
       "type": "dividend",
       "headline": "Declared a quarterly cash dividend of $0.13/share, payable 2026-12-16 to shareholders of record 2026-11-23",
       "source": "https://www.marketbeat.com/instant-alerts/price-teradyne-nasdaq-ter-shares-climb-127-still-a-buy-2026-11-09/"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue ~$1.31B (+70% YoY, above high end of guidance); GAAP diluted EPS $2.17, non-GAAP EPS $2.29 (vs ~$2.04-2.06 consensus); Q4 2026 guidance: revenue $1.25B-$1.35B, non-GAAP EPS $1.95-$2.25",
+      "impact": "Beat on revenue and EPS, but stock fell post-report on elevated inventory levels despite the beat",
+      "source": "https://investingnews.com/teradyne-reports-third-quarter-2026-results/"
     },
     {
       "date": "2026-10-27",
@@ -213,13 +238,36 @@
     }
   ],
   "conflicts": [
-    "Market cap reads vary widely by date: $21.55B (stale, Jan 2025), $59.37B and $62.62B (~Sept 2026), ~$33B-$38B (Nov-Dec 2026). A 52-week range as wide as $151.66-$487.91 suggests the stock pulled back sharply from a mid-2026 high into December",
-    "Trailing P/E conflicts: 24.42 (Nov 9) vs 52.16 (undated) vs 87.65-90.68 (stale 2025 reads)",
-    "Q3 2026 EPS reported as both $2.29 non-GAAP and $2.17 GAAP diluted by different trackers"
+    "Dec 22, 2026 decline reported as -8.3% (Trefis/FourWeekMBA) vs -8.70% (TradingKey) for the same session",
+    "Trailing/forward P/E (65.32x/34.01x, Yahoo) is paired with a market cap ($28.13B) inconsistent with the Dec 2026 price level (~$224 x 160.2M shares ≈ $35.9B), suggesting the P/E snapshot is stale",
+    "52-week range reported inconsistently: $182.16-$487.91 (Dec 2026 snapshot) vs $109.56-$487.91 (Aug 2026 snapshot)",
+    "Analyst price targets varied enormously by date: ~$450 average (Aug 2026) vs a Google Finance $550 Susquehanna target (Sep 2026) vs a stale Dec 2025 average of $161.85 — reflects the stock's extreme 2026 volatility rather than a true conflict in current data"
   ],
   "pendingFilings": [],
-  "notes": "Cash and debt not established in this pass. Price action and valuation figures show unusually wide dispersion across sources/dates; treat Nov-Dec 2026 snapshots as most reliable.",
+  "notes": "Extremely volatile 2026: ran from roughly $110 to an all-time high near $488 (June 2026) on AI-driven semiconductor test demand, then fell sharply in December amid a sector-wide chip-equipment selloff tied to export-policy concerns.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "move -8.3%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -729,11 +777,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",
@@ -742,9 +790,9 @@
       "marketCap updated",
       "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
       "debt updated",
+      "move -8.3%",
       "conflicts updated"
     ],
     "tradingDay": true

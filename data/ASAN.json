@@ -8,41 +8,55 @@
   "addedOn": "2026-12-02",
   "addedReason": "up ~14.3% on upbeat Q3 results and raised guidance",
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.086Z",
+  "lastResearched": "2026-12-30T21:26:25.513Z",
   "fundamentals": {
     "marketCap": {
       "value": 1720000000,
-      "asOf": "2026-12-24"
+      "asOf": "2026-12-24",
+      "source": "Seeking Alpha"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "precise outstanding-share count not found; only a diluted weighted-average of ~244M used for Q4 FY27 EPS guidance was found, which is not the same metric"
+      "value": 230500000,
+      "asOf": "2026-12",
+      "source": "stockanalysis.com (via search snippet)"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 14,
+      "asOf": "2026-12",
+      "source": "stockanalysis.com (~32.7M shares short, ~14% of shares outstanding, ~34% of float, days-to-cover ~4.7)",
+      "note": "Fintel reported a higher ~35.7M shares / ~38.7% of float on a different denominator"
     },
     "pe": {
       "trailing": null,
-      "forward": 19.6,
-      "note": "Trailing: negative earnings (GAAP). Forward derived from non-GAAP FY27 EPS guidance midpoint $0.38 against the $7.43 price.",
+      "forward": 19.4,
+      "note": "trailing GAAP P/E is not meaningful (negative earnings); Yahoo Finance showed a conflicting, likely stale, forward P/E of 36.63",
       "asOf": "2026-12-24"
     },
     "eps": [
       {
-        "period": "Q3 FY2027 (qtr ended 2026-10-31)",
-        "value": 0.09,
-        "basis": "non-GAAP",
-        "note": "vs $0.07 YoY, beat $0.08 estimate"
+        "period": "FY2025",
+        "value": -1.11,
+        "basis": "GAAP diluted (fiscal year ended 2025-01-31)"
+      },
+      {
+        "period": "FY2026",
+        "value": -0.8,
+        "basis": "GAAP diluted (fiscal year ended 2026-01-31)",
+        "note": "non-GAAP diluted EPS was +$0.27 for FY2026 vs -$0.13 non-GAAP in FY2025"
       },
       {
         "period": "Q3 FY2027",
         "value": -0.14,
-        "basis": "GAAP",
-        "note": "vs -$0.29 YoY"
+        "basis": "GAAP diluted (quarter ended 2026-10-31)",
+        "note": "non-GAAP EPS was +$0.09 for the same quarter, beating the ~$0.08 consensus estimate"
       }
     ],
     "revenue": [
+      {
+        "period": "FY2026",
+        "value": 790800000,
+        "yoy": 9
+      },
       {
         "period": "Q3 FY2027",
         "value": 219300000,
@@ -55,30 +69,39 @@
       "pct": 9
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03",
       "confirmed": false,
-      "note": "Q4 FY2027 results likely ~March 2027, unconfirmed"
+      "note": "pattern-based estimate; last year's Q4/FY results were announced in early Feb for a release on 2026-03-02"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "not found; sources give conflicting total-share counts instead (see conflicts)"
     },
     "cash": {
-      "value": null,
-      "note": "not found this pass"
+      "value": 425000000,
+      "asOf": "2026",
+      "note": "approximate; one Motley Fool snapshot instead showed ~$323M cash"
     },
     "debt": {
       "value": null,
-      "note": "not found this pass"
+      "note": "conflicting figures found: ~$210M-248M on one source vs ~$256M on another"
     }
   },
   "price": {
     "last": 7.43,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-24",
-    "source": "Seeking Alpha"
+    "source": "Seeking Alpha (1:00 PM 12/24/26 snapshot)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-23",
+      "type": "insider transaction",
+      "headline": "General Counsel & Corporate Secretary Katie Colendich files Form 4 disclosing sales of 21,227 Class A shares over Dec 21-22, 2026 at roughly $7.42-$7.67/share (partly sell-to-cover tax on vested RSUs, partly under a 10b5-1 plan)",
+      "impact": "Routine insider sale disclosure",
+      "source": "kalkine.com (Form 4 summary)"
+    },
     {
       "date": "2026-12-21",
       "type": "insider activity",
@@ -92,6 +115,13 @@
       "headline": "CFO Aziz Megji sold 46,363 shares of Class A common stock (~$344,000 at ~$7.4231/share) under the company's sell-to-cover policy to satisfy tax withholding on vesting RSUs; Form 4 filed 2026-12-23; post-sale direct holdings 680,358 shares. Routine, non-discretionary sale.",
       "impact": "Shares were trading around $7.39-$7.42 that week, continuing the decline from the 2026-12-11 macro-driven selloff already on file",
       "source": "https://www.stocktitan.net/sec-filings/ASAN/form-4-asana-inc-insider-trading-activity-edd26c3f8921.html"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "buyback",
+      "headline": "Asana board authorizes an additional $100M for its share-repurchase program, raising available authorization to ~$153M",
+      "impact": "Capital-return signal",
+      "source": "panabee.com"
     },
     {
       "date": "2026-12-11",
@@ -129,6 +159,13 @@
     {
       "date": "2026-12-01",
       "type": "earnings",
+      "headline": "Asana reports Q3 FY2027 results: revenue $219.3M (+9% YoY, beat ~$218.15M consensus), non-GAAP EPS $0.09 (beat $0.08 est.), GAAP diluted loss $(0.14); raised FY2027 revenue guidance to $862-864M and non-GAAP EPS guidance midpoint to $0.38; guided Q4 revenue $221-223M",
+      "impact": "Beat and raise, though Q4 revenue growth guided to decelerate to ~8%",
+      "source": "morningstar.com (Business Wire release) / stockstory.org"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
       "headline": "Q3 FY2027 results (qtr ended 2026-10-31): revenue $219.3M (+9% YoY, above guidance high end); non-GAAP EPS $0.09 (beat $0.08 est.); GAAP net loss $33.2M, diluted EPS -$0.14 (vs -$0.29 YoY); non-GAAP operating margin up ~230bps YoY; raised FY27 revenue guidance to $862M-$864M; guided Q4 FY27 non-GAAP EPS $0.09-$0.10",
       "impact": "Beat-and-raise quarter driven by AI product adoption and upmarket momentum, though headline growth is decelerating",
       "source": "https://www.morningstar.com/news/business-wire/20261130559057/asana-announces-third-quarter-fiscal-2027-results"
@@ -162,11 +199,33 @@
     }
   ],
   "conflicts": [
-    "Q3 FY2027 revenue reported as $219.3M 'in line with expectations' by one source vs ~$201M 'below estimates' by another - not reconciled",
-    "Market cap reads vary by date: ~$2.56B (Nov 9) vs $1.72B (Dec 24), consistent with the stock's sharp December decline from ~$10.59 to ~$7.43"
+    "Market cap: Seeking Alpha $1.72B (2026-12-24) vs Value Research Online $2.045B (2026-12-02) vs Yahoo Finance $3.30B (undated/likely stale)",
+    "Shares outstanding: stockanalysis.com ~230.5M (all classes) vs TipRanks ~161M (likely Class A only)",
+    "Short interest base: stockanalysis.com (~14% of shares outstanding) vs Fintel (~38.7% of float) — different denominators, not directly comparable"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -357,17 +416,16 @@
       "from": "daily"
     }
   ],
-  "notes": "52-week range $5.38-$14.05 (Dec 24). No Dec 29 price confirmed.",
+  "notes": "stockanalysis.com, cnbc.com and google.com were not directly fetchable; figures drawn from WebSearch snippets of those and other secondary sites.",
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",
-      "growth updated",
       "nextEarnings updated",
       "marketCap updated",
       "float updated",

@@ -3,67 +3,75 @@
   "name": "Eledon Pharmaceuticals, Inc.",
   "sector": "Healthcare - Biotechnology",
   "theme": "Biotech Catalyst",
-  "themeLabel": "hot sector",
+  "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "fell ~19-22% after-hours Dec 17 into Dec 18 trading on a proposed public offering, which priced today",
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.070Z",
+  "lastResearched": "2026-12-30T21:26:25.504Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "not found; shares outstanding not confirmed"
+      "note": "Not reliably established given conflicting share-count data (see conflicts); a Yahoo Finance snapshot showed $229.16M as of 2026-09-09"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "Conflicting readings found: 74.19M (Chartmill, Jan 2026), 52.75M (FXEmpire, undated), 28.10M (StockAnalysis, 2024, likely stale) — none confirmed as current"
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "not found in search"
+      "note": "Conflicting readings found: 22.5M, 55M, 59.88M, and 75.03M across sources — not reconcilable from available data"
     },
-    "shortInterest": {
-      "value": null,
-      "note": "not found"
-    },
+    "shortInterest": null,
     "cash": {
       "value": 69700000,
       "asOf": "2026-09-30",
-      "note": "plus a subsequent ~$110M gross underwritten offering priced 2026-12-18"
+      "note": "Cash, cash equivalents and short-term investments; down from $133.3M at 2025-12-31; company states this funds operations into Q2 2027"
     },
-    "debt": {
-      "value": null,
-      "note": "not disclosed"
-    },
+    "debt": null,
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings / pre-revenue clinical-stage biotech"
+      "note": "Negative earnings",
+      "asOf": "2026-12-30"
     },
     "eps": [
       {
-        "period": "Q2 2026",
-        "value": -0.27,
+        "period": "FY2024",
+        "value": -0.66,
         "basis": "GAAP basic"
+      },
+      {
+        "period": "FY2025",
+        "value": -0.52,
+        "basis": "GAAP basic"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.03,
+        "basis": "GAAP; net loss $3.9M, narrowed from -$0.21/share ($17.5M) in Q3 2025, aided by a $17.0M non-cash warrant fair-value gain",
+        "note": "A separate source (Earnings Whispers) reports 'earnings of $0.18 vs. $0.20 consensus' for this quarter; basis for that figure could not be confirmed — see conflicts"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue",
-      "period": null,
-      "pct": null,
-      "note": "pre-revenue clinical-stage biotech"
+      "metric": "cash balance YoY (decline)",
+      "period": "Q3 2026 vs FY2025 year-end",
+      "pct": -47.7,
+      "note": "Pre-revenue biotech; cash fell from $133.3M (2025-12-31) to $69.7M (2026-09-30)"
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false
+      "date": "2027-03-18",
+      "confirmed": false,
+      "note": "Estimated date per Motley Fool quote page"
     }
   },
   "price": {
-    "last": 1.21,
-    "changePct": -14.18,
-    "asOf": "2026-12-21",
-    "source": "WebSearch aggregation (RTT News / quote aggregators)"
+    "last": 1.78,
+    "changePct": null,
+    "rvol": null,
+    "asOf": "2026-11-20",
+    "source": "Motley Fool (most recent dated quote located; about six weeks stale relative to 2026-12-30)"
   },
   "catalysts": [
     {
@@ -97,6 +105,13 @@
     {
       "date": "2026-11-12",
       "type": "earnings",
+      "headline": "Eledon reported Q3 2026 results: cash of $69.7M; kidney-transplant extension data showed mean eGFR ~13 mL/min/1.73m2 higher than tacrolimus at month 24 (71 vs. 58), statistically significant at months 18/21/24; zero biopsy-proven acute rejection events in the tegoprubart arm after 6 months vs. seven in the tacrolimus arm; Phase 3 LEGACY trial (~600 patients) remains on track to initiate in Q4 2026",
+      "impact": "Positive efficacy/safety data supporting registrational Phase 3 program, though further financing is likely required",
+      "source": "https://biospace.com/press-releases/eledon-pharmaceuticals-reports-third-quarter-2026-financial-results-and-recent-business-highlights"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
       "headline": "Q3 2026 results: cash and short-term investments $69.7M with runway into Q2 2027; global Phase 3 LEGACY trial of tegoprubart in kidney transplantation on track to initiate Q4 2026; FDA cleared IND for registrational islet-cell transplantation study; FDA granted Fast Track designation for kidney transplant rejection prevention",
       "impact": "pipeline progress; financing risk flagged",
       "source": "WebSearch summary of Q3 2026 release"
@@ -123,6 +138,20 @@
       "source": "https://www.financialcontent.com/article/gnwcq-2026-8-13-eledon-pharmaceuticals-reports-second-quarter-2026-financial-results-and-recent-business-highlights"
     },
     {
+      "date": "2026-07-21",
+      "type": "analyst coverage",
+      "headline": "Rodman & Renshaw initiated coverage of Eledon with a Buy rating and $12 price target",
+      "impact": "New analyst coverage",
+      "source": "https://finance.yahoo.com/quote/eldn/"
+    },
+    {
+      "date": "2026-03-19",
+      "type": "earnings",
+      "headline": "Eledon reported Q4 and full-year 2025 results: FY2025 net loss of $45.6M (-$0.52/share) vs. FY2024 net loss of $36.2M (-$0.66/share)",
+      "impact": "Annual results release",
+      "source": "https://ir.eledon.com/node/11081"
+    },
+    {
       "date": "2026-03-19",
       "type": "earnings",
       "headline": "FY2025 results: net loss widens to $45.6M ($0.52/sh) from $36.2M ($0.66/sh) in FY2024; cash $133.3M",
@@ -145,10 +174,34 @@
     }
   ],
   "conflicts": [
-    "Price swung from $1.98 (Dec 1) to $1.745 (Dec 14, +7.06%) to $1.21 (Dec 21, -14.18%) within December 2026, largely tied to the mid-December offering"
+    "Price: Motley Fool $1.78 (2026-11-20) vs. financialcontent $2.44 (2026-10-12) vs. Yahoo $2.42 (undated) vs. a $2.78 close referenced for '2026-09-10' vs. Seeking Alpha $3.13 referenced for '04/08/26' — dates and values do not form a consistent series.",
+    "Shares outstanding: 22,506,956 (financialcontent quote data) vs. ~55M (financialcontent FAQ, same page) vs. 59.88M/52.75M float (FXEmpire, undated) vs. 75.03M shares/74.19M float (Chartmill, Jan 2026) — a roughly 3x spread that could not be reconciled.",
+    "Market cap: Yahoo $229.16M (2026-09-09) is inconsistent with both the $1.78-$2.44 price range found and most of the share-count readings above.",
+    "Q3 2026 EPS: Quartr/press-release-based coverage reports a loss of $0.03/share; Earnings Whispers reports 'earnings of $0.18 vs. $0.20 consensus' for the same quarter — these could not be reconciled."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -242,13 +295,13 @@
       "from": "daily"
     }
   ],
-  "notes": "Next earnings date not found/estimated; likely Q4/FY2026 report in Feb-March 2027 based on typical cadence, but unconfirmed. Market cap and shares outstanding could not be established.",
+  "notes": "Lead program is tegoprubart (anti-CD40L antibody) for kidney-transplant rejection prevention and xenotransplantation, plus a NewcelX collaboration in type 1 diabetes. A $57.5M underwritten offering of common stock and pre-funded warrants closed in January 2026 (exact day not confirmed, so not listed as a dated catalyst).",
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "5 new catalyst(s)",
+      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
       "growth updated",
@@ -259,7 +312,6 @@
       "shortInterest updated",
       "cash updated",
       "debt updated",
-      "move -14.18%",
       "conflicts updated"
     ],
     "tradingDay": true

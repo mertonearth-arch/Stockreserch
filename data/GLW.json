@@ -8,69 +8,92 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.109Z",
+  "lastResearched": "2026-12-30T21:26:25.527Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "wide range across snapshots $126.5B-$161.7B depending on date/source; not reliable enough to pick one"
+      "value": 92260000000,
+      "asOf": "2026-12-24",
+      "source": "MarketScreener"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "not separately sourced from shares outstanding"
     },
     "sharesOutstanding": {
-      "value": 859010000,
-      "asOf": "undated snapshot",
-      "source": "StockAnalysis via WebSearch (figure, not the site directly — site itself unreachable)"
+      "value": 861000000,
+      "asOf": "2026-06-30",
+      "note": "stockanalysis.com snapshot (via WebSearch); 10-K cover reported 857,948,109 shares as of 2026-01-30",
+      "source": "stockanalysis.com / Corning 10-K"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "not found in available sources"
     },
     "cash": {
-      "value": 1530000000,
-      "note": "range $1.53B-$1.78B across sources",
-      "asOf": "undated"
+      "value": 2500000000,
+      "asOf": "2026-06-30",
+      "source": "stockanalysis.com snapshot (via WebSearch); no Q3 2026 (Sept 30) figure was found"
     },
     "debt": {
-      "value": 9380000000,
-      "note": "range $8.97B-$10.22B across sources depending on quarter",
-      "asOf": "undated"
+      "value": 9400000000,
+      "asOf": "2026-06-30",
+      "note": "total debt; roughly consistent with $9.38B at YE2025",
+      "source": "stockanalysis.com snapshot (via WebSearch)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "EPS figures conflicting across periods (see eps array); no clean P/E computed"
+      "note": "no directly sourced trailing/forward P/E for December 2026 was found; earlier (Aug-Sep 2026) snapshots showed P/E in the 23x-28x range but are considered stale given the stock's large subsequent price decline"
     },
     "eps": [
       {
-        "period": "Q3 2026 (core/non-GAAP)",
+        "period": "FY2024",
+        "value": 0.58,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": 1.83,
+        "basis": "GAAP",
+        "note": "core (non-GAAP) EPS was $2.52 for FY2025, +29% YoY, vs $1.96 core EPS in FY2024"
+      },
+      {
+        "period": "Q3 2026",
         "value": 0.91,
-        "basis": "non-GAAP (core EPS), beat $0.88 est."
+        "basis": "non-GAAP (core)",
+        "note": "GAAP net income was $680M for the quarter; per-share GAAP figure not directly confirmed"
       }
     ],
     "revenue": [
       {
+        "period": "Q3 2025",
+        "value": 4113000000,
+        "yoy": null,
+        "note": "implied prior-year quarter from the +18% YoY figure; not directly sourced"
+      },
+      {
         "period": "Q3 2026",
-        "value": 5080000000,
-        "yoy": 19
+        "value": 4855000000,
+        "yoy": 18
       }
     ],
     "growth": {
-      "metric": "revenue YoY (Q3 core sales)",
+      "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 19
+      "pct": 18
     },
     "nextEarnings": {
-      "date": "2027-01-27",
-      "confirmed": false
+      "date": "2027-02-03",
+      "confirmed": false,
+      "note": "Investing.com estimate; not confirmed by the company"
     }
   },
   "price": {
-    "last": 101.88,
-    "changePct": null,
-    "asOf": "2026-12-11",
-    "source": "WebSearch snapshot; a conflicting Nov 21 figure also found (see conflicts)"
+    "last": 107.11,
+    "changePct": -1.82,
+    "rvol": null,
+    "asOf": "2026-12-24",
+    "source": "MarketScreener (via WebSearch)"
   },
   "catalysts": [
     {
@@ -156,6 +179,13 @@
     {
       "date": "2026-10-27",
       "type": "earnings",
+      "headline": "Corning reports Q3 2026 results: core EPS $0.91 (beat ~$0.88 consensus); GAAP net sales $4,855M (+18% YoY); Optical Communications segment sales $2,379M (+44% YoY) on AI data-center demand; Glass Innovations sales $1,506M (-3% YoY); guides Q4 2026 core EPS to $0.96-$1.00 (vs ~$0.93 consensus) and core revenue to $5.20B-$5.30B; shares rose ~3.2% premarket",
+      "impact": "beat and raise, AI-driven",
+      "source": "https://stockstory.org/us/stocks/nyse/glw/news/earnings-call/glw-q3-deep-dive-optical-communications-and-ai-demand-drive-accelerating-growth"
+    },
+    {
+      "date": "2026-10-27",
+      "type": "earnings",
       "headline": "Q3 2026: core EPS $0.91 and revenue $5.08B beat estimates ($0.88/$5.03B); growth driven by optical connectivity demand for AI data centers; stock fell ~2.97% premarket despite beat",
       "impact": "beat, but sold off",
       "source": "https://finviz.com/news/408933/corning-reports-19-rise-in-q3-core-sales-to-508-billion-forecasts-higher-fourth-quarter-earnings"
@@ -229,6 +259,13 @@
       "source": null
     },
     {
+      "date": "2026-09-20",
+      "type": "product/trade show",
+      "headline": "Corning showcased new AI data-center cable/connectivity innovations (including multicore fiber and co-packaged optics) at the ECOC 2026 trade show (Sept 20-24, 2026)",
+      "impact": "positive, reinforces AI optical growth narrative",
+      "source": "https://www.corning.com/worldwide/en/about-us/news-events/news-releases/2026/09/corning-to-showcase-new-cable-and-connectivity-innovations-to-accelerate-and-streamline-ai-network-growth-at-ecoc-2026.html"
+    },
+    {
       "date": "2026-09-14",
       "type": "capital raise / offering",
       "headline": "Corning enters $2B at-the-market equity offering agreement with Goldman Sachs; no fixed price or share count disclosed",
@@ -258,13 +295,35 @@
     }
   ],
   "conflicts": [
-    "Price: $101.88 (Dec 11) vs $94.38 with prior close $105.97 (Nov 21) — not reconciled, both recorded",
-    "Market cap: ~$126.5B (April 2026) vs $157.59B and $161.70B (Motley Fool, undated pages) vs $131.62B (Yahoo 'current', undated)",
-    "EPS: trailing figures wildly different across snapshots ($1.83, $1.86, $0.59, $0.72) likely reflecting different periods/bases not labeled by source — none used for headline EPS given ambiguity"
+    "Price/market cap: MarketScreener 2026-12-24 $107.11 (mkt cap $92.26B) vs Massive.com 2026-12-07 $107.10 (mkt cap $97.28B) vs Simply Wall St (undated) mkt cap ~$87.8B",
+    "52-week range cited as $80.02-$271.78 — a very wide range reflecting a large AI-driven rally earlier in 2026 followed by a significant pullback; no evidence of a stock split was found, so this is treated as genuine price volatility, not a split artifact",
+    "Cash/debt/shares as of June 30, 2026 vs a separate March 31, 2026 Barchart snapshot (cash ~$1.76B, short-term debt ~$1.26B, long-term debt ~$7.72B, shares ~860.6M) — consistent with a rising cash trend but no Q3 2026 (Sept 30) balance sheet was found"
   ],
   "pendingFilings": [],
-  "notes": "AI data center optical-connectivity demand is the dominant growth narrative. 'Advanced Materials' theme reused as given and fits (glass/ceramics/optical fiber maker).",
+  "notes": "Corning's 2026 narrative is dominated by AI data-center optical-fiber demand (including a May 2026 NVIDIA partnership to expand US manufacturing, which falls outside the ~6-month catalyst window and is noted here only for context) set against a sizable pullback from 52-week highs near $272. Theme 'Advanced Materials' still fits well.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -746,7 +805,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [

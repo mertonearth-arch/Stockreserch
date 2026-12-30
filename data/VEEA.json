@@ -2,64 +2,97 @@
   "ticker": "VEEA",
   "name": "Veea Inc.",
   "sector": "Technology",
-  "theme": "Government IT & Defense Services",
+  "theme": "Enterprise Software & Security",
   "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.144Z",
+  "lastResearched": "2026-12-30T21:26:25.546Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "one source showed an implausible $11.93B figure given share count and price, excluded as unreliable"
+      "value": 147700000,
+      "asOf": "2026-12-16",
+      "note": "Computed: $2.93 x ~50.41M shares outstanding. A separate quote page from the same Dec 16, 2026 snapshot reported an implausible $11.9B market cap at this price, which appears to be a data error (see conflicts)"
     },
     "float": {
       "value": null,
       "note": "not found"
     },
     "sharesOutstanding": {
-      "value": 55120000,
-      "asOf": "unclear (~mid-2026)",
-      "note": "low confidence"
+      "value": 50410000,
+      "note": "StockAnalysis; Google Finance shows ~55.12M (minor conflict)"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 0.67,
+      "note": "StockAnalysis: 337,378 shares short (~0.67% of shares outstanding); Benzinga separately shows 130,630-144,490 shares short (~0.68% of public shares) — percentages roughly agree despite differing absolute share counts"
     },
     "cash": {
-      "value": null,
-      "note": "not found"
+      "value": 1600000,
+      "asOf": "2026-09-30",
+      "source": "Third-party summary of Q3 2026 10-Q (Panabee); not independently verified against the filing text"
     },
     "debt": {
-      "value": null,
-      "note": "not found"
+      "value": 17100000,
+      "asOf": "2026-09-30",
+      "source": "Third-party summary of Q3 2026 10-Q (Panabee); not independently verified against the filing text"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "profitability status not confirmed; likely early-stage/unprofitable"
+      "note": "negative earnings; 9-month 2026 net loss was $12.36M vs $1.74M a year earlier"
     },
-    "eps": [],
-    "revenue": [],
+    "eps": [
+      {
+        "period": "Q3 2025",
+        "value": null,
+        "note": "Company reported net income of $1,375,294 for Q3 2025 (an unusually positive quarter); per-share EPS not disclosed in sources reviewed"
+      },
+      {
+        "period": "Q3 2026",
+        "value": null,
+        "note": "Company reported a net loss of $3,659,587 for Q3 2026; per-share EPS not disclosed in sources reviewed (implies roughly -$0.07/share using ~50M shares outstanding, not an official reported figure)"
+      }
+    ],
+    "revenue": [
+      {
+        "period": "Q3 2025",
+        "value": 144926,
+        "yoy": null
+      },
+      {
+        "period": "Q3 2026",
+        "value": 72135,
+        "yoy": -50.2
+      }
+    ],
     "growth": {
       "metric": "revenue YoY",
-      "pct": null,
-      "note": "not retrieved; company discloses commercial deployment counts rather than revenue figures"
+      "period": "Q3 2026",
+      "pct": -50.2,
+      "note": "Legacy edge-computing business revenue is negligible/immaterial (in the low six figures); the company's near-term story is now dominated by the pending NovaGen Longevity reverse merger rather than organic edge-business growth"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "not found"
+      "note": "Q3 2026 10-Q was filed Nov 12, 2026; next scheduled filing (FY2026 10-K) not confirmed, typically due Q1 2027"
     }
   },
   "price": {
     "last": 2.93,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-16",
-    "source": "investing.com (decimal-corrected); very low confidence - see conflicts"
+    "source": "Investing.com quote (day range $2.93-$3.10) via web search; this same source's accompanying market cap figure appears erroneous (see conflicts), and no Dec 29-30, 2026 close was found"
   },
   "catalysts": [
+    {
+      "date": "2026-12-17",
+      "type": "contract/commercial update",
+      "headline": "Veea announced that 16 businesses in Mexico successfully completed proof-of-concept deployments of its SecureConnect product",
+      "impact": "Incremental commercialization progress for the legacy edge/cybersecurity business",
+      "source": "https://finviz.com/news/434820/veea-advances-commercialization-in-mexico-as-16-businesses-adopt-secureconnect-following-successful-proof-of-concept-deployments"
+    },
     {
       "date": "2026-12-17",
       "type": "commercial",
@@ -72,6 +105,13 @@
       "type": "contract",
       "headline": "Veea announced commercialization progress in Mexico: 16 businesses have adopted SecureConnect following successful proof-of-concept deployments",
       "source": "WebSearch summary of a reprint (direct fetch blocked in this sandbox); headline verified via search snippet, full article text not independently confirmed"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "strategic announcement",
+      "headline": "Veea and NovaGen Longevity outlined a planned digital health platform, 'NovaGen Health Networks'",
+      "impact": "Further detail on the strategic direction of the pending NovaGen combination",
+      "source": "https://finviz.com/news/434202/novagen-longevity-and-veea-unveil-vision-for-a-global-ai-powered-personalized-healthcare-network"
     },
     {
       "date": "2026-12-16",
@@ -106,6 +146,20 @@
       "headline": "Veea and NovaGen Longevity signed a definitive share exchange agreement under which NovaGen becomes a wholly-owned subsidiary of Veea (implied NovaGen value ~$1.08B including milestone shares, following a 2026-09-14 term sheet); NovaGen holders would receive preferred shares convertible into 70% (up to 95% with milestones) of Veea's fully-diluted common stock; Veea separately intends to spin off its non-healthcare cloud-managed edge infrastructure business; on the same date Veea amended its agreement with investor White Lion Capital, cancelling certain warrants and waiving rights that could have restricted a planned ATM equity offering with Roth Capital",
       "impact": null,
       "source": "https://www.morningstar.com/news/globe-newswire/9891407/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "M&A / reverse merger",
+      "headline": "Veea entered into a definitive Share Exchange Agreement with NovaGen Longevity (announced Dec 7, 2026); NovaGen valued at ~$1.08B based on Veea's Dec 4, 2026 closing price; NovaGen holders to receive Series B convertible preferred stock, with ownership reaching up to 95% of Veea if milestones are met (sources differ on the initial stake, citing figures from 70% to a smaller initial grant plus milestone shares); Veea intends to spin off its non-healthcare cloud-managed edge infrastructure business (via subsidiary Veea Systems Inc.) before closing; deal subject to Nasdaq and regulatory approval",
+      "impact": "Transformational pending reverse-merger pivot from edge computing toward regenerative-medicine/longevity healthcare",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001840317/000121390026127742/ea0314804-8k_veeainc.htm"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Q3 2026 10-Q filed: Q3 net loss $3.66M (vs net income $1.38M in Q3 2025); 9-month net loss $12.36M (vs $1.74M); Q3 revenue $72,135 (down ~50% YoY); total stockholders' equity swung to +$5.85M from a deficit of -$9.75M at year-end 2025",
+      "impact": "Narrow legacy revenue base and continuing losses ahead of the NovaGen transaction",
+      "source": "https://last10k.com/sec-filings/veea/0001213900-26-057059.htm"
     },
     {
       "date": "2026-11-12",
@@ -247,6 +301,13 @@
     },
     {
       "date": "2026-09-14",
+      "type": "M&A (preliminary)",
+      "headline": "Veea and NovaGen Longevity signed an initial, non-binding term sheet, the precursor to the Dec 4, 2026 definitive Share Exchange Agreement",
+      "impact": "First public signal of the pending healthcare pivot",
+      "source": null
+    },
+    {
+      "date": "2026-09-14",
       "type": "contract",
       "headline": "Veea and NovaGen Group B.V. sign non-binding term sheet for a proposed business combination; GeoNova Capital committed a binding $10 million cornerstone investment in NovaGen",
       "impact": "sets up the Dec 7 definitive agreement",
@@ -338,12 +399,35 @@
     }
   ],
   "conflicts": [
-    "Share price is badly inconsistent across sources/dates: ~$2.93 (Dec 16, decimal-corrected), $5.20 (undated), $0.51 (as of 2/27/2026), $1.70 (undated) - no single reliable current price could be established",
-    "Market cap figures are implausible/inconsistent (one source showed $11.93B, incompatible with a low-single-digit-dollar stock)"
+    "Theme reassignment: changed from the provided 'Government IT & Defense Services' to 'Enterprise Software & Security'. No U.S. government or defense contracts for Veea were found in searches; its disclosed business is commercial/enterprise edge computing hardware (VeeaHub) and AI-as-a-Service plus SecureConnect cybersecurity sold to businesses (retail, telecom, pharmacy, etc., largely via partners Totalplay/Telcel in Mexico)",
+    "Price/market cap: an Investing.com Dec 16, 2026 snapshot lists a price of ~$2.93-$3.10 alongside a market cap of ~$11.9B, which is inconsistent with ~50-55M shares outstanding (implied market cap would be roughly $150M) — treated as a likely data/scraping error",
+    "Shares outstanding: StockAnalysis ~50.41M vs Google Finance ~55.12M",
+    "Historical price snapshots found in searches ranged from $0.19 to $4.24 without reliable dates, and a Yahoo snapshot implied a ~$9.80M market cap around Sept 23, 2026 (consistent with a sub-$1 share price then) — consistent with a large rally into the NovaGen deal news by December, but the exact trajectory and current price could not be confirmed"
   ],
   "pendingFilings": [],
-  "notes": "Theme 'Government IT & Defense Services' is only loosely supported by evidence found this pass - no specific government/defense contract was located. Veea just announced (2026-12-07) a ~$1.08B acquisition of a pre-IND regenerative-medicine company plus a plan to spin off its edge-infrastructure business - a potentially major pivot that may warrant re-theming (e.g., toward biotech) once the transaction structure is clearer.",
+  "notes": "Company is in the middle of a transformational reverse merger: NovaGen Longevity (a regenerative-medicine/longevity-focused, pre-IND biotech) shareholders would gain majority-to-supermajority ownership of Veea via share exchange (agreement dated Dec 4, 2026, announced Dec 7, 2026, pending closing conditions including Nasdaq approval), while Veea plans to spin off its legacy edge-infrastructure business separately. This pending pivot may warrant reclassification toward a biotech-oriented theme if/when the deal closes; flagging for PM review rather than reclassifying preemptively given the deal has not closed.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -890,17 +974,17 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "5 new catalyst(s)",
       "pe updated",
+      "eps updated",
       "revenue updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
       "shortInterest updated",
       "cash updated",

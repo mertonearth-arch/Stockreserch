@@ -8,38 +8,47 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.116Z",
+  "lastResearched": "2026-12-30T21:26:25.530Z",
   "fundamentals": {
     "marketCap": {
-      "value": 21200000000,
-      "asOf": "2026-09-30 (approx.)",
-      "note": "approximate, from a Sept/Oct 2026 snapshot; likely stale"
+      "value": 20900000000,
+      "asOf": "2026-12-11",
+      "note": "derived from $221.88 price x 94,604,083 shares outstanding; Schwab separately showed $20.8B (2026-12-11) and a Yahoo (undated) snapshot showed $21.246B",
+      "source": "derived / Schwab"
     },
     "float": {
-      "value": null,
-      "note": "not found"
+      "value": 76137783,
+      "asOf": "2025-06-30",
+      "note": "non-affiliate shares per 10-K cover page methodology, not a true current free-float figure",
+      "source": "J.B. Hunt FY2025 10-K"
     },
     "sharesOutstanding": {
-      "value": 93920000,
-      "asOf": "2026-09-30 (approx.)"
+      "value": 94604083,
+      "asOf": "2026-02-17",
+      "source": "J.B. Hunt FY2025 10-K cover page"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 4.23,
+      "asOf": "2026-11-13",
+      "note": "% of float per Chartmill (3.2 days to cover); earlier 2026 readings were lower (2.2%-3.33%)",
+      "source": "Chartmill"
     },
     "cash": {
-      "value": null,
-      "note": "not found in available sources"
+      "value": 17000000,
+      "asOf": "2025-12-31",
+      "source": "J.B. Hunt FY2025 earnings release"
     },
     "debt": {
-      "value": null,
-      "note": "not found in available sources"
+      "value": 1470000000,
+      "asOf": "2025-12-31",
+      "note": "total debt outstanding per earnings release; StockAnalysis shows ~$1.72B total debt (likely includes lease liabilities)",
+      "source": "J.B. Hunt FY2025 earnings release"
     },
     "pe": {
       "trailing": 32.15,
-      "forward": null,
-      "note": "trailing figure from an Oct/Nov 2026 snapshot (EPS ttm $7.09); forward P/E not computed due to conflicting FY2026 EPS consensus ($7.21 vs $7.58)",
-      "asOf": "2026-Q4 (approx.)"
+      "forward": 23.37,
+      "asOf": "2026-12-09",
+      "source": "Yahoo Finance"
     },
     "eps": [
       {
@@ -55,33 +64,32 @@
       {
         "period": "Q3 2026",
         "value": 1.82,
-        "basis": "GAAP diluted (vs $1.76 Q3 2025)"
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
       {
-        "period": "FY2025",
-        "value": 12000000000,
-        "yoy": null
+        "period": "Q3 2026",
+        "value": 3680000000,
+        "yoy": 20
       }
     ],
     "growth": {
-      "metric": "operating income YoY",
+      "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -22,
-      "note": "Q3 2026 operating income decreased 22% YoY despite EPS growth; explicit revenue YoY not found for the quarter"
+      "pct": 20
     },
     "nextEarnings": {
       "date": "2027-01-15",
-      "confirmed": false,
-      "note": "matches the pattern of the prior-year Q4/FY2025 report (2026-01-15), but not independently confirmed as company-issued"
+      "confirmed": false
     }
   },
   "price": {
-    "last": 227.08,
-    "changePct": -2.56,
-    "asOf": "2026-12-10",
-    "source": "Nasdaq-sourced delayed intraday quote (via web search); most recent reasonably corroborated figure"
+    "last": 221.88,
+    "changePct": -0.7,
+    "rvol": null,
+    "asOf": "2026-12-11",
+    "source": "aggregator quote (financialcontent.com); no December 30 close located"
   },
   "catalysts": [
     {
@@ -236,6 +244,13 @@
     {
       "date": "2026-10-15",
       "type": "earnings",
+      "headline": "Q3 2026 results reported after market close: diluted EPS $1.82 (vs $1.76 YoY, beating ~$1.81 consensus); revenue $3.68B (+20% YoY, ahead of ~$3.56-3.59B consensus); operating income $247.1M (+2% YoY); Intermodal revenue +20% to $1.83B, Truckload revenue +37% to $261M, Dedicated revenue +11% to $960M",
+      "impact": "shares fell ~2.4% after hours on margin-pressure concerns despite the beat; stock down ~14% from mid-September earnings-warning levels through the report",
+      "source": "https://www.freightwaves.com/news/first-look-j-b-hunt-q3-earnings"
+    },
+    {
+      "date": "2026-10-15",
+      "type": "earnings",
       "headline": "Q3 2026 results: EPS $1.82 (beat $1.81 consensus, up 3.4% YoY); revenue ~$3.68B (+20% YoY, beat $3.59B consensus); intermodal loads +8%, intermodal revenue +20% to $1.83B; gross margin 14.3% vs 15.0% prior year",
       "impact": "mixed",
       "source": "https://talkbusiness.net/2026/10/j-b-hunt-third-quarter-earnings-rise-narrowly-revenue-up-20/"
@@ -325,12 +340,35 @@
     }
   ],
   "conflicts": [
-    "Market cap: ~$21.17-21.25B (consistent with ~94M shares) vs a separate ~$25.40B reading from a mid-October snapshot implying a different share count - the latter treated as unreliable",
-    "FY2026/2027 consensus EPS: $7.21 FY2026 / $8.85 FY2027 vs ~$7.58 FY2026 / ~$9.78 FY2027 across sources"
+    "Price: $221.88 (2026-12-11) vs $233.04 (2026-12-09) vs $231.57 (Schwab, 2026-11-27) — all close in time but not reconciled to a single date",
+    "Debt: $1.47B per company earnings release (total debt outstanding, 2025-12-31) vs ~$1.72B per StockAnalysis (likely includes operating lease liabilities)",
+    "Short interest: 4.23% of float (Nov 13, 2026) vs materially lower readings earlier in 2026 (2.2%-3.33%) — real increase or basis change not confirmed"
   ],
   "pendingFilings": [],
-  "notes": "Exact Q3 2026 earnings release date not confirmed in search results (inferred mid-October from typical reporting cadence). Cash and debt figures not located.",
+  "notes": "Pre-earnings guidance warning in mid-September 2026 pressured the stock ahead of the October beat, but no precise date for that warning was confirmed, so it is omitted from catalysts per the dated-catalyst rule. Theme 'Transportation & Logistics' confirmed.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -856,7 +894,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [

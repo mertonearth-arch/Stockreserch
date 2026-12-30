@@ -3,80 +3,96 @@
   "name": "Roblox Corporation",
   "sector": "Communication Services",
   "theme": "Consumer Internet & Gaming Platforms",
-  "themeLabel": "story stock",
+  "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.134Z",
+  "lastResearched": "2026-12-30T21:26:25.540Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "not found in sources reviewed this pass"
+      "note": "sources conflict heavily and don't reconcile with share-count/price math; see conflicts"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "not found"
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "not found in sources reviewed this pass"
+      "note": "conflicting figures found (656.2M, 671.6M, 714.4M) across different undated/partially-dated sources; could not establish a single reliable figure"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 13880000,
+      "asOf": "2026-08-14",
+      "source": "InsiderTrades.com alert (down 42.4% from 24.11M on 2026-07-30); ~4+ months stale"
     },
     "cash": {
-      "value": null,
-      "note": "not found in sources reviewed this pass"
+      "value": 6200000000,
+      "asOf": "2026-09-30",
+      "source": "Roblox Q3 2026 shareholder letter (cash, cash equivalents and investments, up $1.0B YoY)"
     },
     "debt": {
       "value": null,
-      "note": "not found in sources reviewed this pass"
+      "note": "not found in sources searched"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (GAAP net loss)"
+      "note": "negative GAAP earnings (net loss); company not yet GAAP profitable",
+      "asOf": "2026-12-24"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -0.37,
+        "period": "FY2024",
+        "value": -1.44,
+        "basis": "GAAP",
+        "note": "one source instead cites -1.55 for FY2024 (see conflicts)"
+      },
+      {
+        "period": "FY2025",
+        "value": -1.54,
         "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": -0.32,
-        "basis": "GAAP"
+        "basis": "GAAP",
+        "note": "one source reports -0.32 against $230M net loss, another -0.32-equivalent against a slightly different $227M net loss figure"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 1570000000,
+        "value": 1572000000,
         "yoy": 16
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 16,
-      "note": "bookings, a key operating metric, instead fell 12% YoY to $1.697B (above the company's own $1.58-1.65B guided range)"
+      "pct": 16
     },
     "nextEarnings": {
-      "date": "2027-02-03",
-      "confirmed": false,
-      "note": "neither a company-confirmed date"
+      "date": "2027-02-04",
+      "confirmed": false
     }
   },
   "price": {
     "last": 77.61,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-24",
-    "source": "Investing.com (via WebSearch)"
+    "source": "Yahoo Finance-derived snapshot via journalarta.com; daily % change not independently confirmed (one undated snapshot shows prior close identical to last, suggesting a flat/stale data pull)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-21",
+      "type": "regulatory/legal",
+      "headline": "FTC, joined by Utah and Pennsylvania, sued Roblox and CEO David Baszucki in federal court, alleging the company misled parents about child safety and failed to obtain verifiable parental consent for under-13 users",
+      "impact": "First-time federal involvement alongside states; company disputes claims as 'flawed'; seeks injunctive relief and penalties",
+      "source": "https://stockanalysis.com/news/ftc-sues-roblox-ceo-child-safety/"
+    },
     {
       "date": "2026-12-21",
       "type": "other",
@@ -175,6 +191,13 @@
       "source": "https://www.tikr.com/blog/roblox-soars-7-as-ai-game-builder-hits-the-us-creation-should-live-in-the-3d-world"
     },
     {
+      "date": "2026-11-23",
+      "type": "legal",
+      "headline": "Roblox faces another lawsuit alleging failures to protect minors from online predators",
+      "impact": "Adds to a growing list of state and private lawsuits over child-safety practices",
+      "source": "https://www.thestar.com.my/tech/tech-news/2026/11/23/roblox-faces-another-lawsuit-alleging-failures-to-protect-minors"
+    },
+    {
       "date": "2026-11-16",
       "type": "move",
       "headline": "Shares closed at $46.12, down roughly 7.6% from the 2026-11-13 close of $49.91; the specific catalyst for the move was not identified in the secondary source reviewed",
@@ -227,6 +250,13 @@
       "type": "guidance/price reaction",
       "headline": "Shares gapped down from $52.46 (Oct 28 close) to as low as $43.31 premarket (-17.4%) after Roblox guided Q4 2026 bookings to decline 10-15% YoY and gave cautious initial 2026-cycle commentary",
       "source": "https://www.marketbeat.com/instant-alerts/price-roblox-nyse-rblx-shares-gap-down-time-to-sell-2026-10-30/"
+    },
+    {
+      "date": "2026-10-29",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue +16% YoY to $1.572B; bookings -12% YoY to ~$1.697B; DAU 138M (-9% YoY); net loss $230M ($0.32/sh); repurchased 4.4M shares for ~$200M; Q4 bookings guidance $1.89-2.00B (down 10-15% YoY)",
+      "impact": "Revenue beat, bookings and engagement declined; stock fell in after-hours trading on the print",
+      "source": "https://gamesbeat.com/roblox-grows-revenues-in-q3-by-16-but-stock-falls-in-after-hours-trading/"
     },
     {
       "date": "2026-10-29",
@@ -312,11 +342,36 @@
     }
   ],
   "conflicts": [
-    "Price readings across December differ by date ($58.03 Dec1 -> $68.43/$68.44 Dec8 -> $76.90 mid-Dec -> $78.08 Dec21 -> $77.61 Dec24) - treated as a trend, no live Dec 29 close confirmed"
+    "Shares outstanding: Benzinga ~714.4M (Aug 2026) vs equibles 671.6M vs an older Benzinga snapshot of 656.2M.",
+    "Market cap: Value Research ~$33.17B (2026-12-10) vs Stock Alarm $40.11B (2026-12-05 at a lower $59.74 share price) — figures are internally inconsistent and not reconciled with share-count data.",
+    "FY2024 EPS: 10-K-derived table shows -$1.44 vs a Nasdaq article referencing a prior $1.55 loss per share reported for 2024.",
+    "Daily % change for RBLX price around Dec 21-26, 2026 is reported inconsistently across sources (+8.2%, +10.0%, +11.93%, +0.52% on different/unclear dates)."
   ],
   "pendingFilings": [],
-  "notes": "Theme reused as-is; fits well.",
+  "notes": "Major overhang is the Dec 21, 2026 FTC/state lawsuit over child safety, layered on prior state suits (13 states reported suing as of AP coverage).",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -841,11 +896,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",

@@ -3,69 +3,85 @@
   "name": "Fair Isaac Corporation",
   "sector": "Financial Services/Software",
   "theme": "Fintech & Consumer Credit",
-  "themeLabel": "established",
+  "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.106Z",
+  "lastResearched": "2026-12-30T21:26:25.525Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "no reliable current figure found; Yahoo snapshot string was garbled/undated, another showed EUR 31.76B undated"
+      "value": 13750000000,
+      "asOf": "2026-12-09",
+      "source": "Motley Fool"
     },
     "float": {
-      "value": null,
-      "note": "not disclosed"
+      "value": 23050000,
+      "asOf": "2026-04-28",
+      "source": "stockanalysis.com snapshot (cited via WebSearch)"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "10-Q shows ~24,096 thousand (24.1M) shares at 6/30/25 and 24,392 thousand (24.4M) at 9/30/24, declining via buybacks; exact most-recent count not confirmed"
+      "value": 23700000,
+      "asOf": "2026-04-28",
+      "source": "stockanalysis.com snapshot (cited via WebSearch)"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "not found in available sources"
     },
     "cash": {
       "value": null,
-      "note": "not found this pass"
+      "note": "not found in available sources"
     },
     "debt": {
-      "value": 5280000000,
-      "asOf": "2026-09-30",
-      "source": "WebSearch summary of FY2026 10-K/earnings coverage (up from $3.07B a year earlier, debt-funded buyback)"
+      "value": null,
+      "note": "not found in available sources"
     },
     "pe": {
-      "trailing": null,
-      "forward": null,
-      "note": "no reliable current P/E found given price uncertainty; average 12-month analyst target $1,515.82 cited predates the Sept/Dec 2026 stock decline"
+      "trailing": 17.71,
+      "forward": 16.1,
+      "asOf": "2026-12-09",
+      "note": "trailing P/E and TTM EPS of $36.31 per Motley Fool (2026-12-09); forward P/E of 16.1x for FY2027 per MarketScreener (2026-12-16)"
     },
     "eps": [
       {
-        "period": "FY2025 (ended 9/30/25)",
+        "period": "FY2024",
+        "value": 20.45,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
         "value": 26.54,
-        "basis": "unclear GAAP/non-GAAP, +27%/+30% YoY depending on measure"
+        "basis": "GAAP"
       },
       {
-        "period": "FY2026 Q4 (reported 11/4/26)",
+        "period": "Q4 FY2026",
         "value": 8.12,
-        "basis": "GAAP diluted"
-      },
-      {
-        "period": "FY2026 Q4 (reported 11/4/26)",
-        "value": 11.1,
-        "basis": "non-GAAP, +43.4% YoY per Zacks"
+        "basis": "GAAP",
+        "note": "non-GAAP EPS was $11.10 for the quarter; GAAP figure includes a $65M litigation accrual, $27M restructuring charge, and a $48M gain on sale of a minority investment"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "Q4 FY2025",
+        "value": null,
+        "yoy": null
+      },
+      {
+        "period": "Q4 FY2026",
+        "value": 657050000,
+        "yoy": 27.4
+      }
+    ],
     "growth": {
-      "metric": "net income YoY (FY2026)",
-      "period": "FY2026",
-      "pct": 28.1
+      "metric": "revenue YoY",
+      "period": "Q4 FY2026",
+      "pct": 27.4
     },
     "nextEarnings": {
-      "date": "2027-01-28 (est., based on prior-year Q1 webcast pattern)",
-      "confirmed": false
+      "date": "2027-02-03",
+      "confirmed": false,
+      "note": "Earnings Whispers estimates Feb 3, 2027; Chartmill estimates Jan 26, 2027. Company has not confirmed a date and withheld FY2027 guidance."
     },
     "guidanceFY2026": {
       "epsNonGAAP": 38.17,
@@ -76,8 +92,9 @@
   "price": {
     "last": 635.17,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-24",
-    "source": "Macroaxis technical page via WebSearch"
+    "source": "Macroaxis (via WebSearch). Stock is down roughly 63-64% YTD from its 2025 close of $1,690.62 per a 2026-12-22 247wallst.com article."
   },
   "catalysts": [
     {
@@ -86,6 +103,13 @@
       "headline": "247wallst: FICO shares closed at $614.04 (-3.02%), market cap ~$13.13B; stock described as having 'a worse year than it had in 2008' (down roughly two-thirds YTD vs S&P 500 +~4%)",
       "impact": "continued severe underperformance; no single company-specific trigger identified",
       "source": "https://247wallst.com/investing/2026/12/22/ouch-fico-stock-is-having-a-worse-year-than-it-had-in-2008/"
+    },
+    {
+      "date": "2026-12-16",
+      "type": "price move",
+      "headline": "FICO shares reported up ~5.45% intraday; reporting tied the move to a federal lender letter limiting VantageScore use to narrow cases and two additional lenders joining the FICO Preferred Program (single-source report, not independently confirmed)",
+      "impact": "positive",
+      "source": "WebSearch summary (no single confirmed primary source)"
     },
     {
       "date": "2026-12-16",
@@ -100,6 +124,13 @@
       "headline": "Fannie Mae issued Lender Letter LL-2026-11 updating credit-score/credit-reporting requirements for servicers, part of continued GSE/FHA expansion of VantageScore 4.0 as a FICO alternative",
       "impact": "negative — erodes FICO's mortgage-scoring exclusivity",
       "source": "https://singlefamily.fanniemae.com/media/document/pdf/lender-letter-ll-2026-11-updates-credit-reporting-requirements"
+    },
+    {
+      "date": "2026-12-04",
+      "type": "leadership/regulatory dispute",
+      "headline": "FHFA Director Bill Pulte publicly criticized FICO CEO Will Lansing over mortgage credit-score pricing, warning it could delay Fannie Mae/Freddie Mac adoption of FICO Score 10T; FICO said it would proceed with its January pricing transition regardless",
+      "impact": "negative overhang",
+      "source": "https://nationalmortgageprofessional.com/news/pulte-warns-fico-pricing-could-delay-10t-rollout"
     },
     {
       "date": "2026-12-01",
@@ -127,6 +158,13 @@
       "type": "product",
       "headline": "FICO announces new 'Preferred Program' for mortgage lenders; shares traded up on the news",
       "source": "https://stockstory.org/us/stocks/nyse/fico/news/why-up-down/fair-isaac-corporation-stock-trades-up-here-is-why"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "FICO reports Q4 FY2026 (qtr ended Sept 30, 2026): revenue $657.05M (+27.4% YoY, beat $652.35M consensus); non-GAAP EPS $11.10 (beat $10.89 consensus); GAAP EPS $8.12; FY2026 revenue $2.535B, non-GAAP EPS $42.99; management withheld FY2027 guidance citing uncertainty from the mortgage credit-scoring pricing/model transition",
+      "impact": "beat but no forward guidance",
+      "source": "https://zacks.com/stock/news/3024757/fico-q4-earnings-beat-on-scores-pricing-and-software-growth"
     },
     {
       "date": "2026-11-04",
@@ -202,6 +240,13 @@
       "headline": "FICO shares reported up roughly 16% over the week of Oct 12-19, 2026 to about $771, with 'no clear new catalyst' identified by the source; a partial rebound from the Sept 29, 2026 FHFA/VantageScore-driven crash (close $617.87)",
       "impact": "Partial recovery, but price target cuts across Wall Street in the same window per the source",
       "source": "https://www.tikr.com/blog/fico-stock-rose-16-last-week-with-no-news-the-streets-targets-fell-18"
+    },
+    {
+      "date": "2026-09-29",
+      "type": "regulatory/competitive",
+      "headline": "FICO stock plunged (reported ~27% single-day decline by some outlets) after further FHFA/Trump-administration actions to end FICO's mortgage-scoring position — Fannie Mae and Freddie Mac moved to a single pricing grid covering FICO and VantageScore, and Rocket Mortgage became the first major lender to name VantageScore its preferred model; stock described as down ~65% from its all-time high at that point",
+      "impact": "severely negative",
+      "source": "https://www.fool.com/investing/2026/09/29/why-fair-isaac-corporation-plunged-today/"
     },
     {
       "date": "2026-09-29",
@@ -311,13 +356,35 @@
     }
   ],
   "conflicts": [
-    "Price: $843.20 on Dec 16, 2026 (kalkine) vs $635.17 on Dec 24, 2026 (macroaxis) — a large unexplained drop in just over a week; flagging as unresolved rather than assuming a data error or split",
-    "EPS basis conflicting for FY2026 Q4: GAAP diluted $8.12 vs non-GAAP $11.10 (both cited, not averaged)",
-    "FY2024 EPS cited as $21.48 by one stockanalysis snippet with no fiscal period confirmation — treat as unverified"
+    "Price: MarketScreener 2026-12-16 ~$609.96 vs a separate WebSearch summary citing a 2026-12-16 intraday move to $843.20 — these cannot both be correct for the same date; flagging verbatim rather than picking one",
+    "Price/date spread: Motley Fool $643.17 (2026-12-09, mkt cap $13.75B, trailing P/E 17.71) vs Fox Business $717.76 (2026-11-13, mkt cap $15.58B, P/E 20.07) vs Macroaxis $635.17 (2026-12-24) — consistent with a declining trend but each source dated differently",
+    "Shares/float: stockanalysis.com ~23.72M sh / 23.05M float vs Benzinga 23.191M sh / 19.523M float vs companiesmarketcap.com ~23.62-23.63M sh — undated or inconsistently dated"
   ],
   "pendingFilings": [],
-  "notes": "Stock has lost roughly two-thirds of its value YTD through mid-December 2026 per Trefis commentary, vs S&P 500 +~4%; large single-day moves (Sept 29 -27%, Dec 16 +5.45%) suggest elevated volatility/event risk around guidance withdrawal and mortgage-pricing model changes. Given the magnitude of the Dec 16→Dec 24 gap, this should be re-verified against a live quote before use.",
+  "notes": "FICO has been in an extended, headline-driven decline in 2026 (down ~63-64% YTD as of late December) tied to FHFA Director Bill Pulte's push to reduce FICO's role/pricing in mortgage credit scoring and promote VantageScore as an alternative. No single reliable December 30 close price could be confirmed; WebFetch is blocked for stockanalysis.com/cnbc.com/google.com.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -861,11 +928,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "4 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",

@@ -8,68 +8,86 @@
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover on a reported Q3 2026 turnaround to profitability",
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.141Z",
+  "lastResearched": "2026-12-30T21:26:25.545Z",
   "fundamentals": {
     "nextEarnings": {
-      "date": "2027-03-03",
+      "date": null,
       "confirmed": false,
-      "note": "a separate estimate showed 2027-02-24 - neither company-confirmed"
+      "note": "No confirmed date; FY2025 results were announced in late Feb 2026, suggesting similar timing for FY2026 results (~Feb-Mar 2027)"
     },
     "marketCap": {
-      "value": null,
-      "note": "price x shares outstanding would imply ~$17-18M but not independently confirmed"
+      "value": 17860000,
+      "asOf": "2026-12-04",
+      "source": "Motley Fool (calculated from publicly traded shares only)"
     },
     "sharesOutstanding": {
-      "value": 8143569,
-      "asOf": "~2026-12",
-      "note": "a separate page showed 8,192,075 and GuruFocus ~8.19M"
+      "value": 8190000,
+      "note": "Fox Business figure; Fidelity/Equibles show 8.14M and StockAnalysis shows 8.51M (minor conflict)"
     },
     "shortInterest": {
-      "value": 23245,
-      "asOf": "2026-04-30",
-      "note": "stale (~8 months old), ~0.3% of shares outstanding at that time"
+      "value": 0.13,
+      "note": "StockAnalysis: 10,796 shares short (~0.13% of shares outstanding); other sources (Massive: 3.43K shares; older MarketBeat: 19,500 shares/0.24%, as of May 15) are not dated precisely but all show short interest well under 1%"
     },
     "cash": {
       "value": 5700000,
-      "asOf": "2026-09-30"
+      "asOf": "2026-09-30",
+      "source": "Q3 2026 earnings analysis citing cash down 65% YTD from $16.1M at FY2025 year-end"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "insufficient data for TTM EPS"
+      "note": "Insufficient consistent quarterly EPS data to compute a reliable TTM P/E; FY2025 net income was heavily skewed by a one-time HQ-building sale gain, and no analyst forward estimate was found (Zacks initiated Neutral coverage in Jan 2026)"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "FY2024",
+        "value": null,
+        "note": "not found"
+      },
+      {
+        "period": "FY2025",
+        "value": null,
+        "note": "FY2025 net income was $9.1M, boosted by a one-time sale of the Fort Worth HQ; per-share EPS figure not found in sources reviewed"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 0.06,
+        "basis": "GAAP"
+      }
+    ],
     "revenue": [
       {
-        "period": "Q1 2026",
-        "value": 19700000,
-        "yoy": 3.2
+        "period": "Q3 2025",
+        "value": 17300000,
+        "yoy": null
       },
       {
         "period": "Q3 2026",
         "value": 18500000,
-        "yoy": 7.3
+        "yoy": 6.9
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 7.3
+      "pct": 6.9
     },
     "float": {
       "value": null,
-      "note": "not disclosed separately from shares outstanding"
+      "note": "Conflicting figures found: StockAnalysis 4.22M vs Chartmill 7.55M vs Benzinga 707,851 — too inconsistent to report a single value"
     },
     "debt": {
-      "value": null,
-      "note": "not found"
+      "value": 0,
+      "asOf": "2026-11-10",
+      "note": "No borrowings on revolving credit facility per Q1 2026 disclosure; facility renewed through late 2026"
     }
   },
   "price": {
     "last": 2.18,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-04",
-    "source": "Motley Fool; a separate source showed $2.19 as of 2026-12-09"
+    "source": "Motley Fool quote snapshot via web search; no closer-to-Dec-30 close found"
   },
   "catalysts": [
     {
@@ -99,6 +117,13 @@
       "headline": "Tandy Leather reported a sharp turnaround in third-quarter (2026) profitability, per aggregator coverage; specific figures not independently located this session (Q3 2025 a year earlier had shown a $1.4M net loss)",
       "impact": "+10.7% premarket",
       "source": "https://investing.com/news/stock-market-news/premarket-movers-coreweave-nvidia-rally-fossil-tandy-leather-jump-5018694"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $18.5M (+6.9% YoY); net income $0.5M ($0.06/share) vs net loss $1.4M (-$0.17/share) a year earlier; gross margin 62.4% vs 58.9%; cash fell to $5.7M (-65% YTD) from $16.1M; inventory up 13% to $37.5M; shares rose as much as ~14.9% premarket on the report",
+      "impact": "Return to profitability and margin expansion, though cash balance declined sharply on dividend payout and inventory build",
+      "source": "https://www.panabee.com/news/tandy-leather-factory-earnings-q3-2026"
     },
     {
       "date": "2026-11-10",
@@ -170,6 +195,13 @@
       "source": "https://finviz.com/news/380860/tandy-leather-factory-reports-second-quarter-2026-results"
     },
     {
+      "date": "2026-06-09",
+      "type": "leadership change",
+      "headline": "Tandy Leather Factory announced the appointment of John Gehre as Chairman of the Board of Directors",
+      "impact": "Board leadership change",
+      "source": null
+    },
+    {
       "date": "2026-05",
       "type": "earnings",
       "headline": "Q1 2026: revenue $19.7M (+3.2% YoY), net income $0.2M vs $11.6M a year earlier (prior-year figure included a one-time HQ-sale gain); shares -3.3% post-report",
@@ -178,11 +210,34 @@
     }
   ],
   "conflicts": [
-    "Next earnings date: 2027-03-03 vs 2027-02-24 - neither company-confirmed",
-    "Shares outstanding: 8,143,569 vs 8,192,075 vs ~8.19M vs 8.51M (appears stale)"
+    "Shares outstanding: Fidelity/Equibles 8.14M vs StockAnalysis 8.51M vs Fox Business 8.19M",
+    "Float: StockAnalysis 4.22M vs Chartmill 7.55M vs Benzinga 707,851 — large, unresolved discrepancy",
+    "Market cap: Motley Fool $17.86M (Dec 4, 2026) vs SoFi $19.1M (undated, likely mid-2026) vs Yahoo ~$17.8-18.2M (Oct 30, 2026) vs an older ~$19M figure from May/June 2026"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -497,16 +552,17 @@
       "from": "daily"
     }
   ],
-  "notes": "Micro-cap, thinly traded. Cash declined during 2026 due to dividends and tax payments tied to the 2025 headquarters sale.",
+  "notes": "Microcap leathercraft retailer (102 stores: 93 US, 8 Canada, 1 Spain). FY2025 net income was heavily skewed by a one-time gain on the sale of its former Fort Worth headquarters; 2026 cash balance fell sharply due to a special dividend paid in Q1 2026 plus inventory build and tariff-related cost pressure.",
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",
+      "growth updated",
       "nextEarnings updated",
       "marketCap updated",
       "float updated",

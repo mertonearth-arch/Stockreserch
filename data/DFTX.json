@@ -1,6 +1,6 @@
 {
   "ticker": "DFTX",
-  "name": "Definium Therapeutics, Inc.",
+  "name": "Definium Therapeutics, Inc. (formerly MindMed, Inc. / MNMD)",
   "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
   "themeLabel": "story stock",
@@ -8,70 +8,69 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.069Z",
+  "lastResearched": "2026-12-30T21:26:25.502Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4720000000,
-      "asOf": "2026-08",
-      "note": "approximate; see conflicts for range across sources/dates"
+      "value": 2880000000,
+      "asOf": "2026-12-09",
+      "source": "Upstox"
     },
-    "float": {
-      "value": null,
-      "note": "not disclosed"
-    },
+    "float": null,
     "sharesOutstanding": {
-      "value": 110680000,
-      "asOf": "2026-06-30",
-      "source": "DefiLlama",
-      "note": "conflicts with FY2025 weighted-average share count of ~89M used for EPS"
+      "value": 110700000,
+      "note": "Weighted-average basic/diluted shares for Q2 2026 (quarter ended 2026-06-30), not a point-in-time share count"
     },
-    "shortInterest": {
-      "value": null,
-      "note": "not found"
-    },
+    "shortInterest": null,
     "cash": {
-      "value": null,
-      "note": "a low-reliability source cited a cash runway into 2H 2027, but no dollar figure confirmed"
+      "value": 1050000000,
+      "asOf": "2026-09-30",
+      "source": "Q3 2026 earnings release coverage (cash, cash equivalents and investments)"
     },
-    "debt": {
-      "value": null,
-      "note": "not disclosed"
-    },
+    "debt": null,
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings / no reported revenue"
+      "note": "Clinical-stage biotech, negative earnings",
+      "asOf": "2026-12-30"
     },
     "eps": [
       {
-        "period": "FY2025",
-        "value": -2.06,
-        "basis": "GAAP diluted"
+        "period": "FY2024",
+        "value": null,
+        "basis": null,
+        "note": "Not located; company operated under prior name (MindMed) and strategic focus before January 2026 rename"
       },
       {
-        "period": "Q4 2025 (approx)",
-        "value": -0.5,
-        "basis": "GAAP",
-        "note": "reporting date for this quarterly figure is unclear in sources found"
+        "period": "FY2025",
+        "value": null,
+        "basis": null,
+        "note": "Not located"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.46,
+        "basis": "GAAP"
       }
     ],
     "revenue": [],
     "growth": {
-      "metric": "revenue",
-      "period": null,
+      "metric": "revenue YoY",
+      "period": "Q3 2026",
       "pct": null,
-      "note": "pre-revenue clinical-stage biotech; no product revenue reported"
+      "note": "Pre-revenue clinical-stage biotech; no product revenue"
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Not located; Q3 2026 results were reported 2026-11-09, implying a Q4/FY2026 report around February 2027, but no date was confirmed"
     }
   },
   "price": {
-    "last": 34.5,
+    "last": 32.19,
     "changePct": null,
-    "asOf": "2026-12-18",
-    "source": "Motley Fool quote snapshot (via WebSearch)"
+    "rvol": null,
+    "asOf": "2026-12-09",
+    "source": "Upstox (most recent dated quote located; three weeks stale relative to 2026-12-30)"
   },
   "catalysts": [
     {
@@ -87,6 +86,13 @@
       "headline": "Granted employee inducement stock options (233,960 shares) and 15,000 RSUs to 8 newly hired non-executive employees",
       "impact": "routine/minor",
       "source": "https://www.morningstar.com/news/business-wire/20261211694931/definium-therapeutics-announces-new-employee-inducement-grants"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Definium reported Q3 2026 results: net loss of $51.0M (-$0.46/share) vs. consensus -$0.55; cash of ~$1.05B; FDA granted Breakthrough Therapy designation for DT120 ODT in major depressive disorder; positive but exploratory Phase 2a results for DT402 in autism spectrum disorder",
+      "impact": "Earnings beat on EPS (aided by a ~$12.35M non-cash warrant valuation gain); pipeline de-risked further by GAD wins; stock described as still near quarterly lows despite the wins",
+      "source": "https://www.panabee.com/news/definium-therapeutics-earnings-q3-2026"
     },
     {
       "date": "2026-11-09",
@@ -150,6 +156,13 @@
     },
     {
       "date": "2026-09-14",
+      "type": "FDA/regulatory",
+      "headline": "Positive topline Phase 3 Panorama study of DT120 ODT in generalized anxiety disorder (GAD): HAM-A total score improvement of -5.1 points vs. placebo at Week 12 (p<0.0001)",
+      "impact": "Pre-NDA meeting planned for Q4 2026; NDA filing anticipated 1H 2027",
+      "source": "https://secure.businesswire.com/news/home/20260914329364/en/Definium-Therapeutics-Announces-Positive-Topline-Results-from-Phase-3-Panorama-Study-of-DT120-ODT-in-Generalized-Anxiety-Disorder"
+    },
+    {
+      "date": "2026-09-14",
       "type": "regulatory",
       "headline": "Definium announces positive topline Phase 3 PANORAMA results for DT120 ODT in generalized anxiety disorder (second of two pivotal trials; met primary and all key secondary endpoints)",
       "impact": "De-risks DT120 regulatory pathway",
@@ -184,6 +197,13 @@
     },
     {
       "date": "2026-08-12",
+      "type": "FDA/regulatory",
+      "headline": "Positive topline Phase 3 Voyage study of DT120 in generalized anxiety disorder",
+      "impact": "Shares rose about 20% in premarket trading",
+      "source": "https://stocktwits.com/news-articles/markets/equity/dftx-stock-clocks-best-day-in-over-two-years-on-best-case-clinical-results-for-depression-drug/cZKMQb1R79O"
+    },
+    {
+      "date": "2026-08-12",
       "type": "regulatory",
       "headline": "Definium announces positive topline Phase 3 VOYAGE results for DT120 ODT in GAD",
       "impact": "First of two pivotal GAD trials to read out positive; stock moved on the news",
@@ -205,11 +225,32 @@
       "note": "Company guided results for the 'week of August 10, 2026'; exact release day within that window not independently pinned down (date supersedes prior placeholder of 2026-08-01)"
     },
     {
+      "date": "2026-08-06",
+      "type": "earnings",
+      "headline": "Definium reported Q2 2026 results: net loss of $159.0M, or -$1.44/share, vs. -$0.56 consensus (large miss, driven by an $86.2M non-cash increase in warrant-liability fair value); cash of $1.1B",
+      "impact": "Stock slid on the EPS miss despite the warrant-driven (non-operational) nature of the charge",
+      "source": "https://www.chartmill.com/news/DFTX/Chartmill-53164-Definium-Therapeutics-NASDAQDFTX-Slides-After-Q2-Loss-Misses-Estimates-on-Warrant-Charge"
+    },
+    {
       "date": "2026-08-01",
       "type": "clinical trial",
       "headline": "Positive Phase 3 Voyage topline for DT120 ODT in generalized anxiety disorder (second positive Phase 3 GAD trial)",
       "source": null,
       "note": "Exact date within August 2026 could not be pinned down more precisely in this sandbox; placeholder day used, treat month/year as the confirmed part."
+    },
+    {
+      "date": "2026-06-24",
+      "type": "offering/dilution",
+      "headline": "8-K filed disclosing an underwritten public offering priced at $34.00/share (20,588,236 shares plus a fully exercised 3,088,235-share overallotment option), gross proceeds of approximately $805M",
+      "impact": "Proceeds earmarked for R&D, DT120 commercialization preparation, and general corporate purposes; significant dilution event",
+      "source": "https://www.boardroomalpha.com/sec/dftx-8-k-2026-06-24-0001104659-26-077354"
+    },
+    {
+      "date": "2026-06-22",
+      "type": "FDA/regulatory",
+      "headline": "Positive topline Phase 3 Emerge study of DT120 ODT in major depressive disorder (MDD): 8.1-point placebo-adjusted MADRS improvement at Week 6",
+      "impact": "Shares rose approximately 50% that session",
+      "source": "https://www.zacks.com/stock/news/2941580/definium-stock-soars-50-as-phase-iii-depression-study-meets-key-goals"
     },
     {
       "date": "2026-06-22",
@@ -276,13 +317,37 @@
     }
   ],
   "conflicts": [
-    "Market cap ranges from ~$4.4B to ~$5.2B depending on source/date",
-    "Shares outstanding: ~110.68M (Q2 2026, DefiLlama) vs ~89M FY2025 weighted-average (stockanalysis) vs ~85.9M (Sept 2025 quarter)",
-    "Price rose from roughly $18 (March 2026) to ~$34-37 (Oct-Dec 2026) - appears to be a genuine rally tied to trial news (one source cites +190% YTD at one point) rather than a split, but not independently confirmed"
+    "Price: Upstox $32.19 (2026-12-09) and Benzinga $32.355 (2026-12-08) vs. undated figures of $46.14 (mql5), $41.96 (eToro), $35.81 (financialcontent), and $24.75 (Google Finance) — none of the undated figures could be placed on a timeline, so none is used as the headline price.",
+    "Implied market cap ($2.88B at $32.19 using an unstated share count per Upstox) is inconsistent with a weighted-average share count of 110.7M reported for Q2 2026 (which would imply ~$3.56B at that price); the discrepancy could not be resolved from available sources.",
+    "FY2024/FY2025 EPS could not be located, in part because the company operated under the name MindMed, Inc. (MNMD) before its January 2026 rename to Definium Therapeutics, complicating historical data continuity."
   ],
-  "pendingFilings": [],
-  "notes": "Search results for DFTX were unusually thin and dominated by low-quality aggregator/spam sites with inconsistent dates; could not establish any clearly dated, verifiable catalyst headline in the last 6 months, or a confirmed next-earnings date. Treat all DFTX figures as low-confidence pending direct SEC filing or IR-page confirmation.",
+  "pendingFilings": [
+    "NDA filing for DT120 ODT in GAD anticipated 1H 2027 (per Q3 2026 release)"
+  ],
+  "notes": "Formerly MindMed, Inc. (ticker MNMD), renamed Definium Therapeutics, Inc. (DFTX) in January 2026. Lead asset DT120 ODT (an oral lysergide/LSD-based therapy) posted positive Phase 3 results in MDD (Emerge, June 2026) and GAD (Voyage, August 2026; Panorama, September 2026), driving a large multi-month stock re-rating; a second MDD study (Ascend) is enrolling with topline data expected in 2027.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "6 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -740,10 +805,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
+      "6 new catalyst(s)",
       "pe updated",
       "eps updated",
       "growth updated",
@@ -754,6 +820,7 @@
       "shortInterest updated",
       "cash updated",
       "debt updated",
+      "new filing(s)",
       "conflicts updated"
     ],
     "tradingDay": true

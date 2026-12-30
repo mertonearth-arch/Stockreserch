@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.129Z",
+  "lastResearched": "2026-12-30T21:26:25.537Z",
   "fundamentals": {
     "marketCap": {
       "value": 32400000000,
@@ -17,78 +17,98 @@
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "Not published in sources found."
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "not independently found; implies ~2.2B shares, a derived estimate"
+      "value": 2200000000,
+      "asOf": "2026-02-04",
+      "source": "PG&E FY2025 10-K (2,675,711,544 total PG&E Corp shares less 477,743,590 held by the utility subsidiary = ~2.20B net)"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "Not found in search results."
     },
     "cash": {
       "value": null,
-      "note": "not found in sources reviewed"
+      "note": "Not found in search results."
     },
     "debt": {
       "value": null,
-      "note": "not found in sources reviewed"
+      "note": "Not found in search results."
     },
     "pe": {
-      "trailing": null,
+      "trailing": 10.5,
       "forward": null,
-      "note": "insufficient trailing-4-quarter GAAP EPS data found; company's own FY2026 non-GAAP core EPS guidance midpoint ($1.65) would imply ~8.9x at $14.71, but that is a derived figure, not a sourced forward P/E",
-      "asOf": "2026-12-23"
+      "asOf": "2026-12-23",
+      "source": "Trefis"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": 0.37,
-        "basis": "GAAP"
+        "period": "FY2024",
+        "value": 1.15,
+        "basis": "GAAP diluted"
       },
       {
-        "period": "Q3 2025",
-        "value": 0.5,
-        "basis": "non-GAAP core"
+        "period": "FY2025",
+        "value": 1.18,
+        "basis": "GAAP diluted"
       },
       {
         "period": "Q3 2026",
         "value": 0.34,
-        "basis": "GAAP"
-      },
-      {
-        "period": "Q3 2026",
-        "value": 0.41,
-        "basis": "non-GAAP core"
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
       {
+        "period": "FY2024",
+        "value": 24420000000,
+        "yoy": null
+      },
+      {
+        "period": "FY2025",
+        "value": 24940000000,
+        "yoy": 2.1
+      },
+      {
+        "period": "Q3 2025",
+        "value": 6250000000,
+        "yoy": null
+      },
+      {
         "period": "Q3 2026",
-        "value": 6190000000,
-        "yoy": null,
-        "note": "Nasdaq headline says revenue decreased YoY but no % given in sources found"
+        "value": 6188000000,
+        "yoy": -0.99
       }
     ],
     "growth": {
-      "metric": "non-GAAP core EPS YoY",
+      "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": -18
+      "pct": -0.99,
+      "note": "Revenue was roughly flat/slightly down YoY in the most recent quarter; full-year 2025 revenue grew 2.1% YoY."
     },
     "nextEarnings": {
-      "date": "2027-02",
+      "date": "2027-01-21",
       "confirmed": false,
-      "note": "Q4/FY2026 results estimated for Feb 2027; exact date not found"
+      "note": "Estimated per Earnings Whispers; not yet confirmed by company."
     }
   },
   "price": {
     "last": 14.71,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-23",
-    "source": "Trefis (single-sourced, unconfirmed by a second site)"
+    "source": "Trefis",
+    "note": "No Dec 29-30 quote found; single-day % change not found."
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "regulatory/financial",
+      "headline": "PG&E update says the company faces significant financial pressure from state wildfire laws, estimating higher borrowing costs could add $60-$70/year to typical customer bills absent wildfire policy reform; frames 2027 capital work as delayed to help keep bills down",
+      "impact": "Negative regulatory/cost overhang",
+      "source": "https://www.pge.com/en/newsroom/currents/future-of-energy/pg-e-shares-2027-project-updates--some-work-delayed-to-help-keep.html"
+    },
     {
       "date": "2026-12-22",
       "type": "operations",
@@ -102,6 +122,13 @@
       "headline": "PG&E began sending follow-up letters to customers about delayed projects as part of a plan to defer roughly $2 billion of planned 2027 capital investment (company says it still plans ~$11.4B of 2027 capex)",
       "impact": "Capital spending deferral tied to cost/bill management; incremental detail beyond the Sept 2026 $2B capex-cut announcement already on file",
       "source": "PG&E newsroom"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "operational",
+      "headline": "PG&E completed 400 miles of power line undergrounding in 2026, its largest yearly total ever, claiming ~98% permanent reduction in wildfire ignition risk on those lines",
+      "impact": "Positive wildfire-mitigation progress",
+      "source": "https://finviz.com/news/433829/pge-completes-400-miles-of-undergrounding-in-2026-largest-yearly-total-ever"
     },
     {
       "date": "2026-12-15",
@@ -147,6 +174,13 @@
     },
     {
       "date": "2026-11-18",
+      "type": "regulatory",
+      "headline": "PG&E filed a 10-year plan to underground 5,000 miles of lines; a pending CPUC/Energy Safety Proposed Decision could cut eligible undergrounding scope from 5,000 miles to roughly 1,100 miles",
+      "impact": "Pending regulatory decision material to long-term wildfire mitigation capex",
+      "source": "https://www.pge.com/en/newsroom/currents/safety/"
+    },
+    {
+      "date": "2026-11-18",
       "type": "management",
       "headline": "PG&E confirmed layoffs affecting hundreds of California employees (125 in the Bay Area) across 65 locations, mostly at its Oakland workplace; company says eliminations affect under 1% of its workforce",
       "impact": "Workforce reduction tied to cost controls after deferring ~$2B of planned investment following failed state wildfire-liability legislation earlier in 2026",
@@ -164,6 +198,13 @@
       "type": "operations",
       "headline": "PG&E announced it reached 1,500 miles of power-line undergrounding completed to date as part of its wildfire-safety program, including 325 miles completed in 2026",
       "source": "https://finviz.com/news/419374/pge-achieves-1500-mile-milestone-in-major-wildfire-safety-undergrounding-effort"
+    },
+    {
+      "date": "2026-10-22",
+      "type": "earnings",
+      "headline": "Q3 2026 results: GAAP diluted EPS $0.34 (down from $0.37); core (non-GAAP) EPS $0.41 (down from $0.50); revenue $6.188B (-0.99% YoY), missed $6.59B consensus; reaffirmed 2026 core EPS guidance of $1.64-$1.66 and 2027 guidance of $1.78-$1.82; cut 2027 capex guidance to $11.4B from $13.4B; withdrew 2028-2030 growth forecasts pending strategic review",
+      "impact": "Mixed — EPS miss but guidance reaffirmed",
+      "source": "https://www.miningstockeducation.com/2026/10/pg-on-track-to-deliver-solid-2026-reaffirms-2026-and-2027-guidance/"
     },
     {
       "date": "2026-10-22",
@@ -346,12 +387,33 @@
     }
   ],
   "conflicts": [
-    "Price readings differ by date: $13.79 (Dec 11, -1.54%), $14.38 (Dec 14, +5.81%), $14.71 (Dec 23) - treated as a trend, not confirmed same-date",
-    "AAII cites a Q3 EPS of $0.40 reported 7/23/2026, inconsistent with the Oct 22, 2026 Q3 release figures above - likely a mislabeled/garbled aggregator entry"
+    "Price/market cap: Trefis $14.71/$32.4B (Dec 23) vs Financial Content $13.79/$33.95B (Dec 11, implying ~2.46B shares, which conflicts with the ~2.20B shares other sources use) vs Investing.com $14.33/$31.56B (Dec 10).",
+    "Shares outstanding: 10-K gross figure 2.675B (including utility-held shares) vs net ~2.20B vs Financial Content's implied ~2.46B."
   ],
   "pendingFilings": [],
-  "notes": "Theme fits well (utility with ongoing CA wildfire liability/legislation overhang).",
+  "notes": "Theme confirmed. Company flagged a pending CPUC decision that could cut its 10-year undergrounding plan by roughly 80%, plus ongoing wildfire-law-driven financing cost pressure — both live, material regulatory risks heading into early 2027.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -916,7 +978,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
@@ -926,7 +988,6 @@
       "revenue updated",
       "growth updated",
       "nextEarnings updated",
-      "marketCap updated",
       "float updated",
       "sharesOutstanding updated",
       "shortInterest updated",

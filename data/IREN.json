@@ -2,17 +2,18 @@
   "ticker": "IREN",
   "name": "IREN Limited",
   "sector": "Technology / AI Cloud Infrastructure (transitioning from Bitcoin mining)",
-  "theme": "Crypto Treasury & Miners",
-  "themeLabel": "established",
+  "theme": "AI Cloud Infrastructure",
+  "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.115Z",
+  "lastResearched": "2026-12-30T21:26:25.507Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "sources conflict severely: ~$17.28B vs ~$6.14B (publicly-traded-shares-only basis) vs ~$13.88B - all undated/different snapshots"
+      "value": 5630000000,
+      "asOf": "2026-12-08",
+      "source": "massive.com (price $13.68)"
     },
     "float": {
       "value": null,
@@ -20,65 +21,80 @@
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "424.36M vs 340.98M - conflicting"
+      "note": "sources disagree significantly; see conflicts"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "sources disagree on both figure and base (float vs shares outstanding); see conflicts"
     },
     "cash": {
-      "value": 3520000000,
-      "asOf": "2026-09-30 (Q1 FY2027)",
-      "note": "conflicts with a $2.21B reading from an apparently earlier/different balance-sheet date"
+      "value": null,
+      "note": "most recent confirmed figure is $1.8bn as of Oct 31, 2025 (Q1 FY26), now stale; no Q1 FY27 (Sept 30, 2026) cash figure found"
     },
     "debt": {
-      "value": 10220000000,
-      "asOf": "2026-09-30 (Q1 FY2027)",
-      "note": "of which $9.08B long-term; conflicts with a $3.96B total-debt reading from an earlier date"
+      "value": null,
+      "note": "multiple convertible note issues outstanding (incl. $550M due 2029 and a 2026 issue with ~$2.96B net proceeds due 2033); total consolidated debt figure not confirmed from one source"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings (Q1 FY2027 net loss $263M; prior quarter net loss $684M); a trailing P/E 51.42 snapshot conflicts with negative-EPS data and is likely stale/unreliable"
+      "note": "FY2026 (ended June 30, 2026) was a GAAP net loss; no reliable forward consensus EPS found",
+      "asOf": "2026-12-30"
     },
     "eps": [
       {
-        "period": "Q4 FY2026",
+        "period": "FY2025",
         "value": null,
         "basis": "GAAP",
-        "note": "net loss $684M; per-share figure not found"
+        "note": "net income $86.9M; per-share figure not located"
+      },
+      {
+        "period": "FY2026",
+        "value": null,
+        "basis": "GAAP",
+        "note": "net loss $702.6M incl. $638.8M non-cash impairment; per-share figure not located"
       },
       {
         "period": "Q1 FY2027",
-        "value": null,
-        "basis": "GAAP",
-        "note": "net loss $263M; per-share figure not found"
+        "value": -0.62,
+        "basis": "GAAP (third-party, EarningsWhispers)",
+        "note": "company release cites net loss of $263M; EPS of -$0.62 vs -$0.49 consensus is from EarningsWhispers, not directly confirmed in company press release"
       }
     ],
     "revenue": [
       {
+        "period": "FY2025",
+        "value": 501000000,
+        "yoy": 167.6
+      },
+      {
+        "period": "FY2026",
+        "value": 707000000,
+        "yoy": 41.1
+      },
+      {
         "period": "Q1 FY2027",
         "value": 228000000,
-        "yoy": -5.12
+        "yoy": null,
+        "note": "+66% sequentially; AI Cloud revenue $200M (+182% QoQ), Bitcoin mining $28M. EarningsWhispers claims revenue fell 5.12% YoY, which conflicts with company's growth narrative - see conflicts"
       }
     ],
     "growth": {
-      "metric": "AI Cloud revenue QoQ",
-      "period": "Q1 FY2027 (ended 2026-09-30)",
-      "pct": 182,
-      "note": "AI Cloud revenue rose from $71M to $200M QoQ; total company revenue YoY was reported as -5.12% by one source, conflicting with the AI-Cloud growth narrative"
+      "metric": "revenue YoY",
+      "period": "FY2026",
+      "pct": 41.1
     },
     "nextEarnings": {
-      "date": "2027-02",
-      "confirmed": false,
-      "note": "month-only estimate for Q2 FY2027; no specific date found"
+      "date": "2027-02-04",
+      "confirmed": false
     }
   },
   "price": {
     "last": 13.74,
     "changePct": 8.62,
+    "rvol": null,
     "asOf": "2026-12-24",
-    "source": "Aggregated quote services (via web search); a separate undated piece referenced a 'Thursday in late December' print of $13.36 (+5.63%), roughly consistent"
+    "source": "Aggregated quote pages (MarketXLS/MarketBeat); no confirmed Dec 29-30 close found"
   },
   "catalysts": [
     {
@@ -97,10 +113,24 @@
     },
     {
       "date": "2026-12-18",
+      "type": "regulatory",
+      "headline": "ERCOT confirms 3.2GW of IREN's Texas projects (Sweetwater 1&2, Childress, Roscoe) as 'Base Load' in Batch Zero process",
+      "impact": "Supports grid interconnection for AI Cloud/data center buildout; a further 0.15GW at Childress excluded pending administrative review",
+      "source": "https://finviz.com/news/435131/iren-confirms-32gw-of-texas-projects-included-in-ercot-batch-zero-base-load"
+    },
+    {
+      "date": "2026-12-18",
       "type": "regulatory/contract",
       "headline": "IREN confirmed 3.2GW of Texas data-center projects included in ERCOT's 'Batch Zero' Base Load designation (Sweetwater 1&2, Childress, and a new 0.6GW Roscoe project; an additional 0.15GW excluded for an administrative reason)",
       "impact": "Shares closed +7.51% at $14.18",
       "source": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-confirms-32gw-texas-projects-included-ercot-batch-zero-base"
+    },
+    {
+      "date": "2026-12-17",
+      "type": "operational",
+      "headline": "First managed services capacity (NVIDIA B300 GPUs, managed Kubernetes via k0rdent) delivered to first customer at Mackenzie, BC data center",
+      "impact": "Shares reportedly rose ~9% on the news",
+      "source": "https://finviz.com/news/434599/iren-brings-first-managed-services-capacity-online-at-mackenzie-delivering-its-first-managed-kubernetes-deployment"
     },
     {
       "date": "2026-12-17",
@@ -184,6 +214,13 @@
       "type": "price move",
       "headline": "IREN stock fell ~18% intraday to a fresh 52-week low of $12.06 amid a broader 'neocloud' selloff as Big Tech capex/AI results rattled AI-infrastructure peers",
       "source": "https://www.nasdaq.com/articles/why-iren-limited-sank-over-21-november"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Q1 FY27 results: revenue $228M (+66% QoQ), AI Cloud revenue $200M (+182% QoQ), net loss $263M; EPS -$0.62 missed -$0.49 consensus per EarningsWhispers; revenue backlog $20.3B (+22% QoQ); post-quarter signed a 5-year ~$22M/MW contract with 90% of GPU capex prepaid by customer",
+      "impact": "Company pushed its >$4B AI Cloud ARR target from year-end 2026 to January/February 2027",
+      "source": "https://globenewswire.com/news-release/2026/11/05/3397020/0/en/iren-reports-q1-fy27-results.html"
     },
     {
       "date": "2026-11-05",
@@ -327,6 +364,13 @@
     {
       "date": "2026-08-27",
       "type": "earnings",
+      "headline": "FY2026 full-year results: revenue $707.0M (vs $501.0M FY25), net loss $(702.6)M incl. $638.8M non-cash impairment tied to decommissioning Bitcoin mining hardware; new multi-year contract announced with a 'leading frontier AI lab'",
+      "impact": "Marks the formal transition from Bitcoin mining to AI Cloud as primary business driver",
+      "source": "https://www.globenewswire.com/news-release/2026/08/27/3352401/0/en/iren-reports-fy26-results.html"
+    },
+    {
+      "date": "2026-08-27",
+      "type": "earnings",
       "headline": "FY2026 results: revenue $707M vs $501M FY25; net loss $(702.6)M vs net income $86.9M FY25; AI Cloud revenue $128.8M vs $16.4M; Adjusted EBITDA $245.7M",
       "impact": null,
       "source": "https://www.globenewswire.com/news-release/2026/08/27/3352401/0/en/iren-reports-fy26-results.html"
@@ -421,14 +465,37 @@
     }
   ],
   "conflicts": [
-    "Market cap: ~$17.28B vs ~$6.14B vs ~$13.88B",
-    "Debt: $10.22B (Q1 FY2027) vs $3.96B (apparently earlier date)",
-    "Revenue YoY: one source reports Q1 FY2027 total revenue down 5.12% YoY, which conflicts with the AI Cloud QoQ growth narrative and rising backlog",
-    "Year-to-date stock decline cited as both ~56% (Dec 1) and ~65-81% (various late-December reports)"
+    "Market cap: Yahoo/Google Finance showed $17.1B-$17.3B (snapshots dated ~Sept-Oct 2026 when price was ~$42-44), now stale; Dec 2026 sources (massive.com, multiples.vc) put market cap at roughly $4.9B-$6.9B after the stock's sharp decline.",
+    "Shares outstanding: Google Finance showed 357.38M (mid-2026 snapshot) vs 394.06M (Oct 2026) vs 404.6M (Fidelity, undated).",
+    "Short interest: one aggregator reports ~23.9% of shares outstanding (Aug 14, 2026); Benzinga's series showed ~20.04% of 'publicly available shares' (late 2025); a Bloomberg-sourced 2026 report cited ~15.6%. Bases (float vs shares outstanding) and dates differ, so these are not directly comparable.",
+    "Price around Dec 17-18, 2026: Wedbush quote page showed a $13.19 close Dec 17; one report cites a Dec 18 close of $14.18, another cites 'roughly $13.' Treat intra-December price data as inconsistent across sources.",
+    "Q1 FY2027 revenue YoY: EarningsWhispers states revenue fell 5.12% YoY, which conflicts with the sequential growth narrative in the company's own release; not reconciled in sources found."
   ],
   "pendingFilings": [],
-  "notes": "Company targets substantially completing its exit from Bitcoin mining by 2026-12-31, shifting fully toward AI Cloud/datacenter infrastructure (Microsoft is a named customer). Given this pivot, the 'Crypto Treasury & Miners' theme label is becoming less descriptive, though mining activity continues into 2027 per company statements, so not yet clearly wrong.",
+  "notes": "IREN is actively winding down Bitcoin mining (target: substantially complete by Dec 31, 2026, per a Dec 21, 2026 German-language report) and pivoting to AI Cloud infrastructure, now the larger and faster-growing segment (Q1 FY27: AI Cloud $200M vs Bitcoin mining $28M). Theme corrected from 'Crypto Treasury & Miners' to 'AI Cloud Infrastructure' to reflect this shift. Stock has fallen roughly 70-80% from its 2026 high (~$70) to the $12-14 range by late December 2026.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move 8.62%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -1086,7 +1153,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
@@ -1097,7 +1164,6 @@
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
       "shortInterest updated",
       "cash updated",

@@ -3,49 +3,56 @@
   "name": "uniQure N.V.",
   "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
-  "themeLabel": "hype sector",
+  "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.132Z",
+  "lastResearched": "2026-12-30T21:26:25.539Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "conflicting figures found ($1.5B per Schwab ~Dec 12 vs $2.65-$3.1B per other snapshots using different/older prices and share counts)"
+      "value": 1500000000,
+      "asOf": "~Dec 2026",
+      "source": "Schwab Research (schwab.wallst.com), using ~70.14M shares"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "not found; only short-interest % of float figures located"
     },
     "sharesOutstanding": {
       "value": 70140000,
-      "asOf": "~2026-12-12",
-      "source": "Schwab (via WebSearch)",
-      "note": "conflicts with other snapshots showing 62.7M (Aug 2026) and 68.0M (TipRanks, undated); Q3 weighted-average shares were 69.9M"
+      "asOf": "~Dec 2026",
+      "source": "Schwab Research"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 8510000,
+      "asOf": "2026-10-30",
+      "source": "Massive.com (6.4 days to cover)"
     },
     "cash": {
       "value": 768400000,
       "asOf": "2026-09-30",
-      "note": "company says this funds operations into 2030"
+      "source": "uniQure Q3 2026 financial results (Morningstar/GlobeNewswire); company says runway into 2030"
     },
     "debt": {
       "value": null,
-      "note": "not found"
+      "note": "not found in sources searched"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings; pre-profitability biotech, no analyst forward P/E found",
+      "asOf": "2026-12-04"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -1.38,
+        "period": "FY2024",
+        "value": -4.92,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -3.46,
         "basis": "GAAP"
       },
       {
@@ -56,29 +63,32 @@
     ],
     "revenue": [
       {
+        "period": "Q3 2025",
+        "value": 3700000,
+        "yoy": null
+      },
+      {
         "period": "Q3 2026",
         "value": 5200000,
-        "yoy": null,
-        "note": "YoY comparison not found"
+        "yoy": 40.5
       }
     ],
     "growth": {
-      "metric": "net loss per share YoY",
+      "metric": "revenue YoY (Hemgenix royalty income)",
       "period": "Q3 2026",
-      "pct": -36.2,
-      "note": "loss per share narrowed from $1.38 to $0.88"
+      "pct": 40.5
     },
     "nextEarnings": {
       "date": "2027-03-01",
-      "confirmed": false,
-      "note": "not a company-confirmed date"
+      "confirmed": false
     }
   },
   "price": {
     "last": 23.11,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-04",
-    "source": "EarningsWhispers (via WebSearch); most recent dated price found"
+    "source": "Benzinga quote close (https://www.benzinga.com/quote/QURE/charts); most recent dated close found, may be stale by ~3-4 weeks"
   },
   "catalysts": [
     {
@@ -137,6 +147,13 @@
       "type": "clinical data",
       "headline": "Stock came under pressure after 4-year AMT-130 data described as mixed - 48-month cUHDRS slowing of 44% that was not statistically significant versus the primary measure",
       "source": "https://247wallst.com"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $5.2M (vs $3.7M PY, Hemgenix royalties), net loss narrowed to $61.2M ($0.88/sh) from $80.5M ($1.38/sh); cash $768.4M",
+      "impact": "Revenue and EPS both missed consensus estimates (~$7.15M rev, ~$0.84 EPS est.)",
+      "source": "https://www.morningstar.com/news/globe-newswire/9869649/uniqure-announces-third-quarter-2026-financial-results-and-provides-company-update"
     },
     {
       "date": "2026-11-04",
@@ -215,6 +232,13 @@
     {
       "date": "2026-11-02",
       "type": "regulatory",
+      "headline": "FDA accepted BLA for AMT-130 (Huntington's gene therapy) under accelerated approval, granted Priority Review; PDUFA target action date May 1, 2027",
+      "impact": "Clears path to a 2027 approval decision; advisory committee meeting tentatively planned",
+      "source": "https://www.neurologylive.com/view/fda-grants-priority-review-to-huntington-disease-gene-therapy-bla"
+    },
+    {
+      "date": "2026-11-02",
+      "type": "regulatory",
       "headline": "FDA accepts AMT-130 BLA under Accelerated Approval pathway with Priority Review; PDUFA target action date set for 2027-05-01",
       "impact": "Major de-risking event for lead program",
       "source": "https://www.biopharminternational.com/view/fda-accepts-uniqure-s-huntington-s-disease-gene-therapy-bla-for-priority-review"
@@ -276,6 +300,13 @@
     },
     {
       "date": "2026-09-29",
+      "type": "clinical data",
+      "headline": "uniQure reported 48-month AMT-130 data showing 44% slowing of cUHDRS progression, not statistically significant (p=0.144, n=12 high-dose patients)",
+      "impact": "Stock fell sharply same day; reported single-day declines ranged ~37%-64% depending on source",
+      "source": "https://www.statnews.com/2026/09/29/uniqure-huntingtons-gene-therapy-slows-disease-progression-four-years/"
+    },
+    {
+      "date": "2026-09-29",
       "type": "clinical data/price move",
       "headline": "QURE shares fell 64% after the company reported updated 48-month AMT-130 Huntington's data",
       "impact": "Major single-day decline",
@@ -312,6 +343,13 @@
     {
       "date": "2026-09-02",
       "type": "regulatory",
+      "headline": "uniQure submitted BLA for AMT-130 seeking accelerated approval for Huntington's disease",
+      "impact": "Formal start of FDA review process",
+      "source": "https://www.neurologylive.com/view/uniqure-submits-bla-gene-therapy-huntington-disease"
+    },
+    {
+      "date": "2026-09-02",
+      "type": "regulatory",
       "headline": "uniQure submits Biologics License Application (BLA) to FDA for AMT-130 in Huntington's disease, requesting priority review; potential approval as soon as Q2 2027 if granted",
       "impact": "Sets up the September data readout as a key event",
       "source": "https://www.globenewswire.com/news-release/2026/09/02/3354993/0/en/uniqure-announces-submission-of-biologics-license-application-for-ifezuntirgene-inilparvovec-amt-130-in-huntington-s-disease.html"
@@ -332,12 +370,37 @@
     }
   ],
   "conflicts": [
-    "Market cap: ~$1.5B (Schwab, ~Dec 12) vs $2.65-$3.1B in other snapshots using different dates/prices",
-    "Shares outstanding: 70.14M (Schwab) vs 62.7M (Aug 2026) vs 68.0M (TipRanks, undated) vs 69.9M weighted-average (Q3)"
+    "Price: Benzinga $23.11 close (2026-12-04) vs undated Google Finance snapshot $22.59 vs Massive $19.35 close (2026-11-20, -4.35% that day); no confirmed Dec 30 price found.",
+    "Market cap: Schwab ~$1.5B (shares ~70.14M) vs an undated Yahoo snippet showing $887M.",
+    "Shares outstanding: Schwab ~70.14M vs MarketBeat 63.07M as of 2026-05-29.",
+    "Short interest: Massive 8.51M shares as of 2026-10-30 (6.4 days to cover) vs MarketBeat 18.46% of float as of 2026-05-29 (11.10M shares) — large gap, likely reflects different dates.",
+    "Cash: Q3 2026 release cited $768.4M as of 2026-09-30 by one source and $811.9M by another covering what appears to be an earlier period."
   ],
   "pendingFilings": [],
-  "notes": "Theme fits (gene-therapy biotech with binary regulatory/clinical catalysts). Hemgenix supply/royalty agreement with CSL Behring continues but is a minor, declining revenue contributor.",
+  "notes": "Stock is highly catalyst-driven around AMT-130 (Huntington's gene therapy) regulatory path; PDUFA May 1, 2027 is the next major binary event. No reliable price point found closer than Dec 4, 2026.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -902,11 +965,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
       "4 new catalyst(s)",
+      "pe updated",
       "eps updated",
       "revenue updated",
       "growth updated",

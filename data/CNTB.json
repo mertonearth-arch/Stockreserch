@@ -3,85 +3,85 @@
   "name": "Connect Biopharma Holdings Limited",
   "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
-  "themeLabel": "story stock",
+  "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.096Z",
+  "lastResearched": "2026-12-30T21:26:25.519Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "conflicting/stale figures found (e.g., $24.22M at one undated snapshot); not reliable"
+      "value": 34110000,
+      "asOf": "2026-12-10",
+      "source": "Motley Fool (counts only publicly traded shares)"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "Not separately disclosed; see sharesOutstanding"
     },
     "sharesOutstanding": {
-      "value": 62963853,
-      "asOf": "2026-04-30",
-      "note": "ordinary shares outstanding, $0.000174 par value; weighted-avg Q3 2026 shares ~62.97M"
+      "value": 62974000,
+      "asOf": "2026-09-30",
+      "source": "Connect Biopharma Q3 2026 10-Q (weighted average ordinary shares)"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "Not found"
     },
     "cash": {
-      "value": 16500000,
+      "value": 19500000,
       "asOf": "2026-09-30",
-      "note": "cash and equivalents alone; total cash+equivalents+short-term investments were $19.5M"
+      "source": "Connect Biopharma Q3 2026 financial results (cash + short-term investments)"
     },
     "debt": {
       "value": null,
-      "note": "not disclosed"
+      "note": "Not disclosed in sources reviewed"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings; going-concern doubt disclosed",
+      "asOf": "2026-12-11"
     },
     "eps": [
       {
-        "period": "Q3 2026",
-        "value": null,
-        "basis": "GAAP",
-        "note": "net loss $16.15M; per-share figure not found (weighted avg shares ~62.97M implies roughly -$0.26/share, not independently sourced)"
+        "period": "FY2024",
+        "value": -0.28,
+        "basis": "GAAP"
       },
       {
-        "period": "Q3 2025",
-        "value": null,
-        "basis": "GAAP",
-        "note": "net loss $17.20M"
-      }
-    ],
-    "revenue": [
+        "period": "FY2025",
+        "value": -1,
+        "basis": "GAAP"
+      },
       {
         "period": "Q3 2026",
-        "value": 736000,
-        "yoy": null,
-        "note": "license revenue"
+        "value": -0.26,
+        "basis": "GAAP"
       }
     ],
+    "revenue": [],
     "growth": {
-      "metric": "license revenue",
+      "metric": "revenue YoY",
       "period": "Q3 2026",
       "pct": null,
-      "note": "YoY comparison not found; narrower net loss YoY ($16.15M vs $17.20M)"
+      "note": "License/collaboration revenue only ($736K in Q3 2026 vs $16K prior year); company is pre-commercial, growth metric not meaningful. Cash runway guided into 2H 2027."
     },
     "nextEarnings": {
       "date": null,
-      "confirmed": false
+      "confirmed": false,
+      "note": "Not found; FY2025 annual results were reported 2026-03-31"
     },
     "goingConcern": {
       "note": "Q3 2026 10-Q discloses substantial doubt about going concern - liquid resources may not cover cash requirements for the next 12 months from filing date, reversing prior guidance of runway through H2 2027"
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": null,
-    "note": "No reliable December 2026 quote found; most recent dated figure was $1.10 (2026-09-30), well before the current pass"
+    "last": 0.44,
+    "changePct": -16.81,
+    "rvol": null,
+    "asOf": "2026-12-11",
+    "source": "Motley Fool / Schwab delayed quote — most recent dated quote found; no Dec 29-30 2026 close located"
   },
   "catalysts": [
     {
@@ -94,9 +94,23 @@
     {
       "date": "2026-11-16",
       "type": "earnings",
+      "headline": "Connect Biopharma reports Q3 2026 results: net loss $16.15M ($0.26/share loss) vs $17.2M prior year; going-concern warning disclosed",
+      "impact": "Narrower loss but liquidity doubt flagged for next 12 months",
+      "source": "https://finviz.com/news/423472/connect-biopharma-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+      "date": "2026-11-16",
+      "type": "earnings",
       "headline": "Q3 2026 results: net loss $16.15M (vs $17.20M YoY); cash/investments $19.5M at Sept 30 (down from ~$44.3M at YE2025); company disclosed substantial doubt about ability to continue as a going concern; Seabreeze STAT Phase 2 COPD primary endpoint did not reach statistical significance, while asthma results showed significant lung-function improvement",
       "impact": "negative — going-concern disclosure and COPD miss nuance the positive Sept 30 asthma data referenced in the prior pass",
       "source": "https://biospace.com/press-releases/connect-biopharma-reports-third-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "regulatory/listing",
+      "headline": "Connect Biopharma receives Nasdaq deficiency notice for failing the $1.00 minimum bid price requirement for 30 consecutive business days",
+      "impact": "180-day cure period until 2027-05-11; delisting risk if not regained",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001835268/000183526826000045/cntb-20261112.htm"
     },
     {
       "date": "2026-11-12",
@@ -193,6 +207,13 @@
     {
       "date": "2026-06-17",
       "type": "clinical trial",
+      "headline": "Connect Biopharma announces completion of enrollment in Phase 2 Seabreeze STAT asthma study",
+      "impact": "Topline data guided for early September 2026",
+      "source": "https://finviz.com/news/353422/connect-biopharma-reports-first-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+      "date": "2026-06-17",
+      "type": "clinical trial",
       "headline": "Completed enrollment in Phase 2 Seabreeze STAT Asthma study of rademikibart for acute asthma exacerbations; interim efficacy reviewed with no change to sample size and no safety concerns; asthma topline guided for early September 2026, COPD enrollment to complete the same month",
       "source": "https://www.biospace.com/press-releases/connect-biopharma-announces-completion-of-enrollment-of-phase-2-seabreeze-stat-asthma-study-evaluating-rademikibart-for-the-treatment-of-acute-exacerbations-in-asthma"
     },
@@ -210,6 +231,13 @@
     },
     {
       "date": "2026-03-31",
+      "type": "financing",
+      "headline": "Connect Biopharma closes $20.2 million private placement financing (closed March 31, 2026)",
+      "impact": "Extends cash runway",
+      "source": "https://finviz.com/news/353422/connect-biopharma-reports-first-quarter-2026-financial-results-and-provides-business-update"
+    },
+    {
+      "date": "2026-03-31",
       "type": "other",
       "headline": "Director James Huang (insider) bought 1,160,000 shares at avg $3.45 (~$4.0M total)",
       "impact": null,
@@ -224,12 +252,34 @@
     }
   ],
   "conflicts": [
-    "Cash figures: $19.5M (total cash+equivalents+short-term investments) vs $16.5M (cash and equivalents only) as of 2026-09-30 - both are from the same filing but measure different things; recorded separately.",
-    "Price snapshots ranged wildly and are mostly stale/undated (e.g., $0.44, $1.10, $2.16, $2.30, $2.36, $3.45) across different months; none confirmed for December 2026."
+    "Price action is a severe decline: StockAnalysis showed $2.995 close on 2026-04-16 vs $0.44 close on 2026-12-11 (~85% decline over the year); flagged for context, not believed to be a reverse split — no reverse split was found in searches, and the Nasdaq minimum-bid deficiency notice (filed for trading below $1.00) is consistent with an organic decline rather than a split."
   ],
   "pendingFilings": [],
-  "notes": "Going-concern doubt newly disclosed in Q3 2026 filing is the most important development; FDA interactions on Phase 3 asthma/COPD programs are the near-term catalysts to watch (Dec 2026 / Q1 2027).",
+  "notes": "Company disclosed substantial doubt about going-concern status in its Q3 2026 10-Q. Received Nasdaq minimum bid price deficiency notice November 12, 2026 (cure deadline May 11, 2027).",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "move -16.81%",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -728,11 +778,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "4 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",
@@ -744,6 +794,7 @@
       "shortInterest updated",
       "cash updated",
       "debt updated",
+      "move -16.81%",
       "conflicts updated"
     ],
     "tradingDay": true

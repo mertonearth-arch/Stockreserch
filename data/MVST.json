@@ -3,44 +3,44 @@
   "name": "Microvast Holdings, Inc.",
   "sector": "Industrials / Electrical Equipment",
   "theme": "EV Battery & Energy Storage",
-  "themeLabel": "story stock",
+  "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.077Z",
+  "lastResearched": "2026-12-30T21:26:25.507Z",
   "fundamentals": {
     "marketCap": {
-      "value": 96280000,
+      "value": 75130000,
       "asOf": "2026-12-18",
-      "note": "derived from ~385.11M shares at $0.25"
+      "source": "financialcontent.com ($75.13M at $0.25)"
     },
     "float": {
-      "value": null,
-      "note": "not disclosed"
+      "value": 196310000,
+      "asOf": null,
+      "source": "fintel.io (undated)"
     },
     "sharesOutstanding": {
-      "value": 385110000,
-      "asOf": "2026-12-18",
-      "note": "conflicts with an older figure of ~300.52M (and a much older, likely stale, ~130M)"
+      "value": null,
+      "note": "sources disagree: 326.50M (fintel, undated) vs 332,032,946 (undated aggregator)"
     },
     "shortInterest": {
-      "value": 19740000,
-      "asOf": "2026-11-13",
-      "note": "~9.41% of float per Fintel; conflicts with a separate StockAnalysis figure of ~29.94M which appears to be an older snapshot"
+      "value": null,
+      "note": "sources disagree: ~19.7M shares (9.41% of float) vs 29.94M shares (15.25% of float, 7.23 days to cover) vs 21,397,010 as of March 31, 2026 settlement; none dated to December 2026"
     },
     "cash": {
-      "value": 124400000,
-      "asOf": "2026-09-30"
+      "value": null,
+      "note": "a balance-sheet snippet showed 'Cash and cash equivalents $231,420 / $142,766' comparative columns with no confirmed date or units; too ambiguous to report as a figure"
     },
     "debt": {
       "value": null,
-      "note": "not disclosed"
+      "note": "company is negotiating with lenders to refinance/extend/restructure near-term debt incl. a January bond maturity; no total debt figure found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings (FY2025 GAAP net loss); going-concern doubt disclosed",
+      "asOf": "2026-12-30"
     },
     "eps": [
       {
@@ -56,32 +56,42 @@
       {
         "period": "Q3 2026",
         "value": null,
-        "note": "specific EPS figure for Q3 2026 not found; report was released 2026-11-09"
+        "note": "net loss of $76.8M reported; per-share figure not found in sources"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "FY2025",
-      "pct": 12.6
+      "period": "Q3 2026",
+      "pct": -63
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "FY2025 results were reported March 16, 2026; FY2026 results likely similarly timed in March 2027, unconfirmed"
+      "date": "2027-03-16",
+      "confirmed": false
     },
     "revenue": [
+      {
+        "period": "FY2024",
+        "value": 379800000,
+        "yoy": null
+      },
       {
         "period": "FY2025",
         "value": 427500000,
         "yoy": 12.6
+      },
+      {
+        "period": "Q3 2026",
+        "value": 45800000,
+        "yoy": -63
       }
     ]
   },
   "price": {
     "last": 0.25,
-    "changePct": null,
+    "changePct": -6.68,
+    "rvol": null,
     "asOf": "2026-12-18",
-    "source": "WebSearch aggregation (financialcontent/equibles quote pages)"
+    "source": "financialcontent.com delayed quote (prior close $0.2679); no confirmed Dec 29-30 close found"
   },
   "catalysts": [
     {
@@ -131,6 +141,13 @@
       "headline": "MVST closed at $0.2518, down 17.98% on the session, with after-hours trading at $0.2629; largely unwound a December rally from the Nov 24 52-week low of $0.2001 to an intraday high of $0.5151 on Dec 3",
       "impact": "-17.98%",
       "source": "Yahoo Finance via WebSearch"
+    },
+    {
+      "date": "2026-11-09",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue fell 63% YoY to $45.8M (volume -62% to ~190 MWh); gross margin fell to 5.2% from 37.6%; net loss $76.8M incl. $9.3M inventory write-down; largest U.S. customer pulled product forward into 2025 amid tariff uncertainty",
+      "impact": "Going-concern doubt reiterated; company negotiating debt refinancing",
+      "source": "https://finviz.com/news/419605/microvast-reports-third-quarter-2026-financial-results"
     },
     {
       "date": "2026-11-09",
@@ -224,6 +241,13 @@
     },
     {
       "date": "2026-08-26",
+      "type": "regulatory",
+      "headline": "Received Nasdaq notice that average closing bid price was below the $1 minimum for 30 consecutive trading days (Rule 5450(a)(1)); 180 days to cure",
+      "impact": "Listing-compliance overhang; no cure plan or reverse split announced as of this research",
+      "source": "SEC 8-K (per search aggregation)"
+    },
+    {
+      "date": "2026-08-26",
       "type": "regulatory/compliance",
       "headline": "Received written notice from Nasdaq that average closing bid price was below the $1.00 minimum",
       "impact": "compliance risk; possible reverse split or delisting risk ahead",
@@ -266,12 +290,34 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: 385.11M (Dec 18, 2026) vs 300.52M (another source, undated) vs ~130M (older/likely stale figure)",
-    "Price: $0.25 (Dec 18) vs $0.2819 (Dec 1) vs $0.434 (Dec 4) - not internally consistent chronologically, suggesting at least one snapshot is mistimed or stale",
-    "Short interest: ~19.74M shares (Fintel, Nov 13 2026) vs ~29.94M (StockAnalysis, appears to be an older snapshot)"
+    "Shares outstanding: 326.50M vs 332,032,946 across aggregators, neither dated.",
+    "Short interest: 19.7M shares (9.41% of float) vs 29.94M shares (15.25% of float, 7.23 days to cover) vs 21,397,010 as of March 31, 2026 settlement.",
+    "Market cap: Motley Fool ~$118.23M (Dec 10, 2026, counting only publicly traded shares) vs Yahoo Canada ~$92.9M (Nov 24, 2026) vs financialcontent $75.13M (Dec 18, 2026) vs Yahoo US ~$288M (Aug 2026, stale)."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -740,13 +786,14 @@
       "from": "daily"
     }
   ],
-  "notes": "Stock trades below Nasdaq's $1.00 minimum bid threshold (deficiency notice received Aug 26, 2026); a reverse split is plausible given this but was NOT confirmed in any source found - flagged per instructions rather than assumed.",
+  "notes": "Going-concern doubt disclosed in Q3 2026 filing; company is negotiating with lenders on near-term debt (incl. a January bond maturity) and faces a Nasdaq minimum-bid-price deficiency (notice Aug 26, 2026). Stock is down roughly 85-90% YTD as of mid-December 2026.",
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "2 new catalyst(s)",
+      "pe updated",
       "eps updated",
       "revenue updated",
       "growth updated",

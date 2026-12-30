@@ -8,40 +8,43 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.126Z",
+  "lastResearched": "2026-12-30T21:26:25.535Z",
   "fundamentals": {
     "marketCap": {
-      "value": 36800000000,
-      "asOf": "undated (Motley Fool snapshot, ~$210 share price)",
-      "source": "Motley Fool"
+      "value": 40410000000,
+      "asOf": "2026-12-24",
+      "source": "ycharts.com"
     },
     "float": {
       "value": null,
-      "note": "not disclosed in sources found"
+      "note": "Conflicting figures found (168.40M vs 160.02M, StockAnalysis); not reliable enough to report as a single value."
     },
     "sharesOutstanding": {
-      "value": 174800000,
-      "asOf": "undated",
-      "source": "Motley Fool"
+      "value": 176888000,
+      "asOf": "FY2026 (ended 2026-01-31)",
+      "source": "Barchart annual balance sheet"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 3.05,
+      "asOf": "2026 (month not specified)",
+      "source": "StockAnalysis snapshot (4.91M shares short, down from 5.23M prior month)"
     },
     "cash": {
-      "value": 2250000000,
-      "asOf": "undated",
-      "note": "cash and short-term investments per Motley Fool; a separate figure of $536M cash & equivalents (narrower definition) also cited"
+      "value": 2589000000,
+      "asOf": "2026-04-30",
+      "source": "StockAnalysis balance sheet (cash & short-term investments); predates most recent quarter"
     },
     "debt": {
-      "value": 51000000,
-      "asOf": "undated",
-      "source": "Motley Fool"
+      "value": 411000000,
+      "asOf": "2026-04-30",
+      "source": "StockAnalysis balance sheet"
     },
     "pe": {
-      "trailing": null,
-      "forward": null,
-      "note": "GAAP EPS positive (FY2026 $1.31 diluted) but trailing P/E not reliably computed given conflicting price snapshots"
+      "trailing": 109.29,
+      "forward": 52.8,
+      "asOf": "2026-12-24",
+      "source": "Kalshi quote page",
+      "note": "Trailing P/E varies widely by source (Google Finance 126.35, Massive 104.54 as of Dec 8) — see conflicts."
     },
     "eps": [
       {
@@ -50,24 +53,14 @@
         "basis": "GAAP diluted"
       },
       {
-        "period": "FY2025",
-        "value": 2.81,
-        "basis": "non-GAAP diluted"
-      },
-      {
         "period": "FY2026",
         "value": 1.31,
         "basis": "GAAP diluted"
       },
       {
-        "period": "FY2026",
-        "value": 3.5,
-        "basis": "non-GAAP diluted"
-      },
-      {
         "period": "Q3 FY2027",
-        "value": 1.04,
-        "basis": "non-GAAP (vs $0.93 est)"
+        "value": 0.67,
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
@@ -79,23 +72,32 @@
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "Q3 FY2027 (qtr ended 2026-10-31)",
-      "pct": 12
+      "period": "Q3 FY2027",
+      "pct": 12,
+      "note": "StockStory cites 12.4%; company release states 12%."
     },
     "nextEarnings": {
-      "date": "2027-03-03",
+      "date": "2027-03-02",
       "confirmed": false,
-      "note": "Motley Fool estimate for fiscal Q4 FY2027 (FY ends Jan 31); not company-confirmed"
+      "note": "Estimated Q4 FY2027 date per Earnings Whispers; not yet confirmed by company."
     }
   },
   "price": {
-    "last": 189.83,
-    "changePct": -7.97,
-    "asOf": "2026-12-01",
-    "note": "after-hours price following Dec 1 earnings; no later confirmed price found",
-    "source": "web search synthesis"
+    "last": 230.47,
+    "changePct": null,
+    "rvol": null,
+    "asOf": "2026-12-24",
+    "source": "ycharts.com (https://ycharts.com/ai_chat/symbol/OKTA)",
+    "note": "No Dec 29-30 quote found; single-day % change and RVOL not found in search results."
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "leadership",
+      "headline": "Okta names Paddy Srinivasan (CEO of DigitalOcean) to its board of directors, effective Dec 17, 2026",
+      "impact": "Governance/board change",
+      "source": "https://www.okta.com/newsroom/press-releases/okta-names-paddy-srinivasan-to-board-of-directors/"
+    },
     {
       "date": "2026-12-17",
       "type": "management",
@@ -129,6 +131,20 @@
       "headline": "Jefferies raised price target to $250 from $240; Citi set $220 (Neutral)",
       "impact": "mixed/positive target revisions despite guidance miss",
       "source": "web search synthesis (Stocktwits)"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results: revenue $834M (+12% YoY, beat $813-817M guide); adj. EPS $1.04 (beat $0.93 est.) vs $0.82 prior year; GAAP diluted EPS $0.67 vs $0.24 prior year; RPO +17% to $5.02B",
+      "impact": "Beat on top and bottom line",
+      "source": "https://www.morningstar.com/news/business-wire/20261201745011/okta-announces-third-quarter-fiscal-year-2027-financial-results"
+    },
+    {
+      "date": "2026-12-01",
+      "type": "guidance",
+      "headline": "Light Q4 FY2027 guidance issued: revenue $837-841M, adj. EPS $0.97-0.99 (below $1.03 street est.); FY27 revenue raised to $3.241-3.245B, adj. EPS raised to $3.98-4.00",
+      "impact": "Stock fell ~8.5-10% on the light Q4 outlook despite the Q3 beat",
+      "source": "https://stockanalysis.com/news/okta-q3-fy2027-earnings-guidance"
     },
     {
       "date": "2026-12-01",
@@ -419,12 +435,34 @@
     }
   ],
   "conflicts": [
-    "Share price: pre-earnings close ~$206 (12/1) vs after-hours $189.83 (-7.97%, 12/1) vs premarket $189.00/-8.38% or $194.26/-5.8% (12/2, two different sources) vs Motley Fool undated snapshot implying ~$210 — no confirmed late-December price found",
-    "Cash: $2.25B (cash + short-term investments, Fool) vs $536M (cash & equivalents only, same source, different line item) vs TipRanks $2.59B cash & marketable securities / $411M debt vs Fool's $51M debt — different scope and different source values"
+    "Market cap (Dec 2026): YCharts $40.41B (Dec 24, price $230.47) vs Kalshi $39.96B (undated) vs Value Research $33.47B (Dec 14, price $196.33).",
+    "Trailing P/E: Kalshi 109.29 vs Google Finance 126.35 (undated) vs Massive 104.54 (Dec 8).",
+    "Stock reaction to Q3 FY2027 earnings described as -8.5% (StockAnalysis) vs ~-10% (CNBC, per search summary)."
   ],
   "pendingFilings": [],
-  "notes": "Fiscal year ends Jan 31; 'Q3 FY2027' covers Aug-Oct 2026. No confirmed price after Dec 2, 2026 was found in available sources.",
+  "notes": "Theme confirmed — Okta is a core identity/security SaaS name. Q3 FY2027 beat was overshadowed by a light Q4 guide; stock has nonetheless run from a 52-week low near $62-63 to the low-$200s/$230s range by December.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -1086,14 +1124,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
-      "revenue updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",

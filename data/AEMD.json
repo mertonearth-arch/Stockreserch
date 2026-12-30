@@ -3,63 +3,80 @@
   "name": "Aethlon Medical, Inc.",
   "sector": "Health Care",
   "theme": "Biotech Catalyst",
-  "themeLabel": "distressed",
+  "themeLabel": "story stock",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.083Z",
+  "lastResearched": "2026-12-30T21:26:25.510Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "conflicting stale readings ($2.64M Feb 2026, $2.83M Apr 2026, $9.60M Oct 8 2026, $3.4M undated); none updated for the Sept 17 merger-announcement surge"
+      "note": "conflicting/undated figures found ($8.39M Robinhood; $6.32 undated eToro price) that don't reconcile with the company's reported outstanding share counts; see conflicts"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "not found"
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "irreconcilable conflicting figures across sources (711,136; 761,211; 2,585,316 post 1-for-8 reverse split per FY2025 10-K; 14.46M per a 2025-dated page)"
+      "note": "balance sheet in the fiscal Q1 2027 (June 30, 2026) 10-Q shows only 477,402 shares issued and outstanding, up from 314,100 at March 31, 2026 — far smaller than share counts implied by other aggregator market-cap figures; see conflicts and notes re: multiple reverse splits"
     },
     "shortInterest": {
       "value": null,
       "note": "not found"
     },
     "cash": {
-      "value": 6487000,
-      "asOf": "2026-09-30"
+      "value": 6500000,
+      "asOf": "2026-09-30",
+      "source": "fiscal Q2 2027 results (quarter ended Sept 30, 2026), reported 2026-11-12"
     },
     "debt": {
       "value": null,
-      "note": "not disclosed/not found"
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings",
-      "asOf": null
+      "note": "negative earnings; pre-revenue medical device company",
+      "asOf": "2026-12-30"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "FY2025",
+        "value": null,
+        "note": "not found; multiple reverse splits during FY2025-FY2026 make historical EPS comparisons across periods unreliable"
+      },
+      {
+        "period": "FY2026",
+        "value": null,
+        "note": "not found"
+      },
+      {
+        "period": "Q2 FY2027",
+        "value": -2.6,
+        "basis": "GAAP",
+        "note": "net loss $2.62M for quarter ended Sept 30, 2026, vs $1.49M net loss a year earlier; very small weighted share count due to successive reverse splits"
+      }
+    ],
     "revenue": [],
     "growth": {
-      "metric": "revenue",
-      "period": null,
+      "metric": "revenue YoY",
       "pct": null,
-      "note": "pre-revenue; Hemopurifier is an investigational device still in clinical trials"
+      "note": "pre-revenue (Hemopurifier device has no commercial/product revenue)"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "next report would be fiscal Q3 2027 (qtr ended 2026-12-31), expected ~Feb 2027, unconfirmed"
+      "note": "fiscal Q3 2027 (quarter ending Dec 31, 2026) report expected around February 2027 based on past pattern; not confirmed. Pending merger with North Immunology may also alter reporting cadence."
     }
   },
   "price": {
-    "last": null,
-    "changePct": null,
-    "asOf": null,
-    "source": null,
-    "note": "No reliably dated current price found; conflicting undated/stale figures ($5.12, $6.15 as of Oct 8, $7.11 premarket on Sept 17 announcement day, $4.26 undated) could not be reconciled to a current date"
+    "last": 5.86,
+    "changePct": -0.34,
+    "rvol": null,
+    "asOf": "2026-12-11",
+    "source": "Charles Schwab quote page; no confirmed price found after Dec 11, 2026"
   },
   "catalysts": [
     {
@@ -81,6 +98,13 @@
       "type": "filing",
       "headline": "Aethlon filed Form S-4 for the North Immunology merger; special-meeting record date and shares-outstanding count still shown as placeholders in the draft",
       "source": "https://www.sec.gov/Archives/edgar/data/0000882291/000168316826009343/aethlon_s4.htm"
+    },
+    {
+      "date": "2026-11-12",
+      "type": "earnings",
+      "headline": "Fiscal Q2 2027 results (quarter ended Sept 30, 2026): cash $6.5M (up from $5.026M at March 31, 2026); operating expenses up ~77% YoY to ~$2.7M; net loss $2.62M (-$2.60/share) vs $1.49M a year earlier, driven by merger-related professional fees",
+      "impact": "Company said existing cash is expected to fund the reduced operating plan for at least 12 months, including if the North Immunology merger does not close",
+      "source": "https://finviz.com/news/422258/aethlon-medical-reports-second-quarter-fiscal-2027-results-and-provides-corporate-update"
     },
     {
       "date": "2026-11-12",
@@ -144,6 +168,13 @@
     },
     {
       "date": "2026-10-01",
+      "type": "governance",
+      "headline": "Shareholders approved governance/capital-structure measures at annual meeting, including a roughly tenfold increase in authorized common stock and authorization of blank-check preferred stock",
+      "impact": "Preferred stock can carry rights senior to common stock without further shareholder vote; supports capacity for the North Immunology merger financing",
+      "source": "Aggregated coverage (fintool.com / company filings); exact authorized-share figures conflict across sources"
+    },
+    {
+      "date": "2026-10-01",
       "type": "shareholder meeting",
       "headline": "Annual stockholders meeting (virtual); quorum met (399,752 of 711,136 shares entitled to vote as of the record date, ~56.21%); five directors elected. Explicitly unrelated to any North Immunology merger vote.",
       "impact": null,
@@ -155,6 +186,13 @@
       "headline": "Aethlon Medical annual stockholder meeting held (per DEF 14A filed 2026-09-01; unrelated to the North Immunology merger vote)",
       "impact": "Routine annual meeting",
       "source": null
+    },
+    {
+      "date": "2026-09-17",
+      "type": "merger/offering",
+      "headline": "Announced merger agreement with North Immunology, Inc., concurrent with an oversubscribed private placement of roughly $180-181M (incl. $34M of Sept. 2026 convertible notes); combined company expected to trade as North Immunology under ticker NRTX, with pre-merger Aethlon holders retaining ~4.75% of the combined company per the S-4 (an earlier DRS filing showed different percentages)",
+      "impact": "Shares reportedly surged roughly 385%-470% (sources conflict) on the announcement; deal subject to shareholder approval, SEC registration and Nasdaq clearance, expected to close Q1 2027",
+      "source": "https://www.cooley.com/news/coverage/2026/2026-09-17-aethlon-medical-and-north-immunology-announce-merger-concurrent-$180-million-private-placement"
     },
     {
       "date": "2026-09-17",
@@ -294,12 +332,37 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding and market cap figures differ by orders of magnitude across sources (from ~711K to ~14.46M shares; market cap $2.64M-$9.60M), likely reflecting different reverse-split baselines and stale dates",
-    "No reliably dated current share price was found; figures found range $4.26-$7.11 across undated or pre-merger-surge snapshots"
+    "Shares outstanding / reverse splits: the company completed a 1-for-8 reverse split (effective June 2025), a 1-for-10 reverse split (October 2025), and a 1-for-5 reverse split (effective July 31, 2026). Combined with a balance-sheet count of only 477,402 shares outstanding at June 30, 2026, this is far below some aggregator figures (e.g., Robinhood lists a $8.39M market cap at a ~$5-6 share price, implying a much larger share count than the 10-Q balance sheet shows). This mismatch could not be resolved from sources found; flagging rather than guessing a ratio.",
+    "Merger ownership split: the S-4 states pre-merger Aethlon holders would own ~4.75% of the combined company (North Immunology holders ~95.25%), while an earlier DRS filing showed a different breakdown (~43.17% former North Immunology securityholders, ~52.08% private placement investors). The S-4 is the later filing.",
+    "Merger surge magnitude: one source cites AEMD shares up ~385% on the Sept 17, 2026 announcement, another cites ~470%.",
+    "Price: Yahoo Finance showed a Dec 3, 2026 close of $5.12 (down ~8.7% that day); Schwab shows $5.86 as of Dec 11, 2026; Robinhood/eToro show undated quotes of $5.15 and $6.32 respectively."
   ],
-  "pendingFilings": [],
-  "notes": "Theme kept as 'Biotech Catalyst' though AEMD is pending an all-stock reverse merger into North Immunology, Inc. (expected ticker NRTX), targeted to close Q1 2027. Legacy Hemopurifier oncology device program continues in parallel. Fundamentals here are unusually unreliable due to conflicting post-reverse-split share counts; recommend direct SEC filing lookup.",
+  "pendingFilings": [
+    "Form S-4 (merger registration statement, North Immunology) - exact filing date not confirmed"
+  ],
+  "notes": "AEMD has undergone three reverse stock splits since mid-2025 (1-for-8, 1-for-10, 1-for-5), which materially affects comparability of historical share counts, EPS and price history; treat any pre-2026 figures with caution. The company's pending all-stock merger with North Immunology, Inc. (expected to close Q1 2027, ticker to become NRTX) is the dominant near-term catalyst and could change the reporting entity before the next earnings cycle.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -915,11 +978,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
       "growth updated",
@@ -927,9 +990,9 @@
       "marketCap updated",
       "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
       "debt updated",
+      "new filing(s)",
       "conflicts updated"
     ],
     "tradingDay": true

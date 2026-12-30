@@ -3,75 +3,73 @@
   "name": "IonQ, Inc.",
   "sector": "Technology",
   "theme": "Quantum Computing",
-  "themeLabel": "story stock",
+  "themeLabel": "hype sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.075Z",
+  "lastResearched": "2026-12-30T21:26:25.529Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "not found; current shares outstanding not confirmed in sources"
+      "note": "not reliably computable — shares-outstanding figures from different sources range ~366M-429M; see conflicts"
     },
     "float": {
-      "value": null,
-      "note": "not disclosed"
+      "value": 378200000,
+      "asOf": "2026-08-14",
+      "note": "stale, predates October 2026 $2.0B equity offering",
+      "source": "Yahoo Finance"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "not found; share count has been rising through 2026 via warrant exercises and an October 2026 equity offering"
+      "value": 366640756,
+      "asOf": null,
+      "note": "undated; another source (StockAnalysis) separately shows 373.27M; Yahoo's 8/14/2026 snapshot showed 405.14M — likely reflects the Oct 2026 offering dilution timeline",
+      "source": "Equibles"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 11.11,
+      "asOf": "2026-11-03",
+      "note": "% of free float per Ortex; StockAnalysis (undated) separately shows 22.43% of shares outstanding — bases differ",
+      "source": "Ortex"
     },
     "cash": {
-      "value": 3700000000,
+      "value": 1700000000,
       "asOf": "2026-09-30",
-      "note": "cash, cash equivalents and investments, pro forma for the October 16, 2026 equity offering"
+      "note": "cash, cash equivalents & investments; rises to ~$3.7B pro forma for the $2.0B equity offering that closed Oct 16, 2026",
+      "source": "IonQ Q3 2026 earnings release"
     },
     "debt": {
       "value": null,
-      "note": "not disclosed"
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings on an operating/adjusted basis; FY2025 GAAP EPS of -$1.82 (net loss $510.4M); Q3 2026 GAAP EPS was positive ($1.42) only due to a large non-cash warrant fair-value gain, not operating profit"
+      "note": "trailing GAAP net income (and the ~18x P/E seen in one snapshot) is driven by large non-cash warrant/derivative fair-value gains, not operating profitability; not meaningful"
     },
     "eps": [
+      {
+        "period": "FY2024",
+        "value": -1.56,
+        "basis": "GAAP, secondary source (Nasdaq), unverified against primary filing"
+      },
       {
         "period": "FY2025",
         "value": -1.82,
         "basis": "GAAP"
       },
       {
-        "period": "FY2025",
-        "value": -0.6,
-        "basis": "non-GAAP adjusted"
-      },
-      {
         "period": "Q3 2026",
         "value": 1.42,
-        "basis": "GAAP (includes non-cash warrant fair-value gain)"
-      },
-      {
-        "period": "Q3 2026",
-        "value": -0.29,
-        "basis": "non-GAAP adjusted"
+        "basis": "GAAP basic",
+        "note": "positive only due to a $896.16M non-cash mark-to-market gain on warrant liabilities; operating loss was -$433.08M"
       }
     ],
     "revenue": [
       {
         "period": "Q3 2026",
-        "value": 173800000,
+        "value": 173830000,
         "yoy": 336
-      },
-      {
-        "period": "FY2025",
-        "value": 130000000,
-        "yoy": 202
       }
     ],
     "growth": {
@@ -85,18 +83,33 @@
     }
   },
   "price": {
-    "last": 30.72,
-    "changePct": -6,
-    "asOf": "2026-12-23",
-    "source": "247wallst.com (via WebSearch)"
+    "last": 31.02,
+    "changePct": null,
+    "rvol": null,
+    "asOf": "2026-12-24",
+    "source": "aggregator quote cited in journalarta.com coverage; a 2026-12-28 intraday report (unconfirmed close) showed shares near $29.40, down ~5.2% that session amid a five-session losing streak tied to new China chip-export-curb legislation"
   },
   "catalysts": [
+    {
+      "date": "2026-12-28",
+      "type": "guidance/macro",
+      "headline": "Shares fall further (5th straight down session) as new China chip-export-curb legislation takes effect",
+      "impact": "extends December selloff; stock down ~32% YTD as of late Dec per 247wallst",
+      "source": "https://journalarta.com/en/2026/12/28/ionq-stock-sinks-5-in-fifth-straight-slide-as-china-chip-curbs-become-law/"
+    },
     {
       "date": "2026-12-23",
       "type": "other",
       "headline": "IonQ fell roughly 6% as quantum-computing peers (Rigetti, D-Wave) sold off broadly amid a tech selloff, extending IonQ's reported 2026 YTD decline; no IonQ-specific news identified as the driver",
       "impact": "-6% on 2026-12-23; sector-wide move, not company-specific",
       "source": "https://247wallst.com/investing/2026/12/23/ionq-is-down-32-this-year-and-sliding-6-today-as-quantum-stocks-sell-off-what-will-it-take-to-get-ionq-stock-back-to-40/"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "offering/dilution",
+      "headline": "Prospectus supplement covers resale of up to 3,450,179 common shares by a selling stockholder",
+      "impact": "incremental overhang/dilution risk",
+      "source": "search aggregator summary citing SEC filing"
     },
     {
       "date": "2026-12-22",
@@ -191,6 +204,13 @@
     {
       "date": "2026-12-05",
       "type": "contract",
+      "headline": "Selected for UK's ProQure national quantum program; receives £12.9 million Phase 1 award",
+      "impact": "international government program win",
+      "source": "search aggregator summary"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "contract",
       "headline": "IonQ selected for the UK's ProQure National Quantum Computing Program, becoming the only company validated by multiple UK and US national quantum programs",
       "impact": "Enhances government/institutional validation and pipeline",
       "source": "https://finviz.com/news/430397/ionq-selected-for-uks-proqure-national-quantum-computing-program-becomes-only-company-with-validation-from-multiple-uk-and-us-national-quantum-programs"
@@ -201,6 +221,13 @@
       "headline": "IonQ won a Phase 1 contract under the UK's ProQure national quantum computing program worth £12.9M (~$16.7M) over 24 months to build a 256-qubit system in Oxford",
       "impact": null,
       "source": "https://finviz.com/news/430397/ionq-selected-for-uks-proqure-national-quantum-computing-program-becomes-only-company-with-validation-from-multiple-uk-and-us-national-quantum-programs"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "contract/MOU",
+      "headline": "Signs non-binding MOU with India's Centre for Development of Advanced Computing (C-DAC)",
+      "impact": "shares rose ~15-21% intraday",
+      "source": "https://cryptobriefing.com/ionq-stock-india-cdac-nsa-quantum/"
     },
     {
       "date": "2026-12-03",
@@ -314,6 +341,13 @@
       "headline": "IONQ shares rose sharply (one source cites +23.42%) the trading day after Q3 earnings",
       "impact": "Positive market reaction to beat-and-raise quarter",
       "source": "https://fool.com/investing/2026/11/06/why-ionq-stock-is-soaring-today"
+    },
+    {
+      "date": "2026-11-05",
+      "type": "earnings",
+      "headline": "Record Q3 2026 revenue of $173.8M (+336% YoY); FY2026 revenue guidance raised to $505-515M; backlog/RPO grew to $1.2B; operating loss -$433.08M; adjusted EBITDA loss -$133.6M; notable Q3 contracts included $33M SDT deal, $25M Florida International University deal, $28M DARPA optical-clocks award",
+      "impact": "shares rose ~2.3% to $27.16 on report",
+      "source": "https://quantumcomputingreport.com/ionq-announces-record-q3-2026-revenues-of-173-8m-and-raises-fy-2026-guidance-to-over-505m-as-backlog-reaches-1-2b/"
     },
     {
       "date": "2026-11-05",
@@ -437,6 +471,13 @@
     },
     {
       "date": "2026-10-16",
+      "type": "offering/dilution",
+      "headline": "Closes $2.0 billion equity offering",
+      "impact": "pro forma cash to $3.7B; material dilution",
+      "source": "IonQ Q3 2026 earnings release"
+    },
+    {
+      "date": "2026-10-16",
       "type": "offering",
       "headline": "Completed an equity offering (referenced as the basis for the pro-forma $3.7B cash position)",
       "impact": "dilutive capital raise",
@@ -541,12 +582,34 @@
     }
   ],
   "conflicts": [
-    "Year-to-date stock performance cited inconsistently: -32% YTD (Dec 23), -35.37% YTD (Dec 13), -20% YTD (Dec 18, after a rally) - not reconciled",
-    "No current market cap or shares-outstanding figure could be confirmed"
+    "Shares outstanding: 366.6M (Equibles, undated) vs 373.27M (StockAnalysis, undated) vs 405.14M (Yahoo, 2026-08-14) vs 429M implied by some trailing-EPS back-calculations — likely reflects multiple 2026 capital raises at different points in time",
+    "Short interest: 11.11% of free float (Ortex, 2026-11-03) vs 22.43% of shares outstanding (StockAnalysis, undated) — different bases/dates",
+    "Trailing P/E: one Yahoo snapshot (~Dec 10, 2026) shows 18.04 while another (late June 2026) shows 102.38 and Google Finance (late July 2026) shows 621.74 — all reflect swings in non-cash warrant/derivative gains rather than operating earnings",
+    "Price: $31.02 close cited for 2026-12-24 vs an unconfirmed ~$29.40 intraday figure for 2026-12-28 (down ~5.2% that session) — no confirmed 2026-12-30 close found"
   ],
   "pendingFilings": [],
-  "notes": "52-week range cited as $20.28-$73.65. Stock highly volatile in December amid a broader 'quantum stocks' sector selloff/rally and a Dec 22 resale-shelf filing.",
+  "notes": "Extremely volatile name with large recent dilution (Oct 2026 $2.0B raise) and swings in GAAP earnings from non-cash warrant revaluations. Theme 'Quantum Computing' confirmed.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "6 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -1237,16 +1300,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "6 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",
-      "growth updated",
-      "nextEarnings updated",
       "marketCap updated",
       "float updated",
       "sharesOutstanding updated",

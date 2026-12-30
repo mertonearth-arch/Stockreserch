@@ -8,87 +8,116 @@
   "addedOn": "2026-12-02",
   "addedReason": "down ~13.4% on a sales/guidance miss amid tariff pressure",
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.119Z",
+  "lastResearched": "2026-12-30T21:26:25.531Z",
   "fundamentals": {
     "marketCap": {
-      "value": 4670000000,
+      "value": 4750000000,
       "asOf": "2026-12-24",
-      "note": "other sources show $4.5-6.1B across unclear/older dates"
+      "note": "derived from $18.01 price x 263,739,490 shares outstanding; earlier Dec 2-6, 2026 snapshots at higher prices ($19-21) showed $5.06-5.4B",
+      "source": "derived"
     },
     "sharesOutstanding": {
-      "value": 261180000,
-      "asOf": "2026-12-24"
+      "value": 263739490,
+      "asOf": "2026-02-28",
+      "source": "Macy's FY2025 10-K cover page"
     },
     "pe": {
-      "trailing": 6.53,
-      "forward": 9,
-      "note": "trailing on TTM EPS $2.76 (Dec 24); forward is an approximate calculation using the FY2026 adjusted EPS guidance midpoint ($2.00) against the $18.01 price, not a published analyst consensus figure",
-      "asOf": "2026-12-24"
+      "trailing": 7.39,
+      "forward": null,
+      "asOf": "2026-12-04",
+      "note": "forward P/E not established",
+      "source": "Motley Fool"
     },
     "eps": [
       {
         "period": "FY2024",
-        "value": 2.64,
-        "basis": "Adjusted (non-GAAP)"
+        "value": 2.07,
+        "basis": "GAAP diluted"
       },
       {
-        "period": "FY2025 (reported 2026-03-18)",
+        "period": "FY2025",
         "value": 2.32,
-        "basis": "Adjusted (non-GAAP); GAAP diluted EPS was $2.07"
+        "basis": "GAAP/Adjusted diluted (company release)"
       },
       {
-        "period": "Q3 FY2026 (ended ~2026-11-01)",
-        "value": -0.06,
-        "basis": "Adjusted (non-GAAP); beat consensus loss of $0.16-$0.17"
+        "period": "Q3 FY2026",
+        "value": 0.06,
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 FY2026",
-        "value": 4700000000,
+        "period": "Q3 FY2025",
+        "value": 4910000000,
         "yoy": null
+      },
+      {
+        "period": "Q3 FY2026",
+        "value": 4930000000,
+        "yoy": 0.4
       }
     ],
     "growth": {
-      "metric": "comparable sales YoY",
+      "metric": "net sales YoY",
       "period": "Q3 FY2026",
-      "pct": 1,
-      "note": "sixth consecutive quarter of comparable-sales growth; explicit total-revenue YoY not found"
+      "pct": -0.3,
+      "note": "net sales ~$4.70B, -0.3% YoY; total revenue (incl. credit-card income) was +0.4% to $4.93B; comparable sales were +1.0%"
     },
     "nextEarnings": {
-      "date": "2027-03",
+      "date": "2027-03-11",
       "confirmed": false,
-      "note": "month-only estimate for Q4/FY2026 full-year results, by analogy to the prior-year March 18, 2026 report date"
+      "note": "estimate based on prior-year FY2025 Q4 report date of 2026-03-18; exact date unconfirmed"
     },
     "debt": {
-      "value": null,
-      "note": "not found in available sources"
+      "value": 2400000000,
+      "asOf": "2026-01-31",
+      "note": "total debt; no material long-term maturities until 2030",
+      "source": "Macy's FY2025 earnings release"
     },
     "float": {
       "value": null,
-      "note": "not disclosed separately from shares outstanding"
+      "note": "only a stale non-affiliate market-value figure (~$3.31B as of 2025-08-01) is available, not a current share-count float"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 13.4,
+      "asOf": "2026-12-22",
+      "note": "% of float per Swingtradebot/Fintel/Equibles (consensus ~13.3-13.4%); a separate undated Benzinga figure shows 14.1-14.7%",
+      "source": "Swingtradebot / Fintel"
     },
     "cash": {
-      "value": null,
-      "note": "not found in available sources"
+      "value": 1200000000,
+      "asOf": "2026-01-31",
+      "note": "end of fiscal year 2025; also $2.0B available under asset-based credit facility",
+      "source": "Macy's FY2025 earnings release"
     }
   },
   "price": {
     "last": 18.01,
     "changePct": -1.26,
+    "rvol": null,
     "asOf": "2026-12-24",
-    "source": "Coinglass (via web search); day range $17.94-$18.38"
+    "source": "aggregator quote; after-hours quote of $18.04 also cited same session; no December 30 close located"
   },
   "catalysts": [
     {
       "date": "2026-12-15",
       "type": "dividend",
+      "headline": "Ex-dividend date for quarterly cash dividend",
+      "impact": "routine capital return",
+      "source": "search aggregator summary (Trefis/Kalshi data)"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "dividend",
       "headline": "Regular quarterly cash dividend of $0.1915/share, record date 2026-12-15, payable 2027-01-04",
       "source": "https://www.nasdaq.com/articles/macys-year-review-and-look-ahead"
+    },
+    {
+      "date": "2026-12-02",
+      "type": "earnings",
+      "headline": "Q3 FY2026 results: adjusted EPS loss of $0.06 (narrower than consensus loss of ~$0.16), GAAP EPS +$0.06; net sales ~$4.70B (-0.3% YoY), total revenue $4.93B (+0.4%); comparable sales +1.0% (Bloomingdale's +5.8%); adjusted EBITDA $238M (4.8% margin, down from $269M/5.5% YoY); raised FY2026 comparable-sales guidance to 1.2%-1.6% and adjusted EPS guidance to $2.20-$2.35 (third guidance raise of fiscal 2026)",
+      "impact": "earnings beat but soft full-year EPS guidance drew mixed analyst reaction",
+      "source": "https://www.zacks.com/stock/news/3038716/macys-q3-loss-narrower-than-expected-fy26-outlook-raised"
     },
     {
       "date": "2026-12-02",
@@ -178,11 +207,35 @@
     }
   ],
   "conflicts": [
-    "Market cap: $4.67B (Dec 24) vs $4.5-6.1B range from other snapshots of unclear or earlier dates",
-    "Trailing P/E: 6.53 vs roughly 7.7-10 from other, likely earlier/higher-price snapshots"
+    "FY2025 EPS: company release states $2.32 (both GAAP and Adjusted) vs Zacks reporting $2.15 adjusted — unreconciled",
+    "Market cap: derived $4.75B (2026-12-24, price $18.01) vs earlier Dec 2-6, 2026 readings of $5.06-5.4B (at prices $19-21) — reflects real price decline across the month, not a data error",
+    "Trailing P/E: 7.39 (Fool, Dec 4) vs 7.00 (Massive, Dec 6) vs 7.41 (Kalshi, undated) vs an outlier 9.39 (Fox Business, likely stale)",
+    "Short interest days-to-cover: 4.45 (Swingtradebot) vs 5.82 (Fintel) on similar % figures"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -432,9 +485,9 @@
       "from": "daily"
     }
   ],
-  "notes": "Stock fell sharply (-13%) on Dec 2 despite an earnings beat, due to weaker-than-expected holiday-quarter guidance; has since drifted down further to $18.01 by Dec 24. Cash/debt balance-sheet figures not located.",
+  "notes": "No leadership change found; Tony Spring remains CEO through the period searched. Store-closure program updates (extension through 2028, January 2026 closures) predate the ~July 2026 catalyst window and are therefore excluded. Theme 'Consumer Apparel & Retail' confirmed.",
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [

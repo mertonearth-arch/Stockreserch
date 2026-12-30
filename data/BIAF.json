@@ -3,73 +3,111 @@
   "name": "bioAffinity Technologies, Inc.",
   "sector": "Health Care / Diagnostics",
   "theme": "Biotech Catalyst",
-  "themeLabel": "established",
+  "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.087Z",
+  "lastResearched": "2026-12-30T21:26:25.515Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "conflicting figures found ($2.70M-$12.4M), none reliably dated to December 2026"
+      "value": 10370000,
+      "asOf": "2026-12-18",
+      "source": "insidearbitrage.com"
     },
     "float": {
-      "value": null,
-      "note": "not disclosed"
+      "value": 4390000,
+      "asOf": "2026-09-30",
+      "source": "Chartmill",
+      "note": "conflicts with shares-outstanding conflict noted below; treat with caution"
     },
     "sharesOutstanding": {
-      "value": 4498709,
-      "asOf": "2025-11-11",
-      "note": "pre-dates August 2026 1-for-15 reverse split and subsequent financings; stale"
+      "value": null,
+      "note": "wildly conflicting figures across sources (stale 15.58M; ~4.4-4.5M on Chartmill; 28.46M on TradingView) likely reflect multiple 2025-2026 reverse splits (1-for-30 in Sept 2025, 1-for-15 in Aug 2026); no reliable current figure"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "sources conflict wildly: Chartmill ~1.51%-18.6% of float, Equibles ~13.18% of float, Benzinga sentiment page ~33.4% of float — no consistent reading"
     },
     "cash": {
       "value": 2600000,
       "asOf": "2026-09-30",
-      "note": "down from $6.4M at 2025-12-31"
+      "source": "Q3 2026 results release"
     },
     "debt": {
       "value": null,
-      "note": "not disclosed"
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings (net losses every period); company has also disclosed 'substantial doubt' about its ability to continue as a going concern"
     },
     "eps": [
       {
-        "period": "Q2 2026",
-        "value": null,
+        "period": "FY2024",
+        "value": -0.75,
+        "basis": "GAAP, as originally reported",
+        "note": "a later table shows a restated figure around -$22.50, likely reflecting subsequent reverse splits; could not confirm the exact restated figure or split ratio"
+      },
+      {
+        "period": "FY2025",
+        "value": -8.66,
+        "basis": "GAAP"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -5.89,
         "basis": "GAAP",
-        "note": "StreetInsider headline 'Tops Q2 EPS by 146c' (2026-08-07) implies a beat but base EPS figure not found in sources"
+        "note": "year-ago Q3 2025 comparison appears in sources as both -$4.74 (originally reported) and -$71.05 (per one Zacks summary), inconsistent with each other, likely due to intervening reverse splits"
       }
     ],
-    "revenue": [],
+    "revenue": [
+      {
+        "period": "FY2024",
+        "value": 9360000,
+        "yoy": null
+      },
+      {
+        "period": "FY2025",
+        "value": 6160000,
+        "yoy": -34,
+        "note": "decline attributed to discontinuing unprofitable pathology services"
+      },
+      {
+        "period": "Q3 2026",
+        "value": 1100000,
+        "yoy": -25.9
+      }
+    ],
     "growth": {
-      "metric": "net cash used in operating activities (9M YoY)",
-      "period": "9M 2026",
-      "pct": 51.5,
-      "note": "$10.3M used in 9M2026 vs $6.8M in 9M2025 - revenue not disclosed in sources found; this cash-burn figure used as the available disclosed metric"
+      "metric": "revenue YoY",
+      "period": "Q3 2026",
+      "pct": -25.9,
+      "note": "reported revenue declined even as CyPath Lung test unit sales and ordering-physician counts reportedly rose (physicians +89% YoY in Q3); company attributes the gap partly to lower average reimbursement and discontinued pathology services"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q3 2026 already reported; next report (FY2026 annual) likely ~March 2027, not confirmed by company"
+      "note": "no date located; FY2025 10-K was filed 2026-03-16 and Q3 2026 results came via an 8-K filed 2026-11-06, suggesting FY2025-pattern annual results would land around March 2027"
     }
   },
   "price": {
-    "last": null,
+    "last": 1.65,
     "changePct": null,
-    "asOf": null,
-    "source": null,
-    "note": "No reliable dated December 2026 quote found; sources ranged from $0.66 to $3.35 with inconsistent/undated timestamps"
+    "rvol": null,
+    "asOf": "2026-12-18",
+    "source": "insidearbitrage.com",
+    "note": "most recent dated % move found was -6.6% on 2026-12-10 (close $1.67), per Fox Business"
   },
   "catalysts": [
+    {
+      "date": "2026-12-18",
+      "type": "disclosure",
+      "headline": "Company posts presentation materials to its website under Regulation FD (8-K)",
+      "impact": "Minor/administrative",
+      "source": "tipranks.com / stocktitan.net"
+    },
     {
       "date": "2026-12-04",
       "type": "price_move",
@@ -103,6 +141,13 @@
       "headline": "Reported record monthly CyPath Lung testing volume for October 2026",
       "impact": "not established",
       "source": "https://www.biospace.com/press-releases/bioaffinity-technologies-reports-record-monthly-testing-volume-in-october-for-its-noninvasive-cypath-lung-test"
+    },
+    {
+      "date": "2026-11-06",
+      "type": "earnings",
+      "headline": "bioAffinity Technologies reports Q3 2026 results: revenue ~$1.1M (-25.9% YoY), net loss ~$5.3M ($-5.89/share), cash ~$2.6M at quarter-end; discloses going-concern doubt; completed a ~$4.0M financing after quarter-end",
+      "impact": "Stock fell post-earnings per Zacks headline despite rising test demand",
+      "source": "biospace.com (Business Wire release) / zacks.com"
     },
     {
       "date": "2026-11-05",
@@ -239,6 +284,13 @@
     },
     {
       "date": "2026-09-09",
+      "type": "listing/compliance",
+      "headline": "bioAffinity regains Nasdaq compliance with the $1.00 minimum bid price rule and the rights/warrants listing rule; previously scheduled Hearings Panel hearing cancelled",
+      "impact": "Removes near-term delisting risk",
+      "source": "businesswire.com"
+    },
+    {
+      "date": "2026-09-09",
       "type": "regulatory",
       "headline": "bioAffinity regains Nasdaq compliance for stock and warrants",
       "impact": "removed delisting risk near-term",
@@ -335,6 +387,13 @@
       "note": "month approximate"
     },
     {
+      "date": "2026-07-30",
+      "type": "listing/compliance",
+      "headline": "Nasdaq notifies bioAffinity of non-compliance with the $1.00 minimum bid price rule; company not eligible for the standard compliance cure period because it had already effected a reverse split within the prior year",
+      "impact": "Delisting risk; company said it would appeal by 2026-08-06",
+      "source": "investing.com (SEC filing summary)"
+    },
+    {
       "date": "2026-06-17",
       "type": "offering/dilution",
       "headline": "$3.2M public offering priced (closed 2026-06-18)",
@@ -350,11 +409,34 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: SoFi ~$12.4M (undated, 52wk high $16.44) vs Investing.com $9.12M (price $2.03, date ambiguous 09-05 or 05-09-2026) vs other snapshots $2.99M (price $0.66) and $2.70M (Yahoo, undated). Not reconciled - likely reflect pre/post reverse-split and large 2026 price volatility."
+    "Market cap: insidearbitrage.com $10.37M (2026-12-18) vs TipRanks $2.89M — large, unreconciled gap",
+    "Shares outstanding/float: see fundamentals notes above — figures range roughly 4.4M to 28.5M depending on source, consistent with confusion from two reverse splits in the prior 15 months"
   ],
   "pendingFilings": [],
-  "notes": "Small-cap diagnostics company (CyPath Lung test) with frequent dilutive financings and a 1-for-15 reverse split in Aug 2026. Current price/market cap could not be reliably established from available search results as of 2026-12-29.",
+  "notes": "stockanalysis.com, cnbc.com and google.com were not directly fetchable; this ticker's data quality is notably weaker than others due to overlapping reverse-split effects and inconsistent per-share figures across aggregators.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -901,11 +983,11 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "5 new catalyst(s)",
+      "4 new catalyst(s)",
       "pe updated",
       "eps updated",
       "revenue updated",

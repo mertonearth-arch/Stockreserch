@@ -3,24 +3,25 @@
   "name": "Tempest Therapeutics, Inc.",
   "sector": "Healthcare / Biotechnology (clinical-stage)",
   "theme": "Biotech Catalyst",
-  "themeLabel": "story stock",
+  "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.141Z",
+  "lastResearched": "2026-12-30T21:26:25.509Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "not reliably computed given conflicting shares-outstanding figures"
+      "note": "sources range widely ($11.58M to $26.68M) across different undated or stale snapshots; see conflicts"
     },
     "float": {
       "value": null,
       "note": "not found"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "sources range 14.81M-20.00M depending on source/date; no single authoritative figure"
+      "value": 14810000,
+      "asOf": null,
+      "source": "Google Finance (undated)"
     },
     "shortInterest": {
       "value": null,
@@ -29,35 +30,54 @@
     "cash": {
       "value": 900000,
       "asOf": "2026-09-30",
-      "note": "down from $7.7M at 2025-12-31; company disclosed going-concern doubt, cash sufficient for less than 12 months"
+      "source": "Q3 2026 results (Quartr/finviz), down from $7.7M at 2025-12-31"
     },
     "debt": {
       "value": null,
-      "note": "one unverified source cited ~$7M of debt; not confirmed"
+      "note": "not found; company disclosed obligations incl. first-year license fees to Senlang and Factor of roughly $15M"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings; pre-profit clinical-stage biotech"
+      "note": "negative earnings; going-concern doubt disclosed in Q3 2026 filing",
+      "asOf": "2026-12-30"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "FY2024",
+        "value": null,
+        "note": "not found in available sources"
+      },
+      {
+        "period": "FY2025",
+        "value": null,
+        "note": "not found in available sources"
+      },
+      {
+        "period": "Q3 2026",
+        "value": -0.21,
+        "basis": "GAAP",
+        "note": "net loss $3.6M; prior-year Q3 2025 was -$0.79/share"
+      }
+    ],
     "revenue": [],
     "growth": {
-      "metric": "operating cash burn (9-month, 2026)",
+      "metric": "revenue YoY",
       "pct": null,
-      "note": "cash used in operating activities was $12.4M for the nine months ended 2026-09-30; pre-revenue, so no revenue growth metric applies"
+      "note": "pre-revenue clinical-stage biotech; no product revenue reported"
     },
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03-15",
       "confirmed": false,
-      "note": "sources conflict - one estimate of Nov 5, 2026 (already passed) and another of Mar 29, 2027"
+      "note": "estimated based on prior-year pattern (FY2025 results reported ~March 31, 2026); not confirmed"
     }
   },
   "price": {
     "last": 0.2665,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-11",
-    "source": "Yahoo Finance"
+    "source": "Yahoo Finance (close $0.2665); no confirmed price found after Dec 11-25, 2026 window (TradingView showed an all-time-low of $0.2228 on Nov 24, 2026, and a separate 0.3314 reading with unclear date)"
   },
   "catalysts": [
     {
@@ -100,6 +120,13 @@
       "type": "clinical data",
       "headline": "Tempest Therapeutics reported positive initial Phase 1 results for TPST-4903 (CD7-targeted dual-targeting in vivo CAR-T) in relapsed/refractory multiple myeloma: 7 of 12 evaluable patients responded",
       "source": "https://finviz.com/news/428467/tempest-therapeutics-reports-positive-initial-phase-1-results-for-tpst-4903-dual-targeting-in-vivo-car-t-in-relapsed-or-refractory-multiple-myeloma"
+    },
+    {
+      "date": "2026-11-13",
+      "type": "earnings",
+      "headline": "Q3 2026 results: net loss $3.6M (-$0.21/share) vs -$0.79/share a year earlier; cash fell to $0.9M from $7.7M at Dec 31, 2025; 9-month net loss $36.6M incl. $22.2M of acquired in-process R&D tied to the Erigen/Factor asset acquisition",
+      "impact": "Company stated existing cash will fund operations for less than 12 months, raising substantial doubt about ability to continue as a going concern",
+      "source": "https://quartr.com/events/tempest-therapeutics-inc-tpst-q3-2026_F9OrzWFs"
     },
     {
       "date": "2026-11-13",
@@ -156,11 +183,25 @@
       "source": "https://www.stocktitan.net/news/TPST/tempest-secures-exclusive-option-to-license-clinical-stage-cd7-8p2zwnthuuqo.html"
     },
     {
+      "date": "2026-09-11",
+      "type": "offering/dilution",
+      "headline": "Announced private placement of up to $7.5M ($2.5M upfront, up to ~$5M more via warrant exercise) priced at $0.805/share",
+      "impact": "Working-capital financing amid cash crunch",
+      "source": "https://finviz.com/news/391178/tempest-therapeutics-announces-up-to-75-million-private-placement"
+    },
+    {
       "date": "2026-09",
       "type": "corporate/licensing",
       "headline": "Received an option to license a CD7-targeted in vivo CAR-T platform; shares reportedly surged ~64% on the news",
       "impact": "stock reportedly +64%",
       "source": "search synthesis"
+    },
+    {
+      "date": "2026-08-13",
+      "type": "financing",
+      "headline": "Signed a Lincoln Park Capital purchase agreement (equity line of credit) allowing sale of up to $25.0M of common stock, expandable to $50.0M",
+      "impact": "Additional funding backstop",
+      "source": "Tempest Q3 2026 earnings summary (Quartr)"
     },
     {
       "date": "2026-08-13",
@@ -191,6 +232,13 @@
       "source": "https://www.rttnews.com/companies/44845/tempest-therapeutics-inc-tpst"
     },
     {
+      "date": "2026-07-01",
+      "type": "partnership",
+      "headline": "Formed partnership with Hebei Senlang Biotechnology on certain in vivo CAR-T candidates (month confirmed as July 2026; exact day not located)",
+      "impact": "Pipeline expansion following the Erigen/Factor CAR-T asset acquisition (closed Feb 3, 2026)",
+      "source": "Tempest Q3 2026 earnings summary (Quartr)"
+    },
+    {
       "date": "2026-03-30",
       "type": "earnings",
       "headline": "Tempest FY2025: net loss $26.3M (-$6.33/share) vs $41.8M (-$19.50/share) FY2024",
@@ -204,12 +252,31 @@
     }
   ],
   "conflicts": [
-    "Share price: $0.2665 (Dec 11) vs $0.28 (undated) vs much higher figures ($1.05, $2.28, $0.79) from sources with unclear or older dates",
-    "Shares outstanding: ranges from 14.81M to 20.00M depending on source"
+    "Market cap: figures found range from $11.58M (Yahoo Singapore, undated) to $13.11M (Jan 2026 snapshot) to $26.68M (May 2026 snapshot) — none confirmed for December 2026.",
+    "Price: TradingView shows an all-time low of $0.2228 on Nov 24, 2026, alongside a separate reading of $0.3314 with no clear date attached; Yahoo shows $0.2710 on Nov 25 and $0.2665 on Dec 11. 52-week high figures of ~$12.23 are from well before the company's April 2025 1-for-13 reverse split era and are not comparable to the current price."
   ],
   "pendingFilings": [],
-  "notes": "Going-concern doubt disclosed by the company; cash of ~$0.9M as of 2026-09-30 against $12.4M of nine-month operating burn represents a significant near-term financing risk.",
+  "notes": "Going-concern doubt disclosed in Q3 2026 10-Q; cash of $0.9M as of Sept 30, 2026 is extremely thin relative to disclosed near-term obligations (e.g., ~$15M in first-year Senlang/Factor license fees). A 1-for-13 reverse stock split occurred in April 2025 (outside the research window) and materially affects comparability of any pre-2025 share/price history.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -763,7 +830,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
@@ -773,9 +840,7 @@
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
       "cash updated",
       "debt updated",
       "conflicts updated"

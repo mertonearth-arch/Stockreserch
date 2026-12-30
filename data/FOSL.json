@@ -3,67 +3,80 @@
   "name": "Fossil Group, Inc.",
   "sector": "Consumer Discretionary",
   "theme": "Consumer Apparel & Retail",
-  "themeLabel": "established",
+  "themeLabel": "nano-cap",
   "tier": "daily",
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover on a Q3 2026 earnings beat and raised FY2026 revenue outlook",
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.074Z",
+  "lastResearched": "2026-12-30T21:26:25.526Z",
   "fundamentals": {
     "nextEarnings": {
-      "date": null,
+      "date": "2027-03-10",
       "confirmed": false,
-      "note": "FY2025 results were reported March 11, 2026; FY2026 results likely similarly timed in March 2027, unconfirmed"
+      "note": "Unusual Whales/TipRanks/Investing.com estimate March 10, 2027; Earnings Whispers estimates February 9, 2027 — not company-confirmed, see conflicts"
     },
     "marketCap": {
-      "value": 520000000,
-      "asOf": "2026-12-18",
-      "source": "Motley Fool"
+      "value": null,
+      "note": "no directly sourced market-cap figure found for December 2026; ~59.8M shares outstanding at ~$7.95 would imply roughly $470-480M, but this is a computation, not a sourced figure"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "not found; short interest reports imply a float in the mid/high-50M range but no float figure itself was sourced"
     },
     "sharesOutstanding": {
-      "value": 59810000,
-      "asOf": "2026-12-18",
-      "source": "Motley Fool"
+      "value": 59800000,
+      "asOf": "unknown",
+      "source": "Fidelity (via WebSearch); Equibles shows 59.1M, an older snapshot shows 58.36M"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 6200000,
+      "asOf": "2026-11-30",
+      "note": "11.02% of float, ~5.21 days to cover, up 19.62% from the prior report; peaked near 7.4M shares (~13% of float) in mid-September 2026",
+      "source": "chartmill.com"
     },
     "cash": {
-      "value": null,
-      "note": "not found"
+      "value": 77000000,
+      "asOf": "2026-10-03",
+      "note": "total liquidity of $111.7M also includes $34.7M availability under its ABL revolver",
+      "source": "Fossil Group Q3 2026 earnings release (SEC 8-K Ex. 99.1)"
     },
     "debt": {
-      "value": null,
-      "note": "not found"
+      "value": 208000000,
+      "asOf": "2026-10-03",
+      "note": "company-reported total debt; third-party aggregators (Motley Fool, stockanalysis.com) show materially higher figures ($334M-$388M), likely due to different treatment of leases — see conflicts",
+      "source": "Fossil Group Q3 2026 8-K exhibit"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "FY2025 was a GAAP net loss (-$1.45/sh); company only recently returned to quarterly profitability"
+      "note": "negative trailing earnings (FY2025 net loss of $78.3M, -$1.45/diluted share); Q3 2026 alone was GAAP-profitable",
+      "asOf": "2026-12-30"
     },
     "eps": [
       {
         "period": "FY2024",
         "value": -1.94,
-        "basis": "GAAP diluted"
+        "basis": "GAAP"
       },
       {
         "period": "FY2025",
         "value": -1.45,
-        "basis": "GAAP diluted"
+        "basis": "GAAP",
+        "note": "fiscal year ended 2026-01-03; adjusted diluted loss per share was -$0.95"
       },
       {
         "period": "Q3 2026",
         "value": 0.19,
-        "basis": "GAAP diluted"
+        "basis": "GAAP",
+        "note": "fiscal quarter ended 2026-10-03; compares to a GAAP net loss of $39.9M in Q3 2025"
       }
     ],
     "revenue": [
+      {
+        "period": "Q3 2025",
+        "value": 270200000,
+        "yoy": null
+      },
       {
         "period": "Q3 2026",
         "value": 271200000,
@@ -73,14 +86,16 @@
     "growth": {
       "metric": "revenue YoY",
       "period": "Q3 2026",
-      "pct": 0.4
+      "pct": 0.4,
+      "note": "+2.0% in constant currency per company release"
     }
   },
   "price": {
-    "last": 8.7,
+    "last": 7.95,
     "changePct": null,
-    "asOf": "2026-12-18",
-    "source": "Motley Fool quote snapshot (via WebSearch)"
+    "rvol": null,
+    "asOf": "2026-12-27",
+    "source": "Investing.com (via WebSearch); day range $7.50-$8.00. Prior dated points: $8.70 on 2026-12-18 and $9.81 on 2026-12-11, indicating a declining trend into year-end; could not confirm a single-day % change for Dec 27."
   },
   "catalysts": [
     {
@@ -206,6 +221,13 @@
       "type": "price move",
       "headline": "FOSL shares rose 16.9% premarket, exceeding the prior 52-week high of $8.25 and extending an 86% rally from the September 2026 low",
       "source": "https://finviz.com/news/420832/fossil-group-shares-surge-169-as-third-quarter-profit-and-revenue-exceed-analyst-forecasts"
+    },
+    {
+      "date": "2026-11-10",
+      "type": "earnings",
+      "headline": "Fossil Group reports Q3 2026 results: net sales $271.2M (+0.4% reported / +2.0% constant currency, beat ~$247-248M consensus); GAAP diluted EPS $0.19 vs a $39.9M net loss a year earlier; gross margin expanded 10.8 points to 59.8%; adjusted EBITDA $36.7M (13.5% of sales); raises full-year 2026 revenue guidance to $980M-$990M (from $953.8M-$973.9M); interest expense more than doubled to $8.9M from $4.2M; some analysts noted ~$10M of wholesale shipments were pulled forward from Q4 into Q3",
+      "impact": "turnaround/beat, but flagged as partly timing-driven",
+      "source": "https://retailboss.co/fossil-q3-2026-profit-royalty-cost-cuts/"
     },
     {
       "date": "2026-11-10",
@@ -345,6 +367,13 @@
     {
       "date": "2026-08-12",
       "type": "earnings",
+      "headline": "Fossil Group reports Q2 2026 results: net sales ~$210M; raises full-year 2026 financial outlook",
+      "impact": "positive",
+      "source": "https://www.morningstar.com/news/globe-newswire/9808995/fossil-group-inc-reports-second-quarter-2026-financial-results"
+    },
+    {
+      "date": "2026-08-12",
+      "type": "earnings",
       "headline": "Q2 2026 results: net sales $209.7M (-4.9%); operating income $3M; gross margin 62.4%; raised FY2026 outlook",
       "impact": "guidance raise",
       "source": "https://www.morningstar.com/news/globe-newswire/9808995/"
@@ -372,11 +401,34 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding ranged from ~55.7M to ~59.8M depending on source/date",
-    "Market cap: $520M (Dec 18, 2026 at $8.70) vs an apparently stale $346.55M figure dated 6/30/2026"
+    "Price: Investing.com 2026-12-27 $7.95 vs Chronicle Journal 2026-12-18 $8.70 vs AAII 2026-12-11 $9.81 — consistent downtrend but no single confirmed Dec 30 close; 52-week range cited as $3.24-$10.55 (no evidence found of a reverse split, consistent with normal micro-cap volatility)",
+    "Total debt: company 8-K figure of $208.0M (as of 2026-10-03) vs Motley Fool $370.32M / $387.69M vs stockanalysis.com $334.15M (as of 2026-04-04) — likely different treatment of operating leases/other liabilities; company filing treated as most authoritative",
+    "Next earnings date estimate: March 10, 2027 (Unusual Whales, TipRanks, Investing.com) vs February 9, 2027 (Earnings Whispers)"
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -845,15 +897,17 @@
       "from": "daily"
     }
   ],
-  "notes": "Earnings Whispers flagged that the Q3 2026 beat was aided by a Q4-to-Q3 shipment pull-forward and a royalty-accounting timing change, and that Armani and Michael Kors license renewals remain unsigned.",
+  "notes": "Fossil completed a debt restructuring (cancellation of 7.00% Senior Notes due 2026 via a UK scheme, new secured notes due 2029) that closed in November 2025, ahead of the research window. No Nasdaq delisting/compliance notice was found for 2026 despite searching specifically for one.",
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
       "eps updated",
+      "revenue updated",
+      "growth updated",
       "nextEarnings updated",
       "marketCap updated",
       "float updated",

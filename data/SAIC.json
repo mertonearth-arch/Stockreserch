@@ -8,57 +8,67 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.137Z",
+  "lastResearched": "2026-12-30T21:26:25.542Z",
   "fundamentals": {
     "marketCap": {
       "value": 6210000000,
       "asOf": "2026-12-24",
-      "source": "same aggregator snapshot"
+      "source": "YCharts"
     },
     "float": {
       "value": null,
-      "note": "not disclosed separately"
+      "note": "not found"
     },
     "sharesOutstanding": {
       "value": 41970000,
-      "asOf": "~2026-12",
-      "note": "stockanalysis.com; a companiesmarketcap.com snapshot from Aug 2026 showed 43.7M"
+      "asOf": "~Dec 2026",
+      "source": "Schwab Research / Massive.com (41.9M-41.97M, consistent)"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 2160000,
+      "asOf": "2026-11-13",
+      "source": "Massive.com (5.3 days to cover)"
     },
     "cash": {
       "value": null,
-      "note": "not found this pass"
+      "note": "not found in sources searched"
     },
     "debt": {
       "value": null,
-      "note": "a 'debt retirement' was referenced around 2026-11-13 but no amount was found"
+      "note": "not found in sources searched"
     },
     "pe": {
-      "trailing": null,
-      "forward": 12.86,
-      "note": "Trailing: insufficient data for TTM GAAP EPS, left null. Forward: derived from company's FY2027 adjusted EPS guidance (~$11.50) and 2026-12-24 close of $147.86 - not an independently sourced consensus figure",
-      "asOf": "2026-12-24"
+      "trailing": 20.8,
+      "forward": 13.9,
+      "note": "calculated: trailing uses FY2026 GAAP diluted EPS $7.70 and $159.94 price (2026-12-11); forward uses company FY2027 adjusted (non-GAAP) diluted EPS guidance of ~$11.50, not a GAAP figure",
+      "asOf": "2026-12-11"
     },
     "eps": [
       {
-        "period": "Q3 FY2027",
-        "value": 3.07,
-        "basis": "adjusted (non-GAAP)",
-        "note": "beat ~$2.33-2.35 consensus"
+        "period": "FY2025",
+        "value": 7.17,
+        "basis": "GAAP diluted"
+      },
+      {
+        "period": "FY2026",
+        "value": 7.7,
+        "basis": "GAAP diluted"
       },
       {
         "period": "Q3 FY2027",
         "value": 2.27,
-        "basis": "GAAP"
+        "basis": "GAAP diluted"
       }
     ],
     "revenue": [
       {
+        "period": "Q3 FY2026",
+        "value": 1866000000,
+        "yoy": null
+      },
+      {
         "period": "Q3 FY2027",
-        "value": 1930000000,
+        "value": 1932000000,
         "yoy": 3.5
       }
     ],
@@ -68,18 +78,39 @@
       "pct": 3.5
     },
     "nextEarnings": {
-      "date": null,
-      "confirmed": false,
-      "note": "Q4 FY2027 report expected ~Feb 2027; not company-confirmed"
+      "date": "2027-03-15",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 147.86,
-    "changePct": null,
-    "asOf": "2026-12-24",
-    "source": "aggregated quote snapshot (exact provider unclear from search synthesis)"
+    "last": 159.94,
+    "changePct": -2.87,
+    "rvol": null,
+    "asOf": "2026-12-11",
+    "source": "Schwab Research (schwab.wallst.com)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-03",
+      "type": "earnings",
+      "headline": "Q3 FY2027 results: revenue $1.932B (+3.5-4% YoY) vs ~$1.866B PY; diluted EPS $2.27 (vs $1.69 PY, beat ~$2.33 est. per some sources, though reported as a 31% beat elsewhere); adjusted diluted EPS $3.07 (vs $2.58 PY); raised FY2027 guidance to ~$7.375B revenue and ~$11.50 adjusted diluted EPS; FCF guidance >$600M reiterated",
+      "impact": "Stock reportedly surged on the beat-and-raise",
+      "source": "https://www.govconwire.com/articles/saic-q3-fy2027-results-raised-guidance"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "contract",
+      "headline": "Awarded a one-year ~$270 million task order for cloud services in the Civilian segment",
+      "impact": "Adds to near-term backlog",
+      "source": "https://www.govconwire.com/articles/saic-q3-fy2027-results-raised-guidance"
+    },
+    {
+      "date": "2026-12-03",
+      "type": "contract",
+      "headline": "Space and intelligence organizations awarded SAIC roughly $793 million across new business, modifications and recompetes; separately, a ~$100 million Navy-related C3I/cyber subcontract award",
+      "impact": "Broad-based contract wins disclosed alongside Q3 earnings",
+      "source": "https://www.govconwire.com/articles/saic-q3-fy2027-results-raised-guidance"
+    },
     {
       "date": "2026-12-03",
       "type": "earnings",
@@ -272,12 +303,35 @@
     }
   ],
   "conflicts": [
-    "Price/market cap trajectory: $147.86/$6.21B (2026-12-24) vs $167.00/$7.12B (2026-12-07) vs intraday $174.75 on earnings day 2026-12-03 - stock appears to have given back most of its post-earnings pop by late December, though exact 12/29 level unconfirmed",
-    "Shares outstanding: ~41.97M vs 43.7M (Aug 2026)"
+    "Price: Schwab $159.94 (2026-12-11, -2.87%) vs an undated Google Finance snapshot of $118.56 — a ~26% gap with no corporate action (stock split) found to explain it; flagging rather than resolving.",
+    "Market cap: YCharts $6.21B (2026-12-24) vs Massive.com $7.12B (2026-12-07) — consistent with a declining share price over that window, though the magnitude of decline implied is large.",
+    "Shares outstanding: Massive/Schwab ~41.9-41.97M vs stockanalysis.com 46.87M (possibly a different/stale basis).",
+    "FY2027 adjusted EPS guidance: one source cites a prior range of $9.9-$10.1 (from June 2026) later raised to $10.65-$10.75, while the Q3 release itself is reported as raising guidance to ~$11.50 — guidance appears to have been raised multiple times during the year; the $11.50 figure from the Q3 FY2027 release is treated as most current."
   ],
   "pendingFilings": [],
-  "notes": "Backlog softening flagged: trailing book-to-bill 0.8, only ~$4.3B of backlog funded. New CFO (Ken Kruse) transition; Q3 buybacks curtailed during transition.",
+  "notes": "SAIC fiscal year ends in late January; Q3 FY2027 covered the quarter ended Oct 30, 2026. No confirmed date yet for Q4/full-year FY2027 results (estimated mid-March 2027 based on prior-year pattern).",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -857,13 +911,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "2 new catalyst(s)",
+      "3 new catalyst(s)",
       "pe updated",
       "eps updated",
+      "revenue updated",
       "nextEarnings updated",
       "marketCap updated",
       "float updated",

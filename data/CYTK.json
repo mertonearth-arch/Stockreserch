@@ -3,42 +3,45 @@
   "name": "Cytokinetics, Incorporated",
   "sector": "Biotechnology",
   "theme": "Biotech Catalyst",
-  "themeLabel": "story stock",
+  "themeLabel": "established",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.100Z",
+  "lastResearched": "2026-12-30T21:26:25.520Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "conflicting undated/differently-dated figures found ($7.28B early Dec per Fox Business at a higher price, vs $9.13B in late Sept at $65.64, vs $11.01B in Aug at $79.20); not reliable for 2026-12-29 given price has since fallen to ~$52"
+      "note": "Conflicting figures across dates; see conflicts"
     },
     "float": {
       "value": null,
-      "note": "not disclosed"
+      "note": "Not established"
     },
     "sharesOutstanding": {
-      "value": null,
-      "note": "not found"
+      "value": 139020000,
+      "asOf": "2026-09",
+      "source": "Google Finance"
     },
     "shortInterest": {
       "value": null,
-      "note": "not found"
+      "note": "Not established"
     },
     "cash": {
       "value": 1600000000,
       "asOf": "2026-09-30",
-      "note": "cash, equivalents and investments"
+      "source": "Cytokinetics Q3 2026 earnings release (cash and investments, approx.)"
     },
     "debt": {
-      "value": null,
-      "note": "not disclosed"
+      "value": 1289000000,
+      "asOf": "2026-03-31",
+      "source": "StockAnalysis.com balance sheet (most recent figure found; largely convertible notes)"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings",
+      "asOf": "2026-12-10"
     },
     "eps": [
       {
@@ -49,46 +52,46 @@
       {
         "period": "FY2025",
         "value": -6.54,
-        "basis": "GAAP",
-        "note": "net loss $785M; beat consensus estimate of -$6.65"
+        "basis": "GAAP"
       },
       {
         "period": "Q3 2026",
         "value": -1.37,
         "basis": "GAAP",
-        "note": "net loss $190.1M; consensus was -$1.44 to -$1.50 depending on source"
+        "note": "beat ~-$1.50 consensus"
       }
     ],
     "revenue": [
       {
-        "period": "Q3 2026",
-        "value": 47600000,
-        "yoy": 2405
+        "period": "Q3 2025",
+        "value": null,
+        "yoy": null
       },
       {
-        "period": "FY2025",
-        "value": 88000000,
-        "yoy": 375.7
+        "period": "Q3 2026",
+        "value": 47600000,
+        "yoy": null,
+        "note": "Includes $44.5M MYQORZO net product revenue (first full quarter post-launch)"
       }
     ],
     "growth": {
       "metric": "MYQORZO (aficamten) net product revenue",
       "period": "Q3 2026",
       "pct": 76,
-      "note": "MYQORZO net product revenue of $44.5M (76% growth cited in headlines); total Q3 revenue $47.6M vs $1.9M a year earlier (launch-year comp distorts YoY%)"
+      "note": "Reported as 'sales jump 76%' in press coverage of Q3 2026 results; first-year commercial launch, no prior-year product revenue baseline"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "Q4/FY2026 report likely ~late Feb 2027 based on prior-year pattern (2026-02-24 for FY2025), not confirmed"
+      "note": "Not announced; prior-year Q4 2025 date was announced 2026-02-12 for a 2026-02-24 report"
     }
   },
   "price": {
-    "last": 52.32,
-    "changePct": null,
+    "last": 53.25,
+    "changePct": -1.75,
+    "rvol": null,
     "asOf": "2026-12-10",
-    "source": "CleaRank",
-    "note": "most recent dated figure found; down from $63.72 on 2026-12-04 (Investing.com) and from insider-sale reference price $61.37 on 2026-12-03"
+    "source": "Fox Business — most recent dated quote found; no Dec 29-30 2026 close located"
   },
   "catalysts": [
     {
@@ -141,6 +144,13 @@
     },
     {
       "date": "2026-11-16",
+      "type": "regulatory",
+      "headline": "FDA approves supplemental NDA adding Phase 3 MAPLE-HCM data to MYQORZO (aficamten) U.S. prescribing information",
+      "impact": "Head-to-head data vs. metoprolol added to label; does not add a new indication",
+      "source": "https://www.hcplive.com/view/fda-updates-aficamten-label-with-maple-hcm-data-in-obstructive-hcm"
+    },
+    {
+      "date": "2026-11-16",
       "type": "regulatory/label update",
       "headline": "FDA updated the Myqorzo (aficamten) label to add MAPLE-HCM head-to-head comparative data vs. metoprolol monotherapy in symptomatic obstructive HCM (aficamten improved peak oxygen uptake by a mean 1.1 mL/kg/min at 24 weeks vs. a 1.2 mL/kg/min decline on metoprolol); the FDA action does NOT change the approved indication — it adds comparative data to the existing label rather than granting a new first-line indication",
       "impact": "Resolves the pending 2026-11-14 PDUFA date for the MAPLE-HCM sNDA: outcome was a label data addition, not an indication expansion to first-line therapy as some pre-decision coverage speculated",
@@ -186,6 +196,13 @@
       "headline": "Inducement grants under Nasdaq Listing Rule 5635(c)(4) to 18 new employees, options priced at $56.13/share (closing price that day)",
       "impact": null,
       "source": "Finviz (company press release)"
+    },
+    {
+      "date": "2026-11-04",
+      "type": "earnings",
+      "headline": "Cytokinetics reports Q3 2026 results: revenue $47.6M (incl. $44.5M MYQORZO net product revenue), net loss $190.1M ($1.37/share) vs $306.2M loss prior year; cash ~$1.6B",
+      "impact": "Beat consensus loss estimate; reaffirmed FY2026 R&D+SG&A guidance of $860M-$890M",
+      "source": "https://biospace.com/press-releases/cytokinetics-reports-third-quarter-2026-financial-results-and-provides-business-update"
     },
     {
       "date": "2026-11-04",
@@ -314,15 +331,51 @@
       "type": "regulatory",
       "headline": "UK MHRA granted Marketing Authorisation for MYQORZO (aficamten); positive NICE guidance issued for symptomatic obstructive HCM in England and Wales",
       "impact": "medium"
+    },
+    {
+      "date": "2026-01-27",
+      "type": "product launch",
+      "headline": "U.S. commercial launch of MYQORZO (aficamten) begins, with drug availability starting Jan 27, 2026",
+      "impact": "First commercial product revenue stream for the company",
+      "source": "https://ir.cytokinetics.com/press-releases/press-release-details/2026/Cytokinetics-Reports-First-Quarter-2026-Financial-Results-and-Provides-Business-Update/default.aspx"
+    },
+    {
+      "date": "2025-12-19",
+      "type": "regulatory",
+      "headline": "FDA approves MYQORZO (aficamten) for symptomatic obstructive hypertrophic cardiomyopathy, with a Boxed Warning for heart failure risk",
+      "impact": "First FDA approval for the company's lead compound",
+      "source": "https://ir.cytokinetics.com/press-releases/press-release-details/2025/Cytokinetics-Announces-FDA-Approval-of-MYQORZO-aficamten-for-the-Treatment-of-Adults-with-Symptomatic-Obstructive-Hypertrophic-Cardiomyopathy-to-Improve-Functional-Capacity-and-Symptoms/default.aspx"
     }
   ],
   "conflicts": [
-    "Price trajectory: $65.64 (late Sept) -> $79.20 (Aug) -> $63.72 (Dec 4) -> $61.37 (Dec 3, insider sale reference) -> $52.32 (Dec 10) -> $49.94 (Dec 15, inducement grant strike price). Together these suggest a declining trend through December 2026, including a sharp post-Medison-deal drop around Dec 8, but exact daily closes are not all independently confirmed.",
-    "Consensus EPS estimate for Q3 2026 cited as both -$1.44 (Stocktwits) and -$1.50 (Earnings Whispers)."
+    "Market cap/price snapshots conflict heavily by date: ~$88 (July 2026) down to ~$65.64/$9.13B market cap (late Sept 2026) down to ~$53.25-$61.37 (early-mid Dec 2026); a Fox Business page's $7.28B market cap did not match its own listed $61.37 price, so the page's internal consistency is uncertain.",
+    "Debt figure conflicts: StockAnalysis total debt $1,289M (Mar 31, 2026) vs Barchart long-term debt only $247.2M for the same quarter (likely excludes convertible notes)."
   ],
   "pendingFilings": [],
-  "notes": "MYQORZO (aficamten) approved for obstructive HCM in US/China/Europe and commercial ramp is the central story; a large Medison ex-US licensing deal on Dec 8 was paradoxically met with a sharp stock decline per secondary reports.",
+  "notes": "Positive ACACIA-HCM (non-obstructive HCM) Phase 3 results presented at ESC Congress 2026; company plans a supplemental NDA submission in Q4 2026 for that indication (not yet confirmed as filed).",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "4 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -945,7 +998,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [

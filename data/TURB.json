@@ -8,11 +8,11 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.142Z",
+  "lastResearched": "2026-12-30T21:26:25.545Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "not reliably computable given share-count conflicts"
+      "note": "Cannot reliably compute: shares-outstanding figures conflict sharply across sources (see conflicts). Various 2026 snapshots cited market caps from ~$10.75M to ~$19M at different dates/prices"
     },
     "float": {
       "value": null,
@@ -20,7 +20,7 @@
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "Google Finance showed 12.58M (appears stale); a 2026-11-17 filing references a ratio of 5 ordinary shares per ADS, but total ADS count was not found"
+      "note": "Conflicting figures: WallStreetZen 55,085,700 vs Fidelity/Google Finance ~12.58M vs StockAnalysis ~11.02M — company trades as Nasdaq ADSs, which may explain some of the discrepancy, but it was not possible to resolve"
     },
     "shortInterest": {
       "value": null,
@@ -32,43 +32,61 @@
     },
     "debt": {
       "value": null,
-      "note": "not found; company restructured existing bank facilities (Bankinter, CaixaBank, BBVA) into ~EUR4.87M of long-term financing in Feb 2026"
+      "note": "not found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "profitability status unclear from sources found; no EPS figure located"
+      "note": "Per-share EPS not established due to conflicting share-count data; company results are near-breakeven (FY2025 net loss ~$1.36M; H1 2026 near-breakeven net income of €65,647); no analyst coverage found for a forward estimate"
     },
-    "eps": [],
+    "eps": [
+      {
+        "period": "FY2024",
+        "value": null,
+        "note": "FY2024 net loss was approximately $3.45M per FY2025 annual report comparison; per-share figure not computed due to conflicting share count"
+      },
+      {
+        "period": "FY2025",
+        "value": null,
+        "note": "FY2025 net loss was approximately $1.36M (€1,156,309); per-share figure not computed due to conflicting share count"
+      },
+      {
+        "period": "H1 2026",
+        "value": null,
+        "note": "H1 2026 net income was €65,647 (~$77K, near breakeven); company reports semi-annually/periodically as a foreign private issuer (Form 6-K), not standard quarterly 10-Qs"
+      }
+    ],
     "revenue": [
+      {
+        "period": "FY2024",
+        "value": 11330000,
+        "yoy": null,
+        "note": "implied by '107% growth to $23.46M in FY2025'"
+      },
       {
         "period": "FY2025",
         "value": 23460000,
         "yoy": 107
-      },
-      {
-        "period": "H1 2026",
-        "value": 17200000,
-        "yoy": 180,
-        "note": "preliminary, unaudited figures per company release"
       }
     ],
     "growth": {
       "metric": "revenue YoY",
-      "period": "H1 2026 (preliminary)",
-      "pct": 180
+      "period": "H1 2026",
+      "pct": 180,
+      "note": "Preliminary H1 2026 revenue of $17.2M vs H1 2025, per company press release (finalized in a Sept 29, 2026 Form 6-K)"
     },
     "nextEarnings": {
       "date": null,
       "confirmed": false,
-      "note": "H1 2026 figures released were explicitly preliminary/unaudited"
+      "note": "Foreign private issuer reporting via Form 6-K on an irregular cadence; FY2025 20-F annual report was filed in May 2026, suggesting the FY2026 annual filing may land around May 2027"
     }
   },
   "price": {
-    "last": 0.91,
+    "last": 0.72,
     "changePct": null,
-    "asOf": "~Nov-Dec 2026 (exact date unconfirmed)",
-    "source": "Fidelity quote snapshot, undated; consistent with Nasdaq's notice that ADS closed below $1.00 through at least 2026-11-19"
+    "rvol": null,
+    "asOf": "2026-11-27",
+    "source": "Benzinga 52-week chart data (period ending Nov 27, 2026) via web search; no Dec 2026 close found, extremely volatile penny stock"
   },
   "catalysts": [
     {
@@ -162,6 +180,13 @@
     {
       "date": "2026-09-29",
       "type": "earnings",
+      "headline": "Form 6-K: unaudited H1 2026 results show operating income of €510,542 (~$0.58M) and net income of €65,647 (~$77K), returning to profitability from a loss a year earlier",
+      "impact": "Confirmed a swing to operating profitability on the back of 180% H1 revenue growth",
+      "source": null
+    },
+    {
+      "date": "2026-09-29",
+      "type": "earnings",
       "headline": "Turbo Energy furnishes unaudited interim H1 2026 results: revenue EUR15.03M (~$17.2M), up 172.7% YoY; operating income EUR510,542 (vs operating loss EUR1.16M prior year); net income EUR65,647 (vs net loss EUR1.40M prior year)",
       "impact": "positive turnaround",
       "source": "https://www.sec.gov/Archives/edgar/data/0001963439/000121390026104325/ea0306643-6k_turboenergy.htm"
@@ -184,6 +209,13 @@
       "headline": "Announced a roughly $3.5M (EUR 3M) portfolio of 15 firm-order commercial and industrial energy-storage projects (15.6 MWh) across Spain and Chile",
       "impact": "stock up about 80% on thin volume",
       "source": "https://www.globenewswire.com/news-release/2026/09/17/3363942/0/en/turbo-energy-expands-its-c-i-footprint-with-a-3-5-million-portfolio-of-15-intelligent-energy-storage-projects.html"
+    },
+    {
+      "date": "2026-07-27",
+      "type": "guidance/preliminary results",
+      "headline": "Turbo Energy announced preliminary, unaudited H1 2026 revenue of $17.2M, up 180% YoY",
+      "impact": "Early positive revenue signal ahead of finalized interim results",
+      "source": "https://www.sahmcapital.com/news/content/turbo-energy-reports-preliminary-h1-revenue-of-172m-up-180-yoy-2026-07-27"
     },
     {
       "date": "2026-07-27",
@@ -249,12 +281,32 @@
     }
   ],
   "conflicts": [
-    "Price/52-week range figures are inconsistent across sources (0.57-20.45 vs 0.4999-6.50 vs a $3.47 intraday print on 2026-03-06); combined with the Nasdaq sub-$1.00 notice, suggests a sharp organic decline through 2026 rather than a confirmed reverse split - no split announcement or ratio was found, so none should be assumed",
-    "Shares outstanding/ADS ratio unclear: a 2026-11-17 filing references 5 ordinary shares per ADS, but the total ADS count was not found"
+    "Shares outstanding conflict sharply: WallStreetZen ~55.09M vs Fidelity/Google Finance ~12.58M vs StockAnalysis ~11.02M",
+    "Stock price/market cap trajectory is inconsistent across sources: Benzinga's 52-week chart (Nov 2025-Nov 2026) shows a decline from $1.31 to $0.72 (-45.1%), while Tickeron (Nov 2026) separately describes a ~34% trailing-quarter decline and a ~$10.75M market cap — underlying share/price basis for these figures could not be reconciled",
+    "A widely-reported '61% surge on energy storage projects' (15 firm-order projects in Spain/Chile, ~€3M aggregate value) and an earlier ~$53M Spain contract rally could not be reliably dated from available sources, so neither is included as a dated catalyst"
   ],
   "pendingFilings": [],
-  "notes": "Small-cap Spanish energy-storage/backup-power company trading via ADS. Currently non-compliant with Nasdaq's $1.00 minimum bid price rule (180-day cure period to 2027-05-19). No confirmed stock price as of 2026-12-29 was found.",
+  "notes": "Spanish/Chilean battery-storage and backup-power equipment maker trading on Nasdaq as ADSs; an extremely volatile penny stock with large single-day swings on contract news. Share-count and price figures conflict significantly across data providers, plausibly related to ADS ratio confusion — flagged for manual verification.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -737,20 +789,18 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "4 new catalyst(s)",
+      "2 new catalyst(s)",
       "pe updated",
+      "eps updated",
       "revenue updated",
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
       "debt updated",
       "conflicts updated"
     ],

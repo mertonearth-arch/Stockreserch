@@ -8,44 +8,52 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.133Z",
+  "lastResearched": "2026-12-30T21:26:25.539Z",
   "fundamentals": {
     "marketCap": {
       "value": 1900000000,
       "asOf": "2026-12-10",
-      "source": "FoxBusiness"
+      "source": "Fox Business"
     },
     "float": {
-      "value": null,
-      "note": "not disclosed"
+      "value": 93250000,
+      "asOf": "2026-12-10",
+      "source": "Fox Business"
     },
     "sharesOutstanding": {
       "value": 101920000,
       "asOf": "2026-12-10",
-      "source": "FoxBusiness"
+      "source": "Fox Business"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 9100000,
+      "asOf": "~Nov-Dec 2026",
+      "source": "stockanalysis.com (9.4% of shares out, 9.78% of float, ~2.8 days to cover)"
     },
     "cash": {
       "value": 401000000,
       "asOf": "2026-09-30",
-      "note": "sourced from a secondary earnings-review aggregator, treat as approximate"
+      "source": "Ultragenyx Q3 2026 earnings release (cash and marketable securities)"
     },
     "debt": {
       "value": null,
-      "note": "not found"
+      "note": "conflicting stale figures (~$1.2B as of Q1 2026 per one source, ~$1.25B per an earlier undated source); no confirmed Q3 2026 debt figure found"
     },
     "pe": {
       "trailing": null,
       "forward": null,
-      "note": "negative earnings"
+      "note": "negative earnings; company has guided to GAAP profitability in 2027 but no forward P/E estimate found",
+      "asOf": "2026-12-10"
     },
     "eps": [
       {
-        "period": "Q3 2025",
-        "value": -1.81,
+        "period": "FY2024",
+        "value": -6.29,
+        "basis": "GAAP"
+      },
+      {
+        "period": "FY2025",
+        "value": -5.83,
         "basis": "GAAP"
       },
       {
@@ -55,6 +63,11 @@
       }
     ],
     "revenue": [
+      {
+        "period": "Q3 2025",
+        "value": 160000000,
+        "yoy": null
+      },
       {
         "period": "Q3 2026",
         "value": 173000000,
@@ -67,16 +80,16 @@
       "pct": 8.1
     },
     "nextEarnings": {
-      "date": "2027-02",
-      "confirmed": false,
-      "note": "estimated based on typical reporting cadence; not confirmed"
+      "date": "2027-02-02",
+      "confirmed": false
     }
   },
   "price": {
     "last": 18.99,
     "changePct": null,
+    "rvol": null,
     "asOf": "2026-12-10",
-    "source": "FoxBusiness quote page (via WebSearch)"
+    "source": "Fox Business quote page (foxbusiness.com/quote?stockTicker=RARE)"
   },
   "catalysts": [
     {
@@ -108,6 +121,13 @@
       "source": "https://finviz.com/news/427062/ultragenyx-to-participate-at-investor-conferences-in-december"
     },
     {
+      "date": "2026-11-20",
+      "type": "filing",
+      "headline": "8-K confirmed closing of priority review voucher sale (from Fayuvi/UX111 approval) for $203M gross proceeds; 20% of proceeds owed to NIH, $16M owed to a licensor",
+      "impact": "Cash infusion supporting 2027 profitability target",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001515673/000119312526472306/rare-20261120.htm"
+    },
+    {
       "date": "2026-11-06",
       "type": "regulatory",
       "headline": "UK MHRA accepted Marketing Authorisation Application for UX111 (FAYUVI) for Sanfilippo syndrome type A",
@@ -118,6 +138,13 @@
       "type": "restructuring",
       "headline": "Ultragenyx announced a 20% workforce reduction alongside Q3 2026 results, part of a push toward reaffirmed 2027 profitability",
       "source": "https://globalgenes.org/raredaily/ultragenyx-to-cut-20-percent-of-workforce/"
+    },
+    {
+      "date": "2026-11-03",
+      "type": "earnings",
+      "headline": "Q3 2026 results: revenue $173M (+8% YoY) vs ~$184M consensus (miss); net loss $118M ($1.16/sh) vs $180M PY; cash $401M; reaffirmed FY26 revenue guidance $730-760M and 2027 GAAP-profitability goal",
+      "impact": "Revenue missed estimates but company announced expense reductions",
+      "source": "https://www.capital.com/en-ae/news/ultragenyx-q3-revenue-rises-net-loss-narrows"
     },
     {
       "date": "2026-11-03",
@@ -221,6 +248,13 @@
     },
     {
       "date": "2026-10-15",
+      "type": "corporate/financing",
+      "headline": "Agreed to sell priority review voucher (earned from September Fayuvi/UX111 approval) for $203 million",
+      "impact": "Non-dilutive cash raise",
+      "source": "https://globalgenes.org/raredaily/ultragenyx-agrees-to-sell-priority-review-voucher-for-210-million/"
+    },
+    {
+      "date": "2026-10-15",
       "type": "analyst_action",
       "headline": "UBS initiated coverage of Ultragenyx at Neutral with a $16 price target",
       "impact": null,
@@ -253,6 +287,13 @@
       "headline": "Ultragenyx agreed to sell a Priority Review Voucher (PRV) for $203 million; the voucher was granted following FDA approval of FAYUVI (rebisufligene etisparvovec-hopf, also known as UX111)",
       "impact": "Non-dilutive cash inflow of $203M",
       "source": "Search-aggregator summary (rttnews/roic.ai feeds); not independently traced to a primary company press release this session"
+    },
+    {
+      "date": "2026-10-07",
+      "type": "corporate/financing",
+      "headline": "Agreed to sell a separate priority review voucher (from Genglycos/DTX401 GSDIa approval) for $210 million",
+      "impact": "Second PRV monetization within one week; ~$413M combined",
+      "source": "https://www.pharmexec.com/view/ultragenyx-sell-rare-pediatric-disease-priority-review-voucher-210-million"
     },
     {
       "date": "2026-10-07",
@@ -313,6 +354,13 @@
       "type": "analyst action",
       "headline": "Cantor Fitzgerald raised price target to $39 (from $33), Overweight, raising probability-of-success on FAYUVI to 100% from 90%",
       "sourceName": "GuruFocus; Investing.com; MarketBeat"
+    },
+    {
+      "date": "2026-09-17",
+      "type": "regulatory",
+      "headline": "FDA granted full approval to FAYUVI (UX111/rebisufligene etisparvovec-hopf) for Sanfilippo syndrome Type A (MPS IIIA) — first-ever approved treatment; company received a priority review voucher",
+      "impact": "New commercial launch and PRV monetization opportunity",
+      "source": "https://www.neurologylive.com/view/fda-approves-ux111-first-gene-therapy-sanfilippo-syndrome-type-a"
     },
     {
       "date": "2026-09-17",
@@ -389,11 +437,35 @@
     }
   ],
   "conflicts": [
-    "Market cap/price: $1.90B @ $18.99 (Dec 10, FoxBusiness) vs an implied ~$18 from stockanalysis.com ($1.86B/101.6M shares, undated but near Nov 2026) vs much higher July 2026 figures ($26.90-$28.74, $2.65-$2.83B) - a real large decline over H2 2026, not a same-date conflict"
+    "Market cap: Fox Business ~$1.90B (2026-12-10) vs stockanalysis.com ~$1.86B (around Oct 2026, undated precisely) vs Motley Fool ~$2.65B (2026-07-24, stale).",
+    "Shares outstanding: Fox Business 101.92M (2026-12-10) vs stockanalysis.com/Yahoo figures of 96.4M-98.5M (undated/earlier).",
+    "Short interest: stockanalysis.com 9.10M shares (~9.8% of float) vs Yahoo 9.86M shares as of 2026-02-13 (10.57% of float) vs Fintel 13.4M shares (undated, 14.2% of float) — likely different dates.",
+    "Debt: Motley Fool Q1 2026 figure ~$1.20B vs an earlier undated figure of ~$1.25B."
   ],
   "pendingFilings": [],
-  "notes": "Theme fits (rare-disease biotech with recurring regulatory/clinical catalysts).",
+  "notes": "GTX-102 (Angelman syndrome) pivotal trial readout was anticipated in Sep/Oct 2026 but no confirmed result found in sources searched.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "5 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "float updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "cash updated",
+        "debt updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -978,14 +1050,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "3 new catalyst(s)",
+      "5 new catalyst(s)",
+      "pe updated",
       "eps updated",
       "revenue updated",
-      "growth updated",
       "nextEarnings updated",
       "marketCap updated",
       "float updated",

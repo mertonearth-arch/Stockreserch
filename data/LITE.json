@@ -3,16 +3,16 @@
   "name": "Lumentum Holdings Inc.",
   "sector": "Technology / Optical Components",
   "theme": "AI Semiconductors",
-  "themeLabel": "established",
+  "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-29T21:36:00.118Z",
+  "lastResearched": "2026-12-30T21:26:25.531Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
-      "note": "sources conflict sharply: ~$72.5B and ~$84.8B (undated snapshots) vs ~$65.16B (stale July 2026 reading)"
+      "note": "wide disagreement across sources from $65B to $85B depending on snapshot date/share count; see conflicts"
     },
     "float": {
       "value": null,
@@ -20,11 +20,13 @@
     },
     "sharesOutstanding": {
       "value": null,
-      "note": "77.80M reported but dated July 2026 and inconsistent with the market-cap figures above - unreliable"
+      "note": "stale MarketBeat figure of 69.4M (dated July 2025) likely obsolete after Q4 FY2026 convertible-note equitization increased share count materially; short-interest math (6.77M shares short / 7.5% of float) implies ~90M shares, but this is an inference, not a reported figure"
     },
     "shortInterest": {
-      "value": null,
-      "note": "not found"
+      "value": 7.5,
+      "asOf": "2026-11-30",
+      "note": "% of float per Chartmill; a separate undated Benzinga figure shows 12.5%",
+      "source": "Chartmill"
     },
     "cash": {
       "value": null,
@@ -32,56 +34,68 @@
     },
     "debt": {
       "value": null,
-      "note": "not found in available sources"
+      "note": "not found; convertible notes were largely equitized (converted to equity) in Q4 FY2026, materially changing the debt structure"
     },
     "pe": {
-      "trailing": 145.02,
-      "forward": null,
-      "note": "trailing EPS $6.43 per an undated snapshot; a separate stale (July) snapshot shows P/E 155.45",
-      "asOf": "2026-12 (approx.)"
+      "trailing": null,
+      "forward": 43.1,
+      "note": "GAAP trailing EPS of -$92.96 (FY2026) reflects a one-time $7.8B non-cash loss on convertible-note extinguishment, not operating performance; trailing P/E not printed",
+      "asOf": "2026-12-08"
     },
     "eps": [
       {
-        "period": "FY2025 (ended ~2025-06)",
+        "period": "FY2025",
         "value": 2.06,
         "basis": "non-GAAP diluted"
       },
       {
-        "period": "FY2026 (ended 2026-06-27)",
+        "period": "FY2026",
         "value": 8.67,
         "basis": "non-GAAP diluted"
       },
       {
-        "period": "Q1 FY2027 (ended ~2026-09)",
+        "period": "Q1 FY2027",
         "value": 4.57,
-        "basis": "non-GAAP diluted (GAAP: $3.54)"
+        "basis": "non-GAAP diluted"
       }
     ],
     "revenue": [
       {
+        "period": "Q1 FY2026",
+        "value": 533800000,
+        "yoy": null
+      },
+      {
         "period": "Q1 FY2027",
         "value": 1260000000,
-        "yoy": 136.5
+        "yoy": 136
       }
     ],
     "growth": {
       "metric": "revenue YoY",
       "period": "Q1 FY2027",
-      "pct": 136.5
+      "pct": 136
     },
     "nextEarnings": {
-      "date": "2027-02",
-      "confirmed": false,
-      "note": "month-only estimate for Q2 FY2027, by analogy to the prior-year Feb 3, 2026 report date"
+      "date": "2027-02-02",
+      "confirmed": false
     }
   },
   "price": {
-    "last": 691.19,
-    "changePct": -1.18,
-    "asOf": "2026-12-18",
-    "source": "AAII (via web search); up ~25.5% month-to-date as of that date"
+    "last": 574.78,
+    "changePct": 4.01,
+    "rvol": null,
+    "asOf": "2026-12-11",
+    "source": "Schwab; no December 30 close located; note the pending all-stock Marvell merger (4.500 Marvell shares per Lumentum share) means LITE's price now also tracks Marvell's share price"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "M&A/filing",
+      "headline": "Files DEFM14A merger proxy; special meeting of Lumentum stockholders to vote on adopting the Marvell merger agreement set for Feb 9, 2027",
+      "impact": "key procedural step toward deal close",
+      "source": "https://www.sec.gov/Archives/edgar/data/0001633978/000110465926140133/tm2632407-1_defm14a.htm"
+    },
     {
       "date": "2026-12-22",
       "type": "other",
@@ -136,6 +150,13 @@
       "impact": null,
       "source": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
       "note": "Company's own 2026-10-05 announcement scheduled this report for Nov 5, 2026 after market close; a secondary aggregator (ithome.com) carried the same figures under a Nov 2, 2026 dateline — not reconciled, see conflicts."
+    },
+    {
+      "date": "2026-11-02",
+      "type": "earnings",
+      "headline": "Q1 FY2027 results: revenue $1.26B (+136% YoY); non-GAAP diluted EPS $4.57 (beat); GAAP net loss $6.9B (-$92.96/share) driven by a one-time $7.8B non-cash loss on convertible-note equitization; guided Q2 FY2027 revenue $1.575-1.625B, non-GAAP EPS $5.90-6.20",
+      "impact": "strong AI-optics demand beat; shares reportedly fell on the day due to acquisition-related dynamics per one source headline",
+      "source": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx"
     },
     {
       "date": "2026-11-02",
@@ -220,6 +241,13 @@
       "source": "Trefis"
     },
     {
+      "date": "2026-10-28",
+      "type": "M&A",
+      "headline": "Bloomberg reports Marvell Technology in advanced talks to acquire Lumentum in an all-stock deal; agreement later reached for an enterprise value of ~$115B, with each Lumentum share converting into 4.500 Marvell shares (Marvell stockholders to hold ~67% of combined company); termination fees of $5.8B (Marvell) / $2.9B (Lumentum), plus a separate $3.2B regulatory-termination fee; targeted to close by end of calendar 2027",
+      "impact": "largest-ever deal in the optical-components space; subject to stockholder and regulatory approval",
+      "source": "https://www.proactiveinvestors.com/companies/news/1100943/marvell-shares-slide-on-reported-lumentum-deal-talks-1100943.html"
+    },
+    {
       "date": "2026-10-05",
       "type": "scheduling announcement",
       "headline": "Lumentum announced it will report fiscal Q1 2027 results on November 5, 2026",
@@ -276,12 +304,38 @@
     }
   ],
   "conflicts": [
-    "Market cap: ~$72.5B and ~$84.8B (two different undated snapshots) vs ~$65.16B (stale, July 2026)",
-    "Trailing P/E: 145.02 vs 155.45 across different undated snapshots"
+    "Market cap: Yahoo snapshots range from $65.16B to $84.80B and Schwab shows $50.1B (2026-12-11, likely stale/mislabeled as this conflicts with its own concurrent price data) — unresolved spread",
+    "Shares outstanding/float: no reliably current figure found; only a stale July 2025 count (69.4M) exists, pre-dating FY2026 convertible-note equitization",
+    "Trailing P/E: snapshots range from 145 to 155 across sources, all of which likely misstate or omit the FY2026 one-time $7.8B non-cash charge's effect",
+    "Price: $574.78 (2026-12-11, Schwab) vs undated snapshots of $731.25 (Gate.com) and $821.76 (Google Finance) — cannot be reconciled to specific dates"
   ],
-  "pendingFilings": [],
-  "notes": "Lumentum is the target of a pending all-stock acquisition by Marvell Technology (reported ratio ~4.5 Marvell shares per Lumentum share); exact announcement date not found, so noted here rather than dated as a catalyst. LITE's share price now trades largely in step with Marvell's stock.",
+  "pendingFilings": [
+    "DEFM14A (Lumentum merger proxy) filed 2026-12-22",
+    "Form S-4/424B3 (Marvell merger registration), various 2026 dates"
+  ],
+  "notes": "Lumentum is subject to a pending all-stock acquisition by Marvell Technology (talks reported late Oct 2026, merger proxy filed Dec 22, 2026, stockholder vote set for Feb 9, 2027, targeted close by end of 2027). Theme 'AI Semiconductors' retained given its role as an AI-datacenter optical-components supplier, though the company's standalone equity future is now tied to deal completion.",
   "history": [
+    {
+      "date": "2026-12-30",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "3 new catalyst(s)",
+        "pe updated",
+        "eps updated",
+        "revenue updated",
+        "growth updated",
+        "nextEarnings updated",
+        "marketCap updated",
+        "sharesOutstanding updated",
+        "shortInterest updated",
+        "debt updated",
+        "new filing(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-29",
       "run": "pm",
@@ -827,7 +881,7 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "run": "pm",
     "quiet": false,
     "changes": [
@@ -838,11 +892,10 @@
       "growth updated",
       "nextEarnings updated",
       "marketCap updated",
-      "float updated",
       "sharesOutstanding updated",
       "shortInterest updated",
-      "cash updated",
       "debt updated",
+      "new filing(s)",
       "conflicts updated"
     ],
     "tradingDay": true
