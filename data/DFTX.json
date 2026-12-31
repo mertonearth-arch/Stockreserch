@@ -8,7 +8,7 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-30T21:26:25.502Z",
+  "lastResearched": "2026-12-31T21:16:43.784Z",
   "fundamentals": {
     "marketCap": {
       "value": 2880000000,
@@ -17,8 +17,10 @@
     },
     "float": null,
     "sharesOutstanding": {
-      "value": 110700000,
-      "note": "Weighted-average basic/diluted shares for Q2 2026 (quarter ended 2026-06-30), not a point-in-time share count"
+      "value": 136899935,
+      "asOf": "2026-12-28",
+      "source": "SEC Form 144 filings (insider sale notices) cover-page share count",
+      "note": "Materially higher than the 110.7M weighted-average Q2 2026 diluted share count already on file; both figures are kept — see conflicts. Implies a market cap near $4.5B at the $32.97 Dec 29 price, versus the $2.88B figure on file computed off the lower share count."
     },
     "shortInterest": null,
     "cash": {
@@ -66,11 +68,11 @@
     }
   },
   "price": {
-    "last": 32.19,
-    "changePct": null,
+    "last": 32.97,
+    "changePct": -3.71,
     "rvol": null,
-    "asOf": "2026-12-09",
-    "source": "Upstox (most recent dated quote located; three weeks stale relative to 2026-12-30)"
+    "asOf": "2026-12-29",
+    "source": "aggregator (Stocktitan-family) WebSearch snippet; no company-specific driver identified for the move"
   },
   "catalysts": [
     {
@@ -79,6 +81,13 @@
       "headline": "CEO Rob Barrow scheduled to present at the 45th Annual J.P. Morgan Healthcare Conference in San Francisco (announcement made ~2026-12-14/15)",
       "impact": "forward-looking scheduled event, not yet occurred",
       "source": "https://www.biopharmawatch.com/news/DFTX/definium-therapeutics-jp-morgan-conference-2027"
+    },
+    {
+      "date": "2026-12-28",
+      "type": "insider sale (filed notice)",
+      "headline": "Multiple Form 144 notices of proposed insider stock sales filed around Dec 28, 2026, tied to restricted-stock vesting; filers include CEO Rob Barrow (who separately sold shares Dec 9-10)",
+      "impact": "Routine vesting-related sales, not a fundamental catalyst",
+      "source": "stocktitan.net SEC filing aggregation"
     },
     {
       "date": "2026-12-14",
@@ -317,15 +326,23 @@
     }
   ],
   "conflicts": [
-    "Price: Upstox $32.19 (2026-12-09) and Benzinga $32.355 (2026-12-08) vs. undated figures of $46.14 (mql5), $41.96 (eToro), $35.81 (financialcontent), and $24.75 (Google Finance) — none of the undated figures could be placed on a timeline, so none is used as the headline price.",
-    "Implied market cap ($2.88B at $32.19 using an unstated share count per Upstox) is inconsistent with a weighted-average share count of 110.7M reported for Q2 2026 (which would imply ~$3.56B at that price); the discrepancy could not be resolved from available sources.",
-    "FY2024/FY2025 EPS could not be located, in part because the company operated under the name MindMed, Inc. (MNMD) before its January 2026 rename to Definium Therapeutics, complicating historical data continuity."
+    "Shares outstanding: SEC Form 144 cover pages (Dec 2026 filings) show 136,899,935 shares outstanding, versus the 110.7M Q2 2026 weighted-average diluted count already on file -- a ~24% gap not reconciled this pass; likely reflects share issuance/conversions during H2 2026 that the weighted-average figure predates."
   ],
-  "pendingFilings": [
-    "NDA filing for DT120 ODT in GAD anticipated 1H 2027 (per Q3 2026 release)"
-  ],
-  "notes": "Formerly MindMed, Inc. (ticker MNMD), renamed Definium Therapeutics, Inc. (DFTX) in January 2026. Lead asset DT120 ODT (an oral lysergide/LSD-based therapy) posted positive Phase 3 results in MDD (Emerge, June 2026) and GAD (Voyage, August 2026; Panorama, September 2026), driving a large multi-month stock re-rating; a second MDD study (Ascend) is enrolling with topline data expected in 2027.",
+  "pendingFilings": [],
+  "notes": "No new clinical, regulatory or earnings catalyst found since the Dec 14 inducement-grant item and the Jan 11, 2027 JPM Healthcare Conference listing already on file.",
   "history": [
+    {
+      "date": "2026-12-31",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "sharesOutstanding updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily"
+    },
     {
       "date": "2026-12-30",
       "run": "pm",
@@ -805,22 +822,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "6 new catalyst(s)",
-      "pe updated",
-      "eps updated",
-      "growth updated",
-      "nextEarnings updated",
-      "marketCap updated",
-      "float updated",
+      "1 new catalyst(s)",
       "sharesOutstanding updated",
-      "shortInterest updated",
-      "cash updated",
-      "debt updated",
-      "new filing(s)",
       "conflicts updated"
     ],
     "tradingDay": true
