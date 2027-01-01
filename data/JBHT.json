@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.799Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:18.985Z",
   "fundamentals": {
     "marketCap": {
       "value": 20900000000,
@@ -340,13 +340,22 @@
     }
   ],
   "conflicts": [
-    "Price: $221.88 (2026-12-11) vs $233.04 (2026-12-09) vs $231.57 (Schwab, 2026-11-27) — all close in time but not reconciled to a single date",
-    "Debt: $1.47B per company earnings release (total debt outstanding, 2025-12-31) vs ~$1.72B per StockAnalysis (likely includes operating lease liabilities)",
-    "Short interest: 4.23% of float (Nov 13, 2026) vs materially lower readings earlier in 2026 (2.2%-3.33%) — real increase or basis change not confirmed"
+    "Next earnings date estimates disagree and none is company-confirmed as of 2027-01-01: Benzinga cites Jan 14, 2027; the existing file (EarningsWhispers-style estimate) cites Jan 15, 2027; Motley Fool cites Jan 21, 2027. Prior-year pattern (Q4 2025 release announced Jan 5, 2026 for a Jan 15, 2026 report) suggests a mid-January report with the official release-date announcement still pending as of this pass."
   ],
   "pendingFilings": [],
-  "notes": "No new dated developments found for Dec 30-31, 2026. Carrying forward existing record unchanged.",
+  "notes": "No new dated catalyst found for the Dec 30-31, 2026 window; no confirmed post-Dec-11, 2026 closing price located. Carrying forward existing fundamentals (market cap, P/E, EPS, float, short interest, cash/debt) unchanged as of this pass.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -902,10 +911,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

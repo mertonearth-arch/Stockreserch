@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.811Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.051Z",
   "fundamentals": {
     "marketCap": {
       "value": 19160000000,
@@ -31,9 +31,9 @@
       "note": "Reported by StockAnalysis as '26.67% of shares outstanding' (42.26M shares short) but 42.26M/799.76M is actually ~5.3%; 42.26M/154.3M float is ~27.4%, so this figure more likely represents % of float, mislabeled by the source"
     },
     "cash": {
-      "value": 629800000,
-      "asOf": "2026-09-30",
-      "source": "Q3 2026 earnings release (cash, equivalents & short-term investments)"
+      "value": 2600000000,
+      "asOf": "2026-12-29",
+      "note": "Secondary-source estimate (Trefis, 2026-12-29, 'Summit Therapeutics' Cash Covers Less Than $3 A Share'): approximately $2.5-2.6B, computed as the $629.8M cash/short-term-investments reported as of 2026-09-30 plus the $2.0B AstraZeneca strategic equity investment that closed 2026-10-05, less Q3-pace burn (~$160M/quarter) since quarter-end. Not confirmed by a primary Summit balance sheet/10-Q this pass -- the last company-reported figure remains $629.8M as of 2026-09-30, which pre-dates the AstraZeneca close. Flagging as an estimate rather than replacing the primary figure."
     },
     "debt": {
       "value": null,
@@ -386,13 +386,23 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: StockAnalysis/Google Finance ~799.76M (Dec 2026) vs an alternate Dec 11, 2026 quote page implying only ~97.38M shares (derived from a $2.33B market cap at $23.96) — roughly 8x discrepancy, likely a data/methodology error on one side",
-    "Closing price highly inconsistent across sources/dates: $23.96 (Dec 11, 2026) vs $16.80 (Google Finance, undated) vs $15.92 (Motley Fool, undated) vs $13.73-13.95 / $16.02 (Hargreaves Lansdown, two snapshots) vs an unconfirmed-year $18.10 'Dec 24' figure — exact Dec 29-30, 2026 close not established",
-    "A separate HARMONi-3 Phase 3 readout reportedly sent shares up >80% in one day per RTTNews, and a separate RTTNews headline says the FDA rejected an ivonescimab BLA for EGFR-mutated NSCLC — neither event could be dated from available sources, so both are omitted from catalysts per instructions"
+    "Cash position: company's last-reported primary figure is $629.8M as of 2026-09-30 (pre-AstraZeneca-close); Trefis (2026-12-29) estimates current cash at ~$2.5-2.6B after adding the $2.0B AstraZeneca investment and subtracting est. burn -- no primary source located this pass confirming a post-close cash balance."
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst found since the 2026-12-30 pass beyond what is already on file (Nov 30 HARMONi-3 data, Dec 1 Citi conference remarks). No new, independently-dateable price point after the on-file Dec 11 figure was located this pass. No new fundamentals disclosures found. Carrying forward unchanged.",
+  "notes": "No new dated catalyst found since the 2026-12-30 pass beyond what is already on file (Nov 30 HARMONi-3 data, Dec 1 Citi conference remarks, Nov 15 CRL). No new, independently-dateable closing price beyond the on-file Dec 11 figure was located. WebFetch to SEC EDGAR/Yahoo/MarketWatch was blocked this session, limiting verification to WebSearch snippets.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "cash updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -923,10 +933,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "cash updated",
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

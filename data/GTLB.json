@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-12-02",
   "addedReason": "up ~15.6% on a Q3 FY2026 earnings beat and raised guidance",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.796Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.023Z",
   "fundamentals": {
     "eps": [
       {
@@ -201,13 +201,21 @@
     }
   ],
   "conflicts": [
-    "Price: Motley Fool $51.44 close 2026-12-18 vs PitchBook $36.48 as of 2026-08-04 vs undated Yahoo/Investing.com snapshots ($53-57) — dates don't reconcile, treat $51.44 as most recent reliable",
-    "Market cap: Motley Fool $8.55B (2026-12-18) vs StockAnalysis $9.47B (undated) vs Yahoo Australia $3.63B (undated, likely stale/wrong)",
-    "Forward P/E: StockAnalysis 65.06 vs Yahoo Australia 26.53 (undated)",
-    "Short interest: StockAnalysis snapshot 1 shows 9.81% of float (13.6M shares); snapshot 2 shows 11.39% of float (13.4M shares) — float denominators disagree"
+    "Price: Motley Fool $51.44 (2026-12-18, already on file) vs an unnamed third-party tracker showing $53.01 as of 2026-12-24 -- not reconciled to a single confirmed close."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -490,12 +498,14 @@
       "from": "daily"
     }
   ],
-  "notes": "No genuinely new dated catalysts found for 2026-12-29 through 2026-12-31. Search returned only earlier-December coverage of the Q3 FY2027 beat-and-raise (2026-12-01/02) already on file.",
+  "notes": "No new dated catalysts found since 2026-12-18 (the insider Form 144 filing already on file). A separate third-party price tracker shows GTLB at $53.01 as of 2026-12-24, versus the $51.44 (2026-12-18, Motley Fool) already on file -- kept as an additional, unreconciled data point below rather than overwriting the sourced figure. Other insider activity found this pass (CFO/CRO routine tax-withholding share dispositions around Dec 16, 2026) was administrative/immaterial and not added as a standalone catalyst.",
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

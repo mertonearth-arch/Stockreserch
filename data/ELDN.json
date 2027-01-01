@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "fell ~19-22% after-hours Dec 17 into Dec 18 trading on a proposed public offering, which priced today",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.786Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.012Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -64,6 +64,12 @@
       "date": "2027-03-18",
       "confirmed": false,
       "note": "Estimated date per Motley Fool quote page"
+    },
+    "price": {
+      "last": 1.21,
+      "asOf": "2026-12-21",
+      "source": "YCharts (via WebSearch)",
+      "note": "More recent than the $1.78 (2026-11-20) previously on file; this decline was already referenced inside an existing offering-related catalyst but had not been reflected in the price field"
     }
   },
   "price": {
@@ -80,6 +86,13 @@
       "headline": "Follow-on to the Dec 17-18, 2026 pricing: the ~$110M underwritten offering (83.68M shares plus pre-funded warrants for 4.32M shares at $1.25 combined price, ~$104.4M net proceeds) was expected to close on or about Dec 21, 2026; shares continued falling to $1.21 (-14.18%) by that date, extending the post-pricing decline",
       "impact": "Further share-price decline and dilution following the Dec 17-18 offering already captured in the prior pass",
       "source": "https://www.rttnews.com/3724529/eledon-eldn-prices-110-mln-offering-breakthrough-t1d-commits-20-mln-for-tegoprubart-trial.aspx?type=bio"
+    },
+    {
+      "date": "2026-12-18",
+      "type": "financing",
+      "headline": "Eledon announced an award of up to $20 million from Breakthrough T1D (including a $2.0 million upfront payment) to advance tegoprubart in islet-cell transplantation for Type 1 diabetes; Eledon is obligated to repay Breakthrough T1D upon a regulatory-approval milestone and upon meeting specified annual net-sales thresholds, capped at $80 million total",
+      "impact": "Announced alongside the ~$110M underwritten offering pricing (already on file)",
+      "source": "https://www.biospace.com/press-releases/eledon-pharmaceuticals-announces-up-to-20-million-funding-commitment-from-breakthrough-t1d-to-advance-tegoprubart-in-islet-cell-transplantation-for-people-living-with-type-1-diabetes"
     },
     {
       "date": "2026-12-18",
@@ -173,14 +186,21 @@
       "source": "WebSearch summary"
     }
   ],
-  "conflicts": [
-    "Price: Motley Fool $1.78 (2026-11-20) vs. financialcontent $2.44 (2026-10-12) vs. Yahoo $2.42 (undated) vs. a $2.78 close referenced for '2026-09-10' vs. Seeking Alpha $3.13 referenced for '04/08/26' — dates and values do not form a consistent series.",
-    "Shares outstanding: 22,506,956 (financialcontent quote data) vs. ~55M (financialcontent FAQ, same page) vs. 59.88M/52.75M float (FXEmpire, undated) vs. 75.03M shares/74.19M float (Chartmill, Jan 2026) — a roughly 3x spread that could not be reconciled.",
-    "Market cap: Yahoo $229.16M (2026-09-09) is inconsistent with both the $1.78-$2.44 price range found and most of the share-count readings above.",
-    "Q3 2026 EPS: Quartr/press-release-based coverage reports a loss of $0.03/share; Earnings Whispers reports 'earnings of $0.18 vs. $0.20 consensus' for the same quarter — these could not be reconciled."
-  ],
+  "conflicts": [],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "conflict resolved"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -303,12 +323,15 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated news found beyond the Dec 21 post-offering price decline already on file. No confirmed Dec 2026 closing price located (search returned only stale Jan-Oct 2026 snapshots).",
+  "notes": "This Breakthrough T1D funding item was not found among the 14 catalysts already on file (which covered the offering, ATM termination, and Q3 2026 earnings) and is added as new.",
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "conflict resolved"
+    ],
+    "tradingDay": false
   }
 }

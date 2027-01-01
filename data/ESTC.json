@@ -7,12 +7,12 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.788Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.014Z",
   "fundamentals": {
     "marketCap": {
-      "value": 6730000000,
-      "asOf": "2026-07-30",
+      "value": 8000000000,
+      "asOf": "2026-12-24",
       "source": "Yahoo Finance (via WebSearch)"
     },
     "float": {
@@ -85,6 +85,12 @@
       "date": "2027-02-18",
       "confirmed": false,
       "note": "Earnings Whispers estimates Feb 18, 2027 after close; InsideArbitrage estimates Feb 25, 2027. Not yet confirmed by the company."
+    },
+    "price": {
+      "last": 78.16,
+      "asOf": "2026-12-24",
+      "source": "Yahoo Finance (via WebSearch)",
+      "note": "More recent than the $65.79 (2026-07-31) previously on file"
     }
   },
   "price": {
@@ -261,14 +267,23 @@
     }
   ],
   "conflicts": [
-    "Price: Google Finance close 2026-07-31 $65.79 vs Yahoo Finance close 2026-07-30 $64.25",
-    "Market cap: Yahoo Finance intraday ~$6.73B (2026-07-30) vs Yahoo valuation page $6.68B (2026-07-29)",
-    "Shares outstanding/float: Yahoo (103.95M sh / 85.7M float, mid-Aug 2026) vs Benzinga (104.751M sh / 91.689M float) vs Stockanalysis (100.81M sh)",
-    "Short % of float: Yahoo ~6.97% (mid-Aug) vs Stockanalysis ~4.53% vs MarketBeat 6.09% (2026-05-15) — different settlement dates"
+    "Market cap, December 2026: ~$8.23B (Dec 15) vs ~$8.4B (Dec 19) vs $8.0B (Dec 24, Yahoo Finance) across different aggregator snapshots — not reconciled; Dec 24 Yahoo figure used as the most current."
   ],
   "pendingFilings": [],
-  "notes": "No new dated news found beyond the Dec 16 CEO insider-sale Form 4 and Dec 1 NVIDIA partnership already on file. Still unable to confirm a current (Dec 2026) price via reachable sources; price/market-cap/P-E remain stale as previously flagged.",
+  "notes": "No new catalysts beyond the Dec 16 CEO Form 4 insider sale and Dec 1 NVIDIA/Nemotron reference-architecture announcement already on file.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -857,10 +872,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "marketCap updated",
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

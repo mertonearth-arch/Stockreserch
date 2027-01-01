@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.799Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.027Z",
   "fundamentals": {
     "marketCap": {
       "value": null,
@@ -79,6 +79,11 @@
     "nextEarnings": {
       "date": "2027-02-02",
       "confirmed": false
+    },
+    "price": {
+      "last": 632.33,
+      "asOf": "2026-12-24",
+      "source": "fomo.family (cites market cap $57.29B same date)"
     }
   },
   "price": {
@@ -304,14 +309,23 @@
     }
   ],
   "conflicts": [
-    "Market cap: Yahoo snapshots range from $65.16B to $84.80B and Schwab shows $50.1B (2026-12-11, likely stale/mislabeled as this conflicts with its own concurrent price data) — unresolved spread",
-    "Shares outstanding/float: no reliably current figure found; only a stale July 2025 count (69.4M) exists, pre-dating FY2026 convertible-note equitization",
-    "Trailing P/E: snapshots range from 145 to 155 across sources, all of which likely misstate or omit the FY2026 one-time $7.8B non-cash charge's effect",
-    "Price: $574.78 (2026-12-11, Schwab) vs undated snapshots of $731.25 (Gate.com) and $821.76 (Google Finance) — cannot be reconciled to specific dates"
+    "Price: $632.33 (fomo.family, 2026-12-24, down 2.54% that day) vs $691.19 (AAII, 2026-12-18) vs $574.78 (Schwab, 2026-12-11, previously on file) vs undated $731.25 (Gate.com) and $821.76 (Google Finance) — cannot be reconciled; Marvell-linked exchange-ratio pricing plus differing snapshot dates likely explain much of the spread",
+    "Market cap: fomo.family $57.29B (2026-12-24) vs prior file range of $65-85B across Yahoo snapshots and $50.1B Schwab (2026-12-11) — still unresolved"
   ],
   "pendingFilings": [],
-  "notes": "No new dated developments found for Dec 30-31, 2026 beyond the DEFM14A/merger-timeline items already on file. Carrying forward existing record unchanged.",
+  "notes": "Existing file's price was stale (asOf 2026-12-11, $574.78) with wide unresolved market-cap conflicts ($65-85B). Found a more recent dated price point (Dec 24) that is itself inconsistent with the prior figures — adding to conflicts rather than resolving, per house rules. Also found a Dec 18 reading. No confirmed Dec 31 close.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -886,10 +900,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

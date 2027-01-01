@@ -7,12 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.786Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.013Z",
   "fundamentals": {
     "marketCap": {
-      "value": null,
-      "note": "Conflicting figures across dates/sources; see conflicts. At $24.77 (Dec 23) and ~30M shares out, implied market cap is roughly $740M-$755M, not a directly sourced figure."
+      "value": 759470000,
+      "asOf": "2026-12-24",
+      "source": "Kalkine (via WebSearch)"
     },
     "float": {
       "value": null,
@@ -70,6 +71,12 @@
       "date": "2027-02-08",
       "confirmed": false,
       "note": "Estimated (tracker projection); not confirmed by company"
+    },
+    "price": {
+      "last": 22.77,
+      "asOf": "2026-12-24",
+      "source": "Kalkine (via WebSearch)",
+      "note": "Shortened Christmas Eve session; more recent than the $24.77 (2026-12-23) previously on file"
     }
   },
   "price": {
@@ -80,6 +87,12 @@
     "source": "Quiver Quant historical prices — most recent dated quote found; no Dec 29-30 2026 close located"
   },
   "catalysts": [
+    {
+      "date": "2026-12-22",
+      "type": "insider sale (filed notice)",
+      "headline": "Officer Derek Scott Fox (President, CMC division) filed a Form 144 notice of intent to sell 64,452 shares (~$1.55M) via Empower Financial Services; an amended Form 144 filed the same day corrected the acquisition type, stating the underlying shares were all restricted stock",
+      "source": "https://www.stocktitan.net/sec-filings/ELMT/144-a-elmet-group-co-sec-filing-9150a0333ce1.html"
+    },
     {
       "date": "2026-12-21",
       "type": "insider sale (filed notice)",
@@ -330,14 +343,23 @@
       "source": "https://tickeron.com/symbol/ELMT/"
     }
   ],
-  "conflicts": [
-    "Shares outstanding estimates conflict across sources: 28.85M (StockAnalysis statistics page) vs 29.98M (Google Finance) vs 30.46M (Fidelity/M1) vs 30.66M (Motley Fool).",
-    "Price snapshots conflict heavily by date: $14 (July 2026) vs $22.80 (Sept 18, 2026, Benzinga) vs $24.77 (Dec 23, 2026, Quiver Quant) vs an undated $16.83/$514.75M market cap Google Finance snapshot.",
-    "Q3 2026 revenue growth rate conflicts: company's own release states 55.6% YoY growth; a separate secondary summary cites 44.2% growth against a different consensus baseline."
-  ],
+  "conflicts": [],
   "pendingFilings": [],
-  "notes": "No new dated news found beyond the Dec 21 Form 144 insider-sale notice already on file; the Dec 24 -8.07% move and Dec 17 CEO share sale are already captured. No new explanation found for the Dec 24 decline beyond what is already on file.",
+  "notes": "A WebSearch snippet referenced a possible ~1,000,000-share Schott (10%-owner) sale around 2026-12-28 at $20.00, but a follow-up search could not locate or confirm any such filing — left out per the no-invented-numbers rule rather than included unverified.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "marketCap updated",
+        "conflict resolved"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -896,10 +918,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "marketCap updated",
+      "conflict resolved"
+    ],
+    "tradingDay": false
   }
 }

@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "up ~18.8% premarket after Q4 FY2026 beat and FY2027 guidance raise",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.810Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.050Z",
   "fundamentals": {
     "revenue": [
       {
@@ -84,11 +84,11 @@
     }
   },
   "price": {
-    "last": 182.37,
-    "changePct": 5.68,
+    "last": 174.49,
+    "changePct": null,
     "rvol": null,
-    "asOf": "2026-12-17",
-    "source": "Delayed quote aggregator (financialcontent/massive.com) via web search; could not confirm an exact Dec 29-30, 2026 close"
+    "asOf": "2026-12-29",
+    "source": "Aggregator quote page (financialcontent/equibles-style), cited as the prior-session close in a 2026-12-30 intraday quote snapshot; exact primary close source not independently confirmed this pass"
   },
   "catalysts": [
     {
@@ -190,12 +190,21 @@
     }
   ],
   "conflicts": [
-    "Market cap: sources quoted figures from $7.4B to $15.01B across different 2026 dates (Google Finance ~$11.76B Jul 21 2026; MarketScreener ~$13.5B mid-June 2026; Yahoo regional page ~$7.4B undated) — price moved substantially over the year",
-    "Trailing/forward P/E varied widely by source and date: TECHi 26.77x trailing (Nov 9, 2026) vs Seeking Alpha non-GAAP trailing 17.74x / GAAP trailing 29.62x (Mar 31, 2026) vs MarketScreener 24.9x FY2026 / 18.6x FY2027 (Oct 16, 2026, on EPS estimates $7.04/$9.42 that conflict with ~$12-13 consensus seen elsewhere)",
-    "Dec 2026 price itself conflicted across intraday snapshots: $176.55 (+9.89%) Dec 16, 2026 vs $182.37 (+5.68%) Dec 17, 2026 vs ~$150-151 early Dec 2026 — no single company-specific catalyst confirmed for the mid-December rally"
+    "Price: $174.49 close (2026-12-29, per aggregator) vs $182.37 (2026-12-17, on file) -- a ~4.3% pullback over the intervening sessions; no split or other corporate action identified, treated as ordinary volatility rather than a data error. A same-aggregator 2026-12-30 intraday quote additionally showed $172.14 (-1.35%), unconfirmed as a final close."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -619,12 +628,14 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated catalyst since the 2026-12-30 pass. One secondary source (StockStory) attributes part of Sanmina's early-December pullback to a Wall Street Journal report that OpenAI was struggling to meet internal Q4 revenue targets, but could not independently confirm a specific date or direct Sanmina-specific linkage this pass -- omitted rather than guessed. Next earnings date on file (2027-02-01) is consistent with a separately located Yahoo Finance estimate. No new fundamentals disclosures found. Carrying forward unchanged.",
+  "notes": "No new dated catalyst since the 2026-12-30 pass. No new fundamentals disclosures found beyond the price update above. WebFetch to SEC/Yahoo/MarketWatch was blocked this session, limiting verification to WebSearch snippets.",
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

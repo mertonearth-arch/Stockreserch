@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.787Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.014Z",
   "fundamentals": {
     "marketCap": {
       "value": 4060000000,
@@ -82,6 +82,12 @@
       "date": "2027-01-26",
       "confirmed": false,
       "note": "Estimated date per Motley Fool tracker; not confirmed by company announcement"
+    },
+    "price": {
+      "last": 162.09,
+      "asOf": "2026-12-14",
+      "source": "financialcontent.com (via WebSearch)",
+      "note": "Labeled by the source as a delayed midday (12:00 PM ET) quote, not a confirmed closing price; more recent than the $165.81 (2026-12-04) already on file but lower-confidence than a verified close"
     }
   },
   "price": {
@@ -275,13 +281,22 @@
     }
   ],
   "conflicts": [
-    "Market cap: Motley Fool $4.06B (Dec 4, 2026, publicly-traded-shares basis) vs Fox Business $4.48B (Oct 23, 2026, close $164.93) — different dates and methodologies.",
-    "Short interest: StockAnalysis ~7.71% of float (undated) vs Chartmill 9.1% of a 23.74M float — figures from different snapshot dates, not reconciled.",
-    "52-week range cited as $129.25-$267.45 (Motley Fool) implies substantial volatility over the year; price fell from the 52-week high to the $160s-$165 range by December."
+    "Market cap, Dec 14, 2026: financialcontent.com ~$5.06B vs Macroaxis ~$3.94B (same date, same source snapshot window) — not reconciled."
   ],
   "pendingFilings": [],
-  "notes": "No new dated news found beyond the Dec 11 securitization-facility amendment and Dec 7 board appointment already on file. No confirmed Dec 2026 closing price located beyond the $165.81 (Dec 4) figure already on file.",
+  "notes": "No new catalyst found beyond the Dec 11 securitization-facility amendment already on file. Next earnings (Q4/FY2026) still expected around late January 2027, not yet confirmed by the company.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -794,10 +809,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

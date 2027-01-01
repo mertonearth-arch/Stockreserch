@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.790Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.016Z",
   "fundamentals": {
     "marketCap": {
       "value": 13750000000,
@@ -87,6 +87,12 @@
       "epsNonGAAP": 38.17,
       "revenue": 2350000000,
       "note": "carried forward (given with Q4 FY25 release; superseded by the FY2026 print now on file; FY2027 guidance not found this session)"
+    },
+    "price": {
+      "last": 599.32,
+      "asOf": "2026-12-31",
+      "source": "equibles.com (via WebSearch)",
+      "note": "Low-confidence: same source page shows shares outstanding of 21.38M, which conflicts with Financialcontent's 28.39M figure also referenced this pass; not independently corroborated by any other source for this date. Flagged in conflicts rather than treated as a clean data point."
     }
   },
   "price": {
@@ -356,13 +362,22 @@
     }
   ],
   "conflicts": [
-    "Price: MarketScreener 2026-12-16 ~$609.96 vs a separate WebSearch summary citing a 2026-12-16 intraday move to $843.20 — these cannot both be correct for the same date; flagging verbatim rather than picking one",
-    "Price/date spread: Motley Fool $643.17 (2026-12-09, mkt cap $13.75B, trailing P/E 17.71) vs Fox Business $717.76 (2026-11-13, mkt cap $15.58B, P/E 20.07) vs Macroaxis $635.17 (2026-12-24) — consistent with a declining trend but each source dated differently",
-    "Shares/float: stockanalysis.com ~23.72M sh / 23.05M float vs Benzinga 23.191M sh / 19.523M float vs companiesmarketcap.com ~23.62-23.63M sh — undated or inconsistently dated"
+    "Price, Dec 31, 2026: equibles.com reports a close of $599.32 (with an internally questionable 21.38M shares-outstanding figure), which cannot be reconciled with the already-conflicting Dec 22 ($614.04, 247wallst), Dec 16 ($843.20, single-source), and undated ($609.96) figures already on file."
   ],
   "pendingFilings": [],
-  "notes": "No genuinely new dated catalysts found for 2026-12-31 beyond what was captured in the prior (2026-12-30) pass. Web search returned only undated/conflicting aggregator snapshots and recycled coverage of the FHFA/VantageScore mortgage-scoring story already on file.",
+  "notes": "No new dated catalyst found beyond what's already on file. Additional nuance on the existing Jan 1, 2027 pricing-transition catalyst: per UBS commentary, FICO's new $10 flat Preferred Program wholesale pricing (with FICO Score 10T included at no extra charge) takes effect upon individual lender enrollment rather than automatically for all lenders on Jan 1, 2027; separately, FHA will permit FICO Score 10T/VantageScore 4.0 use for FHA loans with case numbers assigned on or after Jan 1, 2027. The Mortgage Collaborative's request (already on file, dated 2026-12-01) to push the transition to April 1, 2027 has no confirmed company response found.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -936,10 +951,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

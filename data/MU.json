@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-12-18",
   "addedReason": "appeared on after-hours earnings-movers coverage following its Dec 17, 2026 close report",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.801Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.031Z",
   "fundamentals": {
     "marketCap": {
       "value": 905100000000,
@@ -85,6 +85,12 @@
     "nextEarnings": {
       "date": "2027-03-17",
       "confirmed": false
+    },
+    "price": {
+      "last": 712.35,
+      "changePct": -4.54,
+      "asOf": "2026-12-29",
+      "source": "Kalkine ('Are China memory jitters why Micron slumped 4.5% to $712.35 USD')"
     }
   },
   "price": {
@@ -103,11 +109,25 @@
       "source": "undated in search result"
     },
     {
+      "date": "2026-12-29",
+      "type": "price move",
+      "headline": "MU shares fell ~4.5% to $712.35, per Kalkine, amid a new forecast suggesting the 2026 run-up in memory-chip prices is about to lose steam (also reported by Motley Fool, 'Why Micron Stock Keeps Falling', 2026-12-29)",
+      "impact": "Continues the post-Dec 17-earnings decline trend already on file",
+      "source": "https://www.fool.com/investing/2026/12/29/why-micron-stock-keeps-falling/"
+    },
+    {
       "date": "2026-12-28",
       "type": "dividend",
       "headline": "Ex-dividend date for $0.15/share dividend, payable 2027-01-13",
       "impact": "Routine capital return",
       "source": "https://financefeeds.com/"
+    },
+    {
+      "date": "2026-12-27",
+      "type": "regulatory",
+      "headline": "President Trump announced he will NOT sign the Export Controls Modernization Act of 2026 after all, but also will not veto it — letting it become law without his signature effective 2027-01-01. This reverses his own Dec 24-25 statements that he would sign it ('I'm going to sign it', 247wallst, 2026-12-25). The law bars license approvals for Nvidia's advanced Blackwell chips to China and requires chipmakers to track product destinations.",
+      "impact": "Chip stocks sold off premarket Dec 28: Micron reported down ~3.3% before the bell; the selloff is attributed to sentiment/proxy exposure to AI-hardware demand rather than direct China revenue (Micron's direct China data-center exposure is reported as a single-digit share of revenue).",
+      "source": "https://kutv.com/news/nation-world/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him ; https://kalkine.com/news/technology/why-is-micron-nasdaqmu-down-33-before-the-bell-after-trump-said-he-will-let-the-chip-export-bill-become-law-without-his-signature"
     },
     {
       "date": "2026-12-24",
@@ -222,13 +242,22 @@
     }
   ],
   "conflicts": [
-    "Price: Trefis $773.91 (2026-12-22) vs StockAnalysis $760.19 (2026-12-24) vs Google Finance $769.02 (2026-12-14) vs FourWeekMBA intraday $734.18 (2026-12-28) - all within same month, reflects genuine volatility but no single authoritative close confirmed",
-    "Market cap: Macrotrends $905.1B (2026-12-21) vs Google Finance ~$988B (2026-12-14) vs Yahoo NZ ~$1.21T (undated, likely stale) vs Motley Fool ~$946.7B (undated)",
-    "Trailing P/E: Trefis 6.9 (2026-12-22) vs Google Finance 10.4 (2026-12-14) vs Yahoo NZ 24.78 (undated/stale) vs Motley Fool 9.96 (undated) - wide spread across sources/dates",
-    "DRAM/NAND price increase magnitude: Micron's own Dec 17 call cited DRAM +~10%, NAND low-20s% QoQ; a Kalkine summary instead cites DRAM up high-teens% and NAND up ~30% for the same quarter"
+    "MU Dec 29 close: Kalkine/Motley Fool $712.35 (-4.54%) vs a separate FinanceFeeds 'Monday' reference of $746.26 for an ambiguous nearby session — could not reconcile which trading day each figure describes; Dec 30-31 closes not confirmed via a reachable primary source in this pass (stockanalysis.com and macrotrends.net blocked in sandbox; sec.gov, wjla.com, fool.com, and other direct fetches also failed to resolve in this sandbox's network)."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -374,12 +403,15 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated developments found for Dec 30-31, 2026 beyond the post-earnings slide already on file. Carrying forward existing record unchanged.",
+  "notes": "Supersedes the existing Dec 24 catalyst ('Trump...will sign') — the actual outcome was a further reversal on Dec 27: Trump will neither sign nor veto, so the bill becomes law automatically on 2027-01-01 (today). This is the key dated update this pass for both MU and NVDA. Other fundamentals (market cap, P/E, EPS, next earnings 2027-03-17) unchanged from the prior pass completed hours ago (lastResearched 2026-12-31T21:16Z); no new trading session occurred today (market holiday) so no fresher fundamentals exist to re-verify beyond the Dec 29 price found above.",
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

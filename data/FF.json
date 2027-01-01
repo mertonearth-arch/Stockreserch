@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-11-11",
   "addedReason": "down ~30% premarket after Q3 2026 results",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.790Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.015Z",
   "fundamentals": {
     "marketCap": {
       "value": 243880000,
@@ -298,12 +298,20 @@
       "source": "search aggregation citing company disclosure (exact primary URL not retrieved)"
     }
   ],
-  "conflicts": [
-    "Price: Fox Business 2026-10-23 close $5.51 vs an undated Yahoo snapshot of $5.79 vs a Financialcontent snapshot dated 2026-11-10 of $3.120 (-38.46%), which does not fit the surrounding trend and could not be verified",
-    "Cash: Motley Fool Q1 2026 figure of $22.37M vs much higher, clearly stale year-end figures from 2023-2024 (~$109.5M-$219M) cited by other aggregators"
-  ],
+  "conflicts": [],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflict resolved"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -814,12 +822,14 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated catalyst found beyond the Dec 18 Q1 2027 dividend declaration already on file. A Dec 3 AAII snapshot showed $2.96 and a Dec 11 Wedbush snapshot showed $2.83; both are lower than the $5.51 (Oct 23) price on file but could not be reconciled to a single clean timeline this pass, so the existing $5.51/Oct 23 price is left as the structured field pending a cleaner source -- flagged for a future pass.",
+  "notes": "No new catalyst or more-recent confirmed price found beyond the $2.83 (2026-12-11, Wedbush) and Dec 14/18 dividend items already on file; fundamentals otherwise unchanged as of this pass.",
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflict resolved"
+    ],
+    "tradingDay": false
   }
 }

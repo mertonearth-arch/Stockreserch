@@ -7,13 +7,13 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.777Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:18.995Z",
   "fundamentals": {
     "marketCap": {
-      "value": 17100000000,
-      "asOf": "2026-12-24",
-      "source": "financialcontent.com"
+      "value": 18460000000,
+      "asOf": "2026-12-30",
+      "note": "Computed: $128.43 x ~143.72M shares outstanding (share count as previously on file; not independently re-verified this pass)"
     },
     "float": {
       "value": null,
@@ -38,10 +38,10 @@
       "note": "stale Feb-2025 figure ($4.63B) and an unclear ~$1.15B short-term-debt line found; no reliable current figure"
     },
     "pe": {
-      "trailing": 38.6,
-      "forward": 45.2,
-      "note": "trailing figure computed from price $118.59 / FY2025 GAAP diluted EPS $3.07; third-party trackers showed a wide range (27.6x-45x) at different points in 2026. Forward 45.2x is MarketScreener's 2026 estimate (41.7x for 2027), as of 2026-12-24",
-      "asOf": "2026-12-24"
+      "trailing": 41.84,
+      "forward": null,
+      "note": "Trailing recomputed from new $128.43 price / FY2025 GAAP diluted EPS $3.07; no updated forward estimate found this pass (prior 45.2x forward figure not re-confirmed)",
+      "asOf": "2026-12-30"
     },
     "eps": [
       {
@@ -92,6 +92,18 @@
     "source": "financialcontent.com quote aggregator (via WebSearch)"
   },
   "catalysts": [
+    {
+      "date": "2026-12-30",
+      "type": "price_move",
+      "headline": "Shares rose ~5.27% to $128.43 (Kalkine); no company-specific announcement identified, attributed to continued appetite for the AI-infrastructure/cloud theme among peers",
+      "source": "https://kalkine.ca"
+    },
+    {
+      "date": "2026-12-29",
+      "type": "sector_move",
+      "headline": "Shares rose ~4.02%, the strongest performer in the S&P 500 that session, as part of a broader cybersecurity-stock rally after Alphabet disclosed an employee-credential exploit used to copy code from two Gemini 4 models",
+      "source": "https://www.fool.com"
+    },
     {
       "date": "2026-12-18",
       "type": "price_move",
@@ -353,13 +365,25 @@
     }
   ],
   "conflicts": [
-    "Market cap: financialcontent.com $17.10B (2026-12-24) vs Google Finance $17.90B (undated, post-Q2 2026) vs Fox Business $12.14B (2026-11-18)",
-    "Trailing P/E: Fox Business ~32.6 (2026-11-18) vs Google Finance 41.47 (undated) vs Yahoo range 27.6-33 (mid-2026 snapshots); this researcher's own computation from price/FY2025 EPS gives ~38.6",
-    "Cash: $3.355B (TTM balance-sheet column) vs $1.187B (FY2025 column, same table) — large unreconciled jump"
+    "The two Dec 29/30 price-move reports cite different drivers (cyber-rally vs. unspecified AI-theme buying) for adjacent sessions; the two percentage moves do compound consistently from the $117.29 Dec 28 close already on file (117.29 -> ~121.99 -> ~128.43), so both are retained rather than discarded."
   ],
   "pendingFilings": [],
-  "notes": "A quote page showed AKAM at $117.29 (-1.10%) as of 2026-12-28, consistent with the already-on-file December rally cooling slightly; no new dated catalyst beyond the Dec 18/21 items already on file. Quiet pass.",
+  "notes": "Price updated to $128.43 as of 2026-12-30, more recent than the $117.29 (2026-12-28) previously on file. Market cap and trailing P/E recomputed from this new price; forward P/E and other fundamentals (cash, debt, float, short interest) left unchanged/unverified this pass pending a reliable current source.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "2 new catalyst(s)",
+        "pe updated",
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -910,10 +934,15 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "2 new catalyst(s)",
+      "pe updated",
+      "marketCap updated",
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

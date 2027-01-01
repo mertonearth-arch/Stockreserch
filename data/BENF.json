@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.779Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:18.998Z",
   "fundamentals": {
     "marketCap": {
       "value": 9650000,
@@ -76,11 +76,9 @@
     }
   },
   "price": {
-    "last": 0.62,
-    "changePct": null,
-    "rvol": null,
-    "asOf": "2026-12-18",
-    "source": "insidearbitrage.com (close 4:00 PM EST 12/18/26; after-market $0.64)"
+    "last": 0.754,
+    "asOf": "2026-12-24",
+    "source": "YCharts"
   },
   "catalysts": [
     {
@@ -379,12 +377,22 @@
     }
   ],
   "conflicts": [
-    "Market cap across 2026 ranged from ~$4.5M to ~$53.59M depending on source and date, reflecting extreme share-price volatility (e.g., close $0.4552 on 11/23, intraday high $1.10 the next session, close $0.4999 on 12/10, back to $0.62-0.64 by 12/18)",
-    "Company underwent a 1-for-80 reverse split (effective 2024-04-18) and a 1-for-8 reverse split (effective 2025-12-15); some aggregator pages still show pre-split prices, which are not comparable to current figures"
+    "Price: YCharts $0.754 close (2026-12-24) vs InsiderTrades $0.59 intraday reading (2026-12-30 3:47pm ET, not confirmed as an official close) vs AAII $0.52 close (2026-12-14) — extreme ongoing volatility, no figure treated as definitive beyond the dated YCharts close."
   ],
   "pendingFilings": [],
-  "notes": "No new dated catalyst beyond the Dec 7 Quartus AI fund deal and the Jan 11, 2027 Heppner sentencing date already on file. A Dec 17, 2026 secondary analysis describes continued extreme volatility (30-day move +14.8%, including a spike to $0.915 from a $0.4552 close) but does not identify a new discrete catalyst beyond the HCLP litigation already on file. Quiet pass.",
+  "notes": "No new dated catalyst found beyond the Jan 11, 2027 Heppner sentencing date and Dec 7 Quartus AI-fund deal already on file; the Jan 11 sentencing date remains a single-source (Panabee) report that could not be independently reconfirmed this pass. Fundamentals (market cap, shares outstanding, debt, EPS/revenue) re-checked and unchanged from prior pass; no more-current figures located.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -942,10 +950,12 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

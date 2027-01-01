@@ -8,7 +8,7 @@
   "addedOn": "2026-11-11",
   "addedReason": "down ~48.5% premarket to $0.32 after a weaker-than-expected Q3 2026 print",
   "quietRuns": 0,
-  "lastResearched": "2026-12-31T21:16:43.801Z",
+  "lastResearched": "2027-01-01T21:26:18.986Z",
   "fundamentals": {
     "marketCap": {
       "value": 75130000,
@@ -29,12 +29,13 @@
       "note": "sources disagree: ~19.7M shares (9.41% of float) vs 29.94M shares (15.25% of float, 7.23 days to cover) vs 21,397,010 as of March 31, 2026 settlement; none dated to December 2026"
     },
     "cash": {
-      "value": null,
-      "note": "a balance-sheet snippet showed 'Cash and cash equivalents $231,420 / $142,766' comparative columns with no confirmed date or units; too ambiguous to report as a figure"
+      "value": 71300000,
+      "asOf": "2026-10-31",
+      "note": "'Usable cash' figure per third-party summaries (Panabee, Quartr, EarningsWhispers) of the Q3 2026 10-Q; not independently verified against the primary filing this session (SEC EDGAR was unreachable from this environment), so treated as a secondary-source figure rather than a fully confirmed one."
     },
     "debt": {
       "value": null,
-      "note": "company is negotiating with lenders to refinance/extend/restructure near-term debt incl. a January bond maturity; no total debt figure found"
+      "note": "Total consolidated debt still not established. Q3 2026 10-Q (per converging third-party summaries) discloses $84.0M of PRC short-term bank loans maturing within 12 months plus the existing $41.7M MPS convertible-bond maturity due Jan 31, 2027, totaling approximately $196M of debt due within the next 12 months -- this is a 'debt due within 12 months' figure, not total debt outstanding, so not set as the debt.value."
     },
     "pe": {
       "trailing": null,
@@ -296,6 +297,18 @@
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "cash updated",
+        "debt updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -794,12 +807,15 @@
       "from": "daily"
     }
   ],
-  "notes": "No confirmed refinancing deal or new news found for the $41.7M MPS convertible-bond maturity (due 2027-01-31) as of this pass; third-party estimates put usable cash around $71.3M as of Oct 31, 2026 against ~$196M of debt due within 12 months, but this was not independently confirmed against a primary source this session and is not recorded as a fact. Carrying forward existing record unchanged; the Jan 31, 2027 maturity remains the key catalyst to watch.",
+  "notes": "The $71.3M usable-cash and ~$196M debt-due-within-12-months figures were already flagged as unconfirmed in the prior pass's notes; this pass found the same figures repeated consistently across multiple independent secondary sources summarizing the Q3 2026 10-Q, which increases confidence somewhat, but SEC EDGAR itself could not be reached this session to verify directly. No new news on refinancing of the Jan 31, 2027 MPS bond maturity, which remains the key catalyst to watch. No confirmed Dec 29-31, 2026 closing price found beyond the $0.25 (Dec 18) already on file.",
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "cash updated",
+      "debt updated"
+    ],
+    "tradingDay": false
   }
 }

@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": "2026-12-04",
   "addedReason": "One of the day's largest decliners per StockTitan's 2026-12-04 live recap (-25.98% as of ~1:00pm ET) after the company said new allegations against it are 'without merit'.",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.793Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.020Z",
   "fundamentals": {
     "marketCap": {
       "value": 11050000000,
@@ -197,12 +197,21 @@
     }
   ],
   "conflicts": [
-    "Price: a company press release cites closes of $196.67 (2026-12-18, all-time high) and $193.30 (2026-12-21), while an aggregator (Quiver Quant) shows a close of $143.02 on 2026-12-07 and another (Upstox) shows $178.46 on 2026-12-10 — a roughly 35% spread within the same three-week window that could not be reconciled from available sources.",
-    "EPS for fiscal year ended 2026-03-31: RTTNews reports diluted EPS of $2.51 vs. Fullratio/StockAnalysis basic EPS of $2.56; prior-year figures are similarly given as $1.26 (diluted) vs. $1.28 (basic) depending on source.",
-    "One earnings-estimate aggregator described a Q3 FY2026 EPS of $1.29 'beating' a consensus of $0.87 by $0.38, while another listed the consensus near $1.29 for the same print — the beat/miss characterization differs by source."
+    "Shares outstanding/market cap (undated snapshots, found this pass): Google Finance ~63.79M shares / ~$10.32B mkt cap vs Fidelity ~63.79M shares (price $176.25, date unclear) vs Simply Wall St (dated 2026-06-25) 61.29M shares / $8.302B mkt cap -- none of these carry a December 2026 date, so the existing 2026-09-23 $11.05B figure (already flagged stale in the file) was not overwritten."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -422,12 +431,14 @@
       "from": "daily"
     }
   ],
-  "notes": "No genuinely new dated catalysts found for 2026-12-31. Search results were undated or referred to events already on file (SEC suit, record-high closes around 2026-12-18 to 2026-12-21).",
+  "notes": "No new dated catalysts found since the 2026-12-21 price/catalyst data already on file (SEC suit response, record-high closes). Searched for an updated market cap/share count to refresh the stale 2026-09-23 figures on file, but only undated or conflicting snapshots were found (see conflicts) -- not clearly more reliable than the existing flagged-stale figure, so left unchanged rather than guessed.",
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.815Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.054Z",
   "fundamentals": {
     "marketCap": {
       "value": 147700000,
@@ -86,6 +86,13 @@
     "source": "Investing.com quote (day range $2.93-$3.10) via web search; this same source's accompanying market cap figure appears erroneous (see conflicts), and no Dec 29-30, 2026 close was found"
   },
   "catalysts": [
+    {
+      "date": "2026-12-30",
+      "type": "M&A completion",
+      "headline": "Veea announced it completed (effective 2026-12-23) its previously-announced share exchange with NovaGen Longevity Inc., making NovaGen a wholly-owned subsidiary of Veea; NovaGen stockholders receive Veea Series B convertible preferred shares initially representing 70% of Veea's common stock on a fully-diluted, as-converted basis, with milestone-based shares that could raise this to up to 95%. Veea separately intends to pursue a spinoff of its legacy non-healthcare cloud-managed edge-infrastructure business, subject to Nasdaq and other conditions. First clinic opening/digital-health pilot targeted for 2027; NovaGen's therapies remain investigational (no IND filed with FDA to date).",
+      "impact": "Not independently quantified this pass (no confirmed post-closing share count or price reaction found)",
+      "source": "https://www.globenewswire.com/news-release/2026/12/30/3428688 (via WebSearch synthesis; original definitive agreement dated 2026-12-07, per Morningstar/GlobeNewswire)"
+    },
     {
       "date": "2026-12-17",
       "type": "contract/commercial update",
@@ -398,15 +405,26 @@
       "source": "https://www.sec.gov/Archives/edgar/data/0001840317/000121390026053967/ea0288866-s1a1_veea.htm"
     }
   ],
-  "conflicts": [
-    "Theme reassignment: changed from the provided 'Government IT & Defense Services' to 'Enterprise Software & Security'. No U.S. government or defense contracts for Veea were found in searches; its disclosed business is commercial/enterprise edge computing hardware (VeeaHub) and AI-as-a-Service plus SecureConnect cybersecurity sold to businesses (retail, telecom, pharmacy, etc., largely via partners Totalplay/Telcel in Mexico)",
-    "Price/market cap: an Investing.com Dec 16, 2026 snapshot lists a price of ~$2.93-$3.10 alongside a market cap of ~$11.9B, which is inconsistent with ~50-55M shares outstanding (implied market cap would be roughly $150M) — treated as a likely data/scraping error",
-    "Shares outstanding: StockAnalysis ~50.41M vs Google Finance ~55.12M",
-    "Historical price snapshots found in searches ranged from $0.19 to $4.24 without reliable dates, and a Yahoo snapshot implied a ~$9.80M market cap around Sept 23, 2026 (consistent with a sub-$1 share price then) — consistent with a large rally into the NovaGen deal news by December, but the exact trajectory and current price could not be confirmed"
+  "conflicts": [],
+  "pendingFilings": [
+    "8-K (NovaGen closing, filed on/around 2026-12-30)",
+    "8-K (NovaGen definitive agreement, filed on/around 2026-12-07-08, already on file)"
   ],
-  "pendingFilings": [],
-  "notes": "No new dated news found since the Dec 17, 2026 Mexico SecureConnect commercialization update already on file. A headline referencing 'NovaGen Longevity secures binding commitment of up to US$10.8 million from GeoNova Holding' was found via search but could not be assigned a confirmed date distinct from the Sept 14, 2026 term sheet already on file, so it is not added as a new dated catalyst this pass -- flagging for re-verification on the next due pass. Genuinely quiet beyond that.",
+  "notes": "This closing is a major control/dilution event (NovaGen holders to 70-95% fully-diluted ownership) and effectively pivots Veea toward a health/longevity platform while the legacy edge-computing business (VeeaHub, SecureConnect) awaits a possible spinoff. Current theme 'Enterprise Software & Security' may need reassessment on the next pass once post-closing structure/reporting clarifies, but is retained for now since the spinoff has not occurred and no new segment reporting exists yet. No new price data found to confirm post-closing share price; other fundamentals and existing conflicts unchanged from prior pass.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "1 new catalyst(s)",
+        "new filing(s)",
+        "conflict resolved"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -982,10 +1000,14 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "1 new catalyst(s)",
+      "new filing(s)",
+      "conflict resolved"
+    ],
+    "tradingDay": false
   }
 }

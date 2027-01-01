@@ -1,14 +1,14 @@
 {
   "ticker": "CRWV",
   "name": "CoreWeave, Inc.",
-  "sector": "Technology / AI Cloud Infrastructure",
+  "sector": "Technology / Cloud Infrastructure",
   "theme": "AI Cloud Infrastructure",
   "themeLabel": "hot sector",
   "tier": "daily",
   "addedOn": "2026-11-12",
   "addedReason": "premarket mover after Q3 2026 results reported to have topped estimates",
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.784Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.006Z",
   "fundamentals": {
     "nextEarnings": {
       "date": "2027-02-25",
@@ -16,8 +16,9 @@
       "note": "Projection only (NextEarningsDate.com); company has not announced the date. Prior Q4 2025 call was announced 2026-02-05 and held 2026-02-26."
     },
     "marketCap": {
-      "value": null,
-      "note": "Conflicting figures across dates/sources; see conflicts"
+      "value": 32100000000,
+      "asOf": "2026-12-24",
+      "source": "milkroad.com / journalarta.com"
     },
     "sharesOutstanding": {
       "value": 551540000,
@@ -371,11 +372,22 @@
     }
   ],
   "conflicts": [
-    "Market cap varies widely by date/source: ~$29.5B (Equibles, Nov 13 close), ~$31.6B (press report during post-earnings rally), ~$48.1B (undated Yahoo Finance snapshot), ~$32.13B (latent.space wiki estimate, Dec 26). None confirmed as a clean Dec 29-30 close; left null in structured field.",
-    "Shares outstanding estimates range 527M-556M depending on source/date."
+    "Market cap: milkroad.com/journalarta.com $32.1B (2026-12-24, at $57.05/share) vs a separate Dec 23, 2026 report citing ~$29.4B at $55.74/share — same-week figures implying different share-count bases; not averaged, both recorded."
   ],
   "pendingFilings": [],
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -818,12 +830,15 @@
       "from": "daily"
     }
   ],
-  "notes": "No new dated company news found beyond the Dec 24 catalyst already on file. No reliable Dec 29-31 close located (search returned only undated or conflicting snapshots).",
+  "notes": "No new dated company news found beyond the Dec 24 catalyst (post Nasdaq-100 removal rally) already on file. Filled in the previously-null marketCap field with the most recent dated figure found; shares-outstanding conflict already on file (527M-556M range) remains unresolved.",
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "marketCap updated",
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

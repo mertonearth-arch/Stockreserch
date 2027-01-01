@@ -7,8 +7,8 @@
   "tier": "daily",
   "addedOn": null,
   "addedReason": null,
-  "quietRuns": 1,
-  "lastResearched": "2026-12-31T21:16:43.782Z",
+  "quietRuns": 0,
+  "lastResearched": "2027-01-01T21:26:19.005Z",
   "fundamentals": {
     "marketCap": {
       "value": 2510000000,
@@ -81,9 +81,9 @@
       "note": "Pre-revenue/clinical-stage biotech; revenue is incidental (collaboration/license), not a core growth driver. Nine-month 2026 revenue was ~$0.037M."
     },
     "nextEarnings": {
-      "date": "2027-02-04",
+      "date": "2027-02-24",
       "confirmed": false,
-      "note": "Estimates conflict between Feb 4 2027 (Earnings Whispers) and Feb 23 2027 (Bullstory); prior-year Q4 report was Feb 25 2026"
+      "note": "Third conflicting estimate found (Benzinga); prior file already noted Earnings Whispers (2027-02-04) vs Bullstory (2027-02-23) estimates, none company-confirmed"
     }
   },
   "price": {
@@ -282,13 +282,23 @@
     }
   ],
   "conflicts": [
-    "Market cap: MarketScreener $2.51B (2026-12-24) vs Massive.com $2.46B (2026-12-01); other sources show range $2.2B-$2.8B depending on date.",
-    "Short interest: Curved Trading 11.0M shares / 3.8 days to cover (settlement 2026-09-30) vs Equibles 9.0M shares / 11.4% of float / 13.1 days to cover (2026-10-02).",
-    "Next earnings date estimate: Earnings Whispers says 2027-02-04, Bullstory says 2027-02-23 — both unconfirmed by company."
+    "Next earnings date estimates now three-way: Earnings Whispers 2027-02-04 vs Bullstory 2027-02-23 vs Benzinga 2027-02-24 — none confirmed by the company."
   ],
   "pendingFilings": [],
-  "notes": "No new company-specific news found since the Dec 15 CFO appointment / Dec 10 offering already on file. No confirmed Dec 2026 closing price located beyond the $28.12 (Dec 10) figure already recorded.",
+  "notes": "No new catalyst found beyond the Dec 15 CFO appointment and Dec 10 $250.6M offering already on file. No confirmed closing price found past Dec 10-11, 2026 (~$28.12-$28.34).",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "nextEarnings updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -732,10 +742,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
-    "quiet": true,
-    "changes": [],
-    "tradingDay": true
+    "quiet": false,
+    "changes": [
+      "nextEarnings updated",
+      "conflicts updated"
+    ],
+    "tradingDay": false
   }
 }

@@ -8,12 +8,12 @@
   "addedOn": null,
   "addedReason": null,
   "quietRuns": 0,
-  "lastResearched": "2026-12-31T21:16:43.784Z",
+  "lastResearched": "2027-01-01T21:26:18.980Z",
   "fundamentals": {
     "marketCap": {
-      "value": 2880000000,
-      "asOf": "2026-12-09",
-      "source": "Upstox"
+      "value": 4514000000,
+      "asOf": "2026-12-29",
+      "source": "Derived: $32.97 close (Stocktitan-family aggregator) x 136,899,935 shares outstanding (SEC Form 144 filing cover pages, Dec 2026)"
     },
     "float": null,
     "sharesOutstanding": {
@@ -326,11 +326,23 @@
     }
   ],
   "conflicts": [
-    "Shares outstanding: SEC Form 144 cover pages (Dec 2026 filings) show 136,899,935 shares outstanding, versus the 110.7M Q2 2026 weighted-average diluted count already on file -- a ~24% gap not reconciled this pass; likely reflects share issuance/conversions during H2 2026 that the weighted-average figure predates."
+    "Market cap: existing file value of $2.88B (2026-12-09, Upstox) appears to use a lower/stale share count; a Dec 18, 2026 Insider Arbitrage snapshot ($34.50 close, -4.70%) independently computed market cap at $4.72B, and $32.97 (Dec 29 close) x 136,899,935 shares (Form 144 cover pages) implies ~$4.51B — the higher share count and market cap are now corroborated by two independent dated snapshots and are more likely current, but the $2.88B figure is kept rather than silently discarded."
   ],
   "pendingFilings": [],
-  "notes": "No new clinical, regulatory or earnings catalyst found since the Dec 14 inducement-grant item and the Jan 11, 2027 JPM Healthcare Conference listing already on file.",
+  "notes": "No new clinical/regulatory/earnings catalyst found since the Dec 14, 2026 inducement-grant item and Jan 11, 2027 JPM Healthcare Conference listing already on file. The Dec 18 and Dec 29 price moves had no identified company-specific driver in sources reviewed.",
   "history": [
+    {
+      "date": "2027-01-01",
+      "run": "pm",
+      "quiet": false,
+      "changes": [
+        "marketCap updated",
+        "conflicts updated"
+      ],
+      "tier": "daily",
+      "from": "daily",
+      "closed": "New Year’s Day"
+    },
     {
       "date": "2026-12-31",
       "run": "pm",
@@ -822,14 +834,13 @@
     "caveat": "Reconstructed by parsing a previously-published dashboard page, not re-researched from primary sources. Monetary figures are back-converted from the page's rounded K/M/B/T display and are approximate. Re-verify on this ticker's next due full pass."
   },
   "lastPass": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "run": "pm",
     "quiet": false,
     "changes": [
-      "1 new catalyst(s)",
-      "sharesOutstanding updated",
+      "marketCap updated",
       "conflicts updated"
     ],
-    "tradingDay": true
+    "tradingDay": false
   }
 }
